@@ -40,7 +40,7 @@ role = "panel"
 [[judges]]
 name = "gemini"
 provider = "gemini"
-model = "gemini-3.8-flash"
+model = "gemini-3.5-flash"
 family = "B"
 aliases = ["google", "gemini", "gemma"]
 local = false
