@@ -1,0 +1,136 @@
+{
+  "plan_id": "PLN-FLD-003",
+  "version": "1.1",
+  "title_ar": "خطة مواجهة الفيضانات الساحلية وعرام العواصف",
+  "title_en": "Coastal Flood and Storm Surge Plan",
+  "language": "en",
+  "risk_id": "RSK-FLD-003",
+  "approval_status": "final",
+  "owner": "Director of Coastal Works, Al Sahil Municipality",
+  "expiry": "2027-06-30",
+  "drafted_by_model": null,
+  "sections": [
+    {
+      "section_ref": "1.1",
+      "heading": "Purpose",
+      "text": "This plan sets out how Madinat Al Sahil protects people, the coastal districts and coastal infrastructure from flooding caused by a storm surge combined with a high tide. It answers risk register entry RSK-FLD-003, \"Storm surge of 1.5 m or more above the highest astronomical tide, flooding the 3 coastal districts for up to 36 hours\", rated Medium-High. The tolerable impact is no loss of life and no closure of the desalination plant intake for longer than 12 hours."
+    },
+    {
+      "section_ref": "1.2",
+      "heading": "Scope and scenario",
+      "text": "Hazard: storm surge and wave overtopping along the 26 km city shoreline. Area: the 3 coastal districts, about 38 km². Population: about 140,000 residents. Time frame: from the first surge forecast, usually 72 hours ahead, until the coastal roads reopen. Phases: forecast (72 to 24 hours before landfall); impact (up to 36 hours of flooding); recovery (pumping out and clean-up over about 5 days). Knock-on hazards: debris at the desalination plant intake, handled by the Plant Manager; and flooding of Substation A (AST-0002), handled by the Electricity Company Grid Control Manager by moving load to Substation B."
+    },
+    {
+      "section_ref": "1.3",
+      "heading": "Legal basis and standards",
+      "text": "This plan is issued under Madinat Al Sahil Emergency Management Regulation No. 4 of 2022, Article 12 and Article 19 (power to order evacuation), held by the Emergency Management Office, and Municipal Works Regulation No. 3 of 2018, Article 11 (power to close roads and the corniche), held by the Municipality. The national emergency management standard, 2024 edition, binds every entity in this plan."
+    },
+    {
+      "section_ref": "1.4",
+      "heading": "Planning assumptions",
+      "text": "(a) The city meteorological service gives at least 48 hours' warning of a surge of 1.5 m or more. (b) Temporary flood barriers can be placed along 4 km of the corniche within 24 hours. (c) About 12,000 residents of the lowest streets will need shelter for up to 2 nights. (d) The 4 seawater intake pumps at Al Sahil Desalination Plant (AST-0001) can be protected by closing the intake screens before the surge peak."
+    },
+    {
+      "section_ref": "2",
+      "heading": "Mission",
+      "text": "Al Sahil Municipality and the Emergency Management Office, with the entities in Section 4, will move people out of the flood zone before the surge arrives, protect the desalination plant intake and Al Sahil Port (AST-0008), and reopen the coastal districts within 5 days."
+    },
+    {
+      "section_ref": "3.1",
+      "heading": "Activation levels and triggers",
+      "text": "Level 1 (Surge Watch) is declared by the Emergency Management Office Duty Officer when a surge of 1 m or more is forecast within 72 hours. Level 2 (Surge Warning) is declared by the Emergency Operations Centre Manager when a surge of 1.5 m or more is forecast within 48 hours. Level 3 (Evacuation) is declared by the Director General of the Emergency Management Office when a surge of 2 m or more is forecast within 24 hours. Each declaration is sent within 30 minutes to every entity in Section 4 through the city crisis information system. The Director General notifies the national emergency authority duty desk at Level 3."
+    },
+    {
+      "section_ref": "3.2",
+      "heading": "Phase 1: Forecast and pre-impact actions",
+      "text": "At Level 1 the Director of Coastal Works checks drainage outfalls and pre-positions sandbags (RES-0460) and dewatering pumps (RES-0461). At Level 2 the Municipality places flood barriers (RES-0462) along the corniche within 24 hours, and the Port Harbour Master moves vessels to safe berths. At Level 3 Police and Civil Defence evacuate the lowest streets using evacuation buses (RES-0463) to 6 shelters (RES-0464), and the Plant Manager closes the intake screens 6 hours before the surge peak."
+    },
+    {
+      "section_ref": "3.3",
+      "heading": "Phase 2: Impact",
+      "text": "During flooding, Civil Defence carries out rescues, Police keep the coastal roads closed, and the Electricity Company isolates flooded feeders. The Emergency Operations Centre Manager decides when rescue crews withdraw if water depth on a road exceeds 0.5 m."
+    },
+    {
+      "section_ref": "3.4",
+      "heading": "Phase 3: Recovery and stand-down",
+      "text": "The Director of Coastal Works runs pumping-out and debris clearance. The Emergency Operations Centre Manager stands the response down when the surge forecast falls below 0.5 m and every coastal road has reopened. Shelters close once residents can return."
+    },
+    {
+      "section_ref": "4.1",
+      "heading": "Lead entity",
+      "text": "The Emergency Management Office leads this plan; the Emergency Operations Centre Manager exercises the lead from Level 2. The Municipality, through the Director of Coastal Works, leads flood defence work."
+    },
+    {
+      "section_ref": "4.2",
+      "heading": "Support entities and tasks",
+      "text": "Al Sahil Police: evacuation and road closures. Civil Defence: rescue and pumping. Al Sahil Electricity Company: isolation of flooded feeders and protection of Substation A (AST-0002). Al Sahil Water Utility: intake protection at the desalination plant. Al Sahil Port: vessel movements and closure of the quays. Al Sahil Health Authority: medical cover at shelters."
+    },
+    {
+      "section_ref": "4.3",
+      "heading": "Positions and deputies",
+      "text": "Emergency Management Office Duty Officer (deputy: Assistant Duty Officer); Emergency Operations Centre Manager (deputy: Duty Emergency Planning Officer); Director of Coastal Works (deputy: Coastal Works Engineer); Port Harbour Master (deputy: Deputy Harbour Master); Plant Manager, AST-0001 (deputy: Shift Operations Superintendent); Grid Control Manager (deputy: Shift Grid Controller); Police Traffic Operations Commander (deputy: Duty Traffic Officer); Civil Defence Duty Station Officer (deputy: Assistant Station Officer)."
+    },
+    {
+      "section_ref": "5.1",
+      "heading": "Coordination points",
+      "text": "From Level 2 the Emergency Operations Centre Manager chairs a coordination meeting every 6 hours with the positions in Section 4.3."
+    },
+    {
+      "section_ref": "5.2",
+      "heading": "Link to the national emergency authority",
+      "text": "The Emergency Management Office National Liaison Officer sends a situation report to the national emergency authority duty desk every 12 hours from Level 2."
+    },
+    {
+      "section_ref": "6.1",
+      "heading": "Finance, logistics and agreements",
+      "text": "The Emergency Operations Centre Manager may approve emergency spending up to AED 1 million. Additional pumps come from Al Sahil Plant Hire under supply agreement SUP-MUN-2025-06, valid until 31 August 2027."
+    },
+    {
+      "section_ref": "6.2",
+      "heading": "Records",
+      "text": "The Emergency Operations Centre keeps the decision log and the shelter register in the city crisis information system."
+    },
+    {
+      "section_ref": "7.1",
+      "heading": "Communications plan",
+      "text": "Entities report to the Emergency Operations Centre every 3 hours through the crisis information system, with the emergency radio network as backup."
+    },
+    {
+      "section_ref": "7.2",
+      "heading": "Public warning",
+      "text": "The Head of Emergency Communications issues surge warnings approved by the Emergency Operations Centre Manager through the city emergency SMS alert system, radio and social media, in Arabic, English and Urdu. Police loudspeaker patrols cover the lowest streets at Level 3."
+    },
+    {
+      "section_ref": "8.1",
+      "heading": "Ownership, approval and review",
+      "text": "Plan owner: Director of Coastal Works, Al Sahil Municipality, who keeps the plan current. Approved by the Director General of the Emergency Management Office on 20 June 2025. This plan expires on 30 June 2027 and is reviewed after any Level 2 or Level 3 activation or after changes to the shoreline defences."
+    },
+    {
+      "section_ref": "8.2",
+      "heading": "Distribution, versions and exercises",
+      "text": "The distribution list is in Annex D. Version 1.1 (20 June 2025) replaced version 1.0 (May 2023). A tabletop exercise is held each October before the winter storm season."
+    }
+  ],
+  "annexes": [
+    {
+      "annex_ref": "A",
+      "heading": "Contacts",
+      "text": "The Emergency Management Office Duty Officer is on duty at all times. Numbers are held in the city emergency contact directory."
+    },
+    {
+      "annex_ref": "B",
+      "heading": "Resources",
+      "text": "Sandbags: 50,000 (RES-0460). Dewatering pumps: 18 (RES-0461). Temporary flood barriers: 4 km (RES-0462). Evacuation buses: 30 (RES-0463). Shelters: 6 sites for 12,000 people (RES-0464)."
+    },
+    {
+      "annex_ref": "C",
+      "heading": "Facilities relied on",
+      "text": "AST-0001 Al Sahil Desalination Plant (intake protection); AST-0008 Al Sahil Port (vessel movements); AST-0002 Substation A (low-lying substation)."
+    },
+    {
+      "annex_ref": "D",
+      "heading": "Distribution list",
+      "text": "Director General, Emergency Management Office; Emergency Operations Centre Manager; Director of Coastal Works; Port Harbour Master; Plant Manager, AST-0001; Grid Control Manager; Police Traffic Operations Commander; Civil Defence Duty Station Officer; Head of Emergency Communications."
+    }
+  ]
+}

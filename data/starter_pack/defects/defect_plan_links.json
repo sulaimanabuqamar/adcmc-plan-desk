@@ -1,0 +1,572 @@
+[
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D01",
+    "section_ref": "1.2",
+    "asset_id": "AST-0001",
+    "assumption": "All reverse-osmosis trains run to meet up to 10% higher demand",
+    "claim": {
+      "field": "sub_asset:SA-RO.units",
+      "value": 5
+    },
+    "reliance": "high"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D01",
+    "section_ref": "1.2",
+    "asset_id": "AST-0011",
+    "assumption": "Generation covers peak demand up to 49 degrees C",
+    "claim": null,
+    "reliance": "high"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D01",
+    "section_ref": "3.5",
+    "asset_id": "AST-0002",
+    "assumption": "No rotating cuts to hospitals and cooling centres fed from Substation A",
+    "claim": null,
+    "reliance": "medium"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D01",
+    "section_ref": "3.5",
+    "asset_id": "AST-0003",
+    "assumption": "No rotating cuts to hospitals and cooling centres fed from Substation B",
+    "claim": null,
+    "reliance": "medium"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D01",
+    "section_ref": "4.2",
+    "asset_id": "AST-0006",
+    "assumption": "Hospital opens its share of 60 surge beds within 12 hours of Level 3",
+    "claim": null,
+    "reliance": "high"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D01",
+    "section_ref": "4.2",
+    "asset_id": "AST-0007",
+    "assumption": "Hospital opens its share of 60 surge beds within 12 hours of Level 3",
+    "claim": null,
+    "reliance": "high"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D02",
+    "section_ref": "1.2",
+    "asset_id": "AST-0001",
+    "assumption": "All reverse-osmosis trains run to meet up to 10% higher demand",
+    "claim": {
+      "field": "sub_asset:SA-RO.units",
+      "value": 5
+    },
+    "reliance": "high"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D02",
+    "section_ref": "1.2",
+    "asset_id": "AST-0011",
+    "assumption": "Generation covers peak demand up to 49 degrees C",
+    "claim": null,
+    "reliance": "high"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D02",
+    "section_ref": "3.5",
+    "asset_id": "AST-0002",
+    "assumption": "No rotating cuts to hospitals and cooling centres fed from Substation A",
+    "claim": null,
+    "reliance": "medium"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D02",
+    "section_ref": "3.5",
+    "asset_id": "AST-0003",
+    "assumption": "No rotating cuts to hospitals and cooling centres fed from Substation B",
+    "claim": null,
+    "reliance": "medium"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D02",
+    "section_ref": "4.2",
+    "asset_id": "AST-0006",
+    "assumption": "Hospital opens its share of 60 surge beds within 12 hours of Level 3",
+    "claim": null,
+    "reliance": "high"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D02",
+    "section_ref": "4.2",
+    "asset_id": "AST-0007",
+    "assumption": "Hospital opens its share of 60 surge beds within 12 hours of Level 3",
+    "claim": null,
+    "reliance": "high"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D03",
+    "section_ref": "1.2",
+    "asset_id": "AST-0001",
+    "assumption": "All reverse-osmosis trains run to meet up to 10% higher demand",
+    "claim": {
+      "field": "sub_asset:SA-RO.units",
+      "value": 5
+    },
+    "reliance": "high"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D03",
+    "section_ref": "1.2",
+    "asset_id": "AST-0011",
+    "assumption": "Generation covers peak demand up to 49 degrees C",
+    "claim": null,
+    "reliance": "high"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D03",
+    "section_ref": "3.5",
+    "asset_id": "AST-0002",
+    "assumption": "No rotating cuts to hospitals and cooling centres fed from Substation A",
+    "claim": null,
+    "reliance": "medium"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D03",
+    "section_ref": "3.5",
+    "asset_id": "AST-0003",
+    "assumption": "No rotating cuts to hospitals and cooling centres fed from Substation B",
+    "claim": null,
+    "reliance": "medium"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D03",
+    "section_ref": "4.2",
+    "asset_id": "AST-0006",
+    "assumption": "Hospital opens its share of 60 surge beds within 12 hours of Level 3",
+    "claim": null,
+    "reliance": "high"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D03",
+    "section_ref": "4.2",
+    "asset_id": "AST-0007",
+    "assumption": "Hospital opens its share of 60 surge beds within 12 hours of Level 3",
+    "claim": null,
+    "reliance": "high"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D04",
+    "section_ref": "1.2",
+    "asset_id": "AST-0001",
+    "assumption": "All reverse-osmosis trains run to meet up to 10% higher demand",
+    "claim": {
+      "field": "sub_asset:SA-RO.units",
+      "value": 5
+    },
+    "reliance": "high"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D04",
+    "section_ref": "1.2",
+    "asset_id": "AST-0011",
+    "assumption": "Generation covers peak demand up to 49 degrees C",
+    "claim": null,
+    "reliance": "high"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D04",
+    "section_ref": "3.5",
+    "asset_id": "AST-0002",
+    "assumption": "No rotating cuts to hospitals and cooling centres fed from Substation A",
+    "claim": null,
+    "reliance": "medium"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D04",
+    "section_ref": "3.5",
+    "asset_id": "AST-0003",
+    "assumption": "No rotating cuts to hospitals and cooling centres fed from Substation B",
+    "claim": null,
+    "reliance": "medium"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D04",
+    "section_ref": "4.2",
+    "asset_id": "AST-0006",
+    "assumption": "Hospital opens its share of 60 surge beds within 12 hours of Level 3",
+    "claim": null,
+    "reliance": "high"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D04",
+    "section_ref": "4.2",
+    "asset_id": "AST-0007",
+    "assumption": "Hospital opens its share of 60 surge beds within 12 hours of Level 3",
+    "claim": null,
+    "reliance": "high"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D05",
+    "section_ref": "1.2",
+    "asset_id": "AST-0001",
+    "assumption": "All reverse-osmosis trains run to meet up to 10% higher demand",
+    "claim": {
+      "field": "sub_asset:SA-RO.units",
+      "value": 5
+    },
+    "reliance": "high"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D05",
+    "section_ref": "1.2",
+    "asset_id": "AST-0011",
+    "assumption": "Generation covers peak demand up to 49 degrees C",
+    "claim": null,
+    "reliance": "high"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D05",
+    "section_ref": "3.5",
+    "asset_id": "AST-0002",
+    "assumption": "No rotating cuts to hospitals and cooling centres fed from Substation A",
+    "claim": null,
+    "reliance": "medium"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D05",
+    "section_ref": "3.5",
+    "asset_id": "AST-0003",
+    "assumption": "No rotating cuts to hospitals and cooling centres fed from Substation B",
+    "claim": null,
+    "reliance": "medium"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D05",
+    "section_ref": "4.2",
+    "asset_id": "AST-0006",
+    "assumption": "Hospital opens its share of 60 surge beds within 12 hours of Level 3",
+    "claim": null,
+    "reliance": "high"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D05",
+    "section_ref": "4.2",
+    "asset_id": "AST-0007",
+    "assumption": "Hospital opens its share of 60 surge beds within 12 hours of Level 3",
+    "claim": null,
+    "reliance": "high"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D06",
+    "section_ref": "1.2",
+    "asset_id": "AST-0001",
+    "assumption": "All reverse-osmosis trains run to meet up to 10% higher demand",
+    "claim": {
+      "field": "sub_asset:SA-RO.units",
+      "value": 5
+    },
+    "reliance": "high"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D06",
+    "section_ref": "1.2",
+    "asset_id": "AST-0011",
+    "assumption": "Generation covers peak demand up to 49 degrees C",
+    "claim": null,
+    "reliance": "high"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D06",
+    "section_ref": "3.5",
+    "asset_id": "AST-0002",
+    "assumption": "No rotating cuts to hospitals and cooling centres fed from Substation A",
+    "claim": null,
+    "reliance": "medium"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D06",
+    "section_ref": "3.5",
+    "asset_id": "AST-0003",
+    "assumption": "No rotating cuts to hospitals and cooling centres fed from Substation B",
+    "claim": null,
+    "reliance": "medium"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D06",
+    "section_ref": "4.2",
+    "asset_id": "AST-0006",
+    "assumption": "Hospital opens its share of 60 surge beds within 12 hours of Level 3",
+    "claim": null,
+    "reliance": "high"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D06",
+    "section_ref": "4.2",
+    "asset_id": "AST-0007",
+    "assumption": "Hospital opens its share of 60 surge beds within 12 hours of Level 3",
+    "claim": null,
+    "reliance": "high"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D07",
+    "section_ref": "1.2",
+    "asset_id": "AST-0001",
+    "assumption": "All reverse-osmosis trains run to meet up to 10% higher demand",
+    "claim": {
+      "field": "sub_asset:SA-RO.units",
+      "value": 5
+    },
+    "reliance": "high"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D07",
+    "section_ref": "1.2",
+    "asset_id": "AST-0011",
+    "assumption": "Generation covers peak demand up to 49 degrees C",
+    "claim": null,
+    "reliance": "high"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D07",
+    "section_ref": "3.5",
+    "asset_id": "AST-0002",
+    "assumption": "No rotating cuts to hospitals and cooling centres fed from Substation A",
+    "claim": null,
+    "reliance": "medium"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D07",
+    "section_ref": "3.5",
+    "asset_id": "AST-0003",
+    "assumption": "No rotating cuts to hospitals and cooling centres fed from Substation B",
+    "claim": null,
+    "reliance": "medium"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D07",
+    "section_ref": "4.2",
+    "asset_id": "AST-0006",
+    "assumption": "Hospital opens its share of 60 surge beds within 12 hours of Level 3",
+    "claim": null,
+    "reliance": "high"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D07",
+    "section_ref": "4.2",
+    "asset_id": "AST-0007",
+    "assumption": "Hospital opens its share of 60 surge beds within 12 hours of Level 3",
+    "claim": null,
+    "reliance": "high"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D08",
+    "section_ref": "1.2",
+    "asset_id": "AST-0001",
+    "assumption": "All reverse-osmosis trains run to meet up to 10% higher demand",
+    "claim": {
+      "field": "sub_asset:SA-RO.units",
+      "value": 5
+    },
+    "reliance": "high"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D08",
+    "section_ref": "1.2",
+    "asset_id": "AST-0011",
+    "assumption": "Generation covers peak demand up to 49 degrees C",
+    "claim": null,
+    "reliance": "high"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D08",
+    "section_ref": "3.5",
+    "asset_id": "AST-0002",
+    "assumption": "No rotating cuts to hospitals and cooling centres fed from Substation A",
+    "claim": null,
+    "reliance": "medium"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D08",
+    "section_ref": "3.5",
+    "asset_id": "AST-0003",
+    "assumption": "No rotating cuts to hospitals and cooling centres fed from Substation B",
+    "claim": null,
+    "reliance": "medium"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D08",
+    "section_ref": "4.2",
+    "asset_id": "AST-0006",
+    "assumption": "Hospital opens its share of 60 surge beds within 12 hours of Level 3",
+    "claim": null,
+    "reliance": "high"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D08",
+    "section_ref": "4.2",
+    "asset_id": "AST-0007",
+    "assumption": "Hospital opens its share of 60 surge beds within 12 hours of Level 3",
+    "claim": null,
+    "reliance": "high"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D09",
+    "section_ref": "1.2",
+    "asset_id": "AST-0001",
+    "assumption": "All 6 reverse-osmosis trains, including a standby sixth train, run to meet higher demand",
+    "claim": {
+      "field": "sub_asset:SA-RO.units",
+      "value": 6
+    },
+    "reliance": "high"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D09",
+    "section_ref": "1.2",
+    "asset_id": "AST-0011",
+    "assumption": "Generation covers peak demand up to 49 degrees C",
+    "claim": null,
+    "reliance": "high"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D09",
+    "section_ref": "3.5",
+    "asset_id": "AST-0002",
+    "assumption": "No rotating cuts to hospitals and cooling centres fed from Substation A",
+    "claim": null,
+    "reliance": "medium"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D09",
+    "section_ref": "3.5",
+    "asset_id": "AST-0003",
+    "assumption": "No rotating cuts to hospitals and cooling centres fed from Substation B",
+    "claim": null,
+    "reliance": "medium"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D09",
+    "section_ref": "4.2",
+    "asset_id": "AST-0006",
+    "assumption": "Hospital opens its share of 60 surge beds within 12 hours of Level 3",
+    "claim": null,
+    "reliance": "high"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D09",
+    "section_ref": "4.2",
+    "asset_id": "AST-0007",
+    "assumption": "Hospital opens its share of 60 surge beds within 12 hours of Level 3",
+    "claim": null,
+    "reliance": "high"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D10",
+    "section_ref": "1.2",
+    "asset_id": "AST-0001",
+    "assumption": "All reverse-osmosis trains run to meet up to 10% higher demand",
+    "claim": {
+      "field": "sub_asset:SA-RO.units",
+      "value": 5
+    },
+    "reliance": "high"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D10",
+    "section_ref": "1.2",
+    "asset_id": "AST-0011",
+    "assumption": "Generation covers peak demand up to 49 degrees C",
+    "claim": null,
+    "reliance": "high"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D10",
+    "section_ref": "3.5",
+    "asset_id": "AST-0002",
+    "assumption": "No rotating cuts to hospitals and cooling centres fed from Substation A",
+    "claim": null,
+    "reliance": "medium"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D10",
+    "section_ref": "3.5",
+    "asset_id": "AST-0003",
+    "assumption": "No rotating cuts to hospitals and cooling centres fed from Substation B",
+    "claim": null,
+    "reliance": "medium"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D10",
+    "section_ref": "4.2",
+    "asset_id": "AST-0006",
+    "assumption": "Hospital opens its share of 60 surge beds within 12 hours of Level 3",
+    "claim": null,
+    "reliance": "high"
+  },
+  {
+    "plan_id": "PLN-HEAT-002",
+    "plan_version": "1.2-D10",
+    "section_ref": "4.2",
+    "asset_id": "AST-0007",
+    "assumption": "Hospital opens its share of 60 surge beds within 12 hours of Level 3",
+    "claim": null,
+    "reliance": "high"
+  }
+]

@@ -1,0 +1,166 @@
+{
+  "plan_id": "PLN-FLD-011",
+  "version": "2.0",
+  "title_ar": "خطة مواجهة السيول الجارفة في الوادي",
+  "title_en": "Wadi Flash Flood Plan",
+  "language": "en",
+  "risk_id": "RSK-FLD-011",
+  "approval_status": "approved",
+  "owner": "Director of Roads and Drainage, Al Sahil Municipality",
+  "expiry": "2027-09-30",
+  "drafted_by_model": null,
+  "sections": [
+    {
+      "section_ref": "1.1",
+      "heading": "Purpose",
+      "text": "This plan sets out how Madinat Al Sahil responds to flash flooding in the wadi that crosses Districts 9 to 12 after heavy rain over the inland hills. It answers risk register entry RSK-FLD-011, \"Flash flood in the Al Sahil wadi after 80 mm or more of rain in 24 hours over the catchment, flooding Districts 9 to 12 and cutting the inland ring road\", rated High. The tolerable impact is no loss of life and no district cut off from emergency services for more than 6 hours."
+    },
+    {
+      "section_ref": "1.2",
+      "heading": "Scope and scenario",
+      "text": "Hazard: flash flooding in the wadi and surface-water flooding in low streets. Area: Districts 9 to 12, 46 km², as shown on the Municipality flood hazard map, edition of March 2025. Population: 182,000 residents according to the 2025 city census, including 3 schools and 2 care homes inside the flood zone. Time frame: from a heavy-rain forecast until every road has reopened, normally between November and March, for an event of up to 5 days. Phases: forecast, 48 to 6 hours before the rain; flash flood, with peak flow 2 to 4 hours after the heaviest rain and lasting up to 12 hours; standing water, up to 3 days; recovery, 2 to 5 days. These timings come from the wadi flood of 9 January 2025, when peak flow arrived 3 hours after the heaviest rain. Knock-on hazards: flooding of the access road to Substation B (AST-0003), handled by the Electricity Company Grid Control Manager, who places a crew on site at Level 2; and damage to the inland water main from Al Sahil Main Reservoir (AST-0004), handled by the Water Utility Distribution Manager, who isolates the main and sends tankers."
+    },
+    {
+      "section_ref": "1.3",
+      "heading": "Legal basis and standards",
+      "text": "This plan is issued under Madinat Al Sahil Emergency Management Regulation No. 4 of 2022, Article 12 (activation) and Article 19 (evacuation), held by the Emergency Management Office, and under Municipal Works Regulation No. 3 of 2018, Article 7 (flood works and road closures), held by the Municipality. The Municipality legal adviser reviewed these instruments on 5 September 2025. Binding standards: the national emergency management standard, 2024 edition, which binds every entity in this plan; and the national stormwater drainage standard, 2020 edition, which binds the Municipality. Delegation: at Level 2 the Director General of the Municipality delegates the Article 7 power to close roads to the Flood Incident Commander; at Level 3 the Director General of the Emergency Management Office delegates the Article 19 power to order evacuation to the Emergency Operations Centre Manager."
+    },
+    {
+      "section_ref": "1.4",
+      "heading": "Planning assumptions",
+      "text": "(a) The city meteorological service gives at least 24 hours' notice of 80 mm or more of rain; tested in the event of 9 January 2025. (b) The 6 wadi crossings can be closed within 1 hour of the order; tested in exercise WADI 2025. (c) About 4,000 residents will need shelter for up to 2 nights; untested. (d) Drainage pumps clear standing water from the main roads within 72 hours; untested."
+    },
+    {
+      "section_ref": "2",
+      "heading": "Mission",
+      "text": "Al Sahil Municipality, with the entities in Section 4, will close every wadi crossing before peak flow, move residents of the flood zone to safety before the water reaches them, keep every district reachable by emergency services within 6 hours, and reopen the inland ring road within 72 hours."
+    },
+    {
+      "section_ref": "3.1",
+      "heading": "Activation levels and triggers",
+      "text": "The levels follow the city common activation scale in Emergency Management Office guidance EMO-G-01. Level 1 (Flood Watch) is declared by the Municipality Drainage Duty Engineer when 50 mm or more of rain is forecast over the catchment within 48 hours. Level 2 (Flood Warning) is declared by the Flood Incident Commander when 80 mm or more is forecast within 24 hours, or when the gauge at the upper wadi crossing reaches 0.5 m. Level 3 (Flood Emergency) is declared by the Director General of the Emergency Management Office when the gauge reaches 1.2 m or a district is cut off. These thresholds were checked against the event of 9 January 2025, when the gauge reached 1.4 m. Level 1 puts drainage crews on standby; Level 2 closes the wadi crossings and opens the Emergency Operations Centre; Level 3 starts evacuation and brings every support entity into the Emergency Operations Centre."
+    },
+    {
+      "section_ref": "3.2",
+      "heading": "Notification and escalation",
+      "text": "The Drainage Duty Engineer sends each declaration within 20 minutes through the city crisis information system: Level 1 to Police, Civil Defence, the Electricity Company and the Water Utility; Level 2 also to the Health Authority and to the schools and care homes in Districts 9 to 12; Level 3 to every entity and to the national emergency authority duty desk. The Director General of the Emergency Management Office escalates to the national emergency authority duty desk within 1 hour if more than 10,000 people must be evacuated or a district is cut off for more than 6 hours."
+    },
+    {
+      "section_ref": "3.3",
+      "heading": "Phase 1: Forecast and pre-impact actions",
+      "text": "At T-48 hours the Drainage Duty Engineer clears the wadi culverts. At T-24 hours the Flood Incident Commander places 12 drainage pumps (RES-0461) and the road barriers (RES-0467) at the 6 crossings. At T-12 hours the Education Directorate Duty Manager closes the 3 schools in the flood zone and the Health Authority Outreach Coordinator moves the residents of the 2 care homes. At T-6 hours the Police Traffic Operations Commander closes the crossings. These lead times were met in exercise WADI 2025 on 4 November 2025."
+    },
+    {
+      "section_ref": "3.4",
+      "heading": "Phase 2: Flash flood",
+      "text": "At H+0 of Level 3 the Emergency Operations Centre Manager orders evacuation of the streets marked on the flood hazard map, using evacuation buses (RES-0463). By H+1 the Civil Defence Duty Station Officer has rescue teams (RES-0466) at both ends of the wadi. By H+2 shelters (RES-0464) are open. Decision point: the Civil Defence Duty Station Officer withdraws rescue boats when flow exceeds 2 m per second. Hand-off: at H+12 the Civil Defence Duty Station Officer hands the site back to the Flood Incident Commander for pumping, recorded in the Emergency Operations Centre log. These timings were met in exercise WADI 2025."
+    },
+    {
+      "section_ref": "3.5",
+      "heading": "Phase 3: Standing water and protracted flooding",
+      "text": "From H+12 the drainage pumps run on 12-hour shifts under the Flood Incident Commander. If standing water remains after 72 hours, the Flood Incident Commander hires 6 more pumps under agreement SUP-MUN-2025-06 by H+84, and the Public Health Duty Director starts mosquito control in the flooded districts by H+96."
+    },
+    {
+      "section_ref": "3.6",
+      "heading": "Phase 4: Recovery and stand-down",
+      "text": "The Flood Incident Commander declares stand-down when the wadi gauge stays below 0.2 m for 12 hours and every road in Districts 9 to 12 has reopened. Recovery priorities: the ring road reopened within 72 hours, by the Director of Roads and Drainage; the inland water main restored within 48 hours, by the Water Utility Distribution Manager; schools reopened within 5 days, by the Education Directorate Duty Manager. Hired pumps are released first, then Municipality pumps, then shelters close."
+    },
+    {
+      "section_ref": "4.1",
+      "heading": "Lead entity",
+      "text": "Al Sahil Municipality is the lead entity, as designated by Municipal Works Regulation No. 3 of 2018, Article 7. The Flood Incident Commander, a role held by the Director of Roads and Drainage, exercises the lead from Level 2; the Emergency Management Office coordinates the support entities at Level 3."
+    },
+    {
+      "section_ref": "4.2",
+      "heading": "Support entities and tasks",
+      "text": "Emergency Management Office: opens the Emergency Operations Centre within 1 hour of Level 2. Al Sahil Police: closes the crossings by T-6 hours and controls evacuation traffic. Civil Defence: rescue teams in position by H+1 of Level 3. Al Sahil Electricity Company: crew at Substation B from Level 2. Al Sahil Water Utility: isolates the inland main within 1 hour of damage and sends tankers within 6 hours. Al Sahil Health Authority: moves care-home residents at T-12 hours. Education Directorate: closes schools at T-12 hours."
+    },
+    {
+      "section_ref": "4.3",
+      "heading": "Positions and deputies",
+      "text": "Flood Incident Commander (deputy: Deputy Director of Roads and Drainage); Municipality Drainage Duty Engineer (deputy: Senior Drainage Engineer); Emergency Operations Centre Manager (deputy: Duty Emergency Planning Officer); Police Traffic Operations Commander (deputy: Duty Traffic Officer); Civil Defence Duty Station Officer (deputy: Assistant Station Officer); Grid Control Manager (deputy: Shift Grid Controller); Water Utility Distribution Manager (deputy: Tanker Operations Supervisor); Health Authority Outreach Coordinator (deputy: Community Health Supervisor); Education Directorate Duty Manager (deputy: Schools Operations Officer); Municipality Head of Communications (deputy: Media Officer)."
+    },
+    {
+      "section_ref": "4.4",
+      "heading": "Authority to commit resources",
+      "text": "The Flood Incident Commander commits Municipality pumps, barriers and crews. The Emergency Operations Centre Manager commits shelters and buses. The Civil Defence Duty Station Officer commits rescue teams. Spending above the limit in Section 6.1 needs the approval of the Director General of the Municipality."
+    },
+    {
+      "section_ref": "5.1",
+      "heading": "Coordination points",
+      "text": "From Level 2 the Flood Incident Commander chairs a call every 3 hours with the positions in Section 4.3. At Level 3 the call moves into the Emergency Operations Centre meeting, chaired by the Emergency Operations Centre Manager every 3 hours."
+    },
+    {
+      "section_ref": "5.2",
+      "heading": "Link to the national emergency authority",
+      "text": "The Emergency Management Office National Liaison Officer reports to the national emergency authority duty desk every 6 hours from Level 3."
+    },
+    {
+      "section_ref": "6.1",
+      "heading": "Finance and procurement",
+      "text": "From Level 2 the Flood Incident Commander may approve emergency spending up to AED 1.5 million through the Municipality emergency procurement route."
+    },
+    {
+      "section_ref": "6.2",
+      "heading": "Resources and agreements",
+      "text": "Needs, availability and shortfalls are in Annex B. Agreements: pump hire from Al Sahil Plant Hire under SUP-MUN-2025-06, valid until 31 August 2027; buses from Al Sahil Transport Company under SUP-EMO-2025-08, valid until 31 October 2027."
+    },
+    {
+      "section_ref": "6.3",
+      "heading": "Records",
+      "text": "The Emergency Operations Centre Information Manager keeps the decision log, the evacuation register and the resource log in the city crisis information system; records are kept for 5 years."
+    },
+    {
+      "section_ref": "7.1",
+      "heading": "Communications plan",
+      "text": "Field crews report water levels every 30 minutes through the crisis information system, and the Flood Incident Commander sends a situation report to the Emergency Operations Centre every 3 hours. Backup channels are the emergency radio network and satellite phones, both tested in exercise WADI 2025 on 4 November 2025."
+    },
+    {
+      "section_ref": "7.2",
+      "heading": "Public warning and media",
+      "text": "The Municipality Head of Communications drafts warnings and the Flood Incident Commander approves them; at Level 3 the Emergency Operations Centre Manager approves them. Warnings go out at each level through the city emergency SMS alert system, radio, road signs and social media. Pre-scripted lines: Level 1, \"Heavy rain is forecast: keep away from the wadi\"; Level 2, \"Wadi crossings are closed: never drive through flowing water\"; Level 3, \"Leave the flood zone now by the routes shown on the city website\". The messages were tested with residents of Districts 9 to 12 in October 2025."
+    },
+    {
+      "section_ref": "7.3",
+      "heading": "Vulnerable people and non-Arabic speakers",
+      "text": "At Level 2 the Health Authority Outreach Coordinator phones the 2 care homes and the 640 residents of Districts 9 to 12 on the home-care register. The Municipality Head of Communications issues every message in Arabic, English, Urdu, Hindi and Tagalog."
+    },
+    {
+      "section_ref": "8.1",
+      "heading": "Ownership, approval and review",
+      "text": "Plan owner: Director of Roads and Drainage, Al Sahil Municipality, who keeps the plan current and updates Annex B before each wet season. The owner accepted ownership on 1 September 2025. Approved by the Director General of the Municipality on 30 September 2025. This plan expires on 30 September 2027. It is reviewed earlier after any Level 3 activation, after an exercise, or after a change to the flood hazard map. The review log shows the last review held on schedule on 15 September 2025."
+    },
+    {
+      "section_ref": "8.2",
+      "heading": "Distribution and version control",
+      "text": "Annex D gives distribution by position. Version history: 1.0 (October 2023) first issue; 2.0 (30 September 2025) rewritten after the event of 9 January 2025."
+    },
+    {
+      "section_ref": "8.3",
+      "heading": "Training and exercises",
+      "text": "A tabletop exercise is held each October and a crossing-closure drill each November, with the positions in Section 4.3 taking part. Exercise WADI 2025 found that the crossing barriers took 90 minutes to place; since then the barriers are pre-positioned at T-24 hours."
+    }
+  ],
+  "annexes": [
+    {
+      "annex_ref": "A",
+      "heading": "Contacts",
+      "text": "The Municipality Drainage Duty Engineer is on duty at all times. Numbers for every position are held in the city emergency contact directory."
+    },
+    {
+      "annex_ref": "B",
+      "heading": "Resources",
+      "text": "Drainage pumps: need 24, available 18 (RES-0461), shortfall of 6 in the standing-water phase; the Flood Incident Commander hires 6 under SUP-MUN-2025-06 when Level 2 is declared. Road barriers: need 6 sets, available 6 (RES-0467). Evacuation buses: need 20, available 30 (RES-0463). Shelters: need 2 sites for 4,000 people, available 6 sites (RES-0464). Rescue teams: need 4, available 4 (RES-0466)."
+    },
+    {
+      "annex_ref": "C",
+      "heading": "Facilities relied on",
+      "text": "AST-0003 Substation B (access road at risk; facility plan PLN-PWR-005); AST-0004 Al Sahil Main Reservoir (inland water main; facility plan PLN-WTR-001). The current score of each facility was checked against the facility score records on 20 September 2025."
+    },
+    {
+      "annex_ref": "D",
+      "heading": "Distribution list",
+      "text": "Director General, Municipality; Director of Roads and Drainage; Drainage Duty Engineer; Emergency Operations Centre Manager; Police Traffic Operations Commander; Civil Defence Duty Station Officer; Grid Control Manager; Water Utility Distribution Manager; Health Authority Outreach Coordinator; Education Directorate Duty Manager."
+    }
+  ]
+}

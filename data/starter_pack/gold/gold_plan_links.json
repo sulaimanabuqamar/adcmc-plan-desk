@@ -1,0 +1,200 @@
+[
+  {
+    "plan_id": "PLN-FLD-011",
+    "plan_version": "2.0",
+    "section_ref": "1.2",
+    "asset_id": "AST-0003",
+    "assumption": "Access road to Substation B floods at Level 2",
+    "claim": null,
+    "reliance": "medium"
+  },
+  {
+    "plan_id": "PLN-FLD-011",
+    "plan_version": "2.0",
+    "section_ref": "1.2",
+    "asset_id": "AST-0004",
+    "assumption": "Inland water main from the reservoir may be damaged",
+    "claim": null,
+    "reliance": "medium"
+  },
+  {
+    "plan_id": "PLN-CHM-012",
+    "plan_version": "1.3",
+    "section_ref": "1.1",
+    "asset_id": "AST-0010",
+    "assumption": "The release occurs at the terminal",
+    "claim": null,
+    "reliance": "high"
+  },
+  {
+    "plan_id": "PLN-CHM-012",
+    "plan_version": "1.3",
+    "section_ref": "3.6",
+    "asset_id": "AST-0011",
+    "assumption": "Fuel deliveries to the power station restart within 24 hours",
+    "claim": null,
+    "reliance": "low"
+  },
+  {
+    "plan_id": "PLN-PRT-013",
+    "plan_version": "3.1",
+    "section_ref": "1.1",
+    "asset_id": "AST-0008",
+    "assumption": "Port closure stops imports",
+    "claim": null,
+    "reliance": "high"
+  },
+  {
+    "plan_id": "PLN-PRT-013",
+    "plan_version": "3.1",
+    "section_ref": "1.2",
+    "asset_id": "AST-0010",
+    "assumption": "Terminal fuel stock covers the closure",
+    "claim": null,
+    "reliance": "high"
+  },
+  {
+    "plan_id": "PLN-AIR-014",
+    "plan_version": "1.4",
+    "section_ref": "1.1",
+    "asset_id": "AST-0009",
+    "assumption": "Terminal can hold stranded passengers",
+    "claim": null,
+    "reliance": "high"
+  },
+  {
+    "plan_id": "PLN-AIR-014",
+    "plan_version": "1.4",
+    "section_ref": "4.2",
+    "asset_id": "AST-0006",
+    "assumption": "Receiving hospital for passengers needing treatment",
+    "claim": null,
+    "reliance": "low"
+  },
+  {
+    "plan_id": "PLN-PMP-015",
+    "plan_version": "2.2",
+    "section_ref": "1.1",
+    "asset_id": "AST-0005",
+    "assumption": "The station is the site of the failure",
+    "claim": null,
+    "reliance": "high"
+  },
+  {
+    "plan_id": "PLN-PMP-015",
+    "plan_version": "2.2",
+    "section_ref": "1.4",
+    "asset_id": "AST-0004",
+    "assumption": "Reservoir holds 18 hours of demand for the affected districts",
+    "claim": null,
+    "reliance": "medium"
+  },
+  {
+    "plan_id": "PLN-EPI-016",
+    "plan_version": "1.0",
+    "section_ref": "3.4",
+    "asset_id": "AST-0006",
+    "assumption": "Hospital reports suspected cases daily",
+    "claim": null,
+    "reliance": "medium"
+  },
+  {
+    "plan_id": "PLN-EPI-016",
+    "plan_version": "1.0",
+    "section_ref": "3.4",
+    "asset_id": "AST-0007",
+    "assumption": "Hospital reports suspected cases daily",
+    "claim": null,
+    "reliance": "medium"
+  },
+  {
+    "plan_id": "PLN-SEI-017",
+    "plan_version": "1.0",
+    "section_ref": "3.2",
+    "asset_id": "AST-0006",
+    "assumption": "Receives earthquake casualties",
+    "claim": null,
+    "reliance": "high"
+  },
+  {
+    "plan_id": "PLN-SEI-017",
+    "plan_version": "1.0",
+    "section_ref": "3.2",
+    "asset_id": "AST-0007",
+    "assumption": "Receives earthquake casualties",
+    "claim": null,
+    "reliance": "high"
+  },
+  {
+    "plan_id": "PLN-FUE-018",
+    "plan_version": "1.1",
+    "section_ref": "1.1",
+    "asset_id": "AST-0010",
+    "assumption": "Terminal stock covers the interruption",
+    "claim": null,
+    "reliance": "high"
+  },
+  {
+    "plan_id": "PLN-FUE-018",
+    "plan_version": "1.1",
+    "section_ref": "1.2",
+    "asset_id": "AST-0011",
+    "assumption": "Power station standby units need priority fuel",
+    "claim": null,
+    "reliance": "medium"
+  },
+  {
+    "plan_id": "PLN-FUE-018",
+    "plan_version": "1.1",
+    "section_ref": "3.6",
+    "asset_id": "AST-0011",
+    "assumption": "Power station fuel deliveries restored in recovery",
+    "claim": null,
+    "reliance": "low"
+  },
+  {
+    "plan_id": "PLN-FOG-019",
+    "plan_version": "1.2",
+    "section_ref": "4.2",
+    "asset_id": "AST-0006",
+    "assumption": "Receiving hospital for collision casualties",
+    "claim": null,
+    "reliance": "high"
+  },
+  {
+    "plan_id": "PLN-OIL-020",
+    "plan_version": "0.7",
+    "section_ref": "4",
+    "asset_id": "AST-0008",
+    "assumption": "The Port leads the response",
+    "claim": null,
+    "reliance": "medium"
+  },
+  {
+    "plan_id": "PLN-TEL-022",
+    "plan_version": "1.1",
+    "section_ref": "4.2",
+    "asset_id": "AST-0006",
+    "assumption": "Hospital keeps radio watch",
+    "claim": null,
+    "reliance": "medium"
+  },
+  {
+    "plan_id": "PLN-TEL-022",
+    "plan_version": "1.1",
+    "section_ref": "4.2",
+    "asset_id": "AST-0007",
+    "assumption": "Hospital keeps radio watch",
+    "claim": null,
+    "reliance": "medium"
+  },
+  {
+    "plan_id": "PLN-TEL-022",
+    "plan_version": "1.1",
+    "section_ref": "1.2",
+    "asset_id": "AST-0011",
+    "assumption": "Power station supply to the core network",
+    "claim": null,
+    "reliance": "low"
+  }
+]

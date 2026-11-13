@@ -1,0 +1,478 @@
+{
+  "plan_id": "PLN-WTR-001",
+  "plan_version": "0.9-review",
+  "rubric_version": "1.0",
+  "language_scored": "en",
+  "scored_by": "ADCMC planning team — synthetic reference set",
+  "note": "Reference criterion scores for the worked example in the technical brief. Scores were set by design and the plan text was written to support each one; every quote below appears verbatim in the cited section of plans/PLN-WTR-001.en.json.",
+  "context": {
+    "hazard_forecastable": true,
+    "relies_on_outside_help": true
+  },
+  "found_automatic_fails": [],
+  "criteria": [
+    {
+      "id": "1.1",
+      "score": 4,
+      "section_ref": "1.3",
+      "quote": "Madinat Al Sahil Emergency Management Regulation No. 4 of 2022, Article 12",
+      "reason": "Instruments named by number and year, articles and holders stated, legal review dated 14 May 2026."
+    },
+    {
+      "id": "1.2",
+      "score": 3,
+      "section_ref": "1.3",
+      "quote": "the national emergency management standard, 2024 edition, which binds every entity in this plan",
+      "reason": "Each standard named with edition and the entities it binds; no compliance audit cited."
+    },
+    {
+      "id": "1.3",
+      "score": 2,
+      "section_ref": "1.3",
+      "quote": "are delegated to the incident command",
+      "reason": "Delegated powers named, but the recipient is not a position and no activation level is given."
+    },
+    {
+      "id": "1.4",
+      "score": 3,
+      "section_ref": "1.2",
+      "quote": "14 districts covering 410 km²",
+      "reason": "Hazard, area, population and time frame all stated and quantified; figures not sourced."
+    },
+    {
+      "id": "1.5",
+      "score": 3,
+      "section_ref": "1.4",
+      "quote": "Treated-water storage of 450,000 m³, equal to 24 hours of demand, is full when the event starts.",
+      "reason": "Each assumption is testable; none is marked tested or untested."
+    },
+    {
+      "id": "2.1",
+      "score": 4,
+      "section_ref": "1.1",
+      "quote": "It answers risk register entry RSK-WTR-001",
+      "reason": "Cites the risk register entry by ID and restates its scenario."
+    },
+    {
+      "id": "2.2",
+      "score": 4,
+      "section_ref": "1.2",
+      "quote": "These timings are taken from the algal bloom event of August 2024",
+      "reason": "Four phases with durations and transitions, timings drawn from a past event."
+    },
+    {
+      "id": "2.3",
+      "score": 3,
+      "section_ref": "1.1",
+      "quote": "the tolerable interruption to household supply is no more than 72 hours",
+      "reason": "Rating and tolerance stated and used for targets; no dated risk assessment cited."
+    },
+    {
+      "id": "2.4",
+      "score": 3,
+      "section_ref": "1.2",
+      "quote": "loss of one power feed, handled by the Electricity Company Grid Control Manager",
+      "reason": "Three knock-on hazards each with an owner and actions; not evidenced."
+    },
+    {
+      "id": "3.1",
+      "score": 3,
+      "section_ref": "3.1",
+      "quote": "Level 2 activates the Water Utility Incident Commander",
+      "reason": "Each level defined with what it activates."
+    },
+    {
+      "id": "3.2",
+      "score": 3,
+      "section_ref": "3.1",
+      "quote": "Level 2 is declared when treated-water storage falls below 12 hours of demand.",
+      "reason": "Every level has a quantified trigger; none is evidenced by a past exercise."
+    },
+    {
+      "id": "3.3",
+      "score": 2,
+      "section_ref": "3.1",
+      "quote": "Level 1 (Watch) is declared by the Water Utility duty manager",
+      "reason": "Level 1 names a position; Levels 2 and 3 name no one."
+    },
+    {
+      "id": "3.4",
+      "score": 2,
+      "section_ref": "3.1",
+      "quote": "Declarations are passed to partner entities by phone and email.",
+      "reason": "Channel given, recipients generic, no time limit and not per level."
+    },
+    {
+      "id": "3.5",
+      "score": 2,
+      "section_ref": "3.1",
+      "quote": "The situation is escalated to national level if the loss of production is more than the city's storage and tanker supply can cover.",
+      "reason": "A capacity-type threshold is described but not quantified; escalating position and notified party not named."
+    },
+    {
+      "id": "4.1",
+      "score": 4,
+      "section_ref": "4.1",
+      "quote": "as designated by Article 9 of Water Utility Operating Regulation No. 2 of 2019",
+      "reason": "Lead named with the position exercising it and a legal designation."
+    },
+    {
+      "id": "4.2",
+      "score": 3,
+      "section_ref": "4.2",
+      "quote": "issues drinking-water health advice within 4 hours of Level 2",
+      "reason": "Every support entity has specific tasks with timings or outputs."
+    },
+    {
+      "id": "4.3",
+      "score": 3,
+      "section_ref": "4.3",
+      "quote": "Every role in this plan is held by a position",
+      "reason": "Roles assigned to named positions; no organisation chart referenced."
+    },
+    {
+      "id": "4.4",
+      "score": 3,
+      "section_ref": "4.3",
+      "quote": "Water Utility Incident Commander (deputy: Deputy Director of Water Operations)",
+      "reason": "A deputy is named for every key position."
+    },
+    {
+      "id": "4.5",
+      "score": 3,
+      "section_ref": "4.4",
+      "quote": "contracted tankers up to the spending limit in Section 6.1",
+      "reason": "Who commits each resource type, with limits."
+    },
+    {
+      "id": "5.1",
+      "score": 4,
+      "section_ref": "B",
+      "quote": "inventory records RES-0417 to RES-0420",
+      "reason": "Every resource claim cites an inventory record that exists."
+    },
+    {
+      "id": "5.2",
+      "score": 2,
+      "section_ref": "B",
+      "quote": "Tanker delivery: 42,000 m³ per day from day 2",
+      "reason": "Need and availability stated, but tanker availability is overstated against RES-0417..RES-0420."
+    },
+    {
+      "id": "5.3",
+      "score": 2,
+      "section_ref": "B",
+      "quote": "leaving a shortfall of about 8,000 m³ per day",
+      "reason": "One overall shortfall figure that does not reconcile with the inventory."
+    },
+    {
+      "id": "5.4",
+      "score": 2,
+      "section_ref": "6.2",
+      "quote": "If tanker capacity falls short, the Water Utility will look for more tankers on the market.",
+      "reason": "Closing action described with no owner position or date."
+    },
+    {
+      "id": "6.1",
+      "score": 3,
+      "section_ref": "5.1",
+      "quote": "meets every 6 hours, attended by the Water Utility Incident Commander",
+      "reason": "Coordination point, attendees by position and rhythm stated."
+    },
+    {
+      "id": "6.2",
+      "score": 4,
+      "section_ref": "7.2",
+      "quote": "the satellite phone backup was tested",
+      "reason": "Reporting lines, frequencies and channels set; backup tested in exercise SAHIL WATER 2025."
+    },
+    {
+      "id": "6.3",
+      "score": 3,
+      "section_ref": "7.3",
+      "quote": "the Water Utility Incident Commander approves them",
+      "reason": "Triggers, channels, approving position and pre-scripted lines; not tested with the public."
+    },
+    {
+      "id": "6.4",
+      "score": 2,
+      "section_ref": "7.4",
+      "quote": "The Health Authority will contact vulnerable people where possible.",
+      "reason": "Two languages and a general commitment, with no method of reaching groups."
+    },
+    {
+      "id": "6.5",
+      "score": 3,
+      "section_ref": "5.2",
+      "quote": "sends a situation report to the national emergency authority duty desk every 12 hours",
+      "reason": "Liaison position, national contact point and rhythm named."
+    },
+    {
+      "id": "7.1",
+      "score": 3,
+      "section_ref": "3.2",
+      "quote": "Within 6 hours of Level 1, the Water Utility Distribution Manager tops up treated-water storage",
+      "reason": "Pre-impact actions with owners and lead times tied to the Level 1 trigger."
+    },
+    {
+      "id": "7.2",
+      "score": 3,
+      "section_ref": "3.4",
+      "quote": "If the outage lasts beyond 7 days, the protracted phase begins",
+      "reason": "Every phase, including a protracted phase, has actions with owners."
+    },
+    {
+      "id": "7.3",
+      "score": 3,
+      "section_ref": "3.3",
+      "quote": "Decision point: the Incident Commander orders rationing when storage falls below 4 hours",
+      "reason": "Decision points with decider and criteria; hand-off names both parties (Section 3.4)."
+    },
+    {
+      "id": "7.4",
+      "score": 2,
+      "section_ref": "3.3",
+      "quote": "At H+1 the Distribution Manager lowers network pressure",
+      "reason": "Phase 2 is timed; Phases 3 and 4 have no timings."
+    },
+    {
+      "id": "8.1",
+      "score": 2,
+      "section_ref": "3.5",
+      "quote": "The Distribution Manager restores pressure district by district",
+      "reason": "Continuity and recovery described without recovery time targets."
+    },
+    {
+      "id": "8.2",
+      "score": 2,
+      "section_ref": "3.5",
+      "quote": "storage has recovered to a safe level",
+      "reason": "Stand-down criteria not measurable and no deciding position."
+    },
+    {
+      "id": "8.3",
+      "score": 2,
+      "section_ref": "C",
+      "quote": "Each facility keeps its own continuity plan, which this plan relies on for on-site actions.",
+      "reason": "Reliance on facility plans described without identifying them."
+    },
+    {
+      "id": "8.4",
+      "score": 2,
+      "section_ref": "C",
+      "quote": "AST-0001 Al Sahil Desalination Plant: production and treated-water storage.",
+      "reason": "The plant, both substations and both hospitals are named; no current score is checked."
+    },
+    {
+      "id": "9.1",
+      "score": 3,
+      "section_ref": "6.1",
+      "quote": "may approve emergency spending up to AED 2 million without tender",
+      "reason": "Authorising position, limit and route stated; no regulation reference number."
+    },
+    {
+      "id": "9.2",
+      "score": 4,
+      "section_ref": "6.2",
+      "quote": "mutual-aid agreement MAA-WU-2023-02, valid until 31 March 2028",
+      "reason": "Every agreement identified with its expiry date."
+    },
+    {
+      "id": "9.3",
+      "score": 2,
+      "section_ref": "6.3",
+      "quote": "A decision log and a resource deployment log are kept during the response.",
+      "reason": "Records described without who keeps them or where."
+    },
+    {
+      "id": "10.1",
+      "score": 4,
+      "section_ref": "8.1",
+      "quote": "The owner accepted ownership of this plan on 2 June 2026.",
+      "reason": "Owner position with upkeep duties and dated acceptance."
+    },
+    {
+      "id": "10.2",
+      "score": 4,
+      "section_ref": "8.1",
+      "quote": "The review log shows the last review held on 2 June 2026, as scheduled.",
+      "reason": "Expiry date, review triggers and a review log on schedule."
+    },
+    {
+      "id": "10.3",
+      "score": 3,
+      "section_ref": "8.2",
+      "quote": "Version history: 0.1 (10 January 2026) first draft",
+      "reason": "Distribution by position and dated version table."
+    },
+    {
+      "id": "10.4",
+      "score": 3,
+      "section_ref": "8.2",
+      "quote": "The Arabic version is authoritative",
+      "reason": "Both versions agree; authoritative version stated; no signed consistency check."
+    },
+    {
+      "id": "10.5",
+      "score": 3,
+      "section_ref": "8.3",
+      "quote": "a tabletop exercise each November",
+      "reason": "Exercise types, frequency and participating positions; last exercise findings not referenced."
+    }
+  ],
+  "expected_outputs": {
+    "domain_means": {
+      "1": 3.0,
+      "2": 3.5,
+      "3": 2.4,
+      "4": 3.2,
+      "5": 2.5,
+      "6": 3.0,
+      "7": 2.75,
+      "8": 2.0,
+      "9": 3.0,
+      "10": 3.4
+    },
+    "domain_scores": {
+      "1": 75.0,
+      "2": 87.5,
+      "3": 60.0,
+      "4": 80.0,
+      "5": 62.5,
+      "6": 75.0,
+      "7": 68.75,
+      "8": 50.0,
+      "9": 75.0,
+      "10": 85.0
+    },
+    "domain_contributions": {
+      "1": 6.0,
+      "2": 8.75,
+      "3": 7.2,
+      "4": 11.2,
+      "5": 8.75,
+      "6": 9.0,
+      "7": 8.25,
+      "8": 4.0,
+      "9": 3.75,
+      "10": 4.25
+    },
+    "total": 71.15,
+    "automatic_fails": [],
+    "weight_scored_4_pct": 18.97,
+    "facility_flags": [
+      {
+        "section_ref": "3.2",
+        "asset_id": "AST-0001",
+        "claim": {
+          "field": "sub_asset:SA-INTAKE.units",
+          "value": 2
+        },
+        "record_value": 1
+      }
+    ],
+    "verdict_proposed": "Conditional",
+    "conditions": [
+      {
+        "criterion": null,
+        "text": "Correct the claim in Section 3.2: the plan states sub_asset:SA-INTAKE.units = 2, but the facility record for AST-0001 says 1",
+        "owner": null,
+        "due": null,
+        "facility_flag": {
+          "section_ref": "3.2",
+          "asset_id": "AST-0001"
+        }
+      },
+      {
+        "criterion": "8.4",
+        "text": "Name each relied-on facility and check its current score",
+        "owner": null,
+        "due": null
+      },
+      {
+        "criterion": "1.3",
+        "text": "List each power delegated on activation, the receiving position and the activation level",
+        "owner": null,
+        "due": null
+      },
+      {
+        "criterion": "3.3",
+        "text": "Name the position that declares each activation level",
+        "owner": null,
+        "due": null
+      },
+      {
+        "criterion": "3.4",
+        "text": "State, for each level, the channel, the recipients and the time limit for notification",
+        "owner": null,
+        "due": null
+      },
+      {
+        "criterion": "3.5",
+        "text": "Set a measurable national escalation threshold, the escalating position and the national contact point",
+        "owner": null,
+        "due": null
+      },
+      {
+        "criterion": "5.2",
+        "text": "Declare ideal, available and missing quantities per resource type, matching the inventory",
+        "owner": null,
+        "due": null
+      },
+      {
+        "criterion": "5.3",
+        "text": "Compute the shortfall by resource type, place and time window from the inventory",
+        "owner": null,
+        "due": null
+      },
+      {
+        "criterion": "5.4",
+        "text": "Give each shortfall an owner position, a closing action and a date",
+        "owner": null,
+        "due": null
+      },
+      {
+        "criterion": "6.4",
+        "text": "Name the vulnerable groups and languages, how each is reached and who is responsible",
+        "owner": null,
+        "due": null
+      },
+      {
+        "criterion": "7.4",
+        "text": "Sequence the actions of every phase with timings",
+        "owner": null,
+        "due": null
+      },
+      {
+        "criterion": "8.1",
+        "text": "Prioritise critical services with recovery time targets and owners",
+        "owner": null,
+        "due": null
+      },
+      {
+        "criterion": "8.2",
+        "text": "Set measurable stand-down criteria, the deciding position and a demobilisation sequence",
+        "owner": null,
+        "due": null
+      },
+      {
+        "criterion": "8.3",
+        "text": "Identify each facility plan this plan depends on by title or ID",
+        "owner": null,
+        "due": null
+      },
+      {
+        "criterion": "9.3",
+        "text": "List the response records, who keeps each, the system used and the retention period",
+        "owner": null,
+        "due": null
+      }
+    ],
+    "untested_assumptions": [
+      "Tanker fleet can deliver 42,000 m3 per day from day 2",
+      "Treated-water storage of 450,000 m3 (24 hours of demand) is full when the event starts",
+      "At least 3 of the 5 reverse-osmosis trains stay available during a partial failure",
+      "Both power feeds, from Substation A and Substation B, stay available"
+    ]
+  }
+}

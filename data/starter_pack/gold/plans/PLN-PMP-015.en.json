@@ -1,0 +1,146 @@
+{
+  "plan_id": "PLN-PMP-015",
+  "version": "2.2",
+  "title_ar": "خطة مواجهة تعطل محطة الضخ المركزية",
+  "title_en": "Central Pump Station Failure Plan",
+  "language": "en",
+  "risk_id": "RSK-PMP-015",
+  "approval_status": "approved",
+  "owner": "Head of Network Operations, Al Sahil Water Utility",
+  "expiry": "2028-02-29",
+  "drafted_by_model": null,
+  "sections": [
+    {
+      "section_ref": "1.1",
+      "heading": "Purpose",
+      "text": "This plan sets out how Al Sahil Water Utility keeps water moving to the city when the Central Pump Station (AST-0005) fails. It answers risk register entry RSK-PMP-015, \"Loss of pumping at the Central Pump Station through electrical or mechanical failure for more than 6 hours, cutting pressure to Districts 3 to 8\", rated High. The tolerable impact is no district without water pressure for more than 12 hours."
+    },
+    {
+      "section_ref": "1.2",
+      "heading": "Scope and scenario",
+      "text": "Hazard: electrical or mechanical failure of the pump station. Area: Districts 3 to 8, 120 km². Population: about 430,000 residents. Time frame: from the failure until normal pressure returns, for up to 10 days. Phases: failure and isolation (first 2 hours); bypass pumping (2 to 24 hours); protracted repair (beyond 24 hours); recovery. Knock-on hazards: contamination from low pressure, handled by the Public Health Duty Director through sampling; and higher demand on the transfer pumps at Al Sahil Desalination Plant (AST-0001), handled by the Plant Manager."
+    },
+    {
+      "section_ref": "1.3",
+      "heading": "Legal basis and standards",
+      "text": "This plan is issued under Water Utility Operating Regulation No. 2 of 2019, Article 8 (restricting water use) and Article 9 (lead role in water emergencies), held by the Water Utility, and Madinat Al Sahil Emergency Management Regulation No. 4 of 2022, Article 12. The Water Utility legal adviser reviewed them on 11 January 2026. Binding standards: the national emergency management standard, 2024 edition, for all entities; the national drinking-water quality standard, 2023 edition, for the Water Utility. Delegation: at Level 2 the Director of Water Operations delegates the Article 8 power to restrict water use to the Network Incident Commander."
+    },
+    {
+      "section_ref": "1.4",
+      "heading": "Planning assumptions",
+      "text": "(a) Bypass pumping from the reservoir restores 60% of flow within 24 hours; tested in exercise FLOWLINE 2025. (b) A failed pump motor is replaced within 5 days; untested. (c) Al Sahil Main Reservoir (AST-0004) holds 18 hours of demand for Districts 3 to 8; tested in the outage of 4 July 2025."
+    },
+    {
+      "section_ref": "2",
+      "heading": "Mission",
+      "text": "Al Sahil Water Utility will restore pressure to every district in the affected area within 12 hours and keep hospitals and care homes supplied throughout."
+    },
+    {
+      "section_ref": "3.1",
+      "heading": "Activation levels and triggers",
+      "text": "Level 1 is declared by the Network Control Duty Engineer when one pump set trips and pressure in any district falls below 2 bar. Level 2 is declared by the Network Incident Commander when 2 or more pump sets are lost or pressure falls below 1 bar for 30 minutes. Level 3 is declared by the Director of Water Operations when the station is expected to be out for more than 24 hours. These thresholds were validated in the outage of 4 July 2025 and in exercise FLOWLINE 2025. Level 1 alerts the maintenance crew; Level 2 starts bypass pumping and opens the Water Utility operations room; Level 3 opens the Emergency Operations Centre and starts tanker supply."
+    },
+    {
+      "section_ref": "3.2",
+      "heading": "Notification and escalation",
+      "text": "The Network Control Duty Engineer sends each declaration within 20 minutes through the city crisis information system to the Emergency Management Office, the Health Authority, both hospitals and the Electricity Company. The Director of Water Operations notifies the national emergency authority duty desk through the Emergency Management Office if more than 200,000 people are without water for more than 24 hours."
+    },
+    {
+      "section_ref": "3.3",
+      "heading": "Phase 1: Failure and isolation",
+      "text": "Within 30 minutes the Pump Station Supervisor isolates the failed sets and the Network Control Duty Engineer raises output from the treated-water transfer pumps at the desalination plant."
+    },
+    {
+      "section_ref": "3.4",
+      "heading": "Phase 2: Bypass pumping",
+      "text": "By H+2 the Network Incident Commander opens the reservoir bypass and starts mobile pumps (RES-0425). By H+6 the Distribution Manager sends tankers (RES-0417) to hospitals and care homes. Decision point: at H+12 the Network Incident Commander decides whether to start rotating supply, if pressure in any district is still below 1 bar. These timings were met in exercise FLOWLINE 2025."
+    },
+    {
+      "section_ref": "3.5",
+      "heading": "Phase 3: Protracted repair",
+      "text": "If the station is out for more than 24 hours, the Pump Station Supervisor brings in the replacement motor under agreement SUP-WU-2025-09, crews work 12-hour shifts, and the Public Health Duty Director samples each district daily."
+    },
+    {
+      "section_ref": "3.6",
+      "heading": "Phase 4: Recovery and stand-down",
+      "text": "The Network Incident Commander stands the response down when every district has had pressure above 2 bar for 12 hours. Priorities: hospitals within 6 hours of any loss; all districts within 12 hours; full station capacity within 48 hours, matching the 48-hour recovery time objective in the continuity record of AST-0005. Tankers are released first, then bypass pumps."
+    },
+    {
+      "section_ref": "4.1",
+      "heading": "Lead entity",
+      "text": "Al Sahil Water Utility leads this plan, as designated by Article 9 of Water Utility Operating Regulation No. 2 of 2019. The Network Incident Commander, a role held by the Head of Network Operations, exercises the lead from Level 2."
+    },
+    {
+      "section_ref": "4.2",
+      "heading": "Support entities and tasks",
+      "text": "Al Sahil Electricity Company: restores supply to the station within 4 hours of an electrical fault. Al Sahil Health Authority: sampling within 6 hours of Level 2. Emergency Management Office: Emergency Operations Centre at Level 3. Civil Defence: support at tanker points on request."
+    },
+    {
+      "section_ref": "4.3",
+      "heading": "Positions and deputies",
+      "text": "Network Control Duty Engineer (deputy: Senior Control Engineer); Network Incident Commander (deputy: Deputy Head of Network Operations); Pump Station Supervisor (deputy: Shift Mechanical Engineer); Distribution Manager (deputy: Tanker Operations Supervisor); Plant Manager, AST-0001 (deputy: Shift Operations Superintendent); Public Health Duty Director (deputy: Environmental Health Manager)."
+    },
+    {
+      "section_ref": "4.4",
+      "heading": "Authority to commit resources",
+      "text": "The Network Incident Commander commits mobile pumps, tankers and network crews; the Pump Station Supervisor commits station spares up to AED 200,000."
+    },
+    {
+      "section_ref": "5.1",
+      "heading": "Coordination",
+      "text": "From Level 2 the Network Incident Commander chairs a call every 4 hours with the positions in Section 4.3 and the Grid Control Manager. The Emergency Management Office National Liaison Officer reports to the national emergency authority duty desk every 12 hours from Level 3."
+    },
+    {
+      "section_ref": "6.1",
+      "heading": "Finance, logistics and agreements",
+      "text": "The Network Incident Commander may approve emergency spending up to AED 1 million through the Water Utility emergency procurement route. Agreements: replacement motors under SUP-WU-2025-09, valid until 31 December 2027; tankers under SUP-WU-2024-11, valid until 31 December 2027."
+    },
+    {
+      "section_ref": "6.2",
+      "heading": "Records",
+      "text": "The Network Control Duty Engineer keeps the incident log and pressure records in the network control system for 5 years."
+    },
+    {
+      "section_ref": "7.1",
+      "heading": "Communications plan",
+      "text": "The Pump Station Supervisor reports every hour to the Network Incident Commander, who reports to the Emergency Operations Centre every 4 hours through the crisis information system. Backup is emergency radio, tested in exercise FLOWLINE 2025."
+    },
+    {
+      "section_ref": "7.2",
+      "heading": "Public warning",
+      "text": "The Water Utility Head of Communications drafts messages and the Network Incident Commander approves them, at Level 2 and Level 3, by the city emergency SMS alert system and radio: \"Water pressure is low in your area: store water for drinking and use it sparingly\". The message was tested with residents in exercise FLOWLINE 2025."
+    },
+    {
+      "section_ref": "7.3",
+      "heading": "Vulnerable people and non-Arabic speakers",
+      "text": "The Distribution Manager phones the dialysis patients on the Health Authority home-dialysis register in Districts 3 to 8 and delivers bottled water. Messages are issued in Arabic, English and Urdu."
+    },
+    {
+      "section_ref": "8.1",
+      "heading": "Ownership, approval and review",
+      "text": "Plan owner: Head of Network Operations, Al Sahil Water Utility, who keeps the plan current. The owner accepted ownership on 5 February 2026. Approved by the Director of Water Operations on 20 February 2026. This plan expires on 29 February 2028 and is reviewed after any Level 2 or Level 3 event, after each exercise, or after changes at the station. The review log shows the last review on 12 February 2026, as scheduled."
+    },
+    {
+      "section_ref": "8.2",
+      "heading": "Versions and training",
+      "text": "Version 2.2 (20 February 2026) replaces the earlier version. Staff receive training on the plan."
+    }
+  ],
+  "annexes": [
+    {
+      "annex_ref": "A",
+      "heading": "Contacts",
+      "text": "The Network Control Duty Engineer is on duty at all times. Numbers are held in the city emergency contact directory."
+    },
+    {
+      "annex_ref": "B",
+      "heading": "Resources",
+      "text": "Mobile pumps: need 12, available 12 (RES-0425). Tankers for hospitals and care homes: need 2,000 m³ per day, available 10,500 m³ per day (RES-0417). Replacement pump motors: need 2, available 1 (RES-0496), shortfall of 1 for the protracted phase; the Pump Station Supervisor will buy 1 under SUP-WU-2025-09 by 30 June 2027."
+    },
+    {
+      "annex_ref": "C",
+      "heading": "Facilities relied on",
+      "text": "AST-0005 Central Pump Station (facility plan FCP-PMP-01); AST-0001 Al Sahil Desalination Plant (facility plan PLN-WTR-001); AST-0004 Al Sahil Main Reservoir (facility plan FCP-RES-01). Current scores checked against the facility score records on 15 February 2026."
+    }
+  ]
+}

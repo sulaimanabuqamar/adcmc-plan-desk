@@ -1,0 +1,166 @@
+{
+  "plan_id": "PLN-WTR-001",
+  "version": "0.9-review",
+  "title_ar": "الخطة العامة لمواجهة تعطل محطة تحلية المياه",
+  "title_en": "General Plan for Desalination Plant Failure",
+  "language": "en",
+  "risk_id": "RSK-WTR-001",
+  "approval_status": "submitted",
+  "owner": "Director of Water Operations, Al Sahil Water Utility",
+  "expiry": "2028-09-30",
+  "drafted_by_model": null,
+  "sections": [
+    {
+      "section_ref": "1.1",
+      "heading": "Purpose",
+      "text": "This plan sets out how Madinat Al Sahil keeps drinking water flowing to its population of about 1,000,000 when production at the Al Sahil Desalination Plant (AST-0001) is reduced or lost. It answers risk register entry RSK-WTR-001, \"Loss of production at Al Sahil Desalination Plant through algal bloom, seawater contamination, equipment failure or loss of power, with treated-water storage drawn down\". The risk is rated High, and the tolerable interruption to household supply is no more than 72 hours; the targets in Section 2 are set from this tolerance."
+    },
+    {
+      "section_ref": "1.2",
+      "heading": "Scope and scenario",
+      "text": "Hazard: loss or reduction of production at AST-0001 from any natural or technical cause. Area: the whole municipal area of Madinat Al Sahil, 14 districts covering 410 km². Population: about 1,000,000 residents, plus hospital patients and visitors. Time frame: from the first warning until supply returns to normal, for an event lasting up to 30 days. The reference scenario unfolds in four phases: Watch, from the first detection of an algal bloom, usually 1 to 3 days before it reaches the intake; reduced production, lasting up to 24 hours while storage is drawn down; severe shortage, from the time storage falls below 4 hours, which becomes protracted if the plant cannot restart within 7 days; and recovery, lasting about 72 hours after the plant restarts. These timings are taken from the algal bloom event of August 2024, when the bloom took 48 hours to drift to the intake and the plant took 48 hours to restart. Knock-on hazards covered by this plan are: extreme heat raising demand by up to 10%, handled by the Water Utility Incident Commander through the conservation messages in Section 7.3; loss of one power feed, handled by the Electricity Company Grid Control Manager under Section 4.2; and contamination from low network pressure, handled by the Public Health Duty Director through the sampling in Section 3.5."
+    },
+    {
+      "section_ref": "1.3",
+      "heading": "Legal basis and standards",
+      "text": "This plan is issued under Madinat Al Sahil Emergency Management Regulation No. 4 of 2022, Article 12 (power to activate emergency plans) and Article 17 (power to requisition water transport), both held by the Emergency Management Office, and under Water Utility Operating Regulation No. 2 of 2019, Article 8 (power to restrict non-essential water use), held by the Water Utility. The Emergency Management Office legal adviser reviewed both instruments for this plan on 14 May 2026. Binding standards: the national emergency management standard, 2024 edition, which binds every entity in this plan; and the national drinking-water quality standard, 2023 edition, which binds the Water Utility and every tanker operator. On activation, the powers to restrict non-essential water use and to requisition water transport are delegated to the incident command."
+    },
+    {
+      "section_ref": "1.4",
+      "heading": "Planning assumptions",
+      "text": "(a) Demand is 450,000 m³ per day against a plant capacity of 500,000 m³ per day. (b) Treated-water storage of 450,000 m³, equal to 24 hours of demand, is full when the event starts. (c) The plant needs 48 hours to restart after a full intake closure. (d) At least 3 of the 5 reverse-osmosis trains stay available during a partial failure. (e) Both power feeds, from Substation A (AST-0002) and Substation B (AST-0003), stay available. (f) The tanker fleet can deliver 42,000 m³ per day from day 2."
+    },
+    {
+      "section_ref": "2",
+      "heading": "Mission",
+      "text": "Al Sahil Water Utility, supported by the entities in Section 4, will keep at least 50 litres per person per day available to every household, keep full supply to Al Sahil General Hospital and Al Sahil East Hospital, and keep any interruption to household supply within 72 hours, while keeping the public informed at every stage."
+    },
+    {
+      "section_ref": "3.1",
+      "heading": "Activation levels and triggers",
+      "text": "This plan has three activation levels. Level 1 (Watch) is declared by the Water Utility duty manager when an algal bloom is detected within 20 km of the intake. Level 2 is declared when treated-water storage falls below 12 hours of demand. Level 3 is declared when it falls below 4 hours. Level 1 opens the Water Utility operations room and raises intake sampling to hourly. Level 2 activates the Water Utility Incident Commander, opens the city Emergency Operations Centre and starts tanker deployment. Level 3 starts rationing and brings every support entity into the Emergency Operations Centre. Declarations are passed to partner entities by phone and email. The situation is escalated to national level if the loss of production is more than the city's storage and tanker supply can cover."
+    },
+    {
+      "section_ref": "3.2",
+      "heading": "Phase 1: Watch and pre-impact actions",
+      "text": "Phase 1 starts at Level 1. Within 3 hours of the declaration, the Water Utility duty manager orders hourly intake sampling and asks the city meteorological service for a bloom drift forecast. If bloom density at the intake passes the closure threshold in the plant operating manual, the Plant Manager closes the intake to protect the reverse-osmosis membranes. During an intake closure, the second intake will carry full load. Within 6 hours of Level 1, the Water Utility Distribution Manager tops up treated-water storage to 100% and places tanker operators on 12-hour notice."
+    },
+    {
+      "section_ref": "3.3",
+      "heading": "Phase 2: Reduced production",
+      "text": "When storage falls below 12 hours of demand, the Water Utility Incident Commander takes command. At H+0 the Emergency Management Office opens the Emergency Operations Centre. At H+1 the Distribution Manager lowers network pressure in the districts furthest from the plant. By H+6 tankers start deliveries to Al Sahil General Hospital (AST-0006) and Al Sahil East Hospital (AST-0007). The Plant Manager runs every available reverse-osmosis train at maximum output; the plant has 5 trains. The Water Utility Head of Communications issues conservation messages. Decision point: the Incident Commander orders rationing when storage falls below 4 hours, after consulting the Emergency Operations Centre Manager."
+    },
+    {
+      "section_ref": "3.4",
+      "heading": "Phase 3: Severe shortage and protracted outage",
+      "text": "Below 4 hours of storage, household supply is rationed to 50 litres per person per day through district rotation and tanker filling points. Priority users are supplied first. Tanker deliveries rise to the rate in Annex B from day 2. Hand-off: at Level 3 the Water Utility Distribution Manager hands tanker dispatch to the Emergency Operations Centre Logistics Cell Lead, who confirms acceptance in the Emergency Operations Centre log. If the outage lasts beyond 7 days, the protracted phase begins: the Incident Commander reviews the rationing schedule daily, the Public Health Duty Director reviews waterborne illness reports daily, and the Logistics Cell Lead rotates tanker crews on 12-hour shifts."
+    },
+    {
+      "section_ref": "3.5",
+      "heading": "Phase 4: Recovery and stand-down",
+      "text": "Recovery starts when the plant restarts. The Distribution Manager restores pressure district by district and flushes mains where needed, and the Public Health Duty Director samples the network before each district returns to normal supply. The response stands down when supply is back to normal and storage has recovered to a safe level. Resources are released in the reverse order of deployment."
+    },
+    {
+      "section_ref": "4.1",
+      "heading": "Lead entity",
+      "text": "Al Sahil Water Utility is the lead entity for this plan at every level, as designated by Article 9 of Water Utility Operating Regulation No. 2 of 2019. At Level 1 the Water Utility duty manager leads; from Level 2 the Water Utility Incident Commander, a role held by the Director of Water Operations, leads the response."
+    },
+    {
+      "section_ref": "4.2",
+      "heading": "Support entities and tasks",
+      "text": "Madinat Al Sahil Emergency Management Office: opens and runs the Emergency Operations Centre within 1 hour of Level 2 and coordinates all entities. Al Sahil Health Authority: issues drinking-water health advice within 4 hours of Level 2, samples the network before stand-down and monitors waterborne illness. Al Sahil Electricity Company: keeps both power feeds to the plant on priority restoration and reports any feeder fault to the Plant Manager within 15 minutes. Al Sahil Police: escorts tanker convoys and manages traffic at tanker filling points from Level 3. Civil Defence: supports tanker filling points with pumps and crews at the request of the Emergency Operations Centre. Al Sahil General Hospital and Al Sahil East Hospital: start their own water conservation measures at Level 2 and report remaining on-site storage every 6 hours."
+    },
+    {
+      "section_ref": "4.3",
+      "heading": "Positions and deputies",
+      "text": "Every role in this plan is held by a position, with a named deputy: Plant Manager, AST-0001 (deputy: Shift Operations Superintendent); Water Utility duty manager (deputy: Senior Control Room Engineer); Water Utility Incident Commander (deputy: Deputy Director of Water Operations); Water Utility Distribution Manager (deputy: Tanker Operations Supervisor); Water Utility Head of Communications (deputy: Media Relations Officer); Emergency Operations Centre Manager (deputy: Duty Emergency Planning Officer); Emergency Operations Centre Logistics Cell Lead (deputy: Logistics Officer); Public Health Duty Director, Health Authority (deputy: Environmental Health Manager); Grid Control Manager, Electricity Company (deputy: Shift Grid Controller); Traffic Operations Commander, Police (deputy: Duty Traffic Officer); Duty Station Officer, Civil Defence (deputy: Assistant Station Officer)."
+    },
+    {
+      "section_ref": "4.4",
+      "heading": "Authority to commit resources",
+      "text": "The Water Utility Incident Commander may commit Water Utility tankers, mobile pumps and bottled-water stock without limit, and contracted tankers up to the spending limit in Section 6.1. The Emergency Operations Centre Manager may commit the resources of other city entities, including Civil Defence pumps and Police escorts, at the request of the Incident Commander."
+    },
+    {
+      "section_ref": "5.1",
+      "heading": "Coordination points",
+      "text": "The Emergency Operations Centre is the coordination point from Level 2. A coordination meeting chaired by the Emergency Operations Centre Manager meets every 6 hours, attended by the Water Utility Incident Commander, the Public Health Duty Director, the Electricity Company Grid Control Manager, the Police Traffic Operations Commander and the Civil Defence Duty Station Officer. The Plant Manager joins by phone."
+    },
+    {
+      "section_ref": "5.2",
+      "heading": "Link to the national emergency authority",
+      "text": "The Emergency Management Office National Liaison Officer is the link to the national emergency authority. From Level 2, the National Liaison Officer sends a situation report to the national emergency authority duty desk every 12 hours and joins its coordination calls."
+    },
+    {
+      "section_ref": "6.1",
+      "heading": "Finance and procurement",
+      "text": "At Level 2 and above, the Water Utility Incident Commander may approve emergency spending up to AED 2 million without tender, using the emergency procurement route in the Water Utility procurement regulation. Spending above AED 2 million needs the approval of the Director General of the Emergency Management Office."
+    },
+    {
+      "section_ref": "6.2",
+      "heading": "Logistics and agreements",
+      "text": "Tanker supply comes from the Water Utility fleet and from Al Sahil Haulage Company under supply agreement SUP-WU-2024-11, valid until 31 December 2027. Bottled water is supplied by Sahil Springs Bottling Company under agreement SUP-WU-2025-03, valid until 30 June 2027. Mutual aid from neighbouring water utilities is covered by mutual-aid agreement MAA-WU-2023-02, valid until 31 March 2028. Resource quantities are in Annex B. If tanker capacity falls short, the Water Utility will look for more tankers on the market."
+    },
+    {
+      "section_ref": "6.3",
+      "heading": "Records",
+      "text": "A decision log and a resource deployment log are kept during the response."
+    },
+    {
+      "section_ref": "7.1",
+      "heading": "Command structure",
+      "text": "The plan uses the city incident command system. The Water Utility Incident Commander holds operational command; the Emergency Operations Centre Manager coordinates the support entities; the Director General of the Emergency Management Office takes strategic decisions on rationing from Level 3."
+    },
+    {
+      "section_ref": "7.2",
+      "heading": "Communications plan",
+      "text": "The Plant Manager reports plant status to the Water Utility Incident Commander every hour. The Incident Commander sends a situation report to the Emergency Operations Centre every 6 hours through the city crisis information system. The primary channel is the city emergency radio network, with satellite phones as backup. In exercise SAHIL WATER 2025, held on 18 November 2025, the satellite phone backup was tested between the plant, the Water Utility operations room and the Emergency Operations Centre and worked on every link."
+    },
+    {
+      "section_ref": "7.3",
+      "heading": "Public warning and media",
+      "text": "The Water Utility Head of Communications drafts public messages and the Water Utility Incident Commander approves them. Warnings are issued at Level 2 and Level 3 through the city emergency SMS alert system, the Water Utility website and social media accounts, and local radio. Pre-scripted media lines for each level are held in the Water Utility communications toolkit: Level 2, \"Use water only for essential needs\"; Level 3, \"Collect drinking water from the nearest filling point listed on the city website\"."
+    },
+    {
+      "section_ref": "7.4",
+      "heading": "Vulnerable people and non-Arabic speakers",
+      "text": "Messages are issued in Arabic and English. The Health Authority will contact vulnerable people where possible."
+    },
+    {
+      "section_ref": "8.1",
+      "heading": "Ownership, approval and review",
+      "text": "Plan owner: Director of Water Operations, Al Sahil Water Utility, who keeps the plan current, issues amendments and reports its status to the Emergency Management Office every 6 months. The owner accepted ownership of this plan on 2 June 2026. Approval: Director General, Madinat Al Sahil Emergency Management Office; version 0.9-review is submitted for approval. This plan expires on 30 September 2028. It must be reviewed earlier after any Level 2 or Level 3 activation, after each annual exercise, or after any change to the plant's intake or storage. The review log shows the last review held on 2 June 2026, as scheduled."
+    },
+    {
+      "section_ref": "8.2",
+      "heading": "Distribution and version control",
+      "text": "Distribution by position is in Annex D. Version history: 0.1 (10 January 2026) first draft; 0.5 (2 June 2026) revised after review; 0.9-review (1 September 2026) submitted for approval. The Arabic version is authoritative; the Planning Officer, Al Sahil Water Utility, checks that both language versions match before each issue."
+    },
+    {
+      "section_ref": "8.3",
+      "heading": "Training and exercises",
+      "text": "The Water Utility runs a tabletop exercise each November and a full-scale tanker deployment exercise every second year, with the Water Utility Incident Commander, the Emergency Operations Centre Manager, the Plant Manager and the Distribution Manager taking part. The next tabletop exercise is planned for November 2026."
+    }
+  ],
+  "annexes": [
+    {
+      "annex_ref": "A",
+      "heading": "Contacts",
+      "text": "The Water Utility operations room is staffed at all times by the Water Utility duty manager. The Emergency Operations Centre is reached through the Emergency Operations Centre Manager on duty. Telephone, radio and satellite phone numbers for every position in this plan are held in the city emergency contact directory, which the Emergency Management Office updates monthly."
+    },
+    {
+      "annex_ref": "B",
+      "heading": "Resources",
+      "text": "Tanker delivery: 42,000 m³ per day from day 2 (inventory records RES-0417 to RES-0420). Bottled water: 600,000 litres held in the Water Utility warehouse (inventory record RES-0421). Mobile pumps for tanker filling points: 12 units (inventory record RES-0425). Tanker filling points: 8 sites (inventory record RES-0426). Need at Level 3: about 50,000 m³ per day by tanker, leaving a shortfall of about 8,000 m³ per day."
+    },
+    {
+      "annex_ref": "C",
+      "heading": "Facilities relied on",
+      "text": "AST-0001 Al Sahil Desalination Plant: production and treated-water storage. AST-0002 Substation A: power feed A to the plant. AST-0003 Substation B: power feed B to the plant. AST-0006 Al Sahil General Hospital and AST-0007 Al Sahil East Hospital: priority consumers that receive tanker supply. Each facility keeps its own continuity plan, which this plan relies on for on-site actions."
+    },
+    {
+      "annex_ref": "D",
+      "heading": "Distribution list",
+      "text": "Controlled copies go to: Director General, Emergency Management Office; Director of Water Operations; Deputy Director of Water Operations; Plant Manager, AST-0001; Water Utility duty manager (operations room copy); Water Utility Distribution Manager; Water Utility Head of Communications; Emergency Operations Centre Manager; Public Health Duty Director, Health Authority; Grid Control Manager, Electricity Company; Traffic Operations Commander, Police; Duty Station Officer, Civil Defence; facility managers of Al Sahil General Hospital and Al Sahil East Hospital."
+    }
+  ]
+}

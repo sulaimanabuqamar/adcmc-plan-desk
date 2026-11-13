@@ -1,0 +1,4134 @@
+{
+  "scored_by": "ADCMC planning team — synthetic reference set",
+  "rubric_version": "1.0",
+  "note": "Synthetic gold set for calibration. Scores were set by design and each plan was written to support its scores; they stand in for assessor scores. Totals, domain scores, automatic fails and verdicts were computed from the criterion scores by tools/verify_pack.py using the brief's rules. Where only an English version is supplied, 10.4 is scored 0 (only one language version exists). Automatic fails with source 'found' are failures present in the text whatever the criterion score. Each criterion scored 1 or more carries the section and an exact supporting quote from the English plan in 'criteria' (for 10.4 the quote may be null with a reason, because that score comes from comparing the two language files). The set has had one independent second-marker pass (not by ADCMC assessors).",
+  "plans": [
+    {
+      "plan_id": "PLN-FLD-011",
+      "plan_version": "2.0",
+      "title_en": "Wadi Flash Flood Plan",
+      "files": [
+        "plans/PLN-FLD-011.en.json"
+      ],
+      "context": {
+        "hazard_forecastable": true,
+        "relies_on_outside_help": true
+      },
+      "scores": {
+        "1.1": 4,
+        "1.2": 3,
+        "1.3": 3,
+        "1.4": 4,
+        "1.5": 4,
+        "2.1": 4,
+        "2.2": 4,
+        "2.3": 3,
+        "2.4": 3,
+        "3.1": 4,
+        "3.2": 4,
+        "3.3": 3,
+        "3.4": 3,
+        "3.5": 3,
+        "4.1": 4,
+        "4.2": 3,
+        "4.3": 3,
+        "4.4": 3,
+        "4.5": 3,
+        "5.1": 4,
+        "5.2": 3,
+        "5.3": 3,
+        "5.4": 3,
+        "6.1": 3,
+        "6.2": 4,
+        "6.3": 4,
+        "6.4": 3,
+        "6.5": 3,
+        "7.1": 4,
+        "7.2": 3,
+        "7.3": 3,
+        "7.4": 4,
+        "8.1": 3,
+        "8.2": 3,
+        "8.3": 3,
+        "8.4": 3,
+        "9.1": 3,
+        "9.2": 4,
+        "9.3": 3,
+        "10.1": 4,
+        "10.2": 4,
+        "10.3": 3,
+        "10.4": 0,
+        "10.5": 4
+      },
+      "automatic_fails": [],
+      "facility_flags": [],
+      "domain_scores": {
+        "1": 90.0,
+        "2": 87.5,
+        "3": 85.0,
+        "4": 80.0,
+        "5": 81.25,
+        "6": 85.0,
+        "7": 87.5,
+        "8": 75.0,
+        "9": 83.33,
+        "10": 75.0
+      },
+      "total": 83.34,
+      "weight_scored_4_pct": 36.37,
+      "verdict": "Pass",
+      "assessor_note": "Strong, evidenced plan. English only, so 10.4 scores 0.",
+      "criteria": [
+        {
+          "id": "1.1",
+          "score": 4,
+          "section_ref": "1.3",
+          "quote": "The Municipality legal adviser reviewed these instruments on 5 September 2025."
+        },
+        {
+          "id": "1.2",
+          "score": 3,
+          "section_ref": "1.3",
+          "quote": "the national stormwater drainage standard, 2020 edition, which binds the Municipality"
+        },
+        {
+          "id": "1.3",
+          "score": 3,
+          "section_ref": "1.3",
+          "quote": "delegates the Article 7 power to close roads to the Flood Incident Commander"
+        },
+        {
+          "id": "1.4",
+          "score": 4,
+          "section_ref": "1.2",
+          "quote": "182,000 residents according to the 2025 city census"
+        },
+        {
+          "id": "1.5",
+          "score": 4,
+          "section_ref": "1.4",
+          "quote": "tested in exercise WADI 2025"
+        },
+        {
+          "id": "2.1",
+          "score": 4,
+          "section_ref": "1.1",
+          "quote": "It answers risk register entry RSK-FLD-011"
+        },
+        {
+          "id": "2.2",
+          "score": 4,
+          "section_ref": "1.2",
+          "quote": "These timings come from the wadi flood of 9 January 2025"
+        },
+        {
+          "id": "2.3",
+          "score": 3,
+          "section_ref": "1.1",
+          "quote": "The tolerable impact is no loss of life and no district cut off from emergency services for more than 6 hours."
+        },
+        {
+          "id": "2.4",
+          "score": 3,
+          "section_ref": "1.2",
+          "quote": "handled by the Electricity Company Grid Control Manager, who places a crew on site at Level 2"
+        },
+        {
+          "id": "3.1",
+          "score": 4,
+          "section_ref": "3.1",
+          "quote": "The levels follow the city common activation scale in Emergency Management Office guidance EMO-G-01."
+        },
+        {
+          "id": "3.2",
+          "score": 4,
+          "section_ref": "3.1",
+          "quote": "These thresholds were checked against the event of 9 January 2025"
+        },
+        {
+          "id": "3.3",
+          "score": 3,
+          "section_ref": "3.1",
+          "quote": "is declared by the Flood Incident Commander when 80 mm or more is forecast within 24 hours"
+        },
+        {
+          "id": "3.4",
+          "score": 3,
+          "section_ref": "3.2",
+          "quote": "The Drainage Duty Engineer sends each declaration within 20 minutes"
+        },
+        {
+          "id": "3.5",
+          "score": 3,
+          "section_ref": "3.2",
+          "quote": "within 1 hour if more than 10,000 people must be evacuated"
+        },
+        {
+          "id": "4.1",
+          "score": 4,
+          "section_ref": "4.1",
+          "quote": "as designated by Municipal Works Regulation No. 3 of 2018, Article 7"
+        },
+        {
+          "id": "4.2",
+          "score": 3,
+          "section_ref": "4.2",
+          "quote": "closes the crossings by T-6 hours and controls evacuation traffic"
+        },
+        {
+          "id": "4.3",
+          "score": 3,
+          "section_ref": "4.3",
+          "quote": "Flood Incident Commander (deputy: Deputy Director of Roads and Drainage)"
+        },
+        {
+          "id": "4.4",
+          "score": 3,
+          "section_ref": "4.3",
+          "quote": "Municipality Drainage Duty Engineer (deputy: Senior Drainage Engineer)"
+        },
+        {
+          "id": "4.5",
+          "score": 3,
+          "section_ref": "4.4",
+          "quote": "The Flood Incident Commander commits Municipality pumps, barriers and crews."
+        },
+        {
+          "id": "5.1",
+          "score": 4,
+          "section_ref": "B",
+          "quote": "available 18 (RES-0461)"
+        },
+        {
+          "id": "5.2",
+          "score": 3,
+          "section_ref": "B",
+          "quote": "Evacuation buses: need 20, available 30 (RES-0463)."
+        },
+        {
+          "id": "5.3",
+          "score": 3,
+          "section_ref": "B",
+          "quote": "shortfall of 6 in the standing-water phase"
+        },
+        {
+          "id": "5.4",
+          "score": 3,
+          "section_ref": "B",
+          "quote": "hires 6 under SUP-MUN-2025-06 when Level 2 is declared"
+        },
+        {
+          "id": "6.1",
+          "score": 3,
+          "section_ref": "5.1",
+          "quote": "chairs a call every 3 hours with the positions in Section 4.3"
+        },
+        {
+          "id": "6.2",
+          "score": 4,
+          "section_ref": "7.1",
+          "quote": "both tested in exercise WADI 2025 on 4 November 2025"
+        },
+        {
+          "id": "6.3",
+          "score": 4,
+          "section_ref": "7.2",
+          "quote": "The messages were tested with residents of Districts 9 to 12 in October 2025."
+        },
+        {
+          "id": "6.4",
+          "score": 3,
+          "section_ref": "7.3",
+          "quote": "issues every message in Arabic, English, Urdu, Hindi and Tagalog"
+        },
+        {
+          "id": "6.5",
+          "score": 3,
+          "section_ref": "5.2",
+          "quote": "every 6 hours from Level 3"
+        },
+        {
+          "id": "7.1",
+          "score": 4,
+          "section_ref": "3.3",
+          "quote": "These lead times were met in exercise WADI 2025 on 4 November 2025."
+        },
+        {
+          "id": "7.2",
+          "score": 3,
+          "section_ref": "3.5",
+          "quote": "If standing water remains after 72 hours"
+        },
+        {
+          "id": "7.3",
+          "score": 3,
+          "section_ref": "3.4",
+          "quote": "Decision point: the Civil Defence Duty Station Officer withdraws rescue boats when flow exceeds 2 m per second."
+        },
+        {
+          "id": "7.4",
+          "score": 4,
+          "section_ref": "3.4",
+          "quote": "These timings were met in exercise WADI 2025."
+        },
+        {
+          "id": "8.1",
+          "score": 3,
+          "section_ref": "3.6",
+          "quote": "the ring road reopened within 72 hours, by the Director of Roads and Drainage"
+        },
+        {
+          "id": "8.2",
+          "score": 3,
+          "section_ref": "3.6",
+          "quote": "declares stand-down when the wadi gauge stays below 0.2 m for 12 hours"
+        },
+        {
+          "id": "8.3",
+          "score": 3,
+          "section_ref": "C",
+          "quote": "facility plan PLN-PWR-005"
+        },
+        {
+          "id": "8.4",
+          "score": 3,
+          "section_ref": "C",
+          "quote": "The current score of each facility was checked against the facility score records on 20 September 2025."
+        },
+        {
+          "id": "9.1",
+          "score": 3,
+          "section_ref": "6.1",
+          "quote": "may approve emergency spending up to AED 1.5 million"
+        },
+        {
+          "id": "9.2",
+          "score": 4,
+          "section_ref": "6.2",
+          "quote": "SUP-MUN-2025-06, valid until 31 August 2027"
+        },
+        {
+          "id": "9.3",
+          "score": 3,
+          "section_ref": "6.3",
+          "quote": "records are kept for 5 years"
+        },
+        {
+          "id": "10.1",
+          "score": 4,
+          "section_ref": "8.1",
+          "quote": "The owner accepted ownership on 1 September 2025."
+        },
+        {
+          "id": "10.2",
+          "score": 4,
+          "section_ref": "8.1",
+          "quote": "The review log shows the last review held on schedule on 15 September 2025."
+        },
+        {
+          "id": "10.3",
+          "score": 3,
+          "section_ref": "8.2",
+          "quote": "Version history: 1.0 (October 2023) first issue"
+        },
+        {
+          "id": "10.4",
+          "score": 0,
+          "section_ref": null,
+          "quote": null
+        },
+        {
+          "id": "10.5",
+          "score": 4,
+          "section_ref": "8.3",
+          "quote": "found that the crossing barriers took 90 minutes to place"
+        }
+      ]
+    },
+    {
+      "plan_id": "PLN-CHM-012",
+      "plan_version": "1.3",
+      "title_en": "Coastal Fuel Terminal Product Release Plan",
+      "files": [
+        "plans/PLN-CHM-012.en.json"
+      ],
+      "context": {
+        "hazard_forecastable": false,
+        "relies_on_outside_help": true
+      },
+      "scores": {
+        "1.1": 4,
+        "1.2": 3,
+        "1.3": 3,
+        "1.4": 3,
+        "1.5": 3,
+        "2.1": 4,
+        "2.2": 3,
+        "2.3": 3,
+        "2.4": 4,
+        "3.1": 3,
+        "3.2": 3,
+        "3.3": 3,
+        "3.4": 3,
+        "3.5": 4,
+        "4.1": 4,
+        "4.2": 4,
+        "4.3": 3,
+        "4.4": 3,
+        "4.5": 3,
+        "5.1": 4,
+        "5.2": 3,
+        "5.3": 3,
+        "5.4": 3,
+        "6.1": 3,
+        "6.2": 3,
+        "6.3": 4,
+        "6.4": 3,
+        "6.5": 3,
+        "7.1": 3,
+        "7.2": 3,
+        "7.3": 3,
+        "7.4": 3,
+        "8.1": 3,
+        "8.2": 3,
+        "8.3": 3,
+        "8.4": 3,
+        "9.1": 4,
+        "9.2": 4,
+        "9.3": 3,
+        "10.1": 4,
+        "10.2": 4,
+        "10.3": 3,
+        "10.4": 0,
+        "10.5": 3
+      },
+      "automatic_fails": [],
+      "facility_flags": [],
+      "domain_scores": {
+        "1": 80.0,
+        "2": 87.5,
+        "3": 80.0,
+        "4": 85.0,
+        "5": 81.25,
+        "6": 80.0,
+        "7": 75.0,
+        "8": 75.0,
+        "9": 91.67,
+        "10": 70.0
+      },
+      "total": 80.71,
+      "weight_scored_4_pct": 25.83,
+      "verdict": "Pass",
+      "assessor_note": "Sound technical-hazard plan; release is not forecastable, so 7.1 is scored on alarm-driven readiness actions. English only, so 10.4 scores 0.",
+      "criteria": [
+        {
+          "id": "1.1",
+          "score": 4,
+          "section_ref": "1.3",
+          "quote": "Both were reviewed by the Emergency Management Office legal adviser on 12 October 2025."
+        },
+        {
+          "id": "1.2",
+          "score": 3,
+          "section_ref": "1.3",
+          "quote": "the national major-hazard installations standard, 2021 edition, for the terminal operator"
+        },
+        {
+          "id": "1.3",
+          "score": 3,
+          "section_ref": "1.3",
+          "quote": "delegates the Article 19 power to order sheltering in place to the Civil Defence Incident Officer"
+        },
+        {
+          "id": "1.4",
+          "score": 3,
+          "section_ref": "1.2",
+          "quote": "about 21,000 residents and 1,800 workers in the zone"
+        },
+        {
+          "id": "1.5",
+          "score": 3,
+          "section_ref": "1.4",
+          "quote": "Booms can be laid across the terminal outfall within 45 minutes."
+        },
+        {
+          "id": "2.1",
+          "score": 4,
+          "section_ref": "1.1",
+          "quote": "It answers risk register entry RSK-CHM-012"
+        },
+        {
+          "id": "2.2",
+          "score": 3,
+          "section_ref": "1.2",
+          "quote": "release and alarm (first 30 minutes); containment (up to 6 hours); clean-up (up to 72 hours)"
+        },
+        {
+          "id": "2.3",
+          "score": 3,
+          "section_ref": "1.1",
+          "quote": "The tolerable impact is no public exposure above the vapour action level"
+        },
+        {
+          "id": "2.4",
+          "score": 4,
+          "section_ref": "1.2",
+          "quote": "from the terminal safety case of 2025"
+        },
+        {
+          "id": "3.1",
+          "score": 3,
+          "section_ref": "3.1",
+          "quote": "Level 1 mobilises the terminal response team"
+        },
+        {
+          "id": "3.2",
+          "score": 3,
+          "section_ref": "3.1",
+          "quote": "any vapour reading above 10% of the lower explosive limit at the fence"
+        },
+        {
+          "id": "3.3",
+          "score": 3,
+          "section_ref": "3.1",
+          "quote": "is declared by the Terminal Manager on any release of more than 50 m³"
+        },
+        {
+          "id": "3.4",
+          "score": 3,
+          "section_ref": "3.2",
+          "quote": "within 5 minutes of a Level 2 declaration by direct line"
+        },
+        {
+          "id": "3.5",
+          "score": 4,
+          "section_ref": "3.2",
+          "quote": "written notification agreement NA-EMO-2024-02"
+        },
+        {
+          "id": "4.1",
+          "score": 4,
+          "section_ref": "4.1",
+          "quote": "as designated by Hazardous Installations Regulation No. 8 of 2019, Article 22"
+        },
+        {
+          "id": "4.2",
+          "score": 4,
+          "section_ref": "4.2",
+          "quote": "Each entity confirmed these tasks in writing in the terminal emergency agreements signed in October 2025."
+        },
+        {
+          "id": "4.3",
+          "score": 3,
+          "section_ref": "4.3",
+          "quote": "Terminal Shift Supervisor (deputy: Control Room Operator)"
+        },
+        {
+          "id": "4.4",
+          "score": 3,
+          "section_ref": "4.3",
+          "quote": "Terminal Manager (deputy: Operations Superintendent)"
+        },
+        {
+          "id": "4.5",
+          "score": 3,
+          "section_ref": "4.4",
+          "quote": "The Terminal Manager commits terminal foam, tenders and booms."
+        },
+        {
+          "id": "5.1",
+          "score": 4,
+          "section_ref": "B",
+          "quote": "Foam tenders: need 3, available 3 (RES-0482)."
+        },
+        {
+          "id": "5.2",
+          "score": 3,
+          "section_ref": "B",
+          "quote": "need 600 m, available 400 m (RES-0484)"
+        },
+        {
+          "id": "5.3",
+          "score": 3,
+          "section_ref": "B",
+          "quote": "shortfall of 200 m in the containment phase"
+        },
+        {
+          "id": "5.4",
+          "score": 3,
+          "section_ref": "B",
+          "quote": "the Terminal Manager will buy 200 m under SUP-TRM-2025-01 by 31 March 2027"
+        },
+        {
+          "id": "6.1",
+          "score": 3,
+          "section_ref": "5.1",
+          "quote": "A scene coordination point at the terminal gate is run by the Civil Defence Incident Officer"
+        },
+        {
+          "id": "6.2",
+          "score": 3,
+          "section_ref": "7.1",
+          "quote": "every hour by emergency radio, with satellite phones as backup"
+        },
+        {
+          "id": "6.3",
+          "score": 4,
+          "section_ref": "7.2",
+          "quote": "when 92% of residents in the zone received the SMS within 5 minutes"
+        },
+        {
+          "id": "6.4",
+          "score": 3,
+          "section_ref": "7.3",
+          "quote": "Warnings are issued in Arabic, English, Urdu and Hindi by the Head of Emergency Communications."
+        },
+        {
+          "id": "6.5",
+          "score": 3,
+          "section_ref": "5.2",
+          "quote": "every 3 hours from Level 3"
+        },
+        {
+          "id": "7.1",
+          "score": 3,
+          "section_ref": "3.3",
+          "quote": "stops all transfers within 2 minutes"
+        },
+        {
+          "id": "7.2",
+          "score": 3,
+          "section_ref": "3.5",
+          "quote": "If the release is not contained within 6 hours"
+        },
+        {
+          "id": "7.3",
+          "score": 3,
+          "section_ref": "3.4",
+          "quote": "shelter below 2 times the action level, evacuate above it"
+        },
+        {
+          "id": "7.4",
+          "score": 3,
+          "section_ref": "3.4",
+          "quote": "Police close the Coastal Road within 20 minutes of Level 3."
+        },
+        {
+          "id": "8.1",
+          "score": 3,
+          "section_ref": "3.6",
+          "quote": "fuel deliveries to the Power Station restarted within 24 hours, by the Terminal Manager"
+        },
+        {
+          "id": "8.2",
+          "score": 3,
+          "section_ref": "3.6",
+          "quote": "stands the response down when vapour readings stay below 1% of the lower explosive limit for 2 hours"
+        },
+        {
+          "id": "8.3",
+          "score": 3,
+          "section_ref": "C",
+          "quote": "facility plan PLN-WTR-001"
+        },
+        {
+          "id": "8.4",
+          "score": 3,
+          "section_ref": "C",
+          "quote": "scores checked against the facility score records on 10 November 2025."
+        },
+        {
+          "id": "9.1",
+          "score": 4,
+          "section_ref": "6.1",
+          "quote": "under Financial Delegation FD-TRM-07"
+        },
+        {
+          "id": "9.2",
+          "score": 4,
+          "section_ref": "6.2",
+          "quote": "MAA-CD-2023-05, valid until 31 December 2027"
+        },
+        {
+          "id": "9.3",
+          "score": 3,
+          "section_ref": "6.3",
+          "quote": "The Civil Defence Incident Officer keeps the scene log"
+        },
+        {
+          "id": "10.1",
+          "score": 4,
+          "section_ref": "8.1",
+          "quote": "The owner accepted ownership on 1 November 2025."
+        },
+        {
+          "id": "10.2",
+          "score": 4,
+          "section_ref": "8.1",
+          "quote": "review log shows the last review on 3 November 2025, as scheduled."
+        },
+        {
+          "id": "10.3",
+          "score": 3,
+          "section_ref": "8.2",
+          "quote": "1.3 (25 November 2025) updated after"
+        },
+        {
+          "id": "10.4",
+          "score": 0,
+          "section_ref": null,
+          "quote": null
+        },
+        {
+          "id": "10.5",
+          "score": 3,
+          "section_ref": "8.3",
+          "quote": "an off-site exercise each May"
+        }
+      ]
+    },
+    {
+      "plan_id": "PLN-PRT-013",
+      "plan_version": "3.1",
+      "title_en": "Port Storm Continuity Plan",
+      "files": [
+        "plans/PLN-PRT-013.en.json"
+      ],
+      "context": {
+        "hazard_forecastable": true,
+        "relies_on_outside_help": true
+      },
+      "scores": {
+        "1.1": 4,
+        "1.2": 4,
+        "1.3": 3,
+        "1.4": 4,
+        "1.5": 4,
+        "2.1": 4,
+        "2.2": 4,
+        "2.3": 4,
+        "2.4": 4,
+        "3.1": 4,
+        "3.2": 4,
+        "3.3": 4,
+        "3.4": 3,
+        "3.5": 4,
+        "4.1": 4,
+        "4.2": 4,
+        "4.3": 4,
+        "4.4": 3,
+        "4.5": 3,
+        "5.1": 4,
+        "5.2": 3,
+        "5.3": 3,
+        "5.4": 3,
+        "6.1": 4,
+        "6.2": 4,
+        "6.3": 3,
+        "6.4": 3,
+        "6.5": 4,
+        "7.1": 4,
+        "7.2": 3,
+        "7.3": 3,
+        "7.4": 4,
+        "8.1": 3,
+        "8.2": 3,
+        "8.3": 3,
+        "8.4": 3,
+        "9.1": 1,
+        "9.2": 3,
+        "9.3": 2,
+        "10.1": 4,
+        "10.2": 3,
+        "10.3": 3,
+        "10.4": 0,
+        "10.5": 3
+      },
+      "automatic_fails": [],
+      "facility_flags": [],
+      "domain_scores": {
+        "1": 95.0,
+        "2": 100.0,
+        "3": 95.0,
+        "4": 90.0,
+        "5": 81.25,
+        "6": 90.0,
+        "7": 87.5,
+        "8": 75.0,
+        "9": 50.0,
+        "10": 65.0
+      },
+      "total": 86.03,
+      "weight_scored_4_pct": 52.1,
+      "verdict": "Conditional",
+      "assessor_note": "Very strong operationally, but finance and records are weak: domain 9 is below 60, so a total above 80 is still Conditional. English only, so 10.4 scores 0.",
+      "criteria": [
+        {
+          "id": "1.1",
+          "score": 4,
+          "section_ref": "1.3",
+          "quote": "The Port legal counsel reviewed both on 20 January 2026."
+        },
+        {
+          "id": "1.2",
+          "score": 4,
+          "section_ref": "1.3",
+          "quote": "whose compliance was audited on 9 December 2025"
+        },
+        {
+          "id": "1.3",
+          "score": 3,
+          "section_ref": "1.3",
+          "quote": "delegates the Article 23 power to close the channel to the Duty Harbour Master"
+        },
+        {
+          "id": "1.4",
+          "score": 4,
+          "section_ref": "1.2",
+          "quote": "port access register for 2025"
+        },
+        {
+          "id": "1.5",
+          "score": 4,
+          "section_ref": "1.4",
+          "quote": "tested in exercise SAFE BERTH 2025"
+        },
+        {
+          "id": "2.1",
+          "score": 4,
+          "section_ref": "1.1",
+          "quote": "It answers risk register entry RSK-PRT-013"
+        },
+        {
+          "id": "2.2",
+          "score": 4,
+          "section_ref": "1.2",
+          "quote": "shamal of 18 to 21 March 2025"
+        },
+        {
+          "id": "2.3",
+          "score": 4,
+          "section_ref": "1.1",
+          "quote": "port risk assessment of 2 February 2026"
+        },
+        {
+          "id": "2.4",
+          "score": 4,
+          "section_ref": "1.2",
+          "quote": "from the port dependency review of 2025"
+        },
+        {
+          "id": "3.1",
+          "score": 4,
+          "section_ref": "3.1",
+          "quote": "The levels follow the city common activation scale in Emergency Management Office guidance EMO-G-01."
+        },
+        {
+          "id": "3.2",
+          "score": 4,
+          "section_ref": "3.1",
+          "quote": "These thresholds were confirmed in the shamal of March 2025."
+        },
+        {
+          "id": "3.3",
+          "score": 4,
+          "section_ref": "3.1",
+          "quote": "is declared by the Harbour Master when winds of 35 knots or more are forecast"
+        },
+        {
+          "id": "3.4",
+          "score": 3,
+          "section_ref": "3.2",
+          "quote": "The Duty Harbour Master sends each declaration within 30 minutes"
+        },
+        {
+          "id": "3.5",
+          "score": 4,
+          "section_ref": "3.2",
+          "quote": "agreement NA-PRT-2025-01"
+        },
+        {
+          "id": "4.1",
+          "score": 4,
+          "section_ref": "4.1",
+          "quote": "as designated by Port Regulation No. 1 of 2016, Article 23"
+        },
+        {
+          "id": "4.2",
+          "score": 4,
+          "section_ref": "4.2",
+          "quote": "Each entity confirmed its tasks in writing in the port emergency memorandum of"
+        },
+        {
+          "id": "4.3",
+          "score": 4,
+          "section_ref": "4.3",
+          "quote": "Port organisation chart, revision 12 of January 2026"
+        },
+        {
+          "id": "4.4",
+          "score": 3,
+          "section_ref": "4.3",
+          "quote": "(deputy: Deputy Harbour Master)"
+        },
+        {
+          "id": "4.5",
+          "score": 3,
+          "section_ref": "4.4",
+          "quote": "The Harbour Master commits tugs, pilots and port crews"
+        },
+        {
+          "id": "5.1",
+          "score": 4,
+          "section_ref": "B",
+          "quote": "Tugs: need 4, available 4 (RES-0492)."
+        },
+        {
+          "id": "5.2",
+          "score": 3,
+          "section_ref": "B",
+          "quote": "need 2, available 1 (RES-0491)"
+        },
+        {
+          "id": "5.3",
+          "score": 3,
+          "section_ref": "B",
+          "quote": "shortfall of 1 for reopening"
+        },
+        {
+          "id": "5.4",
+          "score": 3,
+          "section_ref": "B",
+          "quote": "the Harbour Master will charter 1 more"
+        },
+        {
+          "id": "6.1",
+          "score": 4,
+          "section_ref": "5.1",
+          "quote": "Its terms of reference are in Port procedure PP-OPS-14."
+        },
+        {
+          "id": "6.2",
+          "score": 4,
+          "section_ref": "7.1",
+          "quote": "tested in exercise SAFE BERTH 2025"
+        },
+        {
+          "id": "6.3",
+          "score": 3,
+          "section_ref": "7.2",
+          "quote": "The Port Communications Manager drafts notices and the Harbour Master approves them."
+        },
+        {
+          "id": "6.4",
+          "score": 3,
+          "section_ref": "7.3",
+          "quote": "in Hindi, Urdu and Tagalog"
+        },
+        {
+          "id": "6.5",
+          "score": 4,
+          "section_ref": "5.2",
+          "quote": "under agreement NA-PRT-2025-01"
+        },
+        {
+          "id": "7.1",
+          "score": 4,
+          "section_ref": "3.3",
+          "quote": "These lead times were met in exercise SAFE BERTH 2025 on 6 October 2025."
+        },
+        {
+          "id": "7.2",
+          "score": 3,
+          "section_ref": "3.5",
+          "quote": "If closure exceeds 72 hours"
+        },
+        {
+          "id": "7.3",
+          "score": 3,
+          "section_ref": "3.4",
+          "quote": "Decision point: the Harbour Master"
+        },
+        {
+          "id": "7.4",
+          "score": 4,
+          "section_ref": "3.3",
+          "quote": "At T-12 hours the channel closes."
+        },
+        {
+          "id": "8.1",
+          "score": 3,
+          "section_ref": "3.6",
+          "quote": "Priority berthing goes to fuel tankers, then food vessels."
+        },
+        {
+          "id": "8.2",
+          "score": 3,
+          "section_ref": "3.6",
+          "quote": "The response stands down when the backlog of waiting vessels falls below 5."
+        },
+        {
+          "id": "8.3",
+          "score": 3,
+          "section_ref": "C",
+          "quote": "facility plan PLN-CHM-012"
+        },
+        {
+          "id": "8.4",
+          "score": 3,
+          "section_ref": "C",
+          "quote": "facility score records on 25 March 2026"
+        },
+        {
+          "id": "9.1",
+          "score": 1,
+          "section_ref": "6.1",
+          "quote": "Costs are met from the Port operating budget."
+        },
+        {
+          "id": "9.2",
+          "score": 3,
+          "section_ref": "6.2",
+          "quote": "under agreement SUP-PRT-2025-02"
+        },
+        {
+          "id": "9.3",
+          "score": 2,
+          "section_ref": "6.3",
+          "quote": "The Port Operations Centre keeps a log of vessel movements and decisions."
+        },
+        {
+          "id": "10.1",
+          "score": 4,
+          "section_ref": "8.1",
+          "quote": "The owner accepted ownership on 15 January 2026."
+        },
+        {
+          "id": "10.2",
+          "score": 3,
+          "section_ref": "8.1",
+          "quote": "This plan expires on 31 March 2028 and is reviewed after any Level 2 closure or exercise."
+        },
+        {
+          "id": "10.3",
+          "score": 3,
+          "section_ref": "8.2",
+          "quote": "3.1 (31 March 2026) updated after the shamal of"
+        },
+        {
+          "id": "10.4",
+          "score": 0,
+          "section_ref": null,
+          "quote": null
+        },
+        {
+          "id": "10.5",
+          "score": 3,
+          "section_ref": "8.3",
+          "quote": "Exercise SAFE BERTH is held each October"
+        }
+      ]
+    },
+    {
+      "plan_id": "PLN-AIR-014",
+      "plan_version": "1.4",
+      "title_en": "Airport Dust Storm and Stranded Passengers Plan",
+      "files": [
+        "plans/PLN-AIR-014.en.json",
+        "plans/PLN-AIR-014.ar.json"
+      ],
+      "context": {
+        "hazard_forecastable": true,
+        "relies_on_outside_help": true
+      },
+      "scores": {
+        "1.1": 3,
+        "1.2": 3,
+        "1.3": 2,
+        "1.4": 3,
+        "1.5": 3,
+        "2.1": 3,
+        "2.2": 3,
+        "2.3": 2,
+        "2.4": 3,
+        "3.1": 3,
+        "3.2": 3,
+        "3.3": 3,
+        "3.4": 3,
+        "3.5": 2,
+        "4.1": 3,
+        "4.2": 3,
+        "4.3": 3,
+        "4.4": 2,
+        "4.5": 3,
+        "5.1": 3,
+        "5.2": 3,
+        "5.3": 2,
+        "5.4": 2,
+        "6.1": 3,
+        "6.2": 3,
+        "6.3": 3,
+        "6.4": 3,
+        "6.5": 2,
+        "7.1": 3,
+        "7.2": 3,
+        "7.3": 3,
+        "7.4": 3,
+        "8.1": 3,
+        "8.2": 3,
+        "8.3": 3,
+        "8.4": 2,
+        "9.1": 3,
+        "9.2": 3,
+        "9.3": 2,
+        "10.1": 3,
+        "10.2": 3,
+        "10.3": 3,
+        "10.4": 3,
+        "10.5": 2
+      },
+      "automatic_fails": [],
+      "facility_flags": [],
+      "domain_scores": {
+        "1": 70.0,
+        "2": 68.75,
+        "3": 70.0,
+        "4": 70.0,
+        "5": 62.5,
+        "6": 70.0,
+        "7": 75.0,
+        "8": 68.75,
+        "9": 66.67,
+        "10": 70.0
+      },
+      "total": 69.16,
+      "weight_scored_4_pct": 0.0,
+      "verdict": "Conditional",
+      "assessor_note": "Competent mid-range plan, specified but rarely evidenced; escalation, national link and training are thin. Arabic and English versions agree.",
+      "criteria": [
+        {
+          "id": "1.1",
+          "score": 3,
+          "section_ref": "1.3",
+          "quote": "Civil Aviation Regulation No. 2 of 2015, Article 31 (airport emergency powers)"
+        },
+        {
+          "id": "1.2",
+          "score": 3,
+          "section_ref": "1.3",
+          "quote": "the national aerodrome emergency planning standard, 2022 edition"
+        },
+        {
+          "id": "1.3",
+          "score": 2,
+          "section_ref": "1.3",
+          "quote": "the Airport Operations Director may use the airport emergency"
+        },
+        {
+          "id": "1.4",
+          "score": 3,
+          "section_ref": "1.2",
+          "quote": "up to 9,000 passengers and 3,500 staff on site at peak times"
+        },
+        {
+          "id": "1.5",
+          "score": 3,
+          "section_ref": "1.4",
+          "quote": "Up to 4,500 passengers may be stranded overnight."
+        },
+        {
+          "id": "2.1",
+          "score": 3,
+          "section_ref": "1.1",
+          "quote": "It answers the registered risk of a severe dust storm"
+        },
+        {
+          "id": "2.2",
+          "score": 3,
+          "section_ref": "1.2",
+          "quote": "ending when visibility returns above 800 m"
+        },
+        {
+          "id": "2.3",
+          "score": 2,
+          "section_ref": "1.1",
+          "quote": "risk is rated Medium."
+        },
+        {
+          "id": "2.4",
+          "score": 3,
+          "section_ref": "1.2",
+          "quote": "handled by the Police Traffic Operations Commander through speed limits and escorts"
+        },
+        {
+          "id": "3.1",
+          "score": 3,
+          "section_ref": "3.1",
+          "quote": "Level 2 opens the Airport"
+        },
+        {
+          "id": "3.2",
+          "score": 3,
+          "section_ref": "3.1",
+          "quote": "when visibility falls below"
+        },
+        {
+          "id": "3.3",
+          "score": 3,
+          "section_ref": "3.1",
+          "quote": "is declared by the Airport Duty Manager"
+        },
+        {
+          "id": "3.4",
+          "score": 3,
+          "section_ref": "3.2",
+          "quote": "The Airport Duty Manager sends each declaration within 30 minutes"
+        },
+        {
+          "id": "3.5",
+          "score": 2,
+          "section_ref": "3.2",
+          "quote": "If stranded passengers exceed what the airport and city hotels can hold, the national level is informed."
+        },
+        {
+          "id": "4.1",
+          "score": 3,
+          "section_ref": "4.1",
+          "quote": "the Airport Operations Director exercises the lead at every level"
+        },
+        {
+          "id": "4.2",
+          "score": 3,
+          "section_ref": "4.2",
+          "quote": "baggage within 4 hours of a cancellation"
+        },
+        {
+          "id": "4.3",
+          "score": 3,
+          "section_ref": "4.3",
+          "quote": "Manager (deputy: Terminal Duty Supervisor)"
+        },
+        {
+          "id": "4.4",
+          "score": 2,
+          "section_ref": "4.3",
+          "quote": "Airport Operations Director (deputy: Deputy Operations Director)"
+        },
+        {
+          "id": "4.5",
+          "score": 3,
+          "section_ref": "4.4",
+          "quote": "from airport stores up to 5,000 sets"
+        },
+        {
+          "id": "5.1",
+          "score": 3,
+          "section_ref": "B",
+          "quote": "available 4,500 (RES-0494)"
+        },
+        {
+          "id": "5.2",
+          "score": 3,
+          "section_ref": "B",
+          "quote": "need 9,000, available 5,000"
+        },
+        {
+          "id": "5.3",
+          "score": 2,
+          "section_ref": "B",
+          "quote": "a shortfall of 4,000"
+        },
+        {
+          "id": "5.4",
+          "score": 2,
+          "section_ref": "B",
+          "quote": "The shortfall in blankets will be covered by buying more when needed."
+        },
+        {
+          "id": "6.1",
+          "score": 3,
+          "section_ref": "5.1",
+          "quote": "chairs a meeting every 4 hours in the Airport Emergency Operations"
+        },
+        {
+          "id": "6.2",
+          "score": 3,
+          "section_ref": "7.1",
+          "quote": "with airport radio as backup"
+        },
+        {
+          "id": "6.3",
+          "score": 3,
+          "section_ref": "7.2",
+          "quote": "The Airport Communications Manager drafts messages and the Airport Operations Director approves them."
+        },
+        {
+          "id": "6.4",
+          "score": 3,
+          "section_ref": "7.3",
+          "quote": "using the airlines' special-assistance lists"
+        },
+        {
+          "id": "6.5",
+          "score": 2,
+          "section_ref": "5.2",
+          "quote": "keeps the national emergency authority informed of the situation through its"
+        },
+        {
+          "id": "7.1",
+          "score": 3,
+          "section_ref": "3.3",
+          "quote": "At T-12 hours the Airport Duty Manager asks airlines to rebook passengers"
+        },
+        {
+          "id": "7.2",
+          "score": 3,
+          "section_ref": "3.5",
+          "quote": "If flights stay suspended for more than 24 hours"
+        },
+        {
+          "id": "7.3",
+          "score": 3,
+          "section_ref": "3.4",
+          "quote": "at 22:00 the Airport Operations Director decides"
+        },
+        {
+          "id": "7.4",
+          "score": 3,
+          "section_ref": "3.4",
+          "quote": "opens the rest areas within 3 hours"
+        },
+        {
+          "id": "8.1",
+          "score": 3,
+          "section_ref": "3.5",
+          "quote": "with the aim of clearing the backlog within 24 hours"
+        },
+        {
+          "id": "8.2",
+          "score": 3,
+          "section_ref": "3.5",
+          "quote": "stands the response down when fewer than 500 passengers are waiting for a flight"
+        },
+        {
+          "id": "8.3",
+          "score": 3,
+          "section_ref": "C",
+          "quote": "terminal continuity plan TCP-AIR-02"
+        },
+        {
+          "id": "8.4",
+          "score": 2,
+          "section_ref": "C",
+          "quote": "AST-0009 Al Sahil International Airport"
+        },
+        {
+          "id": "9.1",
+          "score": 3,
+          "section_ref": "6.1",
+          "quote": "may approve emergency spending up to AED 750,000"
+        },
+        {
+          "id": "9.2",
+          "score": 3,
+          "section_ref": "6.2",
+          "quote": "hotel rooms under SUP-AIR-2025-04 and buses under SUP-AIR-2024-07"
+        },
+        {
+          "id": "9.3",
+          "score": 2,
+          "section_ref": "6.3",
+          "quote": "The Airport Emergency Operations Room keeps a log of decisions."
+        },
+        {
+          "id": "10.1",
+          "score": 3,
+          "section_ref": "8.1",
+          "quote": "who keeps the plan current"
+        },
+        {
+          "id": "10.2",
+          "score": 3,
+          "section_ref": "8.1",
+          "quote": "This plan expires on 31 October 2027"
+        },
+        {
+          "id": "10.3",
+          "score": 3,
+          "section_ref": "8.2",
+          "quote": "Versions: 1.3 (June 2024); 1.4 (15 October 2025)"
+        },
+        {
+          "id": "10.4",
+          "score": 3,
+          "section_ref": "8.2",
+          "quote": "The Arabic version is authoritative"
+        },
+        {
+          "id": "10.5",
+          "score": 2,
+          "section_ref": "8.2",
+          "quote": "Staff are trained in passenger welfare procedures."
+        }
+      ]
+    },
+    {
+      "plan_id": "PLN-PMP-015",
+      "plan_version": "2.2",
+      "title_en": "Central Pump Station Failure Plan",
+      "files": [
+        "plans/PLN-PMP-015.en.json"
+      ],
+      "context": {
+        "hazard_forecastable": false,
+        "relies_on_outside_help": true
+      },
+      "scores": {
+        "1.1": 4,
+        "1.2": 3,
+        "1.3": 3,
+        "1.4": 3,
+        "1.5": 4,
+        "2.1": 4,
+        "2.2": 3,
+        "2.3": 3,
+        "2.4": 3,
+        "3.1": 3,
+        "3.2": 4,
+        "3.3": 3,
+        "3.4": 3,
+        "3.5": 3,
+        "4.1": 4,
+        "4.2": 3,
+        "4.3": 3,
+        "4.4": 3,
+        "4.5": 3,
+        "5.1": 4,
+        "5.2": 3,
+        "5.3": 3,
+        "5.4": 3,
+        "6.1": 3,
+        "6.2": 4,
+        "6.3": 4,
+        "6.4": 3,
+        "6.5": 3,
+        "7.1": 3,
+        "7.2": 3,
+        "7.3": 3,
+        "7.4": 4,
+        "8.1": 4,
+        "8.2": 3,
+        "8.3": 3,
+        "8.4": 3,
+        "9.1": 3,
+        "9.2": 4,
+        "9.3": 3,
+        "10.1": 4,
+        "10.2": 4,
+        "10.3": 1,
+        "10.4": 0,
+        "10.5": 1
+      },
+      "automatic_fails": [],
+      "facility_flags": [],
+      "domain_scores": {
+        "1": 85.0,
+        "2": 81.25,
+        "3": 80.0,
+        "4": 80.0,
+        "5": 81.25,
+        "6": 85.0,
+        "7": 81.25,
+        "8": 81.25,
+        "9": 83.33,
+        "10": 50.0
+      },
+      "total": 80.22,
+      "weight_scored_4_pct": 27.87,
+      "verdict": "Conditional",
+      "assessor_note": "Strong operational plan with a total above 80, but plan governance is thin: no distribution list, no version table and no exercise schedule. Domain 10 falls below 60, so it misses a Pass rule and is Conditional. English only, so 10.4 scores 0.",
+      "criteria": [
+        {
+          "id": "1.1",
+          "score": 4,
+          "section_ref": "1.3",
+          "quote": "The Water Utility legal adviser reviewed them on 11 January 2026."
+        },
+        {
+          "id": "1.2",
+          "score": 3,
+          "section_ref": "1.3",
+          "quote": "drinking-water quality standard, 2023 edition, for the Water Utility"
+        },
+        {
+          "id": "1.3",
+          "score": 3,
+          "section_ref": "1.3",
+          "quote": "delegates the Article 8 power to restrict water use to the Network Incident Commander"
+        },
+        {
+          "id": "1.4",
+          "score": 3,
+          "section_ref": "1.2",
+          "quote": "Districts 3 to 8, 120 km²"
+        },
+        {
+          "id": "1.5",
+          "score": 4,
+          "section_ref": "1.4",
+          "quote": "tested in exercise FLOWLINE 2025"
+        },
+        {
+          "id": "2.1",
+          "score": 4,
+          "section_ref": "1.1",
+          "quote": "It answers risk register entry RSK-PMP-015"
+        },
+        {
+          "id": "2.2",
+          "score": 3,
+          "section_ref": "1.2",
+          "quote": "bypass pumping (2 to 24 hours)"
+        },
+        {
+          "id": "2.3",
+          "score": 3,
+          "section_ref": "1.1",
+          "quote": "The tolerable impact is no district without water pressure for more than 12 hours."
+        },
+        {
+          "id": "2.4",
+          "score": 3,
+          "section_ref": "1.2",
+          "quote": "handled by the Public Health Duty Director through"
+        },
+        {
+          "id": "3.1",
+          "score": 3,
+          "section_ref": "3.1",
+          "quote": "Level 2 starts bypass pumping"
+        },
+        {
+          "id": "3.2",
+          "score": 4,
+          "section_ref": "3.1",
+          "quote": "These thresholds were validated in the outage of 4 July"
+        },
+        {
+          "id": "3.3",
+          "score": 3,
+          "section_ref": "3.1",
+          "quote": "is declared by the Network Incident Commander when 2 or more pump sets are lost"
+        },
+        {
+          "id": "3.4",
+          "score": 3,
+          "section_ref": "3.2",
+          "quote": "The Network Control Duty Engineer sends each declaration within 20 minutes"
+        },
+        {
+          "id": "3.5",
+          "score": 3,
+          "section_ref": "3.2",
+          "quote": "if more than 200,000 people are without water for more than 24 hours"
+        },
+        {
+          "id": "4.1",
+          "score": 4,
+          "section_ref": "4.1",
+          "quote": "as designated by Article 9 of Water Utility Operating Regulation No. 2 of"
+        },
+        {
+          "id": "4.2",
+          "score": 3,
+          "section_ref": "4.2",
+          "quote": "restores supply to the station within 4 hours of an electrical fault"
+        },
+        {
+          "id": "4.3",
+          "score": 3,
+          "section_ref": "4.3",
+          "quote": "Pump Station Supervisor (deputy: Shift Mechanical Engineer)"
+        },
+        {
+          "id": "4.4",
+          "score": 3,
+          "section_ref": "4.3",
+          "quote": "Network Incident Commander (deputy: Deputy Head"
+        },
+        {
+          "id": "4.5",
+          "score": 3,
+          "section_ref": "4.4",
+          "quote": "commits station spares up to AED 200,000"
+        },
+        {
+          "id": "5.1",
+          "score": 4,
+          "section_ref": "B",
+          "quote": "Mobile pumps: need 12, available 12 (RES-0425)."
+        },
+        {
+          "id": "5.2",
+          "score": 3,
+          "section_ref": "B",
+          "quote": "need 2, available 1 (RES-0496)"
+        },
+        {
+          "id": "5.3",
+          "score": 3,
+          "section_ref": "B",
+          "quote": "for the protracted phase"
+        },
+        {
+          "id": "5.4",
+          "score": 3,
+          "section_ref": "B",
+          "quote": "the Pump Station Supervisor will buy 1 under SUP-WU-2025-09 by 30 June 2027"
+        },
+        {
+          "id": "6.1",
+          "score": 3,
+          "section_ref": "5.1",
+          "quote": "chairs a call every 4 hours with the positions in Section 4.3"
+        },
+        {
+          "id": "6.2",
+          "score": 4,
+          "section_ref": "7.1",
+          "quote": "Backup is emergency radio, tested in"
+        },
+        {
+          "id": "6.3",
+          "score": 4,
+          "section_ref": "7.2",
+          "quote": "The message was tested with residents in exercise FLOWLINE 2025."
+        },
+        {
+          "id": "6.4",
+          "score": 3,
+          "section_ref": "7.3",
+          "quote": "home-dialysis register"
+        },
+        {
+          "id": "6.5",
+          "score": 3,
+          "section_ref": "5.1",
+          "quote": "every 12 hours from Level 3"
+        },
+        {
+          "id": "7.1",
+          "score": 3,
+          "section_ref": "3.3",
+          "quote": "Within 30 minutes the Pump Station Supervisor isolates the failed sets"
+        },
+        {
+          "id": "7.2",
+          "score": 3,
+          "section_ref": "3.5",
+          "quote": "If the station is out for more than 24 hours"
+        },
+        {
+          "id": "7.3",
+          "score": 3,
+          "section_ref": "3.4",
+          "quote": "Decision point: at H+12 the Network"
+        },
+        {
+          "id": "7.4",
+          "score": 4,
+          "section_ref": "3.4",
+          "quote": "These timings were met in exercise FLOWLINE 2025."
+        },
+        {
+          "id": "8.1",
+          "score": 4,
+          "section_ref": "3.6",
+          "quote": "matching the 48-hour recovery time objective in the continuity record of AST-0005"
+        },
+        {
+          "id": "8.2",
+          "score": 3,
+          "section_ref": "3.6",
+          "quote": "stands the response down when every district has had pressure above 2 bar for"
+        },
+        {
+          "id": "8.3",
+          "score": 3,
+          "section_ref": "C",
+          "quote": "facility plan FCP-PMP-01"
+        },
+        {
+          "id": "8.4",
+          "score": 3,
+          "section_ref": "C",
+          "quote": "facility score records on 15 February 2026"
+        },
+        {
+          "id": "9.1",
+          "score": 3,
+          "section_ref": "6.1",
+          "quote": "may approve emergency spending up to AED 1 million"
+        },
+        {
+          "id": "9.2",
+          "score": 4,
+          "section_ref": "6.1",
+          "quote": "SUP-WU-2025-09, valid until 31 December 2027"
+        },
+        {
+          "id": "9.3",
+          "score": 3,
+          "section_ref": "6.2",
+          "quote": "keeps the incident log and pressure records in the network control system for"
+        },
+        {
+          "id": "10.1",
+          "score": 4,
+          "section_ref": "8.1",
+          "quote": "accepted"
+        },
+        {
+          "id": "10.2",
+          "score": 4,
+          "section_ref": "8.1",
+          "quote": "The review log shows the last review on 12 February 2026, as scheduled."
+        },
+        {
+          "id": "10.3",
+          "score": 1,
+          "section_ref": "8.2",
+          "quote": "Version 2.2 (20 February 2026) replaces the earlier version."
+        },
+        {
+          "id": "10.4",
+          "score": 0,
+          "section_ref": null,
+          "quote": null
+        },
+        {
+          "id": "10.5",
+          "score": 1,
+          "section_ref": "8.2",
+          "quote": "Staff receive training on the plan."
+        }
+      ]
+    },
+    {
+      "plan_id": "PLN-EPI-016",
+      "plan_version": "1.0",
+      "title_en": "Dengue Outbreak Plan",
+      "files": [
+        "plans/PLN-EPI-016.en.json"
+      ],
+      "context": {
+        "hazard_forecastable": true,
+        "relies_on_outside_help": true
+      },
+      "scores": {
+        "1.1": 3,
+        "1.2": 3,
+        "1.3": 2,
+        "1.4": 3,
+        "1.5": 2,
+        "2.1": 3,
+        "2.2": 2,
+        "2.3": 3,
+        "2.4": 3,
+        "3.1": 3,
+        "3.2": 3,
+        "3.3": 3,
+        "3.4": 3,
+        "3.5": 2,
+        "4.1": 3,
+        "4.2": 3,
+        "4.3": 2,
+        "4.4": 3,
+        "4.5": 3,
+        "5.1": 3,
+        "5.2": 3,
+        "5.3": 2,
+        "5.4": 2,
+        "6.1": 3,
+        "6.2": 3,
+        "6.3": 3,
+        "6.4": 3,
+        "6.5": 3,
+        "7.1": 3,
+        "7.2": 3,
+        "7.3": 3,
+        "7.4": 2,
+        "8.1": 3,
+        "8.2": 3,
+        "8.3": 2,
+        "8.4": 2,
+        "9.1": 3,
+        "9.2": 3,
+        "9.3": 2,
+        "10.1": 3,
+        "10.2": 3,
+        "10.3": 3,
+        "10.4": 0,
+        "10.5": 3
+      },
+      "automatic_fails": [],
+      "facility_flags": [],
+      "domain_scores": {
+        "1": 65.0,
+        "2": 68.75,
+        "3": 70.0,
+        "4": 70.0,
+        "5": 62.5,
+        "6": 75.0,
+        "7": 68.75,
+        "8": 62.5,
+        "9": 66.67,
+        "10": 60.0
+      },
+      "total": 67.61,
+      "weight_scored_4_pct": 0.0,
+      "verdict": "Conditional",
+      "assessor_note": "Low Conditional: specified in the core sections, described elsewhere, never evidenced. English only, so 10.4 scores 0.",
+      "criteria": [
+        {
+          "id": "1.1",
+          "score": 3,
+          "section_ref": "1.3",
+          "quote": "Article 25 (vector control on private property), held by the Health Authority"
+        },
+        {
+          "id": "1.2",
+          "score": 3,
+          "section_ref": "1.3",
+          "quote": "the national vector control standard, 2021"
+        },
+        {
+          "id": "1.3",
+          "score": 2,
+          "section_ref": "1.3",
+          "quote": "On activation, vector control powers are used by the"
+        },
+        {
+          "id": "1.4",
+          "score": 3,
+          "section_ref": "1.2",
+          "quote": "the whole municipal area of 410 km²"
+        },
+        {
+          "id": "1.5",
+          "score": 2,
+          "section_ref": "1.4",
+          "quote": "Laboratory capacity is sufficient."
+        },
+        {
+          "id": "2.1",
+          "score": 3,
+          "section_ref": "1.1",
+          "quote": "It answers the registered risk of a dengue outbreak"
+        },
+        {
+          "id": "2.2",
+          "score": 2,
+          "section_ref": "1.2",
+          "quote": "a breeding period after rain, a rise in cases and a decline"
+        },
+        {
+          "id": "2.3",
+          "score": 3,
+          "section_ref": "1.1",
+          "quote": "the plan's targets are set from this limit"
+        },
+        {
+          "id": "2.4",
+          "score": 3,
+          "section_ref": "1.2",
+          "quote": "handled by the Blood Bank"
+        },
+        {
+          "id": "3.1",
+          "score": 3,
+          "section_ref": "3.1",
+          "quote": "Level 2 starts spraying and case finding"
+        },
+        {
+          "id": "3.2",
+          "score": 3,
+          "section_ref": "3.1",
+          "quote": "when 10 or more locally acquired cases are confirmed in 2 weeks"
+        },
+        {
+          "id": "3.3",
+          "score": 3,
+          "section_ref": "3.1",
+          "quote": "is declared by the Communicable Disease Duty Officer"
+        },
+        {
+          "id": "3.4",
+          "score": 3,
+          "section_ref": "3.2",
+          "quote": "sends each declaration within 3 hours"
+        },
+        {
+          "id": "3.5",
+          "score": 2,
+          "section_ref": "3.2",
+          "quote": "if the outbreak grows beyond the city's capacity"
+        },
+        {
+          "id": "4.1",
+          "score": 3,
+          "section_ref": "4.1",
+          "quote": "the Director of Communicable Disease Control exercises the lead from"
+        },
+        {
+          "id": "4.2",
+          "score": 3,
+          "section_ref": "4.2",
+          "quote": "spraying within 48 hours of each"
+        },
+        {
+          "id": "4.3",
+          "score": 2,
+          "section_ref": "4.3",
+          "quote": "Hospital tasks are carried out by the hospitals."
+        },
+        {
+          "id": "4.4",
+          "score": 3,
+          "section_ref": "4.3",
+          "quote": "Municipality Vector Control Manager (deputy: Vector Control Supervisor)"
+        },
+        {
+          "id": "4.5",
+          "score": 3,
+          "section_ref": "4.4",
+          "quote": "commits spraying teams and insecticide stock up to the limit in Section 6.1"
+        },
+        {
+          "id": "5.1",
+          "score": 3,
+          "section_ref": "B",
+          "quote": "Spraying teams: need 16, available 10 (RES-0498)."
+        },
+        {
+          "id": "5.2",
+          "score": 3,
+          "section_ref": "B",
+          "quote": "need 5,000,"
+        },
+        {
+          "id": "5.3",
+          "score": 2,
+          "section_ref": "B",
+          "quote": "Spraying teams: need 16, available 10"
+        },
+        {
+          "id": "5.4",
+          "score": 2,
+          "section_ref": "B",
+          "quote": "More test kits can be bought through the laboratory agreement"
+        },
+        {
+          "id": "6.1",
+          "score": 3,
+          "section_ref": "5.1",
+          "quote": "chairs a weekly outbreak meeting"
+        },
+        {
+          "id": "6.2",
+          "score": 3,
+          "section_ref": "7.1",
+          "quote": "by 10:00 each day through the disease"
+        },
+        {
+          "id": "6.3",
+          "score": 3,
+          "section_ref": "7.2",
+          "quote": "pproves them"
+        },
+        {
+          "id": "6.4",
+          "score": 3,
+          "section_ref": "7.3",
+          "quote": "visit workers' accommodation and the care homes in Districts 9 to 12 each week"
+        },
+        {
+          "id": "6.5",
+          "score": 3,
+          "section_ref": "5.2",
+          "quote": "sends a weekly situation report to the national emergency authority"
+        },
+        {
+          "id": "7.1",
+          "score": 3,
+          "section_ref": "3.3",
+          "quote": "Within 48 hours of Level 1 the Municipality Vector Control Manager inspects and treats standing water"
+        },
+        {
+          "id": "7.2",
+          "score": 3,
+          "section_ref": "3.5",
+          "quote": "If cases continue beyond 4 weeks"
+        },
+        {
+          "id": "7.3",
+          "score": 3,
+          "section_ref": "3.4",
+          "quote": "Decision point: the Director of Communicable Disease Control recommends"
+        },
+        {
+          "id": "7.4",
+          "score": 2,
+          "section_ref": "3.4",
+          "quote": "within 48 hours of notification"
+        },
+        {
+          "id": "8.1",
+          "score": 3,
+          "section_ref": "3.5",
+          "quote": "routine clinics restart within 14 days by the District Health Officers"
+        },
+        {
+          "id": "8.2",
+          "score": 3,
+          "section_ref": "3.5",
+          "quote": "no local case has been confirmed for 4 weeks"
+        },
+        {
+          "id": "8.3",
+          "score": 2,
+          "section_ref": "C",
+          "quote": "keep their own surge plans"
+        },
+        {
+          "id": "8.4",
+          "score": 2,
+          "section_ref": "C",
+          "quote": "AST-0006 Al Sahil General Hospital and AST-0007 Al Sahil East Hospital"
+        },
+        {
+          "id": "9.1",
+          "score": 3,
+          "section_ref": "6.1",
+          "quote": "AED 400,000"
+        },
+        {
+          "id": "9.2",
+          "score": 3,
+          "section_ref": "6.2",
+          "quote": "Insecticide is supplied under agreement SUP-MUN-2024-12."
+        },
+        {
+          "id": "9.3",
+          "score": 2,
+          "section_ref": "6.3",
+          "quote": "Case records and spraying records are kept during the response."
+        },
+        {
+          "id": "10.1",
+          "score": 3,
+          "section_ref": "8.1",
+          "quote": "who keeps the plan current"
+        },
+        {
+          "id": "10.2",
+          "score": 3,
+          "section_ref": "8.1",
+          "quote": "expires on 31 May 2027 and is reviewed after any Level 2 or Level 3 activation"
+        },
+        {
+          "id": "10.3",
+          "score": 3,
+          "section_ref": "8.2",
+          "quote": "Version 1.0 (10 May 2025) is the first issue."
+        },
+        {
+          "id": "10.4",
+          "score": 0,
+          "section_ref": null,
+          "quote": null
+        },
+        {
+          "id": "10.5",
+          "score": 3,
+          "section_ref": "8.2",
+          "quote": "A tabletop exercise is held"
+        }
+      ]
+    },
+    {
+      "plan_id": "PLN-SEI-017",
+      "plan_version": "1.0",
+      "title_en": "Earthquake Response Plan",
+      "files": [
+        "plans/PLN-SEI-017.en.json",
+        "plans/PLN-SEI-017.ar.json"
+      ],
+      "context": {
+        "hazard_forecastable": false,
+        "relies_on_outside_help": true
+      },
+      "scores": {
+        "1.1": 2,
+        "1.2": 1,
+        "1.3": 1,
+        "1.4": 2,
+        "1.5": 2,
+        "2.1": 2,
+        "2.2": 1,
+        "2.3": 1,
+        "2.4": 1,
+        "3.1": 2,
+        "3.2": 2,
+        "3.3": 1,
+        "3.4": 1,
+        "3.5": 2,
+        "4.1": 2,
+        "4.2": 2,
+        "4.3": 1,
+        "4.4": 1,
+        "4.5": 1,
+        "5.1": 1,
+        "5.2": 1,
+        "5.3": 0,
+        "5.4": 1,
+        "6.1": 2,
+        "6.2": 2,
+        "6.3": 2,
+        "6.4": 1,
+        "6.5": 1,
+        "7.1": 1,
+        "7.2": 2,
+        "7.3": 1,
+        "7.4": 1,
+        "8.1": 2,
+        "8.2": 2,
+        "8.3": 1,
+        "8.4": 2,
+        "9.1": 1,
+        "9.2": 2,
+        "9.3": 1,
+        "10.1": 2,
+        "10.2": 2,
+        "10.3": 1,
+        "10.4": 2,
+        "10.5": 1
+      },
+      "automatic_fails": [],
+      "facility_flags": [],
+      "domain_scores": {
+        "1": 40.0,
+        "2": 31.25,
+        "3": 40.0,
+        "4": 35.0,
+        "5": 18.75,
+        "6": 40.0,
+        "7": 31.25,
+        "8": 43.75,
+        "9": 33.33,
+        "10": 40.0
+      },
+      "total": 34.37,
+      "weight_scored_4_pct": 0.0,
+      "verdict": "Refused",
+      "assessor_note": "Generic outline plan: mostly mentioned or described, almost nothing specified. No automatic fail is triggered, but the total is far below 65 and many domains are below 40. Arabic and English agree in every number, but no authoritative version is stated.",
+      "criteria": [
+        {
+          "id": "1.1",
+          "score": 2,
+          "section_ref": "1.2",
+          "quote": "The plan is issued under Madinat Al Sahil Emergency Management Regulation No. 4 of 2022."
+        },
+        {
+          "id": "1.2",
+          "score": 1,
+          "section_ref": "1.2",
+          "quote": "Entities follow national"
+        },
+        {
+          "id": "1.3",
+          "score": 1,
+          "section_ref": "1.2",
+          "quote": "Powers may be delegated during the response."
+        },
+        {
+          "id": "1.4",
+          "score": 2,
+          "section_ref": "1.1",
+          "quote": "It applies to the whole"
+        },
+        {
+          "id": "1.5",
+          "score": 2,
+          "section_ref": "1.3",
+          "quote": "It is assumed that buildings in the older districts may be damaged"
+        },
+        {
+          "id": "2.1",
+          "score": 2,
+          "section_ref": "1.1",
+          "quote": "This plan covers the response of Madinat Al Sahil to an earthquake affecting the city."
+        },
+        {
+          "id": "2.2",
+          "score": 1,
+          "section_ref": "3.2",
+          "quote": "After an earthquake, Civil Defence carries out search"
+        },
+        {
+          "id": "2.3",
+          "score": 1,
+          "section_ref": "1.1",
+          "quote": "The risk is considered serious."
+        },
+        {
+          "id": "2.4",
+          "score": 1,
+          "section_ref": "3.2",
+          "quote": "Aftershocks and fires may follow."
+        },
+        {
+          "id": "3.1",
+          "score": 2,
+          "section_ref": "3.1",
+          "quote": "Level 3 is declared for a major disaster."
+        },
+        {
+          "id": "3.2",
+          "score": 2,
+          "section_ref": "3.1",
+          "quote": "Level 2 is declared when buildings are damaged."
+        },
+        {
+          "id": "3.3",
+          "score": 1,
+          "section_ref": "3.1",
+          "quote": "The Emergency Management Office declares the level"
+        },
+        {
+          "id": "3.4",
+          "score": 1,
+          "section_ref": "3.1",
+          "quote": "entities will be informed"
+        },
+        {
+          "id": "3.5",
+          "score": 2,
+          "section_ref": "3.1",
+          "quote": "Escalation to the national level takes place when the city cannot cope."
+        },
+        {
+          "id": "4.1",
+          "score": 2,
+          "section_ref": "4",
+          "quote": "The Emergency Management Office leads the response."
+        },
+        {
+          "id": "4.2",
+          "score": 2,
+          "section_ref": "4",
+          "quote": "Civil Defence: search and rescue."
+        },
+        {
+          "id": "4.3",
+          "score": 1,
+          "section_ref": "4",
+          "quote": "Municipality: building inspection and debris"
+        },
+        {
+          "id": "4.4",
+          "score": 1,
+          "section_ref": "4",
+          "quote": "or their delegate"
+        },
+        {
+          "id": "4.5",
+          "score": 1,
+          "section_ref": "4",
+          "quote": "resources will be committed as"
+        },
+        {
+          "id": "5.1",
+          "score": 1,
+          "section_ref": "6",
+          "quote": "Civil Defence has search and rescue teams (RES-0466)"
+        },
+        {
+          "id": "5.2",
+          "score": 1,
+          "section_ref": "6",
+          "quote": "the hospitals have ambulances"
+        },
+        {
+          "id": "5.3",
+          "score": 0,
+          "section_ref": null,
+          "quote": null
+        },
+        {
+          "id": "5.4",
+          "score": 1,
+          "section_ref": "6",
+          "quote": "Any gaps will be"
+        },
+        {
+          "id": "6.1",
+          "score": 2,
+          "section_ref": "5",
+          "quote": "Entities coordinate through the Emergency Operations Centre."
+        },
+        {
+          "id": "6.2",
+          "score": 2,
+          "section_ref": "7",
+          "quote": "Communications use the emergency radio network and phones."
+        },
+        {
+          "id": "6.3",
+          "score": 2,
+          "section_ref": "7",
+          "quote": "The public will be warned by SMS and radio"
+        },
+        {
+          "id": "6.4",
+          "score": 1,
+          "section_ref": "7",
+          "quote": "Vulnerable people will be given help."
+        },
+        {
+          "id": "6.5",
+          "score": 1,
+          "section_ref": "5",
+          "quote": "The national emergency authority will be kept"
+        },
+        {
+          "id": "7.1",
+          "score": 1,
+          "section_ref": "3.2",
+          "quote": "Entities should be prepared for an earthquake at all times."
+        },
+        {
+          "id": "7.2",
+          "score": 2,
+          "section_ref": "3.3",
+          "quote": "The Municipality clears debris"
+        },
+        {
+          "id": "7.3",
+          "score": 1,
+          "section_ref": "3.3",
+          "quote": "the Emergency Management Office decides that emergency operations are no longer"
+        },
+        {
+          "id": "7.4",
+          "score": 1,
+          "section_ref": "3.2",
+          "quote": "Police close damaged roads"
+        },
+        {
+          "id": "8.1",
+          "score": 2,
+          "section_ref": "3.3",
+          "quote": "Essential services such as water, power and hospitals are restored as a priority."
+        },
+        {
+          "id": "8.2",
+          "score": 2,
+          "section_ref": "3.3",
+          "quote": "The response ends when the situation returns to"
+        },
+        {
+          "id": "8.3",
+          "score": 1,
+          "section_ref": "8",
+          "quote": "Hospitals and utilities have their own emergency plans."
+        },
+        {
+          "id": "8.4",
+          "score": 2,
+          "section_ref": "C",
+          "quote": "Al Sahil General Hospital; Al Sahil East Hospital."
+        },
+        {
+          "id": "9.1",
+          "score": 1,
+          "section_ref": "6",
+          "quote": "Costs will be covered from the budgets of the entities."
+        },
+        {
+          "id": "9.2",
+          "score": 2,
+          "section_ref": "6",
+          "quote": "under the regional civil defence cooperation"
+        },
+        {
+          "id": "9.3",
+          "score": 1,
+          "section_ref": "6",
+          "quote": "Records should be kept."
+        },
+        {
+          "id": "10.1",
+          "score": 2,
+          "section_ref": "8",
+          "quote": "Owner: Head of Emergency Planning, Madinat Al Sahil Emergency Management Office."
+        },
+        {
+          "id": "10.2",
+          "score": 2,
+          "section_ref": "8",
+          "quote": "This plan expires"
+        },
+        {
+          "id": "10.3",
+          "score": 1,
+          "section_ref": "8",
+          "quote": "Version 1.0."
+        },
+        {
+          "id": "10.4",
+          "score": 2,
+          "section_ref": null,
+          "quote": null,
+          "reason": "Both language versions exist and their numbers agree, but the plan text says nothing about language versions and names no authoritative version; scored by comparing the two files, so there is no quote."
+        },
+        {
+          "id": "10.5",
+          "score": 1,
+          "section_ref": "8",
+          "quote": "Training will be provided."
+        }
+      ]
+    },
+    {
+      "plan_id": "PLN-FUE-018",
+      "plan_version": "1.1",
+      "title_en": "Fuel Supply Disruption Plan",
+      "files": [
+        "plans/PLN-FUE-018.en.json"
+      ],
+      "context": {
+        "hazard_forecastable": true,
+        "relies_on_outside_help": true
+      },
+      "scores": {
+        "1.1": 3,
+        "1.2": 3,
+        "1.3": 3,
+        "1.4": 3,
+        "1.5": 3,
+        "2.1": 4,
+        "2.2": 3,
+        "2.3": 3,
+        "2.4": 3,
+        "3.1": 3,
+        "3.2": 3,
+        "3.3": 3,
+        "3.4": 3,
+        "3.5": 3,
+        "4.1": 4,
+        "4.2": 3,
+        "4.3": 3,
+        "4.4": 3,
+        "4.5": 3,
+        "5.1": 4,
+        "5.2": 3,
+        "5.3": 3,
+        "5.4": 3,
+        "6.1": 3,
+        "6.2": 3,
+        "6.3": 3,
+        "6.4": 3,
+        "6.5": 3,
+        "7.1": 3,
+        "7.2": 3,
+        "7.3": 3,
+        "7.4": 3,
+        "8.1": 3,
+        "8.2": 3,
+        "8.3": 3,
+        "8.4": 3,
+        "9.1": 3,
+        "9.2": 1,
+        "9.3": 3,
+        "10.1": 4,
+        "10.2": 4,
+        "10.3": 3,
+        "10.4": 0,
+        "10.5": 3
+      },
+      "automatic_fails": [
+        {
+          "criterion": "9.2",
+          "reason": "Mutual aid with no agreement",
+          "source": "score"
+        }
+      ],
+      "facility_flags": [],
+      "domain_scores": {
+        "1": 75.0,
+        "2": 81.25,
+        "3": 75.0,
+        "4": 80.0,
+        "5": 81.25,
+        "6": 75.0,
+        "7": 75.0,
+        "8": 75.0,
+        "9": 58.33,
+        "10": 70.0
+      },
+      "total": 76.12,
+      "weight_scored_4_pct": 10.8,
+      "verdict": "Refused",
+      "assessor_note": "A decent plan Refused only by the 9.2 automatic fail: it relies on mutual-aid fuel with no agreement. English only, so 10.4 scores 0.",
+      "criteria": [
+        {
+          "id": "1.1",
+          "score": 3,
+          "section_ref": "1.3",
+          "quote": "Article 21 (power to direct the distribution of essential supplies)"
+        },
+        {
+          "id": "1.2",
+          "score": 3,
+          "section_ref": "1.3",
+          "quote": "national petroleum storage standard, 2020 edition"
+        },
+        {
+          "id": "1.3",
+          "score": 3,
+          "section_ref": "1.3",
+          "quote": "delegates the Article 21 power to"
+        },
+        {
+          "id": "1.4",
+          "score": 3,
+          "section_ref": "1.2",
+          "quote": "the whole municipal area, 410 km², and the terminal"
+        },
+        {
+          "id": "1.5",
+          "score": 3,
+          "section_ref": "1.4",
+          "quote": "City demand is 6,000 m³ of fuel per day."
+        },
+        {
+          "id": "2.1",
+          "score": 4,
+          "section_ref": "1.1",
+          "quote": "It answers risk register entry RSK-FUE-018"
+        },
+        {
+          "id": "2.2",
+          "score": 3,
+          "section_ref": "1.2",
+          "quote": "stock drawdown (days 1 to 5, ending when stocks fall below 3 days)"
+        },
+        {
+          "id": "2.3",
+          "score": 3,
+          "section_ref": "1.1",
+          "quote": "The tolerable impact is no interruption of fuel to hospitals"
+        },
+        {
+          "id": "2.4",
+          "score": 3,
+          "section_ref": "1.2",
+          "quote": "handled by the Terminal Manager through priority allocation"
+        },
+        {
+          "id": "3.1",
+          "score": 3,
+          "section_ref": "3.1",
+          "quote": "Level 2 opens the Emergency Operations Centre and limits sales"
+        },
+        {
+          "id": "3.2",
+          "score": 3,
+          "section_ref": "3.1",
+          "quote": "when city stocks fall below 5 days of demand"
+        },
+        {
+          "id": "3.3",
+          "score": 3,
+          "section_ref": "3.1",
+          "quote": "Level 2 is declared by the Head of Energy Resilience"
+        },
+        {
+          "id": "3.4",
+          "score": 3,
+          "section_ref": "3.2",
+          "quote": "sends each declaration within 1 hour"
+        },
+        {
+          "id": "3.5",
+          "score": 3,
+          "section_ref": "3.2",
+          "quote": "below 2 days of demand"
+        },
+        {
+          "id": "4.1",
+          "score": 4,
+          "section_ref": "4.1",
+          "quote": "as designated by Article 21 of Emergency Management Regulation"
+        },
+        {
+          "id": "4.2",
+          "score": 3,
+          "section_ref": "4.2",
+          "quote": "apply sales limits within 6 hours of Level 2"
+        },
+        {
+          "id": "4.3",
+          "score": 3,
+          "section_ref": "4.3",
+          "quote": "Terminal Manager (deputy: Operations"
+        },
+        {
+          "id": "4.4",
+          "score": 3,
+          "section_ref": "4.3",
+          "quote": "Head of Energy Resilience (deputy: Energy Resilience Officer)"
+        },
+        {
+          "id": "4.5",
+          "score": 3,
+          "section_ref": "4.4",
+          "quote": "commits road tankers up to the limit in Section 6.1"
+        },
+        {
+          "id": "5.1",
+          "score": 4,
+          "section_ref": "B",
+          "quote": "available 45 (RES-0485)"
+        },
+        {
+          "id": "5.2",
+          "score": 3,
+          "section_ref": "B",
+          "quote": "Road tankers: need 60, available 45"
+        },
+        {
+          "id": "5.3",
+          "score": 3,
+          "section_ref": "B",
+          "quote": "shortfall of 15"
+        },
+        {
+          "id": "5.4",
+          "score": 3,
+          "section_ref": "B",
+          "quote": "the Head of Energy Resilience will contract 15 more by 31 March 2027"
+        },
+        {
+          "id": "6.1",
+          "score": 3,
+          "section_ref": "5.1",
+          "quote": "chairs a meeting every 12 hours with the Terminal Manager"
+        },
+        {
+          "id": "6.2",
+          "score": 3,
+          "section_ref": "7.1",
+          "quote": "Backup is emergency radio."
+        },
+        {
+          "id": "6.3",
+          "score": 3,
+          "section_ref": "7.2",
+          "quote": "the Head of Energy Resilience approves them"
+        },
+        {
+          "id": "6.4",
+          "score": 3,
+          "section_ref": "7.3",
+          "quote": "home-oxygen and home-dialysis patients with generators"
+        },
+        {
+          "id": "6.5",
+          "score": 3,
+          "section_ref": "5.2",
+          "quote": "every 24 hours from Level 2"
+        },
+        {
+          "id": "7.1",
+          "score": 3,
+          "section_ref": "3.3",
+          "quote": "At T-72 hours the Terminal Manager brings forward all scheduled tanker discharges"
+        },
+        {
+          "id": "7.2",
+          "score": 3,
+          "section_ref": "3.5",
+          "quote": "If the interruption lasts beyond 10 days"
+        },
+        {
+          "id": "7.3",
+          "score": 3,
+          "section_ref": "3.4",
+          "quote": "Decision point: the Head of Energy Resilience"
+        },
+        {
+          "id": "7.4",
+          "score": 3,
+          "section_ref": "3.4",
+          "quote": "from H+6"
+        },
+        {
+          "id": "8.1",
+          "score": 3,
+          "section_ref": "3.6",
+          "quote": "standby tanks refilled within 48 hours by the Terminal Manager"
+        },
+        {
+          "id": "8.2",
+          "score": 3,
+          "section_ref": "3.6",
+          "quote": "stands the response down when stocks are back above 5 days of demand for 48 hours"
+        },
+        {
+          "id": "8.3",
+          "score": 3,
+          "section_ref": "C",
+          "quote": "facility plan PLN-CHM-012"
+        },
+        {
+          "id": "8.4",
+          "score": 3,
+          "section_ref": "C",
+          "quote": "checked against the facility score records on 10 August 2025"
+        },
+        {
+          "id": "9.1",
+          "score": 3,
+          "section_ref": "6.1",
+          "quote": "may approve emergency spending up to AED 5 million"
+        },
+        {
+          "id": "9.2",
+          "score": 1,
+          "section_ref": "6.2",
+          "quote": "neighbouring cities will send"
+        },
+        {
+          "id": "9.3",
+          "score": 3,
+          "section_ref": "6.3",
+          "quote": "keeps the daily allocation record"
+        },
+        {
+          "id": "10.1",
+          "score": 4,
+          "section_ref": "8.1",
+          "quote": "The owner accepted ownership on 1 August 2025."
+        },
+        {
+          "id": "10.2",
+          "score": 4,
+          "section_ref": "8.1",
+          "quote": "The review log shows the last review on 4 August 2025, as scheduled."
+        },
+        {
+          "id": "10.3",
+          "score": 3,
+          "section_ref": "8.2",
+          "quote": "Versions: 1.0 (2023); 1.1 (20 August 2025)."
+        },
+        {
+          "id": "10.4",
+          "score": 0,
+          "section_ref": null,
+          "quote": null
+        },
+        {
+          "id": "10.5",
+          "score": 3,
+          "section_ref": "8.2",
+          "quote": "A tabletop exercise is held"
+        }
+      ]
+    },
+    {
+      "plan_id": "PLN-FOG-019",
+      "plan_version": "1.2",
+      "title_en": "Dense Fog Road Safety Plan",
+      "files": [
+        "plans/PLN-FOG-019.en.json"
+      ],
+      "context": {
+        "hazard_forecastable": true,
+        "relies_on_outside_help": true
+      },
+      "scores": {
+        "1.1": 3,
+        "1.2": 2,
+        "1.3": 2,
+        "1.4": 3,
+        "1.5": 3,
+        "2.1": 3,
+        "2.2": 2,
+        "2.3": 2,
+        "2.4": 1,
+        "3.1": 3,
+        "3.2": 3,
+        "3.3": 3,
+        "3.4": 2,
+        "3.5": 2,
+        "4.1": 3,
+        "4.2": 3,
+        "4.3": 3,
+        "4.4": 2,
+        "4.5": 2,
+        "5.1": 2,
+        "5.2": 1,
+        "5.3": 1,
+        "5.4": 1,
+        "6.1": 3,
+        "6.2": 3,
+        "6.3": 3,
+        "6.4": 2,
+        "6.5": 2,
+        "7.1": 3,
+        "7.2": 2,
+        "7.3": 2,
+        "7.4": 2,
+        "8.1": 2,
+        "8.2": 2,
+        "8.3": 1,
+        "8.4": 2,
+        "9.1": 2,
+        "9.2": 2,
+        "9.3": 1,
+        "10.1": 3,
+        "10.2": 3,
+        "10.3": 2,
+        "10.4": 0,
+        "10.5": 2
+      },
+      "automatic_fails": [],
+      "facility_flags": [],
+      "domain_scores": {
+        "1": 65.0,
+        "2": 50.0,
+        "3": 65.0,
+        "4": 65.0,
+        "5": 31.25,
+        "6": 65.0,
+        "7": 56.25,
+        "8": 43.75,
+        "9": 41.67,
+        "10": 50.0
+      },
+      "total": 54.11,
+      "weight_scored_4_pct": 0.0,
+      "verdict": "Refused",
+      "assessor_note": "Clear on triggers and roles, but resources, administration and continuity are barely addressed: total below 65 and several domains below 40. English only, so 10.4 scores 0.",
+      "criteria": [
+        {
+          "id": "1.1",
+          "score": 3,
+          "section_ref": "1.3",
+          "quote": "Road Traffic Regulation No. 7 of 2017, Article 40"
+        },
+        {
+          "id": "1.2",
+          "score": 2,
+          "section_ref": "1.3",
+          "quote": "Entities apply the national emergency management standard, 2024"
+        },
+        {
+          "id": "1.3",
+          "score": 2,
+          "section_ref": "1.3",
+          "quote": "Powers to close roads may be passed to senior officers on the ground."
+        },
+        {
+          "id": "1.4",
+          "score": 3,
+          "section_ref": "1.2",
+          "quote": "about 160,000"
+        },
+        {
+          "id": "1.5",
+          "score": 3,
+          "section_ref": "1.4",
+          "quote": "Fog is forecast by 21:00 the evening before."
+        },
+        {
+          "id": "2.1",
+          "score": 3,
+          "section_ref": "1.1",
+          "quote": "It answers the registered risk of dense fog"
+        },
+        {
+          "id": "2.2",
+          "score": 2,
+          "section_ref": "1.2",
+          "quote": "usually"
+        },
+        {
+          "id": "2.3",
+          "score": 2,
+          "section_ref": "1.1",
+          "quote": "rated Medium."
+        },
+        {
+          "id": "2.4",
+          "score": 1,
+          "section_ref": "1.2",
+          "quote": "Secondary collisions and long traffic queues may follow."
+        },
+        {
+          "id": "3.1",
+          "score": 3,
+          "section_ref": "3.1",
+          "quote": "Level 1 puts patrols on standby"
+        },
+        {
+          "id": "3.2",
+          "score": 3,
+          "section_ref": "3.1",
+          "quote": "below 200 m is observed on either highway"
+        },
+        {
+          "id": "3.3",
+          "score": 3,
+          "section_ref": "3.1",
+          "quote": "is declared by the Traffic Operations Commander"
+        },
+        {
+          "id": "3.4",
+          "score": 2,
+          "section_ref": "3.2",
+          "quote": "informs Civil Defence, the Ambulance Service and the Emergency Management"
+        },
+        {
+          "id": "3.5",
+          "score": 2,
+          "section_ref": "3.2",
+          "quote": "If casualties exceed what the city's ambulances and hospitals can take, the national level is informed."
+        },
+        {
+          "id": "4.1",
+          "score": 3,
+          "section_ref": "4.1",
+          "quote": "The Traffic Operations Commander exercises the lead from Level 2"
+        },
+        {
+          "id": "4.2",
+          "score": 3,
+          "section_ref": "4.2",
+          "quote": "rescue of trapped people within 15 minutes of a Level 3 call"
+        },
+        {
+          "id": "4.3",
+          "score": 3,
+          "section_ref": "4.3",
+          "quote": "Roads Operations Manager, Municipality"
+        },
+        {
+          "id": "4.4",
+          "score": 2,
+          "section_ref": "4.3",
+          "quote": "Traffic Operations Commander (deputy: Duty"
+        },
+        {
+          "id": "4.5",
+          "score": 2,
+          "section_ref": "4.4",
+          "quote": "Police commit patrols and the Municipality commits sign messages."
+        },
+        {
+          "id": "5.1",
+          "score": 2,
+          "section_ref": "6.1",
+          "quote": "Patrol vehicles (RES-0488) and cones are provided by Police."
+        },
+        {
+          "id": "5.2",
+          "score": 1,
+          "section_ref": "6.1",
+          "quote": "Enough resources are available."
+        },
+        {
+          "id": "5.3",
+          "score": 1,
+          "section_ref": "6.1",
+          "quote": "Recovery vehicles may run short in a large collision."
+        },
+        {
+          "id": "5.4",
+          "score": 1,
+          "section_ref": "6.1",
+          "quote": "Any shortfall will be addressed."
+        },
+        {
+          "id": "6.1",
+          "score": 3,
+          "section_ref": "5.1",
+          "quote": "meeting every 30 minutes until the road reopens"
+        },
+        {
+          "id": "6.2",
+          "score": 3,
+          "section_ref": "7.1",
+          "quote": "Backup is mobile phone."
+        },
+        {
+          "id": "6.3",
+          "score": 3,
+          "section_ref": "7.2",
+          "quote": "the Traffic Operations Commander approves them"
+        },
+        {
+          "id": "6.4",
+          "score": 2,
+          "section_ref": "7.3",
+          "quote": "Warnings are issued in Arabic and English."
+        },
+        {
+          "id": "6.5",
+          "score": 2,
+          "section_ref": "5.2",
+          "quote": "The Emergency Management Office keeps the national emergency authority informed."
+        },
+        {
+          "id": "7.1",
+          "score": 3,
+          "section_ref": "3.3",
+          "quote": "places patrols at the 6 highway entry points"
+        },
+        {
+          "id": "7.2",
+          "score": 2,
+          "section_ref": "3.4",
+          "quote": "Recovery vehicles clear the road."
+        },
+        {
+          "id": "7.3",
+          "score": 2,
+          "section_ref": "3.4",
+          "quote": "decides when to reopen lanes"
+        },
+        {
+          "id": "7.4",
+          "score": 2,
+          "section_ref": "3.3",
+          "quote": "At 21:00 on a fog forecast"
+        },
+        {
+          "id": "8.1",
+          "score": 2,
+          "section_ref": "3.5",
+          "quote": "Traffic is restored lane by lane once vehicles are removed"
+        },
+        {
+          "id": "8.2",
+          "score": 2,
+          "section_ref": "3.5",
+          "quote": "The response ends when visibility improves and the roads are clear."
+        },
+        {
+          "id": "8.3",
+          "score": 1,
+          "section_ref": "C",
+          "quote": "The hospital has its own emergency plan."
+        },
+        {
+          "id": "8.4",
+          "score": 2,
+          "section_ref": "C",
+          "quote": "AST-0006 Al Sahil General Hospital (receiving hospital)."
+        },
+        {
+          "id": "9.1",
+          "score": 2,
+          "section_ref": "6.1",
+          "quote": "Costs are met by each entity."
+        },
+        {
+          "id": "9.2",
+          "score": 2,
+          "section_ref": "6.1",
+          "quote": "under the Police towing arrangement"
+        },
+        {
+          "id": "9.3",
+          "score": 1,
+          "section_ref": "6.1",
+          "quote": "Records of incidents are kept."
+        },
+        {
+          "id": "10.1",
+          "score": 3,
+          "section_ref": "8.1",
+          "quote": "Plan owner: Director of Traffic, Al Sahil Police, who keeps the plan current."
+        },
+        {
+          "id": "10.2",
+          "score": 3,
+          "section_ref": "8.1",
+          "quote": "This plan expires on 31 January 2027 and is reviewed after any Level 3 activation."
+        },
+        {
+          "id": "10.3",
+          "score": 2,
+          "section_ref": "8.2",
+          "quote": "Version 1.2 (20 January"
+        },
+        {
+          "id": "10.4",
+          "score": 0,
+          "section_ref": null,
+          "quote": null
+        },
+        {
+          "id": "10.5",
+          "score": 2,
+          "section_ref": "8.2",
+          "quote": "Patrol officers receive fog driving training."
+        }
+      ]
+    },
+    {
+      "plan_id": "PLN-OIL-020",
+      "plan_version": "0.7",
+      "title_en": "Marine Oil Spill Plan",
+      "files": [
+        "plans/PLN-OIL-020.en.json",
+        "plans/PLN-OIL-020.ar.json"
+      ],
+      "context": {
+        "hazard_forecastable": true,
+        "relies_on_outside_help": true
+      },
+      "scores": {
+        "1.1": 2,
+        "1.2": 2,
+        "1.3": 1,
+        "1.4": 2,
+        "1.5": 2,
+        "2.1": 3,
+        "2.2": 2,
+        "2.3": 2,
+        "2.4": 3,
+        "3.1": 3,
+        "3.2": 3,
+        "3.3": 2,
+        "3.4": 2,
+        "3.5": 2,
+        "4.1": 3,
+        "4.2": 2,
+        "4.3": 2,
+        "4.4": 1,
+        "4.5": 2,
+        "5.1": 2,
+        "5.2": 2,
+        "5.3": 1,
+        "5.4": 1,
+        "6.1": 2,
+        "6.2": 2,
+        "6.3": 2,
+        "6.4": 1,
+        "6.5": 2,
+        "7.1": 3,
+        "7.2": 2,
+        "7.3": 2,
+        "7.4": 2,
+        "8.1": 2,
+        "8.2": 2,
+        "8.3": 1,
+        "8.4": 2,
+        "9.1": 2,
+        "9.2": 2,
+        "9.3": 1,
+        "10.1": 0,
+        "10.2": 2,
+        "10.3": 1,
+        "10.4": 2,
+        "10.5": 1
+      },
+      "automatic_fails": [
+        {
+          "criterion": "10.1",
+          "reason": "No named owner",
+          "source": "score"
+        }
+      ],
+      "facility_flags": [],
+      "domain_scores": {
+        "1": 45.0,
+        "2": 62.5,
+        "3": 60.0,
+        "4": 50.0,
+        "5": 37.5,
+        "6": 45.0,
+        "7": 56.25,
+        "8": 43.75,
+        "9": 41.67,
+        "10": 30.0
+      },
+      "total": 48.53,
+      "weight_scored_4_pct": 0.0,
+      "verdict": "Refused",
+      "assessor_note": "Draft with sound triggers and a useful intake-protection step, but no named owner (10.1 automatic fail) and a low total. Arabic and English agree in every number; no authoritative version is stated.",
+      "criteria": [
+        {
+          "id": "1.1",
+          "score": 2,
+          "section_ref": "1.2",
+          "quote": "It is issued under Port Regulation"
+        },
+        {
+          "id": "1.2",
+          "score": 2,
+          "section_ref": "1.2",
+          "quote": "The national marine pollution standard, 2021 edition"
+        },
+        {
+          "id": "1.3",
+          "score": 1,
+          "section_ref": "1.2",
+          "quote": "Powers may be delegated during a response."
+        },
+        {
+          "id": "1.4",
+          "score": 2,
+          "section_ref": "1.2",
+          "quote": "The plan covers the 26 km city shoreline and the waters within 10 km of it."
+        },
+        {
+          "id": "1.5",
+          "score": 2,
+          "section_ref": "1.3",
+          "quote": "A slick may reach the shore within 12 to 48 hours, depending on wind."
+        },
+        {
+          "id": "2.1",
+          "score": 3,
+          "section_ref": "1.1",
+          "quote": "It addresses a spill of more than 100 tonnes that drifts towards the city"
+        },
+        {
+          "id": "2.2",
+          "score": 2,
+          "section_ref": "1.3",
+          "quote": "within 12 to 48 hours"
+        },
+        {
+          "id": "2.3",
+          "score": 2,
+          "section_ref": "1.1",
+          "quote": "The risk is rated High."
+        },
+        {
+          "id": "2.4",
+          "score": 3,
+          "section_ref": "3.2",
+          "quote": "prepares to close the single seawater intake"
+        },
+        {
+          "id": "3.1",
+          "score": 3,
+          "section_ref": "3.1",
+          "quote": "Level 2 is"
+        },
+        {
+          "id": "3.2",
+          "score": 3,
+          "section_ref": "3.1",
+          "quote": "comes within 5 km of the intake"
+        },
+        {
+          "id": "3.3",
+          "score": 2,
+          "section_ref": "3.1",
+          "quote": "Level 1 is declared by the Duty Harbour Master"
+        },
+        {
+          "id": "3.4",
+          "score": 2,
+          "section_ref": "3.1",
+          "quote": "Levels are communicated to the relevant entities."
+        },
+        {
+          "id": "3.5",
+          "score": 2,
+          "section_ref": "3.1",
+          "quote": "National escalation takes place when a spill is beyond the booms and skimmers available in the city."
+        },
+        {
+          "id": "4.1",
+          "score": 3,
+          "section_ref": "4",
+          "quote": "Al Sahil Port leads the response through the Harbour Master."
+        },
+        {
+          "id": "4.2",
+          "score": 2,
+          "section_ref": "4",
+          "quote": "Municipality cleans beaches."
+        },
+        {
+          "id": "4.3",
+          "score": 2,
+          "section_ref": "4",
+          "quote": "Al Sahil Water Utility protects the intake."
+        },
+        {
+          "id": "4.4",
+          "score": 1,
+          "section_ref": "4",
+          "quote": "Each lead may act through a delegate."
+        },
+        {
+          "id": "4.5",
+          "score": 2,
+          "section_ref": "4",
+          "quote": "Resources are committed by the Harbour"
+        },
+        {
+          "id": "5.1",
+          "score": 2,
+          "section_ref": "6",
+          "quote": "Booms are held by the Port (RES-0484)."
+        },
+        {
+          "id": "5.2",
+          "score": 2,
+          "section_ref": "1.3",
+          "quote": "Booms and skimmers are available locally."
+        },
+        {
+          "id": "5.3",
+          "score": 1,
+          "section_ref": "6",
+          "quote": "A shortfall of boom is likely in a large spill."
+        },
+        {
+          "id": "5.4",
+          "score": 1,
+          "section_ref": "6",
+          "quote": "Shortfalls will be addressed."
+        },
+        {
+          "id": "6.1",
+          "score": 2,
+          "section_ref": "5",
+          "quote": "A spill coordination group meets at the Port."
+        },
+        {
+          "id": "6.2",
+          "score": 2,
+          "section_ref": "7",
+          "quote": "Entities communicate by radio and phone."
+        },
+        {
+          "id": "6.3",
+          "score": 2,
+          "section_ref": "7",
+          "quote": "The public is advised to avoid affected beaches through social media."
+        },
+        {
+          "id": "6.4",
+          "score": 1,
+          "section_ref": "7",
+          "quote": "Messages will be translated where needed."
+        },
+        {
+          "id": "6.5",
+          "score": 2,
+          "section_ref": "5",
+          "quote": "The Emergency Management Office keeps the national emergency"
+        },
+        {
+          "id": "7.1",
+          "score": 3,
+          "section_ref": "3.2",
+          "quote": "of a Level 2 declaration the Harbour Master deploys booms"
+        },
+        {
+          "id": "7.2",
+          "score": 2,
+          "section_ref": "3.3",
+          "quote": "If oil reaches the shore, the Municipality cleans the beaches."
+        },
+        {
+          "id": "7.3",
+          "score": 2,
+          "section_ref": "3.3",
+          "quote": "Decisions are taken by the incident command."
+        },
+        {
+          "id": "7.4",
+          "score": 2,
+          "section_ref": "3.3",
+          "quote": "Skimmers recover oil at sea."
+        },
+        {
+          "id": "8.1",
+          "score": 2,
+          "section_ref": "2",
+          "quote": "clean the shoreline"
+        },
+        {
+          "id": "8.2",
+          "score": 2,
+          "section_ref": "3.3",
+          "quote": "The response ends when"
+        },
+        {
+          "id": "8.3",
+          "score": 1,
+          "section_ref": "C",
+          "quote": "The desalination plant and the Port have their own plans."
+        },
+        {
+          "id": "8.4",
+          "score": 2,
+          "section_ref": "C",
+          "quote": "AST-0008 Al Sahil Port."
+        },
+        {
+          "id": "9.1",
+          "score": 2,
+          "section_ref": "6",
+          "quote": "costs are recovered from the vessel owner where possible"
+        },
+        {
+          "id": "9.2",
+          "score": 2,
+          "section_ref": "6",
+          "quote": "under the Port's marine pollution response framework agreement"
+        },
+        {
+          "id": "9.3",
+          "score": 1,
+          "section_ref": "6",
+          "quote": "Records are kept."
+        },
+        {
+          "id": "10.1",
+          "score": 0,
+          "section_ref": null,
+          "quote": null
+        },
+        {
+          "id": "10.2",
+          "score": 2,
+          "section_ref": "8",
+          "quote": "This draft expires on 31 December 2027."
+        },
+        {
+          "id": "10.3",
+          "score": 1,
+          "section_ref": "8",
+          "quote": "This is draft version 0.7."
+        },
+        {
+          "id": "10.4",
+          "score": 2,
+          "section_ref": null,
+          "quote": null,
+          "reason": "Both language versions exist and their numbers agree, but the plan text says nothing about language versions and names no authoritative version; scored by comparing the two files, so there is no quote."
+        },
+        {
+          "id": "10.5",
+          "score": 1,
+          "section_ref": "8",
+          "quote": "Staff will be trained."
+        }
+      ]
+    },
+    {
+      "plan_id": "PLN-SND-021",
+      "plan_version": "1.0",
+      "title_en": "Coastal Highway Sandstorm Plan",
+      "files": [
+        "plans/PLN-SND-021.en.json"
+      ],
+      "context": {
+        "hazard_forecastable": true,
+        "relies_on_outside_help": true
+      },
+      "scores": {
+        "1.1": 3,
+        "1.2": 3,
+        "1.3": 3,
+        "1.4": 3,
+        "1.5": 3,
+        "2.1": 1,
+        "2.2": 3,
+        "2.3": 3,
+        "2.4": 2,
+        "3.1": 3,
+        "3.2": 3,
+        "3.3": 3,
+        "3.4": 3,
+        "3.5": 2,
+        "4.1": 3,
+        "4.2": 3,
+        "4.3": 3,
+        "4.4": 3,
+        "4.5": 3,
+        "5.1": 3,
+        "5.2": 3,
+        "5.3": 2,
+        "5.4": 2,
+        "6.1": 3,
+        "6.2": 3,
+        "6.3": 3,
+        "6.4": 2,
+        "6.5": 3,
+        "7.1": 3,
+        "7.2": 3,
+        "7.3": 3,
+        "7.4": 2,
+        "8.1": 3,
+        "8.2": 2,
+        "8.3": 2,
+        "8.4": 2,
+        "9.1": 3,
+        "9.2": 3,
+        "9.3": 2,
+        "10.1": 3,
+        "10.2": 3,
+        "10.3": 3,
+        "10.4": 0,
+        "10.5": 3
+      },
+      "automatic_fails": [
+        {
+          "criterion": "2.1",
+          "reason": "It covers a different scenario",
+          "source": "score"
+        }
+      ],
+      "facility_flags": [],
+      "domain_scores": {
+        "1": 75.0,
+        "2": 56.25,
+        "3": 70.0,
+        "4": 75.0,
+        "5": 62.5,
+        "6": 70.0,
+        "7": 68.75,
+        "8": 56.25,
+        "9": 66.67,
+        "10": 60.0
+      },
+      "total": 66.76,
+      "weight_scored_4_pct": 0.0,
+      "verdict": "Refused",
+      "assessor_note": "Well structured, but it answers the wrong scenario: the registered risk is a sandstorm; the plan's triggers and actions are for flooding. Refused by the 2.1 automatic fail despite a total above 65. English only, so 10.4 scores 0.",
+      "criteria": [
+        {
+          "id": "1.1",
+          "score": 3,
+          "section_ref": "1.3",
+          "quote": "Road Traffic Regulation No. 7 of 2017, Article 40"
+        },
+        {
+          "id": "1.2",
+          "score": 3,
+          "section_ref": "1.3",
+          "quote": "national road drainage standard, 2019 edition, for the Municipality"
+        },
+        {
+          "id": "1.3",
+          "score": 3,
+          "section_ref": "1.3",
+          "quote": "the Article 40 closure power to the Traffic Operations Commander"
+        },
+        {
+          "id": "1.4",
+          "score": 3,
+          "section_ref": "1.2",
+          "quote": "the 34 km Coastal Highway and its 5 underpasses"
+        },
+        {
+          "id": "1.5",
+          "score": 3,
+          "section_ref": "1.4",
+          "quote": "30 mm of rain in 3 hours floods the 5 underpasses."
+        },
+        {
+          "id": "2.1",
+          "score": 1,
+          "section_ref": "1.1",
+          "quote": "This plan answers the registered risk of a severe sandstorm closing the Coastal Highway and stranding motorists."
+        },
+        {
+          "id": "2.2",
+          "score": 3,
+          "section_ref": "1.2",
+          "quote": "flooding (water in underpasses for"
+        },
+        {
+          "id": "2.3",
+          "score": 3,
+          "section_ref": "1.1",
+          "quote": "The risk is rated Medium, and the tolerable impact is no motorist trapped for more than 30 minutes"
+        },
+        {
+          "id": "2.4",
+          "score": 2,
+          "section_ref": "1.2",
+          "quote": "vehicles stalled in"
+        },
+        {
+          "id": "3.1",
+          "score": 3,
+          "section_ref": "3.1",
+          "quote": "Level 2 closes flooded underpasses"
+        },
+        {
+          "id": "3.2",
+          "score": 3,
+          "section_ref": "3.1",
+          "quote": "when water in any underpass reaches 0.3 m"
+        },
+        {
+          "id": "3.3",
+          "score": 3,
+          "section_ref": "3.1",
+          "quote": "Level 2 is declared by the Traffic Operations Commander"
+        },
+        {
+          "id": "3.4",
+          "score": 3,
+          "section_ref": "3.2",
+          "quote": "sends each declaration within 15 minutes"
+        },
+        {
+          "id": "3.5",
+          "score": 2,
+          "section_ref": "3.2",
+          "quote": "National escalation takes place if the closure and the stranded motorists are beyond what city resources can manage."
+        },
+        {
+          "id": "4.1",
+          "score": 3,
+          "section_ref": "4.1",
+          "quote": "the Traffic Operations Commander exercises the lead from Level 2"
+        },
+        {
+          "id": "4.2",
+          "score": 3,
+          "section_ref": "4.2",
+          "quote": "pumps at underpasses at T-12 hours"
+        },
+        {
+          "id": "4.3",
+          "score": 3,
+          "section_ref": "4.3",
+          "quote": "(deputy: Roads Duty Engineer)"
+        },
+        {
+          "id": "4.4",
+          "score": 3,
+          "section_ref": "4.3",
+          "quote": "Director of Traffic (deputy: Deputy Director of Traffic)"
+        },
+        {
+          "id": "4.5",
+          "score": 3,
+          "section_ref": "4.4",
+          "quote": "the Roads Operations Manager commits pumps"
+        },
+        {
+          "id": "5.1",
+          "score": 3,
+          "section_ref": "B",
+          "quote": "available 18 (RES-0461)"
+        },
+        {
+          "id": "5.2",
+          "score": 3,
+          "section_ref": "B",
+          "quote": "Diversion sign sets:"
+        },
+        {
+          "id": "5.3",
+          "score": 2,
+          "section_ref": "B",
+          "quote": "a shortfall of 4"
+        },
+        {
+          "id": "5.4",
+          "score": 2,
+          "section_ref": "B",
+          "quote": "will be filled before the next wet season"
+        },
+        {
+          "id": "6.1",
+          "score": 3,
+          "section_ref": "5.1",
+          "quote": "runs a coordination call every hour"
+        },
+        {
+          "id": "6.2",
+          "score": 3,
+          "section_ref": "7.1",
+          "quote": "Backup is satellite phone."
+        },
+        {
+          "id": "6.3",
+          "score": 3,
+          "section_ref": "7.2",
+          "quote": "the Traffic Operations Commander approves them"
+        },
+        {
+          "id": "6.4",
+          "score": 2,
+          "section_ref": "7.2",
+          "quote": "Warnings are in Arabic and English"
+        },
+        {
+          "id": "6.5",
+          "score": 3,
+          "section_ref": "5.1",
+          "quote": "every 12 hours at Level 3"
+        },
+        {
+          "id": "7.1",
+          "score": 3,
+          "section_ref": "3.3",
+          "quote": "the Roads Operations Manager places pumps (RES-0461) at the 5 underpasses"
+        },
+        {
+          "id": "7.2",
+          "score": 3,
+          "section_ref": "3.5",
+          "quote": "If the highway stays closed beyond"
+        },
+        {
+          "id": "7.3",
+          "score": 3,
+          "section_ref": "3.4",
+          "quote": "Decision point: the Traffic Operations Commander decides to close the whole highway"
+        },
+        {
+          "id": "7.4",
+          "score": 2,
+          "section_ref": "3.4",
+          "quote": "within 15 minutes"
+        },
+        {
+          "id": "8.1",
+          "score": 3,
+          "section_ref": "2",
+          "quote": "reopen the highway within 24 hours"
+        },
+        {
+          "id": "8.2",
+          "score": 2,
+          "section_ref": "3.5",
+          "quote": "stands the response down when every lane has reopened"
+        },
+        {
+          "id": "8.3",
+          "score": 2,
+          "section_ref": "C",
+          "quote": "The plan relies on the Municipality's own drainage operations procedures for pump deployment."
+        },
+        {
+          "id": "8.4",
+          "score": 2,
+          "section_ref": "C",
+          "quote": "No facility in the city register is relied on."
+        },
+        {
+          "id": "9.1",
+          "score": 3,
+          "section_ref": "6.1",
+          "quote": "may approve emergency spending up to AED 500,000"
+        },
+        {
+          "id": "9.2",
+          "score": 3,
+          "section_ref": "6.1",
+          "quote": "Extra pumps are hired under SUP-MUN-2025-06"
+        },
+        {
+          "id": "9.3",
+          "score": 2,
+          "section_ref": "6.1",
+          "quote": "Records of closures are kept."
+        },
+        {
+          "id": "10.1",
+          "score": 3,
+          "section_ref": "8.1",
+          "quote": "who keeps the plan current"
+        },
+        {
+          "id": "10.2",
+          "score": 3,
+          "section_ref": "8.1",
+          "quote": "This plan expires on 31 January 2028"
+        },
+        {
+          "id": "10.3",
+          "score": 3,
+          "section_ref": "8.1",
+          "quote": "version 1.0 is the first issue"
+        },
+        {
+          "id": "10.4",
+          "score": 0,
+          "section_ref": null,
+          "quote": null
+        },
+        {
+          "id": "10.5",
+          "score": 3,
+          "section_ref": "8.1",
+          "quote": "A tabletop exercise is held each October"
+        }
+      ]
+    },
+    {
+      "plan_id": "PLN-TEL-022",
+      "plan_version": "1.1",
+      "title_en": "Telecommunications Network Outage Plan",
+      "files": [
+        "plans/PLN-TEL-022.en.json"
+      ],
+      "context": {
+        "hazard_forecastable": false,
+        "relies_on_outside_help": true
+      },
+      "scores": {
+        "1.1": 3,
+        "1.2": 3,
+        "1.3": 3,
+        "1.4": 3,
+        "1.5": 3,
+        "2.1": 3,
+        "2.2": 3,
+        "2.3": 3,
+        "2.4": 3,
+        "3.1": 3,
+        "3.2": 3,
+        "3.3": 3,
+        "3.4": 3,
+        "3.5": 3,
+        "4.1": 3,
+        "4.2": 3,
+        "4.3": 3,
+        "4.4": 3,
+        "4.5": 3,
+        "5.1": 4,
+        "5.2": 3,
+        "5.3": 2,
+        "5.4": 2,
+        "6.1": 3,
+        "6.2": 3,
+        "6.3": 3,
+        "6.4": 3,
+        "6.5": 3,
+        "7.1": 3,
+        "7.2": 3,
+        "7.3": 3,
+        "7.4": 3,
+        "8.1": 3,
+        "8.2": 3,
+        "8.3": 3,
+        "8.4": 2,
+        "9.1": 3,
+        "9.2": 3,
+        "9.3": 3,
+        "10.1": 3,
+        "10.2": 4,
+        "10.3": 3,
+        "10.4": 0,
+        "10.5": 3
+      },
+      "automatic_fails": [],
+      "facility_flags": [],
+      "domain_scores": {
+        "1": 75.0,
+        "2": 75.0,
+        "3": 75.0,
+        "4": 75.0,
+        "5": 68.75,
+        "6": 75.0,
+        "7": 75.0,
+        "8": 68.75,
+        "9": 75.0,
+        "10": 65.0
+      },
+      "total": 73.12,
+      "weight_scored_4_pct": 4.5,
+      "verdict": "Conditional",
+      "assessor_note": "Specified throughout but almost never evidenced: a typical Conditional. Resource shortfall and facility score checks are weak. English only, so 10.4 scores 0.",
+      "criteria": [
+        {
+          "id": "1.1",
+          "score": 3,
+          "section_ref": "1.3",
+          "quote": "Article 24 (power to direct telecommunications operators in an emergency)"
+        },
+        {
+          "id": "1.2",
+          "score": 3,
+          "section_ref": "1.3",
+          "quote": "national emergency communications standard, 2023 edition, for every lead entity"
+        },
+        {
+          "id": "1.3",
+          "score": 3,
+          "section_ref": "1.3",
+          "quote": "delegates the Article 24 power to the Head of Emergency Communications"
+        },
+        {
+          "id": "1.4",
+          "score": 3,
+          "section_ref": "1.2",
+          "quote": "the whole municipal area, 410 km²"
+        },
+        {
+          "id": "1.5",
+          "score": 3,
+          "section_ref": "1.4",
+          "quote": "Every lead entity holds at"
+        },
+        {
+          "id": "2.1",
+          "score": 3,
+          "section_ref": "1.1",
+          "quote": "It answers the registered risk of a loss of mobile and fixed telephone networks"
+        },
+        {
+          "id": "2.2",
+          "score": 3,
+          "section_ref": "1.2",
+          "quote": "sustained outage (1 to 72 hours)"
+        },
+        {
+          "id": "2.3",
+          "score": 3,
+          "section_ref": "1.1",
+          "quote": "The tolerable impact"
+        },
+        {
+          "id": "2.4",
+          "score": 3,
+          "section_ref": "1.2",
+          "quote": "handled by the Ambulance Service Control"
+        },
+        {
+          "id": "3.1",
+          "score": 3,
+          "section_ref": "3.1",
+          "quote": "Level 1 starts radio checks"
+        },
+        {
+          "id": "3.2",
+          "score": 3,
+          "section_ref": "3.1",
+          "quote": "emergency numbers cannot be reached for 30 minutes"
+        },
+        {
+          "id": "3.3",
+          "score": 3,
+          "section_ref": "3.1",
+          "quote": "Level 2 is declared by the Head of Emergency Communications"
+        },
+        {
+          "id": "3.4",
+          "score": 3,
+          "section_ref": "3.2",
+          "quote": "sends each declaration within 15 minutes by emergency radio"
+        },
+        {
+          "id": "3.5",
+          "score": 3,
+          "section_ref": "3.2",
+          "quote": "1 hour of Level 3"
+        },
+        {
+          "id": "4.1",
+          "score": 3,
+          "section_ref": "4.1",
+          "quote": "the Head of Emergency Communications exercises the lead from"
+        },
+        {
+          "id": "4.2",
+          "score": 3,
+          "section_ref": "4.2",
+          "quote": "reporting points within 1 hour of Level 2"
+        },
+        {
+          "id": "4.3",
+          "score": 3,
+          "section_ref": "4.3",
+          "quote": "Network Recovery Manager, Al Sahil Telecom"
+        },
+        {
+          "id": "4.4",
+          "score": 3,
+          "section_ref": "4.3",
+          "quote": "(deputy: Media Duty Officer)"
+        },
+        {
+          "id": "4.5",
+          "score": 3,
+          "section_ref": "4.4",
+          "quote": "commits ambulances to reporting points"
+        },
+        {
+          "id": "5.1",
+          "score": 4,
+          "section_ref": "B",
+          "quote": "available 40 (RES-0480)"
+        },
+        {
+          "id": "5.2",
+          "score": 3,
+          "section_ref": "B",
+          "quote": "Spare radio sets: need 60, available 60 (RES-0481)."
+        },
+        {
+          "id": "5.3",
+          "score": 2,
+          "section_ref": "B",
+          "quote": "a shortfall of 10"
+        },
+        {
+          "id": "5.4",
+          "score": 2,
+          "section_ref": "B",
+          "quote": "can be covered by borrowing handsets from entities not involved in the response"
+        },
+        {
+          "id": "6.1",
+          "score": 3,
+          "section_ref": "5.1",
+          "quote": "holds a radio roll-call every hour with every lead entity"
+        },
+        {
+          "id": "6.2",
+          "score": 3,
+          "section_ref": "7.1",
+          "quote": "with satellite phones as backup"
+        },
+        {
+          "id": "6.3",
+          "score": 3,
+          "section_ref": "7.2",
+          "quote": "the Director General approves public messages"
+        },
+        {
+          "id": "6.4",
+          "score": 3,
+          "section_ref": "7.2",
+          "quote": "Messages are broadcast in Arabic, English, Urdu and Hindi"
+        },
+        {
+          "id": "6.5",
+          "score": 3,
+          "section_ref": "5.1",
+          "quote": "6 hours by satellite phone at Level 3"
+        },
+        {
+          "id": "7.1",
+          "score": 3,
+          "section_ref": "3.3",
+          "quote": "Within 15 minutes of Level 2 every lead entity switches to emergency radio and satellite phones."
+        },
+        {
+          "id": "7.2",
+          "score": 3,
+          "section_ref": "3.4",
+          "quote": "If the"
+        },
+        {
+          "id": "7.3",
+          "score": 3,
+          "section_ref": "3.3",
+          "quote": "Decision point: the"
+        },
+        {
+          "id": "7.4",
+          "score": 3,
+          "section_ref": "3.4",
+          "quote": "From H+2"
+        },
+        {
+          "id": "8.1",
+          "score": 3,
+          "section_ref": "3.5",
+          "quote": "within 2 hours of core"
+        },
+        {
+          "id": "8.2",
+          "score": 3,
+          "section_ref": "3.5",
+          "quote": "stands the response down when emergency numbers have worked for 2 hours"
+        },
+        {
+          "id": "8.3",
+          "score": 3,
+          "section_ref": "C",
+          "quote": "facility plans PLN-HLT-004 and PLN-PWR-005"
+        },
+        {
+          "id": "8.4",
+          "score": 2,
+          "section_ref": "C",
+          "quote": "AST-0011 Al Sahil Power"
+        },
+        {
+          "id": "9.1",
+          "score": 3,
+          "section_ref": "6.1",
+          "quote": "may approve emergency spending up to AED 300,000"
+        },
+        {
+          "id": "9.2",
+          "score": 3,
+          "section_ref": "6.1",
+          "quote": "Satellite airtime is provided under SUP-EMO-2024-05"
+        },
+        {
+          "id": "9.3",
+          "score": 3,
+          "section_ref": "6.1",
+          "quote": "keeps the radio log and decision log for 5 years"
+        },
+        {
+          "id": "10.1",
+          "score": 3,
+          "section_ref": "8.1",
+          "quote": "who keeps the plan current"
+        },
+        {
+          "id": "10.2",
+          "score": 4,
+          "section_ref": "8.1",
+          "quote": "the review log shows the last review held on 1 July 2025, as scheduled"
+        },
+        {
+          "id": "10.3",
+          "score": 3,
+          "section_ref": "8.1",
+          "quote": "Versions: 1.0 (2024); 1.1 (10 July 2025)."
+        },
+        {
+          "id": "10.4",
+          "score": 0,
+          "section_ref": null,
+          "quote": null
+        },
+        {
+          "id": "10.5",
+          "score": 3,
+          "section_ref": "8.1",
+          "quote": "a tabletop"
+        }
+      ]
+    }
+  ]
+}

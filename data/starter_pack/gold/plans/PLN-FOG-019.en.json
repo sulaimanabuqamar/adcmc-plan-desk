@@ -1,0 +1,141 @@
+{
+  "plan_id": "PLN-FOG-019",
+  "version": "1.2",
+  "title_ar": "خطة السلامة المرورية أثناء الضباب الكثيف",
+  "title_en": "Dense Fog Road Safety Plan",
+  "language": "en",
+  "risk_id": "RSK-FOG-019",
+  "approval_status": "approved",
+  "owner": "Director of Traffic, Al Sahil Police",
+  "expiry": "2027-01-31",
+  "drafted_by_model": null,
+  "sections": [
+    {
+      "section_ref": "1.1",
+      "heading": "Purpose",
+      "text": "This plan sets out how Al Sahil Police and partner entities reduce collisions on the city's highways during dense fog. It answers the registered risk of dense fog with visibility below 200 m on the Coastal Highway and the inland ring road during the morning rush hour, causing multi-vehicle collisions. The risk is rated Medium."
+    },
+    {
+      "section_ref": "1.2",
+      "heading": "Scope",
+      "text": "Hazard: dense fog. Area: the Coastal Highway (34 km) and the inland ring road (21 km). Population: about 160,000 vehicle journeys each morning. Time frame: from the fog forecast until visibility is above 1,000 m, usually between 03:00 and 10:00 from November to February. Secondary collisions and long traffic queues may follow."
+    },
+    {
+      "section_ref": "1.3",
+      "heading": "Legal basis and standards",
+      "text": "This plan is issued under Road Traffic Regulation No. 7 of 2017, Article 40 (power to set temporary speed limits and close roads), held by Al Sahil Police. Entities apply the national emergency management standard, 2024 edition. Powers to close roads may be passed to senior officers on the ground."
+    },
+    {
+      "section_ref": "1.4",
+      "heading": "Planning assumptions",
+      "text": "(a) Fog is forecast by 21:00 the evening before. (b) Speed limits of 60 km/h reduce collisions in visibility below 200 m. (c) A multi-vehicle collision involves up to 20 vehicles."
+    },
+    {
+      "section_ref": "2",
+      "heading": "Mission",
+      "text": "Al Sahil Police will warn drivers, slow traffic and clear collisions quickly whenever dense fog affects the highways."
+    },
+    {
+      "section_ref": "3.1",
+      "heading": "Activation levels and triggers",
+      "text": "Level 1 (Fog Advisory) is declared by the Police Traffic Control Room Supervisor when visibility below 500 m is forecast for the morning. Level 2 (Fog Warning) is declared by the Traffic Operations Commander when visibility below 200 m is observed on either highway. Level 3 (Major Collision) is declared by the Director of Traffic when a collision involves more than 10 vehicles or people are trapped. Level 1 puts patrols on standby; Level 2 sets 60 km/h limits on the electronic signs and sends patrols to the highways; Level 3 closes the affected carriageway and calls Civil Defence and ambulances."
+    },
+    {
+      "section_ref": "3.2",
+      "heading": "Notification and escalation",
+      "text": "The Traffic Control Room Supervisor informs Civil Defence, the Ambulance Service and the Emergency Management Office of each declaration. If casualties exceed what the city's ambulances and hospitals can take, the national level is informed."
+    },
+    {
+      "section_ref": "3.3",
+      "heading": "Phase 1: Forecast and pre-impact actions",
+      "text": "At 21:00 on a fog forecast the Traffic Control Room Supervisor schedules extra patrols for 04:00 and the Roads Operations Manager of the Municipality checks the electronic signs. At 04:00 the Traffic Operations Commander places patrols at the 6 highway entry points."
+    },
+    {
+      "section_ref": "3.4",
+      "heading": "Phase 2: Fog and collisions",
+      "text": "Patrols slow traffic and Police set up cones before a collision site. Civil Defence frees trapped people and ambulances take the injured to hospital. Recovery vehicles clear the road. The Traffic Operations Commander decides when to reopen lanes."
+    },
+    {
+      "section_ref": "3.5",
+      "heading": "Phase 3: Recovery",
+      "text": "The response ends when visibility improves and the roads are clear. Traffic is restored lane by lane once vehicles are removed, and routes to the hospital are cleared first."
+    },
+    {
+      "section_ref": "4.1",
+      "heading": "Lead entity",
+      "text": "Al Sahil Police is the lead entity. The Traffic Operations Commander exercises the lead from Level 2, and the Director of Traffic at Level 3."
+    },
+    {
+      "section_ref": "4.2",
+      "heading": "Support entities and tasks",
+      "text": "Civil Defence: rescue of trapped people within 15 minutes of a Level 3 call. Ambulance Service: triage at the scene and transport to Al Sahil General Hospital (AST-0006). Municipality: electronic sign messages within 10 minutes of a Police request. Emergency Management Office: public information at Level 3."
+    },
+    {
+      "section_ref": "4.3",
+      "heading": "Positions and deputies",
+      "text": "Traffic Control Room Supervisor (deputy: Duty Control Officer); Traffic Operations Commander (deputy: Duty Traffic Officer); Director of Traffic; Roads Operations Manager, Municipality; Civil Defence Duty Station Officer."
+    },
+    {
+      "section_ref": "4.4",
+      "heading": "Authority to commit resources",
+      "text": "Police commit patrols and the Municipality commits sign messages."
+    },
+    {
+      "section_ref": "5.1",
+      "heading": "Coordination",
+      "text": "At Level 3 the Traffic Operations Commander runs a scene coordination point with the Civil Defence Duty Station Officer and the senior ambulance officer, meeting every 30 minutes until the road reopens."
+    },
+    {
+      "section_ref": "5.2",
+      "heading": "National link",
+      "text": "The Emergency Management Office keeps the national emergency authority informed."
+    },
+    {
+      "section_ref": "6.1",
+      "heading": "Administration and logistics",
+      "text": "Patrol vehicles (RES-0488) and cones are provided by Police. Recovery vehicles are provided by private towing companies under the Police towing arrangement. Costs are met by each entity. Enough resources are available. Recovery vehicles may run short in a large collision. Any shortfall will be addressed. Records of incidents are kept."
+    },
+    {
+      "section_ref": "7.1",
+      "heading": "Communications plan",
+      "text": "Patrols report visibility to the Traffic Control Room every 30 minutes by Police radio, and the Traffic Control Room updates Civil Defence and the Ambulance Service every hour. Backup is mobile phone."
+    },
+    {
+      "section_ref": "7.2",
+      "heading": "Public warning",
+      "text": "The Police Media Officer drafts warnings and the Traffic Operations Commander approves them, at Level 1 and Level 2, by radio, social media and electronic road signs: \"Dense fog: slow down to 60 km/h and keep your distance\"."
+    },
+    {
+      "section_ref": "7.3",
+      "heading": "Vulnerable people and non-Arabic speakers",
+      "text": "Warnings are issued in Arabic and English."
+    },
+    {
+      "section_ref": "8.1",
+      "heading": "Ownership, approval and review",
+      "text": "Plan owner: Director of Traffic, Al Sahil Police, who keeps the plan current. Approved by the Police Commander on 20 January 2025. This plan expires on 31 January 2027 and is reviewed after any Level 3 activation."
+    },
+    {
+      "section_ref": "8.2",
+      "heading": "Distribution and versions",
+      "text": "The plan is sent to the Police traffic division, Civil Defence and the Municipality. Version 1.2 (20 January 2025). Patrol officers receive fog driving training."
+    }
+  ],
+  "annexes": [
+    {
+      "annex_ref": "A",
+      "heading": "Contacts",
+      "text": "Police Traffic Control Room, staffed at all times."
+    },
+    {
+      "annex_ref": "B",
+      "heading": "Resources",
+      "text": "Patrol vehicles: 24 (RES-0488). Cones and signs held at each patrol base."
+    },
+    {
+      "annex_ref": "C",
+      "heading": "Facilities relied on",
+      "text": "AST-0006 Al Sahil General Hospital (receiving hospital). The hospital has its own emergency plan."
+    }
+  ]
+}

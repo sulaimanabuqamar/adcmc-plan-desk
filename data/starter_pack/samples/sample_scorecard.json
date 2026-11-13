@@ -1,0 +1,67 @@
+{
+  "_illustrative": "ILLUSTRATIVE ONLY. This copies the example in the technical brief to show the shape of a scorecard. It is not a real run: only one criterion is listed and most values are partial.",
+  "plan_id": "PLN-WTR-001",
+  "plan_version": "0.9-review",
+  "rubric_version": "1.0",
+  "run_id": "RA-2026-0001",
+  "judges": [
+    {
+      "model": "open-model-a",
+      "family": "A",
+      "local": true
+    },
+    {
+      "model": "open-model-b",
+      "family": "B",
+      "local": true
+    }
+  ],
+  "criteria": [
+    {
+      "id": "3.2",
+      "score": 3,
+      "judge_scores": [
+        3,
+        3
+      ],
+      "quote": "Level 2 is declared when treated-water storage falls below 12 hours of demand.",
+      "section_ref": "3.1",
+      "flags": []
+    }
+  ],
+  "domain_scores": {
+    "1": 75.0,
+    "8": 50.0
+  },
+  "total": 71.15,
+  "automatic_fails": [],
+  "facility_flags": [
+    {
+      "section_ref": "3.2",
+      "asset_id": "AST-0001",
+      "claim": {
+        "field": "sub_asset:SA-INTAKE.units",
+        "value": 2
+      },
+      "record_value": 1
+    }
+  ],
+  "verdict_proposed": "Conditional",
+  "conditions": [
+    {
+      "criterion": "8.4",
+      "text": "Name each relied-on facility and check its current score",
+      "owner": null,
+      "due": null
+    }
+  ],
+  "untested_assumptions": [
+    "Tanker fleet can deliver 42,000 m3 per day from day 2"
+  ],
+  "review": {
+    "reviewer": null,
+    "verdict_final": null,
+    "overrides": []
+  },
+  "computed_at": "2026-09-10T11:00:00+04:00"
+}

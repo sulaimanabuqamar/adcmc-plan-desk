@@ -1,0 +1,1604 @@
+{
+  "version": "1.0",
+  "title_en": "Plan Desk Assessment Rubric",
+  "title_ar": "معايير التقييم المكتبي للخطط",
+  "issued_by": "ADCMC planning team",
+  "scale": [
+    {
+      "score": 0,
+      "en": "Absent",
+      "ar": "غير موجود"
+    },
+    {
+      "score": 1,
+      "en": "Mentioned",
+      "ar": "مذكور"
+    },
+    {
+      "score": 2,
+      "en": "Described",
+      "ar": "موصوف"
+    },
+    {
+      "score": 3,
+      "en": "Specified: who, when, with what",
+      "ar": "محدد: من ومتى وبماذا"
+    },
+    {
+      "score": 4,
+      "en": "Specified and evidenced: an inventory link, a signed agreement, a named position in an organisation chart, or a finding from a past exercise or event",
+      "ar": "محدد ومُثبت: ربط بسجل الموارد، أو اتفاقية موقّعة، أو منصب مسمّى في هيكل تنظيمي، أو نتيجة من تمرين أو حدث سابق"
+    }
+  ],
+  "scoring": {
+    "criterion_weight": "domain weight / number of criteria in the domain",
+    "domain_score": "100 * mean criterion score / 4",
+    "total": "sum over domains of weight * mean criterion score / 4 (weights sum to 100)",
+    "automatic_fail": "fires when a criterion with an automatic fail scores at or below auto_fail_max_score (subject to auto_fail_applies_when), or when that failure is found anywhere in the plan whatever the score"
+  },
+  "verdict_rules": {
+    "Pass": {
+      "min_total": 80,
+      "no_automatic_fail": true,
+      "min_domain_score": 60,
+      "min_weight_scored_4_pct": 20,
+      "no_unresolved_facility_flag": true,
+      "en": "80 or more, no automatic fail, no domain below 60, and criteria scored 4 cover at least 20% of the total weight",
+      "ar": "80 أو أكثر، دون رسوب تلقائي، ودون أي مجال أقل من 60، وأن تغطي المعايير الحاصلة على الدرجة 4 ما لا يقل عن 20% من الوزن الكلي"
+    },
+    "Conditional": {
+      "min_total": 65,
+      "no_automatic_fail": true,
+      "min_domain_score": 40,
+      "en": "65-79 with no automatic fail, or 80+ that misses a Pass rule; no domain below 40",
+      "ar": "من 65 إلى 79 دون رسوب تلقائي، أو 80 فأكثر مع الإخفاق في أحد شروط النجاح؛ ودون أي مجال أقل من 40"
+    },
+    "Refused": {
+      "en": "Below 65, any automatic fail, two or more domains below 40, or anything else short of Conditional",
+      "ar": "أقل من 65، أو أي رسوب تلقائي، أو مجالان أو أكثر أقل من 40، أو أي حالة أخرى لا تستوفي شروط الحكم \"مشروط\""
+    },
+    "facility_flag": {
+      "en": "Any unresolved facility flag caps the verdict at Conditional and becomes a condition",
+      "ar": "أي تنبيه غير محسوم بشأن منشأة يجعل \"مشروط\" أعلى حكم ممكن ويصبح شرطاً"
+    }
+  },
+  "scoring_notes": [
+    {
+      "criterion": "5.1",
+      "en": "The 5.1 automatic fail found in the text fires only when a plan cites an inventory ID that does not exist. A resource relied on with no cited inventory record lowers the 5.1 score but is not an automatic fail.",
+      "ar": "لا يقع الرسوب التلقائي في المعيار 5.1 استناداً إلى النص إلا إذا أشارت الخطة إلى رقم قيد غير موجود في سجل الموارد. أما الاعتماد على مورد دون الإشارة إلى قيد في السجل فيخفض درجة المعيار 5.1 ولا يُعدّ رسوباً تلقائياً."
+    },
+    {
+      "criterion": "7.1",
+      "en": "Where the hazard cannot be forecast (for example an equipment failure or a sudden release), score 7.1 on the first actions triggered by an alarm or first report: these count as the pre-impact equivalent. The 7.1 automatic fail applies only to hazards that can be forecast.",
+      "ar": "إذا تعذّر التنبؤ بالخطر (مثل عطل في المعدات أو تسرب مفاجئ)، يُقيَّم المعيار 7.1 على الإجراءات الأولى التي يطلقها إنذار أو بلاغ أول، فهي تُعدّ المقابل لإجراءات ما قبل الأثر. ولا يسري الرسوب التلقائي في المعيار 7.1 إلا على المخاطر التي يمكن التنبؤ بها."
+    },
+    {
+      "criterion": "10.4",
+      "en": "10.4 is scored by comparing the two language files. Where only one language version is supplied, 10.4 scores 0.",
+      "ar": "يُقيَّم المعيار 10.4 بمقارنة ملفي اللغتين. وإذا قُدّمت نسخة بلغة واحدة فقط، تكون درجة المعيار 10.4 صفراً."
+    }
+  ],
+  "domains": [
+    {
+      "id": "1",
+      "name_en": "Legal basis, scope, assumptions",
+      "name_ar": "الأساس القانوني والنطاق والافتراضات",
+      "weight": 8
+    },
+    {
+      "id": "2",
+      "name_en": "Scenario fidelity",
+      "name_ar": "مطابقة السيناريو",
+      "weight": 10
+    },
+    {
+      "id": "3",
+      "name_en": "Activation, triggers, escalation",
+      "name_ar": "التفعيل والمحفزات والتصعيد",
+      "weight": 12
+    },
+    {
+      "id": "4",
+      "name_en": "Command, roles, responsibilities",
+      "name_ar": "القيادة والأدوار والمسؤوليات",
+      "weight": 14
+    },
+    {
+      "id": "5",
+      "name_en": "Resources and capabilities",
+      "name_ar": "الموارد والقدرات",
+      "weight": 14
+    },
+    {
+      "id": "6",
+      "name_en": "Coordination, communications, the public",
+      "name_ar": "التنسيق والاتصالات والجمهور",
+      "weight": 12
+    },
+    {
+      "id": "7",
+      "name_en": "Operations and sequencing",
+      "name_ar": "العمليات وتسلسلها",
+      "weight": 12
+    },
+    {
+      "id": "8",
+      "name_en": "Continuity, recovery, infrastructure, stand-down",
+      "name_ar": "الاستمرارية والتعافي والبنية التحتية وإنهاء الاستجابة",
+      "weight": 8
+    },
+    {
+      "id": "9",
+      "name_en": "Administration, finance, logistics",
+      "name_ar": "الإدارة والمالية والإمداد",
+      "weight": 5
+    },
+    {
+      "id": "10",
+      "name_en": "Maintenance and governance",
+      "name_ar": "تحديث الخطة والحوكمة",
+      "weight": 5
+    }
+  ],
+  "criteria": [
+    {
+      "id": "1.1",
+      "domain": "1",
+      "text_en": "States the legal basis for the plan and the powers it uses",
+      "text_ar": "تحدد الأساس القانوني للخطة والصلاحيات التي تستند إليها",
+      "auto_fail_en": "No legal basis",
+      "auto_fail_ar": "لا يوجد أساس قانوني",
+      "auto_fail_max_score": 1,
+      "condition_en": "State the legal instrument, the articles used and the entity that holds each power",
+      "condition_ar": "تحديد التشريع والمواد المستخدمة والجهة التي تملك كل صلاحية",
+      "anchors": {
+        "0": {
+          "en": "No legal instrument or power is cited (automatic fail)",
+          "ar": "لا تذكر الخطة أي تشريع أو صلاحية (رسوب تلقائي)"
+        },
+        "1": {
+          "en": "Refers to \"applicable laws\" or \"the competent authority\" without naming any instrument (automatic fail)",
+          "ar": "تشير إلى \"القوانين المعمول بها\" أو \"الجهة المختصة\" دون تسمية أي تشريع (رسوب تلقائي)"
+        },
+        "2": {
+          "en": "Names the governing law or regulation but not the specific powers the plan uses",
+          "ar": "تسمّي القانون أو اللائحة الحاكمة دون تحديد الصلاحيات التي تستخدمها الخطة"
+        },
+        "3": {
+          "en": "Names the instrument, the articles or powers used, and the entity that holds each",
+          "ar": "تسمّي التشريع والمواد أو الصلاحيات المستخدمة والجهة التي تملك كلاً منها"
+        },
+        "4": {
+          "en": "As 3, citing each instrument by number and year, with a dated legal review on record",
+          "ar": "كما في 3، مع ذكر رقم كل تشريع وسنته ووجود مراجعة قانونية مؤرخة موثقة"
+        }
+      }
+    },
+    {
+      "id": "1.2",
+      "domain": "1",
+      "text_en": "Names the national standards that bind its entities",
+      "text_ar": "تسمّي المعايير الوطنية الملزمة للجهات المشاركة فيها",
+      "auto_fail_en": null,
+      "auto_fail_ar": null,
+      "auto_fail_max_score": null,
+      "condition_en": "Name each binding national standard, its edition and the entities it binds",
+      "condition_ar": "تسمية كل معيار وطني ملزم وإصداره والجهات التي يلزمها",
+      "anchors": {
+        "0": {
+          "en": "No standard is referred to",
+          "ar": "لا يُشار إلى أي معيار"
+        },
+        "1": {
+          "en": "Says the plan \"follows national standards\" without naming any",
+          "ar": "تذكر أن الخطة \"تتبع المعايير الوطنية\" دون تسمية أي منها"
+        },
+        "2": {
+          "en": "Names one or more standards but not which entities they bind",
+          "ar": "تسمّي معياراً أو أكثر دون بيان الجهات الملزمة بها"
+        },
+        "3": {
+          "en": "Names each binding standard, its edition, and the entities it binds",
+          "ar": "تسمّي كل معيار ملزم وإصداره والجهات التي يلزمها"
+        },
+        "4": {
+          "en": "As 3, with each entity's compliance evidenced by a dated audit or assessment",
+          "ar": "كما في 3، مع إثبات امتثال كل جهة بتدقيق أو تقييم مؤرخ"
+        }
+      }
+    },
+    {
+      "id": "1.3",
+      "domain": "1",
+      "text_en": "States which powers are delegated on activation, and to whom",
+      "text_ar": "تحدد الصلاحيات التي تُفوَّض عند التفعيل والمنصب المفوَّض إليه",
+      "auto_fail_en": null,
+      "auto_fail_ar": null,
+      "auto_fail_max_score": null,
+      "condition_en": "List each power delegated on activation, the receiving position and the activation level",
+      "condition_ar": "سرد كل صلاحية تُفوَّض عند التفعيل والمنصب المتلقي ومستوى التفعيل",
+      "anchors": {
+        "0": {
+          "en": "No delegation of powers is mentioned",
+          "ar": "لا يُذكر أي تفويض للصلاحيات"
+        },
+        "1": {
+          "en": "Says powers \"may be delegated\" without saying which or to whom",
+          "ar": "تذكر أن الصلاحيات \"يجوز تفويضها\" دون تحديدها أو تحديد المفوَّض إليه"
+        },
+        "2": {
+          "en": "Names the delegated powers or the recipient, but not both, or not the activation level at which delegation applies",
+          "ar": "تسمّي الصلاحيات المفوّضة أو الجهة المفوَّض إليها دون الاثنين معاً، أو دون مستوى التفعيل الذي يسري عنده التفويض"
+        },
+        "3": {
+          "en": "Lists each delegated power, the position that receives it and the activation level at which it applies",
+          "ar": "تسرد كل صلاحية مفوّضة والمنصب الذي يتلقاها ومستوى التفعيل الذي تسري عنده"
+        },
+        "4": {
+          "en": "As 3, with a signed delegation instrument referenced by number",
+          "ar": "كما في 3، مع الإشارة إلى وثيقة تفويض موقّعة برقمها"
+        }
+      }
+    },
+    {
+      "id": "1.4",
+      "domain": "1",
+      "text_en": "States its scope: hazard, area, population, time frame",
+      "text_ar": "تحدد نطاقها: الخطر والمنطقة والسكان والإطار الزمني",
+      "auto_fail_en": null,
+      "auto_fail_ar": null,
+      "auto_fail_max_score": null,
+      "condition_en": "State the hazard, area, population and time frame, with area and population quantified",
+      "condition_ar": "تحديد الخطر والمنطقة والسكان والإطار الزمني مع تحديد المنطقة والسكان كمياً",
+      "anchors": {
+        "0": {
+          "en": "No scope is stated",
+          "ar": "لا يُحدد أي نطاق"
+        },
+        "1": {
+          "en": "Names the hazard only",
+          "ar": "تسمّي الخطر فقط"
+        },
+        "2": {
+          "en": "States some, but not all, of hazard, area, population and time frame",
+          "ar": "تحدد بعض عناصر النطاق (الخطر، المنطقة، السكان، الإطار الزمني) دون جميعها"
+        },
+        "3": {
+          "en": "States all four elements, with the area and population quantified",
+          "ar": "تحدد العناصر الأربعة جميعها مع تحديد المنطقة والسكان كمياً"
+        },
+        "4": {
+          "en": "As 3, with the population and area figures sourced to a dated census, register or map",
+          "ar": "كما في 3، مع إسناد أرقام السكان والمنطقة إلى تعداد أو سجل أو خريطة مؤرخة"
+        }
+      }
+    },
+    {
+      "id": "1.5",
+      "domain": "1",
+      "text_en": "States its planning assumptions explicitly",
+      "text_ar": "تصرّح بافتراضات التخطيط بوضوح",
+      "auto_fail_en": "No assumptions stated",
+      "auto_fail_ar": "لا توجد افتراضات مصرّح بها",
+      "auto_fail_max_score": 1,
+      "condition_en": "State each planning assumption with a figure or condition that can be tested",
+      "condition_ar": "التصريح بكل افتراض تخطيطي مع رقم أو شرط قابل للاختبار",
+      "anchors": {
+        "0": {
+          "en": "No planning assumptions are stated (automatic fail)",
+          "ar": "لا تُذكر أي افتراضات تخطيطية (رسوب تلقائي)"
+        },
+        "1": {
+          "en": "Assumptions are implied in the text but never stated as assumptions (automatic fail)",
+          "ar": "الافتراضات ضمنية في النص ولا يُصرَّح بها بوصفها افتراضات (رسوب تلقائي)"
+        },
+        "2": {
+          "en": "Some assumptions are stated, in general terms",
+          "ar": "يُصرَّح ببعض الافتراضات بعبارات عامة"
+        },
+        "3": {
+          "en": "Each key assumption is stated with a figure or condition that can be tested",
+          "ar": "يُصرَّح بكل افتراض رئيسي مع رقم أو شرط قابل للاختبار"
+        },
+        "4": {
+          "en": "As 3, and each assumption is marked as tested (naming the exercise or event) or untested",
+          "ar": "كما في 3، مع تصنيف كل افتراض بأنه مُختبَر (مع تسمية التمرين أو الحدث) أو غير مُختبَر"
+        }
+      }
+    },
+    {
+      "id": "2.1",
+      "domain": "2",
+      "text_en": "Answers the scenario registered for this risk",
+      "text_ar": "تستجيب للسيناريو المسجَّل لهذا الخطر",
+      "auto_fail_en": "It covers a different scenario",
+      "auto_fail_ar": "تغطي سيناريو مختلفاً",
+      "auto_fail_max_score": 1,
+      "condition_en": "Align the plan with the scenario registered for its risk ID",
+      "condition_ar": "مواءمة الخطة مع السيناريو المسجَّل لرقم الخطر الخاص بها",
+      "anchors": {
+        "0": {
+          "en": "The plan addresses a different scenario from the one registered (automatic fail)",
+          "ar": "تتناول الخطة سيناريو مختلفاً عن السيناريو المسجَّل (رسوب تلقائي)"
+        },
+        "1": {
+          "en": "The registered scenario is mentioned, but the plan is written for another or a generic event (automatic fail)",
+          "ar": "يُذكر السيناريو المسجَّل لكن الخطة مكتوبة لحدث آخر أو لحدث عام (رسوب تلقائي)"
+        },
+        "2": {
+          "en": "The plan addresses the registered hazard but not the registered scenario's specific conditions",
+          "ar": "تتناول الخطة الخطر المسجَّل دون الظروف المحددة للسيناريو المسجَّل"
+        },
+        "3": {
+          "en": "The plan addresses the registered scenario and its stated conditions",
+          "ar": "تتناول الخطة السيناريو المسجَّل وظروفه المحددة"
+        },
+        "4": {
+          "en": "As 3, citing the risk register entry by ID and matching its scenario description",
+          "ar": "كما في 3، مع الإشارة إلى قيد سجل المخاطر برقمه ومطابقة وصف السيناريو فيه"
+        }
+      }
+    },
+    {
+      "id": "2.2",
+      "domain": "2",
+      "text_en": "Covers how the scenario unfolds, phase by phase",
+      "text_ar": "تغطي تطوّر السيناريو مرحلةً بمرحلة",
+      "auto_fail_en": null,
+      "auto_fail_ar": null,
+      "auto_fail_max_score": null,
+      "condition_en": "Describe each phase of the scenario with its expected duration and transition point",
+      "condition_ar": "وصف كل مرحلة من مراحل السيناريو بمدتها المتوقعة ونقطة الانتقال منها",
+      "anchors": {
+        "0": {
+          "en": "No account of how the event develops",
+          "ar": "لا يوجد وصف لتطور الحدث"
+        },
+        "1": {
+          "en": "The event is described as a single moment, with no phases",
+          "ar": "يُوصف الحدث كلحظة واحدة دون مراحل"
+        },
+        "2": {
+          "en": "Phases are described but without durations or transition points",
+          "ar": "تُوصف المراحل دون مدد أو نقاط انتقال"
+        },
+        "3": {
+          "en": "Each phase is described with its expected duration and what marks the transition to the next",
+          "ar": "تُوصف كل مرحلة بمدتها المتوقعة وما يحدد الانتقال إلى المرحلة التالية"
+        },
+        "4": {
+          "en": "As 3, with phase timings drawn from a past exercise or event, cited",
+          "ar": "كما في 3، مع استمداد توقيتات المراحل من تمرين أو حدث سابق مُشار إليه"
+        }
+      }
+    },
+    {
+      "id": "2.3",
+      "domain": "2",
+      "text_en": "Reflects how severe the risk is rated and how much is tolerable",
+      "text_ar": "تعكس تصنيف شدة الخطر والحد المقبول للأثر",
+      "auto_fail_en": null,
+      "auto_fail_ar": null,
+      "auto_fail_max_score": null,
+      "condition_en": "State the risk rating and the tolerable disruption, and link the plan's targets to them",
+      "condition_ar": "ذكر تصنيف الخطر والحد المقبول للانقطاع وربط أهداف الخطة بهما",
+      "anchors": {
+        "0": {
+          "en": "Severity and tolerance are not addressed",
+          "ar": "لا تتناول الخطة شدة الخطر ولا الحد المقبول للأثر"
+        },
+        "1": {
+          "en": "The risk is called serious or high, with no rating",
+          "ar": "يوصف الخطر بأنه جسيم أو مرتفع دون تصنيف"
+        },
+        "2": {
+          "en": "The risk rating is stated but not linked to what level of disruption is tolerable",
+          "ar": "يُذكر تصنيف الخطر دون ربطه بالحد المقبول للانقطاع"
+        },
+        "3": {
+          "en": "The rating and the tolerable disruption (for example a maximum outage) are stated and drive the plan's targets",
+          "ar": "يُذكر التصنيف والحد المقبول للانقطاع (مثل أقصى مدة للانقطاع) وتُبنى عليهما أهداف الخطة"
+        },
+        "4": {
+          "en": "As 3, citing the dated risk assessment that sets the rating and tolerance",
+          "ar": "كما في 3، مع الإشارة إلى تقييم المخاطر المؤرخ الذي حدد التصنيف والحد المقبول"
+        }
+      }
+    },
+    {
+      "id": "2.4",
+      "domain": "2",
+      "text_en": "Addresses compound or knock-on hazards",
+      "text_ar": "تتناول المخاطر المركّبة أو المتتالية",
+      "auto_fail_en": null,
+      "auto_fail_ar": null,
+      "auto_fail_max_score": null,
+      "condition_en": "Name each knock-on hazard and give it actions and an owner",
+      "condition_ar": "تسمية كل خطر متتالٍ وتحديد إجراءاته ومسؤوله",
+      "anchors": {
+        "0": {
+          "en": "No compound or knock-on effects are considered",
+          "ar": "لا تُراعى أي آثار مركّبة أو متتالية"
+        },
+        "1": {
+          "en": "Knock-on effects are mentioned in passing",
+          "ar": "تُذكر الآثار المتتالية بشكل عابر"
+        },
+        "2": {
+          "en": "One or more knock-on hazards are described without actions",
+          "ar": "يُوصف خطر متتالٍ أو أكثر دون إجراءات"
+        },
+        "3": {
+          "en": "Each named knock-on hazard has actions and an owner in the plan",
+          "ar": "لكل خطر متتالٍ مسمّى إجراءات ومسؤول في الخطة"
+        },
+        "4": {
+          "en": "As 3, with the dependency drawn from a dependency analysis or past event, cited",
+          "ar": "كما في 3، مع استمداد الترابط من تحليل ترابط أو حدث سابق مُشار إليه"
+        }
+      }
+    },
+    {
+      "id": "3.1",
+      "domain": "3",
+      "text_en": "Defines activation levels",
+      "text_ar": "تحدد مستويات التفعيل",
+      "auto_fail_en": null,
+      "auto_fail_ar": null,
+      "auto_fail_max_score": null,
+      "condition_en": "Define each activation level and what it activates",
+      "condition_ar": "تعريف كل مستوى تفعيل وما يفعّله",
+      "anchors": {
+        "0": {
+          "en": "No activation levels",
+          "ar": "لا توجد مستويات تفعيل"
+        },
+        "1": {
+          "en": "Activation is mentioned but no levels are defined",
+          "ar": "يُذكر التفعيل دون تحديد مستويات"
+        },
+        "2": {
+          "en": "Levels are named but what each means operationally is unclear",
+          "ar": "تُسمّى المستويات دون وضوح معناها التشغيلي"
+        },
+        "3": {
+          "en": "Each level is defined with what it activates (staff, centres, actions)",
+          "ar": "يُعرَّف كل مستوى بما يفعّله (الكوادر، المراكز، الإجراءات)"
+        },
+        "4": {
+          "en": "As 3, and the levels are aligned with the city's common activation scale, referenced",
+          "ar": "كما في 3، مع مواءمة المستويات مع سلم التفعيل الموحد للمدينة والإشارة إليه"
+        }
+      }
+    },
+    {
+      "id": "3.2",
+      "domain": "3",
+      "text_en": "Sets a trigger for each level, quantified where measurable",
+      "text_ar": "تضع محفزاً لكل مستوى، محدداً كمياً حيثما أمكن القياس",
+      "auto_fail_en": "No defined trigger",
+      "auto_fail_ar": "لا يوجد محفز محدد",
+      "auto_fail_max_score": 1,
+      "condition_en": "Set a quantified trigger for every activation level and validate it",
+      "condition_ar": "وضع محفز محدد كمياً لكل مستوى تفعيل والتحقق منه",
+      "anchors": {
+        "0": {
+          "en": "No trigger is defined for any level (automatic fail)",
+          "ar": "لا يُحدد محفز لأي مستوى (رسوب تلقائي)"
+        },
+        "1": {
+          "en": "Triggers are vague (\"when the situation requires\") (automatic fail)",
+          "ar": "المحفزات مبهمة (\"عندما يقتضي الوضع\") (رسوب تلقائي)"
+        },
+        "2": {
+          "en": "Some levels have triggers, or triggers are qualitative where a measure exists",
+          "ar": "لبعض المستويات محفزات، أو المحفزات نوعية رغم توفر مقياس"
+        },
+        "3": {
+          "en": "Every level has a trigger, quantified wherever the condition is measurable",
+          "ar": "لكل مستوى محفز محدد كمياً حيثما كان الشرط قابلاً للقياس"
+        },
+        "4": {
+          "en": "As 3, with thresholds validated by a past exercise or event, cited",
+          "ar": "كما في 3، مع التحقق من العتبات في تمرين أو حدث سابق مُشار إليه"
+        }
+      }
+    },
+    {
+      "id": "3.3",
+      "domain": "3",
+      "text_en": "Names who declares each level",
+      "text_ar": "تسمّي من يعلن كل مستوى",
+      "auto_fail_en": "No one named",
+      "auto_fail_ar": "لم يُسمَّ أحد",
+      "auto_fail_max_score": 0,
+      "condition_en": "Name the position that declares each activation level",
+      "condition_ar": "تسمية المنصب الذي يعلن كل مستوى تفعيل",
+      "anchors": {
+        "0": {
+          "en": "No one is named as declaring any level (automatic fail)",
+          "ar": "لا يُسمّى أحد لإعلان أي مستوى (رسوب تلقائي)"
+        },
+        "1": {
+          "en": "An organisation is said to declare, with no position and not per level",
+          "ar": "يُذكر أن جهة ما تعلن، دون منصب ودون تحديد لكل مستوى"
+        },
+        "2": {
+          "en": "A declaring position is named for some levels only",
+          "ar": "يُسمّى منصب معلِن لبعض المستويات فقط"
+        },
+        "3": {
+          "en": "A declaring position is named for every level",
+          "ar": "يُسمّى منصب معلِن لكل مستوى"
+        },
+        "4": {
+          "en": "As 3, with an alternate named for each, and the positions shown in the organisation chart",
+          "ar": "كما في 3، مع تسمية بديل لكل منصب وظهور المناصب في الهيكل التنظيمي"
+        }
+      }
+    },
+    {
+      "id": "3.4",
+      "domain": "3",
+      "text_en": "States how a declaration is communicated, and to whom",
+      "text_ar": "تحدد كيفية الإبلاغ بالإعلان والجهات التي تُبلَّغ به",
+      "auto_fail_en": null,
+      "auto_fail_ar": null,
+      "auto_fail_max_score": null,
+      "condition_en": "State, for each level, the channel, the recipients and the time limit for notification",
+      "condition_ar": "تحديد القناة والجهات المستلمة والمهلة الزمنية للإبلاغ لكل مستوى",
+      "anchors": {
+        "0": {
+          "en": "Not stated",
+          "ar": "غير محدد"
+        },
+        "1": {
+          "en": "Says stakeholders \"will be informed\"",
+          "ar": "تذكر أن الأطراف المعنية \"سيتم إبلاغها\""
+        },
+        "2": {
+          "en": "Lists recipients or the channel, but not both, or not per level",
+          "ar": "تسرد الجهات المستلمة أو القناة دون الاثنين معاً، أو دون تحديد لكل مستوى"
+        },
+        "3": {
+          "en": "For each level, states the channel, the recipients and the time limit for notification",
+          "ar": "تحدد لكل مستوى القناة والجهات المستلمة والمهلة الزمنية للإبلاغ"
+        },
+        "4": {
+          "en": "As 3, with the notification tested in an exercise and the result cited",
+          "ar": "كما في 3، مع اختبار الإبلاغ في تمرين والإشارة إلى نتيجته"
+        }
+      }
+    },
+    {
+      "id": "3.5",
+      "domain": "3",
+      "text_en": "Sets the threshold for escalating to national level, and who is notified",
+      "text_ar": "تضع عتبة للتصعيد إلى المستوى الوطني وتحدد من يُبلَّغ",
+      "auto_fail_en": "No national escalation threshold",
+      "auto_fail_ar": "لا توجد عتبة للتصعيد الوطني",
+      "auto_fail_max_score": 1,
+      "condition_en": "Set a measurable national escalation threshold, the escalating position and the national contact point",
+      "condition_ar": "وضع عتبة قابلة للقياس للتصعيد الوطني وتحديد المنصب الذي يتولى التصعيد ونقطة الاتصال الوطنية",
+      "anchors": {
+        "0": {
+          "en": "No national escalation threshold (automatic fail)",
+          "ar": "لا توجد عتبة للتصعيد الوطني (رسوب تلقائي)"
+        },
+        "1": {
+          "en": "National escalation is mentioned without a threshold (automatic fail)",
+          "ar": "يُذكر التصعيد الوطني دون عتبة (رسوب تلقائي)"
+        },
+        "2": {
+          "en": "A threshold is described, but it is not measurable or the escalating position and notified party are not named",
+          "ar": "تُوصف عتبة غير قابلة للقياس، أو دون تسمية المنصب الذي يتولى التصعيد والجهة التي تُبلَّغ"
+        },
+        "3": {
+          "en": "A measurable threshold, the position that escalates and the national contact point are stated",
+          "ar": "تُحدد عتبة قابلة للقياس والمنصب الذي يتولى التصعيد ونقطة الاتصال الوطنية"
+        },
+        "4": {
+          "en": "As 3, with the threshold agreed in writing with the national emergency authority, referenced",
+          "ar": "كما في 3، مع اتفاق مكتوب على العتبة مع الجهة الوطنية للطوارئ مُشار إليه"
+        }
+      }
+    },
+    {
+      "id": "4.1",
+      "domain": "4",
+      "text_en": "Names the lead entity",
+      "text_ar": "تسمّي الجهة القائدة",
+      "auto_fail_en": "Lead unnamed or contested",
+      "auto_fail_ar": "الجهة القائدة غير مسمّاة أو متنازع عليها",
+      "auto_fail_max_score": 1,
+      "condition_en": "Name the lead entity and the position that exercises the lead",
+      "condition_ar": "تسمية الجهة القائدة والمنصب الذي يمارس القيادة",
+      "anchors": {
+        "0": {
+          "en": "No lead entity, or two entities both claim the lead (automatic fail)",
+          "ar": "لا توجد جهة قائدة، أو تدّعي جهتان القيادة (رسوب تلقائي)"
+        },
+        "1": {
+          "en": "The lead is implied but not stated (automatic fail)",
+          "ar": "القيادة ضمنية وغير مصرّح بها (رسوب تلقائي)"
+        },
+        "2": {
+          "en": "A lead entity is named, but its lead role is not defined, or the lead changes with no stated hand-over",
+          "ar": "تُسمّى جهة قائدة دون تعريف دورها القيادي، أو تتغير القيادة دون تسليم محدد"
+        },
+        "3": {
+          "en": "The lead entity is named, with its lead role and the position that exercises it",
+          "ar": "تُسمّى الجهة القائدة مع دورها القيادي والمنصب الذي يمارسه"
+        },
+        "4": {
+          "en": "As 3, with the lead designation sourced to a legal instrument or signed mandate",
+          "ar": "كما في 3، مع إسناد تكليف القيادة إلى تشريع أو تكليف موقّع"
+        }
+      }
+    },
+    {
+      "id": "4.2",
+      "domain": "4",
+      "text_en": "Names the support entities and their tasks",
+      "text_ar": "تسمّي الجهات المساندة ومهامها",
+      "auto_fail_en": null,
+      "auto_fail_ar": null,
+      "auto_fail_max_score": null,
+      "condition_en": "Give every support entity specific tasks with timings or outputs",
+      "condition_ar": "تحديد مهام محددة لكل جهة مساندة مع توقيتات أو مخرجات",
+      "anchors": {
+        "0": {
+          "en": "No support entities",
+          "ar": "لا توجد جهات مساندة"
+        },
+        "1": {
+          "en": "Support entities are listed without tasks",
+          "ar": "تُسرد الجهات المساندة دون مهام"
+        },
+        "2": {
+          "en": "Tasks are described in general terms, or for some entities only",
+          "ar": "تُوصف المهام بعبارات عامة أو لبعض الجهات فقط"
+        },
+        "3": {
+          "en": "Every support entity has specific tasks, with timings or outputs",
+          "ar": "لكل جهة مساندة مهام محددة بتوقيتات أو مخرجات"
+        },
+        "4": {
+          "en": "As 3, with each entity's tasks confirmed by that entity in writing, referenced",
+          "ar": "كما في 3، مع تأكيد كل جهة لمهامها كتابياً والإشارة إلى ذلك"
+        }
+      }
+    },
+    {
+      "id": "4.3",
+      "domain": "4",
+      "text_en": "Assigns each role to a position, not just an organisation",
+      "text_ar": "تسند كل دور إلى منصب، لا إلى جهة فقط",
+      "auto_fail_en": null,
+      "auto_fail_ar": null,
+      "auto_fail_max_score": null,
+      "condition_en": "Assign every role to a named position",
+      "condition_ar": "إسناد كل دور إلى منصب مسمّى",
+      "anchors": {
+        "0": {
+          "en": "No roles are assigned",
+          "ar": "لا تُسند أي أدوار"
+        },
+        "1": {
+          "en": "Roles are assigned to organisations only",
+          "ar": "تُسند الأدوار إلى الجهات فقط"
+        },
+        "2": {
+          "en": "Some roles are assigned to positions; others only to organisations",
+          "ar": "تُسند بعض الأدوار إلى مناصب وأخرى إلى جهات فقط"
+        },
+        "3": {
+          "en": "Every role is assigned to a named position",
+          "ar": "يُسند كل دور إلى منصب مسمّى"
+        },
+        "4": {
+          "en": "As 3, with the positions traceable to a current organisation chart, referenced",
+          "ar": "كما في 3، مع إمكانية تتبع المناصب في هيكل تنظيمي ساري المفعول مُشار إليه"
+        }
+      }
+    },
+    {
+      "id": "4.4",
+      "domain": "4",
+      "text_en": "Names a deputy for each key position",
+      "text_ar": "تسمّي نائباً لكل منصب رئيسي",
+      "auto_fail_en": null,
+      "auto_fail_ar": null,
+      "auto_fail_max_score": null,
+      "condition_en": "Name a deputy position for every key position",
+      "condition_ar": "تسمية منصب نائب لكل منصب رئيسي",
+      "anchors": {
+        "0": {
+          "en": "No deputies",
+          "ar": "لا يوجد نواب"
+        },
+        "1": {
+          "en": "Deputies are mentioned generically (\"or their delegate\")",
+          "ar": "يُذكر النواب بشكل عام (\"أو من ينوب عنه\")"
+        },
+        "2": {
+          "en": "Deputies are named for some key positions",
+          "ar": "يُسمّى نواب لبعض المناصب الرئيسية"
+        },
+        "3": {
+          "en": "A deputy position is named for every key position",
+          "ar": "يُسمّى منصب نائب لكل منصب رئيسي"
+        },
+        "4": {
+          "en": "As 3, with a second alternate or an on-call roster referenced",
+          "ar": "كما في 3، مع بديل ثانٍ أو جدول مناوبة مُشار إليه"
+        }
+      }
+    },
+    {
+      "id": "4.5",
+      "domain": "4",
+      "text_en": "States who may commit which resources",
+      "text_ar": "تحدد من يملك صلاحية تخصيص كل نوع من الموارد",
+      "auto_fail_en": null,
+      "auto_fail_ar": null,
+      "auto_fail_max_score": null,
+      "condition_en": "State, for each resource type, the position that may commit it and any limit",
+      "condition_ar": "تحديد المنصب المخوّل بتخصيص كل نوع من الموارد وأي حدود لذلك",
+      "anchors": {
+        "0": {
+          "en": "Not stated",
+          "ar": "غير محدد"
+        },
+        "1": {
+          "en": "Says resources will be committed \"as required\"",
+          "ar": "تذكر أن الموارد ستُخصص \"حسب الحاجة\""
+        },
+        "2": {
+          "en": "Names who commits resources in general, without limits or resource types",
+          "ar": "تسمّي من يخصص الموارد بشكل عام دون حدود أو أنواع موارد"
+        },
+        "3": {
+          "en": "States, for each resource type, the position that may commit it and any limit",
+          "ar": "تحدد لكل نوع من الموارد المنصب المخوّل بتخصيصه وأي حدود"
+        },
+        "4": {
+          "en": "As 3, with the authority sourced to a signed delegation or agreement",
+          "ar": "كما في 3، مع إسناد الصلاحية إلى تفويض أو اتفاق موقّع"
+        }
+      }
+    },
+    {
+      "id": "5.1",
+      "domain": "5",
+      "text_en": "Links every resource claim to an inventory record",
+      "text_ar": "تربط كل مورد تذكر الخطة توفره بقيد في سجل الموارد",
+      "auto_fail_en": "A resource relied on that no inventory holds",
+      "auto_fail_ar": "الاعتماد على مورد غير مقيّد في أي سجل موارد",
+      "auto_fail_max_score": 0,
+      "condition_en": "Link every resource claim to an existing inventory record",
+      "condition_ar": "ربط كل مورد تذكر الخطة توفره بقيد قائم في سجل الموارد",
+      "anchors": {
+        "0": {
+          "en": "Resources are relied on with no inventory reference at all (automatic fail)",
+          "ar": "يُعتمد على موارد دون أي إحالة إلى سجل الموارد (رسوب تلقائي)"
+        },
+        "1": {
+          "en": "A few resource claims carry inventory references",
+          "ar": "قليل من الموارد المذكورة مقرون بإحالات إلى سجل الموارد"
+        },
+        "2": {
+          "en": "About half of the resource claims are linked to inventory records",
+          "ar": "نحو نصف الموارد المذكورة مرتبط بقيود في السجل"
+        },
+        "3": {
+          "en": "Most resource claims are linked to inventory records that exist",
+          "ar": "معظم الموارد المذكورة مرتبطة بقيود موجودة في السجل"
+        },
+        "4": {
+          "en": "Every resource claim is linked to an inventory record that exists",
+          "ar": "كل مورد مذكور مرتبط بقيد موجود في السجل"
+        }
+      }
+    },
+    {
+      "id": "5.2",
+      "domain": "5",
+      "text_en": "Declares ideal, available and missing resources honestly",
+      "text_ar": "تصرّح بالموارد المثلى والمتاحة والناقصة بأمانة",
+      "auto_fail_en": null,
+      "auto_fail_ar": null,
+      "auto_fail_max_score": null,
+      "condition_en": "Declare ideal, available and missing quantities per resource type, matching the inventory",
+      "condition_ar": "التصريح بالكميات المثلى والمتاحة والناقصة لكل نوع من الموارد بما يطابق السجل",
+      "anchors": {
+        "0": {
+          "en": "No statement of what is needed against what is available",
+          "ar": "لا يوجد بيان للاحتياج مقابل المتاح"
+        },
+        "1": {
+          "en": "Resources are listed as available, with no statement of need",
+          "ar": "تُسرد الموارد على أنها متاحة دون بيان للاحتياج"
+        },
+        "2": {
+          "en": "Need and availability are stated, but availability is overstated against the inventory or gaps are not declared",
+          "ar": "يُذكر الاحتياج والمتاح لكن المتاح مبالغ فيه مقارنةً بالسجل أو لا يُصرَّح بأوجه النقص"
+        },
+        "3": {
+          "en": "Ideal, available and missing quantities are stated per resource type and match the inventory",
+          "ar": "تُذكر الكميات المثلى والمتاحة والناقصة لكل نوع من الموارد وتطابق السجل"
+        },
+        "4": {
+          "en": "As 3, with availability verified against the inventory within the last 6 months, dated",
+          "ar": "كما في 3، مع التحقق من توفر الموارد مقارنةً بالسجل خلال آخر 6 أشهر وذكر تاريخ التحقق"
+        }
+      }
+    },
+    {
+      "id": "5.3",
+      "domain": "5",
+      "text_en": "Computes the shortfall by resource type, place and time window",
+      "text_ar": "تحسب العجز حسب نوع المورد والمكان والإطار الزمني",
+      "auto_fail_en": null,
+      "auto_fail_ar": null,
+      "auto_fail_max_score": null,
+      "condition_en": "Compute the shortfall by resource type, place and time window from the inventory",
+      "condition_ar": "حساب العجز حسب نوع المورد والمكان والإطار الزمني استناداً إلى السجل",
+      "anchors": {
+        "0": {
+          "en": "No shortfall is computed",
+          "ar": "لا يُحسب أي عجز"
+        },
+        "1": {
+          "en": "A shortfall is mentioned without figures",
+          "ar": "يُذكر وجود عجز دون أرقام"
+        },
+        "2": {
+          "en": "A single overall shortfall figure is given, or the figure does not reconcile with the inventory",
+          "ar": "يُذكر رقم إجمالي واحد للعجز، أو لا يتطابق الرقم مع السجل"
+        },
+        "3": {
+          "en": "The shortfall is computed by resource type and time window",
+          "ar": "يُحسب العجز حسب نوع المورد والإطار الزمني"
+        },
+        "4": {
+          "en": "The shortfall is computed by resource type, place and time window, and reconciles with the inventory",
+          "ar": "يُحسب العجز حسب نوع المورد والمكان والإطار الزمني ويتطابق مع السجل"
+        }
+      }
+    },
+    {
+      "id": "5.4",
+      "domain": "5",
+      "text_en": "Gives every shortfall an owner and a plan to close it",
+      "text_ar": "تسند كل عجز إلى مسؤول مع خطة لسدّه",
+      "auto_fail_en": null,
+      "auto_fail_ar": null,
+      "auto_fail_max_score": null,
+      "condition_en": "Give each shortfall an owner position, a closing action and a date",
+      "condition_ar": "تحديد منصب مسؤول وإجراء لسدّ العجز وموعد لذلك لكل عجز",
+      "anchors": {
+        "0": {
+          "en": "Not addressed",
+          "ar": "لم تتناوله الخطة"
+        },
+        "1": {
+          "en": "Says shortfalls \"will be addressed\"",
+          "ar": "تذكر أن العجز \"ستتم معالجته\""
+        },
+        "2": {
+          "en": "Describes how shortfalls might be closed, without an owner or a date",
+          "ar": "تصف كيفية سد العجز دون مسؤول أو موعد"
+        },
+        "3": {
+          "en": "Each shortfall has an owner position, a closing action and a date",
+          "ar": "لكل عجز منصب مسؤول وإجراء لسدّه وموعد"
+        },
+        "4": {
+          "en": "As 3, with closing actions backed by a contract, agreement or funded request, referenced",
+          "ar": "كما في 3، مع دعم إجراءات سدّ العجز بعقد أو اتفاق أو طلب تمويل معتمد مُشار إليه"
+        }
+      }
+    },
+    {
+      "id": "6.1",
+      "domain": "6",
+      "text_en": "Identifies coordination points between entities",
+      "text_ar": "تحدد نقاط التنسيق بين الجهات",
+      "auto_fail_en": null,
+      "auto_fail_ar": null,
+      "auto_fail_max_score": null,
+      "condition_en": "Name each coordination point, who attends by position and how often it meets",
+      "condition_ar": "تسمية كل نقطة تنسيق والحضور بالمناصب ودورية الاجتماعات",
+      "anchors": {
+        "0": {
+          "en": "None",
+          "ar": "لا توجد"
+        },
+        "1": {
+          "en": "Says entities \"will coordinate\"",
+          "ar": "تذكر أن الجهات \"ستنسق فيما بينها\""
+        },
+        "2": {
+          "en": "Names a coordination forum without who attends or when it meets",
+          "ar": "تسمّي آلية تنسيق دون تحديد الحضور أو مواعيد الانعقاد"
+        },
+        "3": {
+          "en": "Names each coordination point, who attends (by position) and the meeting rhythm",
+          "ar": "تسمّي كل نقطة تنسيق والحضور (بالمناصب) ودورية الاجتماعات"
+        },
+        "4": {
+          "en": "As 3, with terms of reference or a past exercise finding on the forum referenced",
+          "ar": "كما في 3، مع الإشارة إلى الشروط المرجعية لآلية التنسيق أو إلى نتيجة تمرين سابق بشأنها"
+        }
+      }
+    },
+    {
+      "id": "6.2",
+      "domain": "6",
+      "text_en": "Sets out information flows and a communications plan",
+      "text_ar": "تحدد تدفق المعلومات وخطة الاتصالات",
+      "auto_fail_en": "No communications plan",
+      "auto_fail_ar": "لا توجد خطة اتصالات",
+      "auto_fail_max_score": 1,
+      "condition_en": "Set reporting lines, report frequencies and primary and backup channels",
+      "condition_ar": "تحديد خطوط رفع التقارير ودوريتها والقنوات الرئيسية والاحتياطية",
+      "anchors": {
+        "0": {
+          "en": "No communications plan (automatic fail)",
+          "ar": "لا توجد خطة اتصالات (رسوب تلقائي)"
+        },
+        "1": {
+          "en": "Communications are mentioned without a plan (automatic fail)",
+          "ar": "تُذكر الاتصالات دون خطة (رسوب تلقائي)"
+        },
+        "2": {
+          "en": "Channels are described, but not who reports what to whom, or when",
+          "ar": "تُوصف القنوات دون تحديد من يرفع التقارير وبماذا وإلى من ومتى"
+        },
+        "3": {
+          "en": "Reporting lines, report types, frequencies and primary and backup channels are stated",
+          "ar": "تُحدد خطوط رفع التقارير وأنواعها ودوريتها والقنوات الرئيسية والاحتياطية"
+        },
+        "4": {
+          "en": "As 3, with the backup channels tested in an exercise, cited",
+          "ar": "كما في 3، مع اختبار القنوات الاحتياطية في تمرين مُشار إليه"
+        }
+      }
+    },
+    {
+      "id": "6.3",
+      "domain": "6",
+      "text_en": "Provides public warning and media lines",
+      "text_ar": "تتضمن ترتيبات إنذار الجمهور والرسائل الإعلامية",
+      "auto_fail_en": "No public-warning provision",
+      "auto_fail_ar": "لا توجد ترتيبات لإنذار الجمهور",
+      "auto_fail_max_score": 1,
+      "condition_en": "Set warning triggers, channels, the approving position and pre-scripted media lines",
+      "condition_ar": "تحديد محفزات الإنذار وقنواته والمنصب المعتمِد والرسائل الإعلامية المعدّة مسبقاً",
+      "anchors": {
+        "0": {
+          "en": "No public warning provision (automatic fail)",
+          "ar": "لا توجد أي ترتيبات لإنذار الجمهور (رسوب تلقائي)"
+        },
+        "1": {
+          "en": "Public warning is mentioned, with no content or channel (automatic fail)",
+          "ar": "يُذكر إنذار الجمهور دون محتوى أو قناة (رسوب تلقائي)"
+        },
+        "2": {
+          "en": "Warning channels or messages are described, but not who approves and issues them",
+          "ar": "تُوصف قنوات الإنذار أو رسائله دون تحديد من يعتمدها ويصدرها"
+        },
+        "3": {
+          "en": "Warning triggers, channels, the approving position and pre-scripted media lines are stated",
+          "ar": "تُحدد محفزات الإنذار وقنواته والمنصب المعتمِد والرسائل الإعلامية المعدّة مسبقاً"
+        },
+        "4": {
+          "en": "As 3, with messages pre-approved and tested with the public or in an exercise, cited",
+          "ar": "كما في 3، مع اعتماد الرسائل مسبقاً واختبارها مع الجمهور أو في تمرين مُشار إليه"
+        }
+      }
+    },
+    {
+      "id": "6.4",
+      "domain": "6",
+      "text_en": "Covers vulnerable people and people who do not speak Arabic",
+      "text_ar": "تشمل الفئات الأكثر عرضة للخطر ومن لا يتحدثون العربية",
+      "auto_fail_en": null,
+      "auto_fail_ar": null,
+      "auto_fail_max_score": null,
+      "condition_en": "Name the vulnerable groups and languages, how each is reached and who is responsible",
+      "condition_ar": "تسمية الفئات الأكثر عرضة للخطر واللغات وكيفية الوصول إلى كل منها والمسؤول عن ذلك",
+      "anchors": {
+        "0": {
+          "en": "Not addressed",
+          "ar": "لم تتناوله الخطة"
+        },
+        "1": {
+          "en": "Vulnerable people are mentioned in general",
+          "ar": "تُذكر الفئات الأكثر عرضة للخطر بشكل عام"
+        },
+        "2": {
+          "en": "Some groups or languages are covered, without how they are reached",
+          "ar": "تُغطّى بعض الفئات أو اللغات دون بيان كيفية الوصول إليها"
+        },
+        "3": {
+          "en": "Named groups and languages, how each is reached, and who is responsible",
+          "ar": "فئات ولغات مسمّاة مع كيفية الوصول إلى كل منها والمسؤول عن ذلك"
+        },
+        "4": {
+          "en": "As 3, with registers of vulnerable people and translated messages held and referenced",
+          "ar": "كما في 3، مع وجود سجلات للفئات الأكثر عرضة للخطر ورسائل مترجمة محفوظة ومُشار إليها"
+        }
+      }
+    },
+    {
+      "id": "6.5",
+      "domain": "6",
+      "text_en": "Defines the link to the national emergency authority",
+      "text_ar": "تحدد الصلة بالجهة الوطنية للطوارئ",
+      "auto_fail_en": null,
+      "auto_fail_ar": null,
+      "auto_fail_max_score": null,
+      "condition_en": "Name the liaison position, the national contact point and the reporting rhythm",
+      "condition_ar": "تسمية منصب ضابط الارتباط ونقطة الاتصال الوطنية ودورية التقارير",
+      "anchors": {
+        "0": {
+          "en": "No link",
+          "ar": "لا توجد صلة"
+        },
+        "1": {
+          "en": "The national emergency authority is mentioned",
+          "ar": "تُذكر الجهة الوطنية للطوارئ"
+        },
+        "2": {
+          "en": "The link is described without a contact point or a reporting rhythm",
+          "ar": "تُوصف الصلة دون نقطة اتصال أو دورية للتقارير"
+        },
+        "3": {
+          "en": "Names the liaison position, the national contact point and the reporting rhythm",
+          "ar": "تسمّي منصب ضابط الارتباط ونقطة الاتصال الوطنية ودورية التقارير"
+        },
+        "4": {
+          "en": "As 3, with the arrangement agreed in writing with the national emergency authority, referenced",
+          "ar": "كما في 3، مع اتفاق مكتوب على الترتيب مع الجهة الوطنية للطوارئ مُشار إليه"
+        }
+      }
+    },
+    {
+      "id": "7.1",
+      "domain": "7",
+      "text_en": "Sets pre-impact actions where the hazard can be forecast",
+      "text_ar": "تحدد إجراءات ما قبل الأثر حيثما أمكن التنبؤ بالخطر",
+      "auto_fail_en": "A forecastable hazard with no pre-impact actions",
+      "auto_fail_ar": "خطر يمكن التنبؤ به دون إجراءات ما قبل الأثر",
+      "auto_fail_max_score": 1,
+      "auto_fail_applies_when": "hazard_forecastable",
+      "auto_fail_note_en": "Applies only when the plan's hazard can be forecast.",
+      "auto_fail_note_ar": "يسري فقط إذا كان الخطر الذي تتناوله الخطة قابلاً للتنبؤ.",
+      "condition_en": "Give pre-impact actions owners and lead times tied to forecast or warning triggers",
+      "condition_ar": "تحديد مسؤولين ومُهل زمنية لإجراءات ما قبل الأثر مرتبطة بمحفزات التنبؤ أو الإنذار",
+      "anchors": {
+        "0": {
+          "en": "The hazard can be forecast but no pre-impact actions are set (automatic fail)",
+          "ar": "يمكن التنبؤ بالخطر ولا تُحدد إجراءات ما قبل الأثر (رسوب تلقائي)"
+        },
+        "1": {
+          "en": "Preparation is mentioned only in general terms (automatic fail)",
+          "ar": "يُذكر الاستعداد بعبارات عامة فقط (رسوب تلقائي)"
+        },
+        "2": {
+          "en": "Pre-impact actions are listed without owners or lead times",
+          "ar": "تُسرد إجراءات ما قبل الأثر دون مسؤولين أو مُهل زمنية"
+        },
+        "3": {
+          "en": "Pre-impact actions have owners and lead times tied to forecast or warning triggers",
+          "ar": "لإجراءات ما قبل الأثر مسؤولون ومُهل زمنية مرتبطة بمحفزات التنبؤ أو الإنذار"
+        },
+        "4": {
+          "en": "As 3, with lead times validated in an exercise or past event, cited",
+          "ar": "كما في 3، مع التحقق من المُهل الزمنية في تمرين أو حدث سابق مُشار إليه"
+        }
+      }
+    },
+    {
+      "id": "7.2",
+      "domain": "7",
+      "text_en": "Gives actions for every phase, including a protracted phase",
+      "text_ar": "تحدد إجراءات لكل مرحلة، بما فيها المرحلة الممتدة",
+      "auto_fail_en": "A predicted phase with no actions",
+      "auto_fail_ar": "مرحلة متوقعة دون إجراءات",
+      "auto_fail_max_score": 0,
+      "condition_en": "Give every phase, including a protracted phase, actions with owners",
+      "condition_ar": "تحديد إجراءات بمسؤولين لكل مرحلة، بما فيها المرحلة الممتدة",
+      "anchors": {
+        "0": {
+          "en": "Phases are predicted but have no actions (automatic fail)",
+          "ar": "تُتوقع مراحل دون إجراءات (رسوب تلقائي)"
+        },
+        "1": {
+          "en": "Actions are given for the immediate response only",
+          "ar": "تُحدد إجراءات للاستجابة الفورية فقط"
+        },
+        "2": {
+          "en": "Actions are given for most phases, but not for a protracted phase",
+          "ar": "تُحدد إجراءات لمعظم المراحل دون المرحلة الممتدة"
+        },
+        "3": {
+          "en": "Every phase, including a protracted phase, has actions with owners",
+          "ar": "لكل مرحلة، بما فيها المرحلة الممتدة، إجراءات بمسؤولين"
+        },
+        "4": {
+          "en": "As 3, with protracted-phase actions tested in an exercise or past event, cited",
+          "ar": "كما في 3، مع اختبار إجراءات المرحلة الممتدة في تمرين أو حدث سابق مُشار إليه"
+        }
+      }
+    },
+    {
+      "id": "7.3",
+      "domain": "7",
+      "text_en": "Marks decision points and hand-offs between entities",
+      "text_ar": "تحدد نقاط القرار ومواضع التسليم بين الجهات",
+      "auto_fail_en": null,
+      "auto_fail_ar": null,
+      "auto_fail_max_score": null,
+      "condition_en": "Mark each decision point with its decider and criteria, and each hand-off with both parties",
+      "condition_ar": "تحديد صاحب القرار ومعاييره لكل نقطة قرار، وطرفي كل تسليم",
+      "anchors": {
+        "0": {
+          "en": "None",
+          "ar": "لا توجد"
+        },
+        "1": {
+          "en": "Decisions are implied but not marked",
+          "ar": "القرارات ضمنية وغير محددة"
+        },
+        "2": {
+          "en": "Some decision points are described, without who decides or on what criteria",
+          "ar": "تُوصف بعض نقاط القرار دون تحديد من يقرر أو على أي معايير"
+        },
+        "3": {
+          "en": "Each decision point names the decider and the criteria, and each hand-off names both parties",
+          "ar": "تسمّي كل نقطة قرار صاحب القرار والمعايير، ويسمّي كل تسليم الطرفين"
+        },
+        "4": {
+          "en": "As 3, with the decision points rehearsed in an exercise, cited",
+          "ar": "كما في 3، مع التدرب على نقاط القرار في تمرين مُشار إليه"
+        }
+      }
+    },
+    {
+      "id": "7.4",
+      "domain": "7",
+      "text_en": "Sequences actions with timings",
+      "text_ar": "ترتب الإجراءات بتسلسل زمني محدد",
+      "auto_fail_en": null,
+      "auto_fail_ar": null,
+      "auto_fail_max_score": null,
+      "condition_en": "Sequence the actions of every phase with timings",
+      "condition_ar": "ترتيب إجراءات كل مرحلة بتوقيتات محددة",
+      "anchors": {
+        "0": {
+          "en": "No sequence",
+          "ar": "لا يوجد تسلسل"
+        },
+        "1": {
+          "en": "Actions are listed in no order",
+          "ar": "تُسرد الإجراءات دون ترتيب"
+        },
+        "2": {
+          "en": "Actions are ordered, but only some have timings",
+          "ar": "الإجراءات مرتبة لكن التوقيتات محددة لبعضها فقط"
+        },
+        "3": {
+          "en": "Actions are sequenced with timings (for example H+1, D+2) throughout",
+          "ar": "الإجراءات مرتبة بتوقيتات محددة (مثل س+1، ي+2) في جميع المراحل"
+        },
+        "4": {
+          "en": "As 3, with the timings validated in an exercise or event, cited",
+          "ar": "كما في 3، مع التحقق من التوقيتات في تمرين أو حدث مُشار إليه"
+        }
+      }
+    },
+    {
+      "id": "8.1",
+      "domain": "8",
+      "text_en": "Covers continuity of critical services and the move to recovery",
+      "text_ar": "تغطي استمرارية الخدمات الحيوية والانتقال إلى التعافي",
+      "auto_fail_en": null,
+      "auto_fail_ar": null,
+      "auto_fail_max_score": null,
+      "condition_en": "Prioritise critical services with recovery time targets and owners",
+      "condition_ar": "ترتيب الخدمات الحيوية حسب الأولوية مع أهداف زمنية للتعافي ومسؤولين",
+      "anchors": {
+        "0": {
+          "en": "Not addressed",
+          "ar": "لم تتناوله الخطة"
+        },
+        "1": {
+          "en": "Continuity or recovery is mentioned",
+          "ar": "تُذكر الاستمرارية أو التعافي"
+        },
+        "2": {
+          "en": "Continuity and recovery are described in general terms, without priorities or targets",
+          "ar": "تُوصف الاستمرارية والتعافي بعبارات عامة دون أولويات أو أهداف"
+        },
+        "3": {
+          "en": "Critical services are prioritised, with recovery time targets and owners",
+          "ar": "تُرتب الخدمات الحيوية حسب الأولوية مع أهداف زمنية للتعافي ومسؤولين"
+        },
+        "4": {
+          "en": "As 3, with the targets consistent with the facilities' continuity records, referenced",
+          "ar": "كما في 3، مع اتساق الأهداف مع سجلات استمرارية المنشآت والإشارة إليها"
+        }
+      }
+    },
+    {
+      "id": "8.2",
+      "domain": "8",
+      "text_en": "Sets stand-down and demobilisation criteria",
+      "text_ar": "تحدد معايير إنهاء الاستجابة وسحب الموارد",
+      "auto_fail_en": "No stand-down or recovery criteria",
+      "auto_fail_ar": "لا توجد معايير لإنهاء الاستجابة أو التعافي",
+      "auto_fail_max_score": 1,
+      "condition_en": "Set measurable stand-down criteria, the deciding position and a demobilisation sequence",
+      "condition_ar": "تحديد معايير قابلة للقياس لإنهاء الاستجابة والمنصب صاحب القرار وتسلسل سحب الموارد",
+      "anchors": {
+        "0": {
+          "en": "No stand-down or recovery criteria (automatic fail)",
+          "ar": "لا توجد معايير لإنهاء الاستجابة أو التعافي (رسوب تلقائي)"
+        },
+        "1": {
+          "en": "Stand-down is mentioned without criteria (automatic fail)",
+          "ar": "يُذكر إنهاء الاستجابة دون معايير (رسوب تلقائي)"
+        },
+        "2": {
+          "en": "Stand-down criteria are described but are not measurable, or the deciding position is not named",
+          "ar": "تُوصف معايير إنهاء الاستجابة لكنها غير قابلة للقياس، أو لا يُسمّى المنصب صاحب القرار"
+        },
+        "3": {
+          "en": "Measurable stand-down criteria, the deciding position and a demobilisation sequence are stated",
+          "ar": "تُحدد معايير قابلة للقياس لإنهاء الاستجابة والمنصب صاحب القرار وتسلسل لسحب الموارد"
+        },
+        "4": {
+          "en": "As 3, with a post-event review required, its owner and its deadline",
+          "ar": "كما في 3، مع اشتراط مراجعة لاحقة للحدث وتحديد مسؤولها وموعدها"
+        }
+      }
+    },
+    {
+      "id": "8.3",
+      "domain": "8",
+      "text_en": "References the facility plans it depends on",
+      "text_ar": "تشير إلى خطط المنشآت التي تعتمد عليها",
+      "auto_fail_en": null,
+      "auto_fail_ar": null,
+      "auto_fail_max_score": null,
+      "condition_en": "Identify each facility plan this plan depends on by title or ID",
+      "condition_ar": "تحديد كل خطة منشأة تعتمد عليها هذه الخطة بعنوانها أو رقمها",
+      "anchors": {
+        "0": {
+          "en": "None",
+          "ar": "لا توجد"
+        },
+        "1": {
+          "en": "Says facilities have their own plans",
+          "ar": "تذكر أن للمنشآت خططها الخاصة"
+        },
+        "2": {
+          "en": "Describes reliance on facility plans without identifying them",
+          "ar": "تصف الاعتماد على خطط المنشآت دون تحديدها"
+        },
+        "3": {
+          "en": "Identifies each facility plan relied on by title or ID",
+          "ar": "تحدد كل خطة منشأة يُعتمد عليها بعنوانها أو رقمها"
+        },
+        "4": {
+          "en": "As 3, with each referenced plan's version and expiry checked as current",
+          "ar": "كما في 3، مع التحقق من سريان إصدار كل خطة مُشار إليها وتاريخ انتهائها"
+        }
+      }
+    },
+    {
+      "id": "8.4",
+      "domain": "8",
+      "text_en": "Names every facility it relies on, with its current score checked",
+      "text_ar": "تسمّي كل منشأة تعتمد عليها مع التحقق من درجتها الحالية",
+      "auto_fail_en": "A relied-on facility unnamed",
+      "auto_fail_ar": "منشأة يُعتمد عليها غير مسمّاة",
+      "auto_fail_max_score": 0,
+      "condition_en": "Name each relied-on facility and check its current score",
+      "condition_ar": "تسمية كل منشأة يُعتمد عليها والتحقق من درجتها الحالية",
+      "anchors": {
+        "0": {
+          "en": "Relied-on facilities are not named (automatic fail)",
+          "ar": "لا تُسمّى المنشآت التي يُعتمد عليها (رسوب تلقائي)"
+        },
+        "1": {
+          "en": "Some relied-on facilities are named",
+          "ar": "تُسمّى بعض المنشآت التي يُعتمد عليها"
+        },
+        "2": {
+          "en": "Every relied-on facility is named, but no current score is checked",
+          "ar": "تُسمّى كل المنشآت التي يُعتمد عليها دون التحقق من درجتها الحالية"
+        },
+        "3": {
+          "en": "Every relied-on facility is named and its current score is checked, with the check dated",
+          "ar": "تُسمّى كل المنشآت التي يُعتمد عليها ويُتحقق من درجتها الحالية مع تأريخ التحقق"
+        },
+        "4": {
+          "en": "As 3, and the plan states what it does if a facility's score falls below its band threshold",
+          "ar": "كما في 3، وتحدد الخطة ما تفعله إذا انخفضت درجة منشأة دون عتبة فئتها"
+        }
+      }
+    },
+    {
+      "id": "9.1",
+      "domain": "9",
+      "text_en": "States emergency spending and procurement authority",
+      "text_ar": "تحدد صلاحية الإنفاق والشراء في حالات الطوارئ",
+      "auto_fail_en": null,
+      "auto_fail_ar": null,
+      "auto_fail_max_score": null,
+      "condition_en": "State the authorising position, spending limits and the emergency procurement route",
+      "condition_ar": "تحديد المنصب المخوّل وحدود الإنفاق ومسار الشراء الطارئ",
+      "anchors": {
+        "0": {
+          "en": "Not addressed",
+          "ar": "لم تتناوله الخطة"
+        },
+        "1": {
+          "en": "Funding is mentioned",
+          "ar": "يُذكر التمويل"
+        },
+        "2": {
+          "en": "Emergency procurement is described without limits or the authorising position",
+          "ar": "يُوصف الشراء الطارئ دون حدود أو منصب مخوّل"
+        },
+        "3": {
+          "en": "States the authorising position, the spending limits and the procurement route",
+          "ar": "تحدد المنصب المخوّل وحدود الإنفاق ومسار الشراء"
+        },
+        "4": {
+          "en": "As 3, citing the financial delegation or regulation by reference",
+          "ar": "كما في 3، مع الإشارة إلى التفويض المالي أو اللائحة برقمها"
+        }
+      }
+    },
+    {
+      "id": "9.2",
+      "domain": "9",
+      "text_en": "Names current mutual-aid and supplier agreements",
+      "text_ar": "تسمّي اتفاقيات المساعدة المتبادلة والتوريد السارية",
+      "auto_fail_en": "Mutual aid with no agreement",
+      "auto_fail_ar": "مساعدة متبادلة دون اتفاقية",
+      "auto_fail_max_score": 1,
+      "auto_fail_applies_when": "relies_on_outside_help",
+      "auto_fail_note_en": "Applies only when the plan relies on mutual aid or outside suppliers.",
+      "auto_fail_note_ar": "يسري فقط عندما تعتمد الخطة على مساعدة متبادلة أو موردين خارجيين.",
+      "condition_en": "Identify every mutual-aid and supplier agreement relied on, with its expiry",
+      "condition_ar": "تحديد كل اتفاقية مساعدة متبادلة أو توريد يُعتمد عليها مع تاريخ انتهائها",
+      "anchors": {
+        "0": {
+          "en": "Mutual aid or suppliers are relied on, with no agreement addressed (automatic fail)",
+          "ar": "يُعتمد على مساعدة متبادلة أو موردين دون تناول أي اتفاقية (رسوب تلقائي)"
+        },
+        "1": {
+          "en": "Mutual aid or supply is relied on, but no agreement is identified (automatic fail)",
+          "ar": "يُعتمد على مساعدة متبادلة أو توريد دون تحديد أي اتفاقية (رسوب تلقائي)"
+        },
+        "2": {
+          "en": "Agreements are named by partner or title, but not identified by agreement reference",
+          "ar": "تُسمّى الاتفاقيات بالطرف أو العنوان دون تحديدها برقم الاتفاقية"
+        },
+        "3": {
+          "en": "Every mutual-aid or supplier arrangement relied on is identified by agreement reference",
+          "ar": "تُحدد كل ترتيبات المساعدة المتبادلة أو التوريد التي يُعتمد عليها برقم الاتفاقية"
+        },
+        "4": {
+          "en": "As 3, with each agreement's expiry date stated and current",
+          "ar": "كما في 3، مع ذكر تاريخ انتهاء كل اتفاقية وسريانها"
+        }
+      }
+    },
+    {
+      "id": "9.3",
+      "domain": "9",
+      "text_en": "Says what records are kept during the response",
+      "text_ar": "تحدد السجلات التي تُحفظ أثناء الاستجابة",
+      "auto_fail_en": null,
+      "auto_fail_ar": null,
+      "auto_fail_max_score": null,
+      "condition_en": "List the response records, who keeps each, the system used and the retention period",
+      "condition_ar": "سرد سجلات الاستجابة ومن يحفظ كلاً منها والنظام المستخدم ومدة الحفظ",
+      "anchors": {
+        "0": {
+          "en": "Not addressed",
+          "ar": "لم تتناوله الخطة"
+        },
+        "1": {
+          "en": "Record-keeping is mentioned",
+          "ar": "يُذكر حفظ السجلات"
+        },
+        "2": {
+          "en": "Records are described without who keeps them or where",
+          "ar": "تُوصف السجلات دون تحديد من يحفظها أو أين"
+        },
+        "3": {
+          "en": "Lists the records, who keeps each, the system used and the retention period",
+          "ar": "تسرد السجلات ومن يحفظ كلاً منها والنظام المستخدم ومدة الحفظ"
+        },
+        "4": {
+          "en": "As 3, with templates referenced and record-keeping audited after a past event",
+          "ar": "كما في 3، مع الإشارة إلى النماذج وتدقيق حفظ السجلات بعد حدث سابق"
+        }
+      }
+    },
+    {
+      "id": "10.1",
+      "domain": "10",
+      "text_en": "Names the plan's owner",
+      "text_ar": "تسمّي مالك الخطة",
+      "auto_fail_en": "No named owner",
+      "auto_fail_ar": "لا يوجد مالك مسمّى",
+      "auto_fail_max_score": 0,
+      "condition_en": "Name the owner position and its upkeep responsibilities",
+      "condition_ar": "تسمية المنصب المالك للخطة ومسؤولياته في تحديثها",
+      "anchors": {
+        "0": {
+          "en": "No owner (automatic fail)",
+          "ar": "لا يوجد مالك (رسوب تلقائي)"
+        },
+        "1": {
+          "en": "The owner is an organisation only",
+          "ar": "المالك جهة فقط"
+        },
+        "2": {
+          "en": "An owner position is named, without responsibilities for keeping the plan current",
+          "ar": "يُسمّى منصب مالك دون مسؤوليات عن تحديث الخطة"
+        },
+        "3": {
+          "en": "An owner position is named, with responsibilities for keeping the plan current",
+          "ar": "يُسمّى منصب مالك مع مسؤولياته عن تحديث الخطة"
+        },
+        "4": {
+          "en": "As 3, with the owner's acceptance of ownership recorded and dated",
+          "ar": "كما في 3، مع توثيق قبول المالك للملكية وتأريخه"
+        }
+      }
+    },
+    {
+      "id": "10.2",
+      "domain": "10",
+      "text_en": "Sets an expiry date and review triggers",
+      "text_ar": "تحدد تاريخ انتهاء الصلاحية ومحفزات المراجعة",
+      "auto_fail_en": "No expiry date",
+      "auto_fail_ar": "لا يوجد تاريخ انتهاء",
+      "auto_fail_max_score": 1,
+      "condition_en": "Set an expiry date and the events that trigger an earlier review",
+      "condition_ar": "تحديد تاريخ انتهاء الصلاحية والأحداث التي تستدعي مراجعة مبكرة",
+      "anchors": {
+        "0": {
+          "en": "No expiry date (automatic fail)",
+          "ar": "لا يوجد تاريخ انتهاء (رسوب تلقائي)"
+        },
+        "1": {
+          "en": "Says the plan \"will be reviewed periodically\", with no expiry date (automatic fail)",
+          "ar": "تذكر أن الخطة \"ستُراجع دورياً\" دون تاريخ انتهاء (رسوب تلقائي)"
+        },
+        "2": {
+          "en": "An expiry date is set, but no review triggers",
+          "ar": "يُحدد تاريخ انتهاء دون محفزات للمراجعة"
+        },
+        "3": {
+          "en": "An expiry date and review triggers (for example after an activation, an exercise or an organisational change) are stated",
+          "ar": "يُحدد تاريخ انتهاء ومحفزات للمراجعة (مثل ما بعد التفعيل أو التمرين أو التغيير التنظيمي)"
+        },
+        "4": {
+          "en": "As 3, with a review log showing the last review held on schedule",
+          "ar": "كما في 3، مع سجل مراجعات يبيّن أن آخر مراجعة أُجريت في موعدها"
+        }
+      }
+    },
+    {
+      "id": "10.3",
+      "domain": "10",
+      "text_en": "Includes a distribution list and version control",
+      "text_ar": "تتضمن قائمة توزيع وضبطاً للإصدارات",
+      "auto_fail_en": null,
+      "auto_fail_ar": null,
+      "auto_fail_max_score": null,
+      "condition_en": "Add a distribution list by position and a dated version history",
+      "condition_ar": "إضافة قائمة توزيع بالمناصب وسجل إصدارات مؤرخ",
+      "anchors": {
+        "0": {
+          "en": "Neither a distribution list nor version control",
+          "ar": "لا توجد قائمة توزيع ولا ضبط للإصدارات"
+        },
+        "1": {
+          "en": "Only one of the two is present",
+          "ar": "يوجد أحدهما فقط"
+        },
+        "2": {
+          "en": "Both are present but incomplete (no positions, or no change history)",
+          "ar": "كلاهما موجود لكنهما ناقصان (دون مناصب أو دون سجل للتغييرات)"
+        },
+        "3": {
+          "en": "Distribution by position and a version table with dates and changes",
+          "ar": "توزيع بالمناصب وجدول إصدارات بالتواريخ والتغييرات"
+        },
+        "4": {
+          "en": "As 3, with receipt of the current version acknowledged by recipients, recorded",
+          "ar": "كما في 3، مع توثيق إقرار المستلمين باستلام الإصدار الحالي"
+        }
+      }
+    },
+    {
+      "id": "10.4",
+      "domain": "10",
+      "text_en": "Keeps the Arabic and English versions consistent",
+      "text_ar": "تحافظ على اتساق النسختين العربية والإنجليزية",
+      "auto_fail_en": null,
+      "auto_fail_ar": null,
+      "auto_fail_max_score": null,
+      "condition_en": "Make the Arabic and English versions agree in every number, trigger and responsibility",
+      "condition_ar": "توحيد النسختين العربية والإنجليزية في كل رقم ومحفز ومسؤولية",
+      "anchors": {
+        "0": {
+          "en": "Only one language version exists",
+          "ar": "توجد نسخة بلغة واحدة فقط"
+        },
+        "1": {
+          "en": "Both versions exist but differ in numbers, triggers or responsibilities",
+          "ar": "توجد النسختان لكنهما تختلفان في الأرقام أو المحفزات أو المسؤوليات"
+        },
+        "2": {
+          "en": "Both versions exist; numbers agree, with minor differences in wording",
+          "ar": "توجد النسختان وتتفق الأرقام مع اختلافات طفيفة في الصياغة"
+        },
+        "3": {
+          "en": "Both versions agree in every number, trigger and responsibility, and the authoritative version is stated",
+          "ar": "تتفق النسختان في كل رقم ومحفز ومسؤولية مع تحديد النسخة المعتمدة"
+        },
+        "4": {
+          "en": "As 3, with a dated bilingual consistency check signed off",
+          "ar": "كما في 3، مع مراجعة اتساق ثنائية اللغة مؤرخة ومعتمدة"
+        }
+      }
+    },
+    {
+      "id": "10.5",
+      "domain": "10",
+      "text_en": "Sets a training and exercise schedule",
+      "text_ar": "تحدد جدولاً للتدريب والتمارين",
+      "auto_fail_en": null,
+      "auto_fail_ar": null,
+      "auto_fail_max_score": null,
+      "condition_en": "Set an exercise schedule with types, dates or frequency and participating positions",
+      "condition_ar": "وضع جدول للتمارين بأنواعها ومواعيدها أو دوريتها والمناصب المشاركة",
+      "anchors": {
+        "0": {
+          "en": "None",
+          "ar": "لا يوجد"
+        },
+        "1": {
+          "en": "Training is mentioned",
+          "ar": "يُذكر التدريب"
+        },
+        "2": {
+          "en": "Training or exercises are described, without dates or participants",
+          "ar": "يُوصف التدريب أو التمارين دون مواعيد أو مشاركين"
+        },
+        "3": {
+          "en": "A schedule gives exercise types, dates or frequency, and the participating positions",
+          "ar": "جدول يحدد أنواع التمارين ومواعيدها أو دوريتها والمناصب المشاركة"
+        },
+        "4": {
+          "en": "As 3, with findings from the last exercise and the actions taken referenced",
+          "ar": "كما في 3، مع الإشارة إلى نتائج آخر تمرين والإجراءات المتخذة بشأنها"
+        }
+      }
+    }
+  ]
+}

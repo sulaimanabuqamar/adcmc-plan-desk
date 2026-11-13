@@ -1,0 +1,166 @@
+{
+  "plan_id": "PLN-CHM-012",
+  "version": "1.3",
+  "title_ar": "خطة مواجهة تسرب المنتجات في محطة الوقود الساحلية",
+  "title_en": "Coastal Fuel Terminal Product Release Plan",
+  "language": "en",
+  "risk_id": "RSK-CHM-012",
+  "approval_status": "approved",
+  "owner": "Terminal Manager, Coastal Fuel Terminal",
+  "expiry": "2027-11-30",
+  "drafted_by_model": null,
+  "sections": [
+    {
+      "section_ref": "1.1",
+      "heading": "Purpose",
+      "text": "This plan sets out how the Coastal Fuel Terminal (AST-0010) and the city respond to a large release of fuel from a storage tank or pipeline at the terminal, caused by equipment failure or tank overfill, with the risk of a vapour cloud, fire or spill to sea. It answers risk register entry RSK-CHM-012, \"Release of more than 50 m³ of gasoline or diesel from a tank or pipeline at the Coastal Fuel Terminal, with vapour drift towards District 2\", rated High. The tolerable impact is no public exposure above the vapour action level and no product reaching the sea."
+    },
+    {
+      "section_ref": "1.2",
+      "heading": "Scope and scenario",
+      "text": "Hazard: release of gasoline or diesel and its vapour, and any resulting fire. Area: the terminal site and a 2 km zone around it, covering parts of Districts 1 and 2. Population: about 21,000 residents and 1,800 workers in the zone. Time frame: from the first alarm until the site is declared safe, for up to 72 hours. Phases: release and alarm (first 30 minutes); containment (up to 6 hours); clean-up (up to 72 hours). Knock-on hazards, from the terminal safety case of 2025: vapour reaching the Coastal Road, handled by the Police Traffic Operations Commander through road closure; fire spreading to the next tank, handled by the Civil Defence Incident Officer with cooling water; and product reaching the sea near the desalination intake, handled by the Terminal Manager with booms and an alert to the Plant Manager of Al Sahil Desalination Plant (AST-0001)."
+    },
+    {
+      "section_ref": "1.3",
+      "heading": "Legal basis and standards",
+      "text": "This plan is issued under Madinat Al Sahil Emergency Management Regulation No. 4 of 2022, Article 12 and Article 19 (evacuation and shelter orders), held by the Emergency Management Office, and Hazardous Installations Regulation No. 8 of 2019, Article 16 (operator emergency duties), held by the terminal operator. Both were reviewed by the Emergency Management Office legal adviser on 12 October 2025. Binding standards: the national emergency management standard, 2024 edition, for all entities; and the national major-hazard installations standard, 2021 edition, for the terminal operator. Delegation: on a Level 2 declaration the Director General of the Emergency Management Office delegates the Article 19 power to order sheltering in place to the Civil Defence Incident Officer."
+    },
+    {
+      "section_ref": "1.4",
+      "heading": "Planning assumptions",
+      "text": "(a) Tank overfill protection stops filling within 2 minutes of a high-level alarm. (b) The terminal foam stock covers the largest tank fire for 60 minutes. (c) Vapour drifts inland with the afternoon sea breeze. (d) Booms can be laid across the terminal outfall within 45 minutes."
+    },
+    {
+      "section_ref": "2",
+      "heading": "Mission",
+      "text": "The terminal operator and Civil Defence, with the entities in Section 4, will stop the release, keep the public below the vapour action level, keep product out of the sea and make the site safe within 72 hours."
+    },
+    {
+      "section_ref": "3.1",
+      "heading": "Activation levels and triggers",
+      "text": "Level 1 (Site Alert) is declared by the Terminal Shift Supervisor on any release of more than 1 m³ inside a bund. Level 2 (Site Emergency) is declared by the Terminal Manager on any release of more than 50 m³, any vapour reading above 10% of the lower explosive limit at the fence, or any fire. Level 3 (Off-site Emergency) is declared by the Civil Defence Incident Officer when vapour readings outside the fence exceed the action level or product reaches the sea. Level 1 mobilises the terminal response team; Level 2 brings Civil Defence and Police to the site and opens the Emergency Operations Centre; Level 3 starts public sheltering or evacuation."
+    },
+    {
+      "section_ref": "3.2",
+      "heading": "Notification and escalation",
+      "text": "The Terminal Shift Supervisor notifies Civil Defence control and the Emergency Management Office Duty Officer within 5 minutes of a Level 2 declaration by direct line, followed by the city crisis information system. At Level 3 the Emergency Management Office Duty Officer notifies Police, the Health Authority, the Water Utility and the Port within 15 minutes. National escalation: the Director General of the Emergency Management Office notifies the national emergency authority duty desk within 30 minutes when more than 2,000 people must shelter or evacuate, or product reaches the sea; this threshold is set out in the written notification agreement NA-EMO-2024-02 with the national emergency authority."
+    },
+    {
+      "section_ref": "3.3",
+      "heading": "Phase 1: Alarm and first actions",
+      "text": "On a high-level or gas alarm the Terminal Shift Supervisor stops all transfers within 2 minutes, closes the remote isolation valves and sends the terminal response team with foam tenders (RES-0482). Within 10 minutes the Terminal Manager confirms the release size and declares the level."
+    },
+    {
+      "section_ref": "3.4",
+      "heading": "Phase 2: Containment",
+      "text": "Civil Defence crews arrive within 15 minutes and take incident command at the scene from the Terminal Manager, recorded on the scene log. The Civil Defence Incident Officer decides between sheltering in place and evacuation using the vapour readings from the Health Authority air-monitoring team (RES-0483): shelter below 2 times the action level, evacuate above it. Police close the Coastal Road within 20 minutes of Level 3. The Terminal Manager lays booms (RES-0484) across the outfall within 45 minutes."
+    },
+    {
+      "section_ref": "3.5",
+      "heading": "Phase 3: Clean-up and prolonged response",
+      "text": "If the release is not contained within 6 hours, the Civil Defence Incident Officer requests foam and crews from neighbouring civil defence services under mutual-aid agreement MAA-CD-2023-05, and crews rotate every 4 hours. The terminal operator's contractor removes product and contaminated soil under supply agreement SUP-TRM-2025-01, starting within 12 hours."
+    },
+    {
+      "section_ref": "3.6",
+      "heading": "Phase 4: Recovery and stand-down",
+      "text": "The Civil Defence Incident Officer stands the response down when vapour readings stay below 1% of the lower explosive limit for 2 hours and the release is stopped. Residents return when the Health Authority confirms air quality. Recovery priorities: the Coastal Road reopened within 6 hours of stand-down, by Police; fuel deliveries to the Power Station restarted within 24 hours, by the Terminal Manager. Crews are released in the reverse order of arrival."
+    },
+    {
+      "section_ref": "4.1",
+      "heading": "Lead entity",
+      "text": "The terminal operator leads on site until Civil Defence arrives; Civil Defence then leads the response, as designated by Hazardous Installations Regulation No. 8 of 2019, Article 22. The Civil Defence Incident Officer exercises the lead at the scene."
+    },
+    {
+      "section_ref": "4.2",
+      "heading": "Support entities and tasks",
+      "text": "Emergency Management Office: Emergency Operations Centre within 1 hour of Level 2 and public warning. Al Sahil Police: closes the Coastal Road within 20 minutes of Level 3 and controls evacuation. Al Sahil Health Authority: air monitoring at the fence within 30 minutes and medical advice. Al Sahil Water Utility: closes the desalination intake if product nears it. Al Sahil Port: holds vessel movements near the terminal berth. Each entity confirmed these tasks in writing in the terminal emergency agreements signed in October 2025."
+    },
+    {
+      "section_ref": "4.3",
+      "heading": "Positions and deputies",
+      "text": "Terminal Shift Supervisor (deputy: Control Room Operator); Terminal Manager (deputy: Operations Superintendent); Civil Defence Incident Officer (deputy: Deputy Incident Officer); Emergency Management Office Duty Officer (deputy: Assistant Duty Officer); Emergency Operations Centre Manager (deputy: Duty Emergency Planning Officer); Police Traffic Operations Commander (deputy: Duty Traffic Officer); Health Authority Air Monitoring Lead (deputy: Environmental Health Officer); Plant Manager, Al Sahil Desalination Plant (deputy: Shift Operations Superintendent)."
+    },
+    {
+      "section_ref": "4.4",
+      "heading": "Authority to commit resources",
+      "text": "The Terminal Manager commits terminal foam, tenders and booms. The Civil Defence Incident Officer commits Civil Defence crews and requests mutual aid. The Emergency Operations Centre Manager commits shelters and buses."
+    },
+    {
+      "section_ref": "5.1",
+      "heading": "Coordination points",
+      "text": "A scene coordination point at the terminal gate is run by the Civil Defence Incident Officer, with the Terminal Manager, the Police Traffic Operations Commander and the Health Authority Air Monitoring Lead, meeting every hour. From Level 2 the Emergency Operations Centre Manager chairs a meeting every 3 hours."
+    },
+    {
+      "section_ref": "5.2",
+      "heading": "Link to the national emergency authority",
+      "text": "The Emergency Management Office National Liaison Officer sends situation reports to the national emergency authority duty desk every 3 hours from Level 3."
+    },
+    {
+      "section_ref": "6.1",
+      "heading": "Finance and procurement",
+      "text": "The Terminal Manager may approve emergency spending up to AED 2 million under Financial Delegation FD-TRM-07 of the terminal operator; the Emergency Operations Centre Manager may approve city spending up to AED 1 million under the Emergency Management Office procurement regulation, Article 9."
+    },
+    {
+      "section_ref": "6.2",
+      "heading": "Resources and agreements",
+      "text": "Needs and availability are in Annex B. Agreements: mutual aid from neighbouring civil defence services under MAA-CD-2023-05, valid until 31 December 2027; clean-up contractor under SUP-TRM-2025-01, valid until 30 April 2027."
+    },
+    {
+      "section_ref": "6.3",
+      "heading": "Records",
+      "text": "The Civil Defence Incident Officer keeps the scene log; the Emergency Operations Centre Information Manager keeps the decision log and the air-monitoring results in the city crisis information system for 10 years."
+    },
+    {
+      "section_ref": "7.1",
+      "heading": "Communications plan",
+      "text": "The scene coordination point reports to the Emergency Operations Centre every hour by emergency radio, with satellite phones as backup. The Terminal Manager sends release estimates every 30 minutes."
+    },
+    {
+      "section_ref": "7.2",
+      "heading": "Public warning and media",
+      "text": "The Head of Emergency Communications drafts warnings and the Emergency Operations Centre Manager approves them. At Level 3 warnings go to the 2 km zone by the city emergency SMS alert system, sirens at the terminal fence and radio. Pre-scripted lines: shelter, \"Go indoors, close windows and switch off air conditioning\"; evacuate, \"Leave the area now towards the city centre\". Both messages were tested in the terminal off-site exercise of 14 May 2025, when 92% of residents in the zone received the SMS within 5 minutes."
+    },
+    {
+      "section_ref": "7.3",
+      "heading": "Vulnerable people and non-Arabic speakers",
+      "text": "Police door-to-door teams visit the 2 schools and the clinic in the zone at Level 3. Warnings are issued in Arabic, English, Urdu and Hindi by the Head of Emergency Communications."
+    },
+    {
+      "section_ref": "8.1",
+      "heading": "Ownership, approval and review",
+      "text": "Plan owner: Terminal Manager, Coastal Fuel Terminal, who keeps the plan current and reports on it each year to the Emergency Management Office. The owner accepted ownership on 1 November 2025. Approved by the Director General of the Emergency Management Office on 25 November 2025. This plan expires on 30 November 2027 and is reviewed after any Level 2 or Level 3 event, after each exercise, or after a change to the terminal layout. The review log shows the last review on 3 November 2025, as scheduled."
+    },
+    {
+      "section_ref": "8.2",
+      "heading": "Distribution and version control",
+      "text": "Distribution by position is in Annex D. Versions: 1.0 (2021); 1.2 (2023); 1.3 (25 November 2025) updated after the off-site exercise of 14 May 2025."
+    },
+    {
+      "section_ref": "8.3",
+      "heading": "Training and exercises",
+      "text": "An on-site drill each quarter for the terminal response team, and an off-site exercise each May with Civil Defence, Police, the Health Authority and the Emergency Operations Centre Manager."
+    }
+  ],
+  "annexes": [
+    {
+      "annex_ref": "A",
+      "heading": "Contacts",
+      "text": "Terminal control room, staffed at all times by the Terminal Shift Supervisor; Civil Defence control; the Emergency Management Office Duty Officer. Numbers are held in the city emergency contact directory."
+    },
+    {
+      "annex_ref": "B",
+      "heading": "Resources",
+      "text": "Foam tenders: need 3, available 3 (RES-0482). Air-monitoring teams: need 2, available 2 (RES-0483). Oil booms: need 600 m, available 400 m (RES-0484), shortfall of 200 m in the containment phase; the Terminal Manager will buy 200 m under SUP-TRM-2025-01 by 31 March 2027. Evacuation buses: need 10, available 30 (RES-0463)."
+    },
+    {
+      "annex_ref": "C",
+      "heading": "Facilities relied on",
+      "text": "AST-0010 Coastal Fuel Terminal (site of the hazard); AST-0001 Al Sahil Desalination Plant (intake protection; facility plan PLN-WTR-001); AST-0011 Al Sahil Power Station (fuel deliveries; facility plan PLN-PWR-005). Current scores checked against the facility score records on 10 November 2025."
+    },
+    {
+      "annex_ref": "D",
+      "heading": "Distribution list",
+      "text": "Terminal Manager; Terminal Shift Supervisors; Civil Defence Incident Officers; Emergency Operations Centre Manager; Police Traffic Operations Commander; Health Authority Air Monitoring Lead; Plant Manager, Al Sahil Desalination Plant; Harbour Master, Al Sahil Port."
+    }
+  ]
+}

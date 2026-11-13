@@ -1,0 +1,432 @@
+[
+  {
+    "resource_id": "RES-0417",
+    "owner": "Al Sahil Water Utility",
+    "type": "Potable water tanker delivery, Water Utility fleet (70 tankers)",
+    "quantity": 10500,
+    "unit": "m3/day",
+    "location": "Water Utility depot, District 5",
+    "readiness": "ready",
+    "last_verified": "2026-08-14"
+  },
+  {
+    "resource_id": "RES-0418",
+    "owner": "Al Sahil Haulage Company (agreement SUP-WU-2024-11)",
+    "type": "Potable water tanker delivery, contracted fleet (60 tankers)",
+    "quantity": 9000,
+    "unit": "m3/day",
+    "location": "Al Sahil Haulage yard, District 7",
+    "readiness": "ready",
+    "last_verified": "2026-07-30"
+  },
+  {
+    "resource_id": "RES-0419",
+    "owner": "Al Sahil Water Utility",
+    "type": "Potable water tanker delivery, reserve fleet (48 tankers)",
+    "quantity": 7200,
+    "unit": "m3/day",
+    "location": "Water Utility depot, District 11",
+    "readiness": "ready",
+    "last_verified": "2026-08-14"
+  },
+  {
+    "resource_id": "RES-0420",
+    "owner": "Civil Defence",
+    "type": "Potable water tanker delivery, Civil Defence bowsers (32 units, 10 under maintenance)",
+    "quantity": 4800,
+    "unit": "m3/day",
+    "location": "Civil Defence central station",
+    "readiness": "limited",
+    "last_verified": "2026-06-02"
+  },
+  {
+    "resource_id": "RES-0421",
+    "owner": "Al Sahil Water Utility",
+    "type": "Bottled drinking water stock",
+    "quantity": 600000,
+    "unit": "litre",
+    "location": "Water Utility warehouse, District 5",
+    "readiness": "ready",
+    "last_verified": "2026-09-01"
+  },
+  {
+    "resource_id": "RES-0425",
+    "owner": "Al Sahil Water Utility",
+    "type": "Mobile pumps for tanker filling points",
+    "quantity": 12,
+    "unit": "unit",
+    "location": "Water Utility depot, District 5",
+    "readiness": "ready",
+    "last_verified": "2026-08-14"
+  },
+  {
+    "resource_id": "RES-0426",
+    "owner": "Al Sahil Water Utility",
+    "type": "Tanker filling points (hydrant sites)",
+    "quantity": 8,
+    "unit": "site",
+    "location": "Districts 2, 4, 5, 7, 9, 11, 12, 14",
+    "readiness": "ready",
+    "last_verified": "2026-05-20"
+  },
+  {
+    "resource_id": "RES-0430",
+    "owner": "Al Sahil Municipality",
+    "type": "Cooling centres in public buildings (combined capacity 3,600 people)",
+    "quantity": 12,
+    "unit": "centre",
+    "location": "Districts 1 to 14",
+    "readiness": "ready",
+    "last_verified": "2026-04-10"
+  },
+  {
+    "resource_id": "RES-0435",
+    "owner": "Al Sahil Health Authority",
+    "type": "Community outreach teams for home welfare visits",
+    "quantity": 22,
+    "unit": "team",
+    "location": "District health centres",
+    "readiness": "ready",
+    "last_verified": "2026-04-10"
+  },
+  {
+    "resource_id": "RES-0436",
+    "owner": "Madinat Al Sahil Emergency Management Office",
+    "type": "Interpreters on call (Urdu, Hindi, Malayalam, Tagalog, Bengali)",
+    "quantity": 14,
+    "unit": "person",
+    "location": "On call",
+    "readiness": "ready",
+    "last_verified": "2026-03-15"
+  },
+  {
+    "resource_id": "RES-0440",
+    "owner": "Al Sahil Health Authority",
+    "type": "Emergency ambulances",
+    "quantity": 40,
+    "unit": "vehicle",
+    "location": "Ambulance stations, citywide",
+    "readiness": "ready",
+    "last_verified": "2026-09-05"
+  },
+  {
+    "resource_id": "RES-0445",
+    "owner": "Madinat Al Sahil Emergency Management Office",
+    "type": "Mobile diesel generators, 500 kVA",
+    "quantity": 8,
+    "unit": "unit",
+    "location": "Emergency Management Office logistics yard",
+    "readiness": "ready",
+    "last_verified": "2026-04-10"
+  },
+  {
+    "resource_id": "RES-0450",
+    "owner": "Al Sahil Health Authority",
+    "type": "Hospital surge beds (both hospitals combined)",
+    "quantity": 60,
+    "unit": "bed",
+    "location": "Al Sahil General Hospital and Al Sahil East Hospital",
+    "readiness": "ready",
+    "last_verified": "2026-04-10"
+  },
+  {
+    "resource_id": "RES-0451",
+    "owner": "Al Sahil Health Authority",
+    "type": "Field treatment unit with 40 trolleys",
+    "quantity": 1,
+    "unit": "unit",
+    "location": "Al Sahil General Hospital",
+    "readiness": "ready",
+    "last_verified": "2025-11-20"
+  },
+  {
+    "resource_id": "RES-0453",
+    "owner": "Al Sahil Health Authority",
+    "type": "Hospital standby generators",
+    "quantity": 6,
+    "unit": "unit",
+    "location": "Al Sahil General Hospital (4) and Al Sahil East Hospital (2)",
+    "readiness": "ready",
+    "last_verified": "2025-11-20"
+  },
+  {
+    "resource_id": "RES-0454",
+    "owner": "Al Sahil Health Authority",
+    "type": "Medical oxygen reserve",
+    "quantity": 5,
+    "unit": "days at surge demand",
+    "location": "Hospital oxygen stores",
+    "readiness": "ready",
+    "last_verified": "2025-11-20"
+  },
+  {
+    "resource_id": "RES-0460",
+    "owner": "Al Sahil Municipality",
+    "type": "Sandbags, filled",
+    "quantity": 50000,
+    "unit": "bag",
+    "location": "Municipality coastal works depot",
+    "readiness": "ready",
+    "last_verified": "2025-10-01"
+  },
+  {
+    "resource_id": "RES-0461",
+    "owner": "Al Sahil Municipality",
+    "type": "Dewatering and drainage pumps",
+    "quantity": 18,
+    "unit": "unit",
+    "location": "Municipality drainage depot",
+    "readiness": "ready",
+    "last_verified": "2025-10-01"
+  },
+  {
+    "resource_id": "RES-0462",
+    "owner": "Al Sahil Municipality",
+    "type": "Temporary flood barriers",
+    "quantity": 4,
+    "unit": "km",
+    "location": "Municipality coastal works depot",
+    "readiness": "ready",
+    "last_verified": "2025-10-01"
+  },
+  {
+    "resource_id": "RES-0463",
+    "owner": "Madinat Al Sahil Emergency Management Office",
+    "type": "Evacuation buses (Al Sahil Transport Company, agreement SUP-EMO-2025-08)",
+    "quantity": 30,
+    "unit": "bus",
+    "location": "Transport Company depot, District 6",
+    "readiness": "ready",
+    "last_verified": "2025-10-15"
+  },
+  {
+    "resource_id": "RES-0464",
+    "owner": "Madinat Al Sahil Emergency Management Office",
+    "type": "Emergency shelters (combined capacity 12,000 people)",
+    "quantity": 6,
+    "unit": "site",
+    "location": "Districts 3, 6, 8, 10, 13, 14",
+    "readiness": "ready",
+    "last_verified": "2025-10-15"
+  },
+  {
+    "resource_id": "RES-0466",
+    "owner": "Civil Defence",
+    "type": "Search and rescue teams",
+    "quantity": 4,
+    "unit": "team",
+    "location": "Civil Defence central and inland stations",
+    "readiness": "ready",
+    "last_verified": "2025-10-15"
+  },
+  {
+    "resource_id": "RES-0467",
+    "owner": "Al Sahil Municipality",
+    "type": "Road closure barrier sets for wadi crossings",
+    "quantity": 6,
+    "unit": "set",
+    "location": "Municipality drainage depot",
+    "readiness": "ready",
+    "last_verified": "2025-10-01"
+  },
+  {
+    "resource_id": "RES-0470",
+    "owner": "Al Sahil Electricity Company",
+    "type": "Diesel reserve for emergency generators",
+    "quantity": 900000,
+    "unit": "litre",
+    "location": "Electricity Company fuel store",
+    "readiness": "ready",
+    "last_verified": "2026-01-10"
+  },
+  {
+    "resource_id": "RES-0471",
+    "owner": "Al Sahil Electricity Company",
+    "type": "Mobile substations",
+    "quantity": 2,
+    "unit": "unit",
+    "location": "Electricity Company central yard",
+    "readiness": "ready",
+    "last_verified": "2026-01-10"
+  },
+  {
+    "resource_id": "RES-0480",
+    "owner": "Madinat Al Sahil Emergency Management Office",
+    "type": "Satellite phones",
+    "quantity": 40,
+    "unit": "handset",
+    "location": "Emergency Management Office store",
+    "readiness": "ready",
+    "last_verified": "2025-06-30"
+  },
+  {
+    "resource_id": "RES-0481",
+    "owner": "Madinat Al Sahil Emergency Management Office",
+    "type": "Spare emergency radio sets",
+    "quantity": 60,
+    "unit": "set",
+    "location": "Emergency Management Office store",
+    "readiness": "ready",
+    "last_verified": "2025-06-30"
+  },
+  {
+    "resource_id": "RES-0482",
+    "owner": "Coastal Fuel Terminal",
+    "type": "Foam tenders",
+    "quantity": 3,
+    "unit": "vehicle",
+    "location": "Coastal Fuel Terminal fire station",
+    "readiness": "ready",
+    "last_verified": "2025-10-20"
+  },
+  {
+    "resource_id": "RES-0483",
+    "owner": "Al Sahil Health Authority",
+    "type": "Air-monitoring teams",
+    "quantity": 2,
+    "unit": "team",
+    "location": "Environmental health laboratory",
+    "readiness": "ready",
+    "last_verified": "2025-10-20"
+  },
+  {
+    "resource_id": "RES-0484",
+    "owner": "Al Sahil Port",
+    "type": "Oil containment booms",
+    "quantity": 400,
+    "unit": "m",
+    "location": "Port marine services base",
+    "readiness": "ready",
+    "last_verified": "2025-10-20"
+  },
+  {
+    "resource_id": "RES-0485",
+    "owner": "Madinat Al Sahil Emergency Management Office",
+    "type": "Road fuel tankers available for emergency haulage",
+    "quantity": 45,
+    "unit": "vehicle",
+    "location": "Contracted haulier yards",
+    "readiness": "ready",
+    "last_verified": "2025-07-15"
+  },
+  {
+    "resource_id": "RES-0486",
+    "owner": "Coastal Fuel Terminal",
+    "type": "Terminal fuel stock (gasoline and diesel), normal level",
+    "quantity": 42000,
+    "unit": "m3",
+    "location": "Coastal Fuel Terminal tank farm",
+    "readiness": "ready",
+    "last_verified": "2025-07-15"
+  },
+  {
+    "resource_id": "RES-0487",
+    "owner": "Madinat Al Sahil Emergency Management Office",
+    "type": "Filling stations reserved for emergency vehicles",
+    "quantity": 4,
+    "unit": "station",
+    "location": "Districts 2, 5, 9, 12",
+    "readiness": "ready",
+    "last_verified": "2025-07-15"
+  },
+  {
+    "resource_id": "RES-0488",
+    "owner": "Al Sahil Police",
+    "type": "Traffic patrol vehicles",
+    "quantity": 24,
+    "unit": "vehicle",
+    "location": "Police traffic bases",
+    "readiness": "ready",
+    "last_verified": "2025-12-01"
+  },
+  {
+    "resource_id": "RES-0490",
+    "owner": "Madinat Al Sahil Emergency Management Office",
+    "type": "City strategic food reserve",
+    "quantity": 7,
+    "unit": "days of city demand",
+    "location": "Strategic reserve warehouses",
+    "readiness": "ready",
+    "last_verified": "2026-01-25"
+  },
+  {
+    "resource_id": "RES-0491",
+    "owner": "Al Sahil Port",
+    "type": "Channel survey vessel",
+    "quantity": 1,
+    "unit": "vessel",
+    "location": "Port marine services base",
+    "readiness": "ready",
+    "last_verified": "2026-01-25"
+  },
+  {
+    "resource_id": "RES-0492",
+    "owner": "Al Sahil Port",
+    "type": "Harbour tugs",
+    "quantity": 4,
+    "unit": "vessel",
+    "location": "Port tug berth",
+    "readiness": "ready",
+    "last_verified": "2026-01-25"
+  },
+  {
+    "resource_id": "RES-0494",
+    "owner": "Al Sahil International Airport",
+    "type": "Passenger rest-area places in the terminal",
+    "quantity": 4500,
+    "unit": "place",
+    "location": "Airport terminal",
+    "readiness": "ready",
+    "last_verified": "2025-09-30"
+  },
+  {
+    "resource_id": "RES-0495",
+    "owner": "Al Sahil International Airport",
+    "type": "Blanket and water sets for stranded passengers",
+    "quantity": 5000,
+    "unit": "set",
+    "location": "Airport stores",
+    "readiness": "ready",
+    "last_verified": "2025-09-30"
+  },
+  {
+    "resource_id": "RES-0496",
+    "owner": "Al Sahil Water Utility",
+    "type": "Replacement pump motors for the Central Pump Station",
+    "quantity": 1,
+    "unit": "unit",
+    "location": "Central Pump Station store",
+    "readiness": "ready",
+    "last_verified": "2026-02-01"
+  },
+  {
+    "resource_id": "RES-0497",
+    "owner": "Al Sahil Municipality",
+    "type": "Mosquito surveillance traps",
+    "quantity": 400,
+    "unit": "trap",
+    "location": "Municipality vector control unit",
+    "readiness": "ready",
+    "last_verified": "2025-04-20"
+  },
+  {
+    "resource_id": "RES-0498",
+    "owner": "Al Sahil Municipality",
+    "type": "Vector control spraying teams",
+    "quantity": 10,
+    "unit": "team",
+    "location": "Municipality vector control unit",
+    "readiness": "ready",
+    "last_verified": "2025-04-20"
+  },
+  {
+    "resource_id": "RES-0499",
+    "owner": "Al Sahil Health Authority",
+    "type": "Dengue rapid test kits",
+    "quantity": 3000,
+    "unit": "kit",
+    "location": "Public health laboratory",
+    "readiness": "ready",
+    "last_verified": "2025-04-20"
+  }
+]

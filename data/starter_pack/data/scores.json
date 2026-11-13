@@ -1,0 +1,2772 @@
+[
+  {
+    "asset_id": "AST-0001",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 71,
+    "score_exact": 70.9,
+    "band": "High",
+    "override_applied": false,
+    "confidence": "B",
+    "pillars": {
+      "T": 5.58,
+      "V": 6.5,
+      "R": 6.94,
+      "C": 10
+    },
+    "drivers": [
+      {
+        "factor": "Single point of failure",
+        "kind": "weakness",
+        "effect": 10.3
+      },
+      {
+        "factor": "No long-lead spares on site",
+        "kind": "weakness",
+        "effect": 4.7
+      },
+      {
+        "factor": "Recovery time objective beyond maximum tolerable disruption",
+        "kind": "weakness",
+        "effect": 4.7
+      }
+    ],
+    "levers": [
+      {
+        "measure": "Second intake path",
+        "score_after": 60.5
+      },
+      {
+        "measure": "Long-lead spares on site",
+        "score_after": 66.2
+      },
+      {
+        "measure": "Storage raised to three days",
+        "score_after": 67.8
+      }
+    ],
+    "trend": {
+      "d7": null,
+      "d30": 19,
+      "d90": 19
+    },
+    "dependent_plans": [
+      "PLN-HEAT-002",
+      "PLN-HLT-004",
+      "PLN-WTR-001"
+    ],
+    "review": {
+      "proposed_checkup": true,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:448dc92666dc36f1bbfd233cd5f20d40126d653704c77a286eb5d8f0e61ef3dc",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0002",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 74,
+    "score_exact": 74.5,
+    "band": "High",
+    "override_applied": false,
+    "confidence": "C",
+    "pillars": {
+      "T": 5.98,
+      "V": 6.17,
+      "R": 8.33,
+      "C": 10
+    },
+    "drivers": [
+      {
+        "factor": "Only partial redundancy",
+        "kind": "weakness",
+        "effect": 6.3
+      },
+      {
+        "factor": "Buffer below target",
+        "kind": "weakness",
+        "effect": 4.0
+      },
+      {
+        "factor": "Recovery time objective beyond maximum tolerable disruption",
+        "kind": "weakness",
+        "effect": 4.0
+      }
+    ],
+    "levers": [
+      {
+        "measure": "Spare transformer held for Substation A",
+        "score_after": 74.5
+      }
+    ],
+    "trend": {
+      "d7": null,
+      "d30": 13,
+      "d90": 27
+    },
+    "dependent_plans": [
+      "PLN-FLD-003",
+      "PLN-HEAT-002",
+      "PLN-HLT-004",
+      "PLN-PWR-005",
+      "PLN-WTR-001"
+    ],
+    "review": {
+      "proposed_checkup": true,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:83b837ce5d824c57e080b50ae94b75dcad8c7b114edbac5e56923a28517caa00",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0003",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 59,
+    "score_exact": 58.8,
+    "band": "Elevated",
+    "override_applied": false,
+    "confidence": "B",
+    "pillars": {
+      "T": 5.98,
+      "V": 4.0,
+      "R": 5.0,
+      "C": 10
+    },
+    "drivers": [
+      {
+        "factor": "Only partial redundancy",
+        "kind": "weakness",
+        "effect": 8.4
+      },
+      {
+        "factor": "No long-lead spares on site",
+        "kind": "weakness",
+        "effect": 5.7
+      },
+      {
+        "factor": "Not fully exercised in 24 months",
+        "kind": "weakness",
+        "effect": 5.7
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 11,
+      "d90": 22
+    },
+    "dependent_plans": [
+      "PLN-HEAT-002",
+      "PLN-HLT-004",
+      "PLN-PWR-005",
+      "PLN-WTR-001"
+    ],
+    "review": {
+      "proposed_checkup": false,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:e8dc805e3c9d4ed2ea8a415ad9a7e3c9863e65938e93e539fc4a4349d7c4d679",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0004",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 66,
+    "score_exact": 66.1,
+    "band": "High",
+    "override_applied": false,
+    "confidence": "B",
+    "pillars": {
+      "T": 5.98,
+      "V": 4.25,
+      "R": 7.5,
+      "C": 10
+    },
+    "drivers": [
+      {
+        "factor": "No long-lead spares on site",
+        "kind": "weakness",
+        "effect": 4.0
+      },
+      {
+        "factor": "Recovery time objective beyond maximum tolerable disruption",
+        "kind": "weakness",
+        "effect": 4.0
+      },
+      {
+        "factor": "No current approved protection plan",
+        "kind": "weakness",
+        "effect": 4.0
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 12,
+      "d90": 24
+    },
+    "dependent_plans": [],
+    "review": {
+      "proposed_checkup": true,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:e0c431648d65ea0bf2d35242235c7cff1d19ff13ff7e109f07f85074f0185894",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0005",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 67,
+    "score_exact": 67.0,
+    "band": "High",
+    "override_applied": false,
+    "confidence": "C",
+    "pillars": {
+      "T": 5.98,
+      "V": 7.2,
+      "R": 5.83,
+      "C": 8
+    },
+    "drivers": [
+      {
+        "factor": "Single point of failure",
+        "kind": "weakness",
+        "effect": 10.1
+      },
+      {
+        "factor": "No long-lead spares on site",
+        "kind": "weakness",
+        "effect": 5.4
+      },
+      {
+        "factor": "Not fully exercised in 24 months",
+        "kind": "weakness",
+        "effect": 5.4
+      }
+    ],
+    "levers": [
+      {
+        "measure": "Standby pump set at the Central Pump Station",
+        "score_after": 56.9
+      }
+    ],
+    "trend": {
+      "d7": null,
+      "d30": 13,
+      "d90": 25
+    },
+    "dependent_plans": [
+      "PLN-PWR-005"
+    ],
+    "review": {
+      "proposed_checkup": true,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:22b3d21d331fdb6b8c4522441500037a05e647d34ed3bd7a803ac513410eeb7e",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0006",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 51,
+    "score_exact": 51.0,
+    "band": "Elevated",
+    "override_applied": false,
+    "confidence": "C",
+    "pillars": {
+      "T": 2.7,
+      "V": 4.3,
+      "R": 5.83,
+      "C": 10
+    },
+    "drivers": [
+      {
+        "factor": "Only partial redundancy",
+        "kind": "weakness",
+        "effect": 6.3
+      },
+      {
+        "factor": "No long-lead spares on site",
+        "kind": "weakness",
+        "effect": 4.1
+      },
+      {
+        "factor": "Buffer below target",
+        "kind": "weakness",
+        "effect": 4.1
+      }
+    ],
+    "levers": [
+      {
+        "measure": "Hospital water storage raised to target",
+        "score_after": 46.9
+      }
+    ],
+    "trend": {
+      "d7": null,
+      "d30": 4,
+      "d90": 1
+    },
+    "dependent_plans": [
+      "PLN-HEAT-002",
+      "PLN-HLT-004",
+      "PLN-WTR-001"
+    ],
+    "review": {
+      "proposed_checkup": false,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:e80e8a938e7146e6ed581849d41aea2b9c5e4d2fbcbab182840d4c343f70664d",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0007",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 43,
+    "score_exact": 43.4,
+    "band": "Elevated",
+    "override_applied": false,
+    "confidence": "C",
+    "pillars": {
+      "T": 2.7,
+      "V": 4.55,
+      "R": 3.61,
+      "C": 8
+    },
+    "drivers": [
+      {
+        "factor": "Recovery time objective beyond maximum tolerable disruption",
+        "kind": "weakness",
+        "effect": 6.2
+      },
+      {
+        "factor": "Buffer below target",
+        "kind": "weakness",
+        "effect": 3.8
+      },
+      {
+        "factor": "Not fully exercised in 24 months",
+        "kind": "weakness",
+        "effect": 2.8
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 3,
+      "d90": 1
+    },
+    "dependent_plans": [
+      "PLN-HEAT-002",
+      "PLN-HLT-004",
+      "PLN-WTR-001"
+    ],
+    "review": {
+      "proposed_checkup": false,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:ccae72abc2c102072639f158b572472ca50f1c8453ae38bff3f3ba744f55e31d",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0008",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 63,
+    "score_exact": 63.5,
+    "band": "High",
+    "override_applied": false,
+    "confidence": "B",
+    "pillars": {
+      "T": 5.61,
+      "V": 3.85,
+      "R": 7.5,
+      "C": 10
+    },
+    "drivers": [
+      {
+        "factor": "Only partial redundancy",
+        "kind": "weakness",
+        "effect": 7.0
+      },
+      {
+        "factor": "No long-lead spares on site",
+        "kind": "weakness",
+        "effect": 3.9
+      },
+      {
+        "factor": "Buffer below target",
+        "kind": "weakness",
+        "effect": 3.9
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 16,
+      "d90": 16
+    },
+    "dependent_plans": [
+      "PLN-FLD-003"
+    ],
+    "review": {
+      "proposed_checkup": true,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:d5036564d80fa82c9524f730da0975e9d09ca80d0f5b2add096b1d925c9d9e45",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0009",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 61,
+    "score_exact": 60.7,
+    "band": "High",
+    "override_applied": false,
+    "confidence": "B",
+    "pillars": {
+      "T": 3.14,
+      "V": 5.2,
+      "R": 8.33,
+      "C": 10
+    },
+    "drivers": [
+      {
+        "factor": "Only partial redundancy",
+        "kind": "weakness",
+        "effect": 5.5
+      },
+      {
+        "factor": "No long-lead spares on site",
+        "kind": "weakness",
+        "effect": 3.3
+      },
+      {
+        "factor": "Recovery time objective beyond maximum tolerable disruption",
+        "kind": "weakness",
+        "effect": 3.3
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 0,
+      "d90": 16
+    },
+    "dependent_plans": [],
+    "review": {
+      "proposed_checkup": true,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:4f1d76c0e8e5b5a1743d2e3a65cfde6f063642bc6b7038ce90c4d6fa55fba410",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0010",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 60,
+    "score_exact": 60.2,
+    "band": "High",
+    "override_applied": false,
+    "confidence": "B",
+    "pillars": {
+      "T": 8.07,
+      "V": 3.25,
+      "R": 5.0,
+      "C": 10
+    },
+    "drivers": [
+      {
+        "factor": "No long-lead spares on site",
+        "kind": "weakness",
+        "effect": 5.8
+      },
+      {
+        "factor": "No current approved protection plan",
+        "kind": "weakness",
+        "effect": 5.8
+      },
+      {
+        "factor": "Audit weakness: physical condition",
+        "kind": "weakness",
+        "effect": 3.5
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 12,
+      "d90": 19
+    },
+    "dependent_plans": [
+      "PLN-PWR-005"
+    ],
+    "review": {
+      "proposed_checkup": true,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:d778717793537731221e7f35fb932521b887f5a7ac62f487b9e46004b37d74c5",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0011",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 78,
+    "score_exact": 78.1,
+    "band": "High",
+    "override_applied": false,
+    "confidence": "B",
+    "pillars": {
+      "T": 8.25,
+      "V": 6.25,
+      "R": 7.22,
+      "C": 10
+    },
+    "drivers": [
+      {
+        "factor": "Only partial redundancy",
+        "kind": "weakness",
+        "effect": 7.3
+      },
+      {
+        "factor": "No long-lead spares on site",
+        "kind": "weakness",
+        "effect": 5.0
+      },
+      {
+        "factor": "Recovery time objective beyond maximum tolerable disruption",
+        "kind": "weakness",
+        "effect": 5.0
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 16,
+      "d90": 17
+    },
+    "dependent_plans": [
+      "PLN-HEAT-002",
+      "PLN-PWR-005"
+    ],
+    "review": {
+      "proposed_checkup": true,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:2968bd216013e8e6867a6b7a084dc3253ecce09f2d12e25592da301b6c63deaa",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0012",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 43,
+    "score_exact": 43.2,
+    "band": "Elevated",
+    "override_applied": false,
+    "confidence": "B",
+    "pillars": {
+      "T": 5.98,
+      "V": 4.35,
+      "R": 1.67,
+      "C": 8
+    },
+    "drivers": [
+      {
+        "factor": "Not fully exercised in 24 months",
+        "kind": "weakness",
+        "effect": 43.2
+      },
+      {
+        "factor": "Fire suppression control absent",
+        "kind": "weakness",
+        "effect": 1.8
+      },
+      {
+        "factor": "Cyber monitoring control untested",
+        "kind": "weakness",
+        "effect": 1.4
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 8,
+      "d90": 16
+    },
+    "dependent_plans": [],
+    "review": {
+      "proposed_checkup": false,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:2f7a9ab0dc173ea3383016adce57428632f15118706f51859d60f90bcd78a524",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0013",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 60,
+    "score_exact": 59.6,
+    "band": "High",
+    "override_applied": false,
+    "confidence": "B",
+    "pillars": {
+      "T": 5.98,
+      "V": 4.22,
+      "R": 8.33,
+      "C": 6
+    },
+    "drivers": [
+      {
+        "factor": "Only partial redundancy",
+        "kind": "weakness",
+        "effect": 5.9
+      },
+      {
+        "factor": "No long-lead spares on site",
+        "kind": "weakness",
+        "effect": 3.2
+      },
+      {
+        "factor": "Buffer below target",
+        "kind": "weakness",
+        "effect": 3.2
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 11,
+      "d90": 22
+    },
+    "dependent_plans": [],
+    "review": {
+      "proposed_checkup": true,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:e13da97cb5696f6cfea9db000eba75914ac56aef3c2785cd873a4cc20d2923da",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0014",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 59,
+    "score_exact": 58.7,
+    "band": "Elevated",
+    "override_applied": false,
+    "confidence": "C",
+    "pillars": {
+      "T": 5.98,
+      "V": 3.97,
+      "R": 6.25,
+      "C": 8
+    },
+    "drivers": [
+      {
+        "factor": "No long-lead spares on site",
+        "kind": "weakness",
+        "effect": 4.4
+      },
+      {
+        "factor": "Recovery time objective beyond maximum tolerable disruption",
+        "kind": "weakness",
+        "effect": 4.4
+      },
+      {
+        "factor": "Not fully exercised in 24 months",
+        "kind": "weakness",
+        "effect": 4.4
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 11,
+      "d90": 22
+    },
+    "dependent_plans": [],
+    "review": {
+      "proposed_checkup": false,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:95052b6dc7256f4222741d816c40d242fdcf20e73683ea01f294c07a2cb627be",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0015",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 64,
+    "score_exact": 63.7,
+    "band": "High",
+    "override_applied": false,
+    "confidence": "B",
+    "pillars": {
+      "T": 6.41,
+      "V": 4.8,
+      "R": 6.67,
+      "C": 8
+    },
+    "drivers": [
+      {
+        "factor": "Only partial redundancy",
+        "kind": "weakness",
+        "effect": 6.9
+      },
+      {
+        "factor": "No long-lead spares on site",
+        "kind": "weakness",
+        "effect": 4.4
+      },
+      {
+        "factor": "Recovery time objective beyond maximum tolerable disruption",
+        "kind": "weakness",
+        "effect": 4.4
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 12,
+      "d90": 14
+    },
+    "dependent_plans": [],
+    "review": {
+      "proposed_checkup": true,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:2ef68765530534a4df7cc06b39d9691341a6e124be15a631b6d3e28ad7db904c",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0016",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 47,
+    "score_exact": 47.2,
+    "band": "Elevated",
+    "override_applied": false,
+    "confidence": "C",
+    "pillars": {
+      "T": 5.98,
+      "V": 4.15,
+      "R": 3.33,
+      "C": 6
+    },
+    "drivers": [
+      {
+        "factor": "No long-lead spares on site",
+        "kind": "weakness",
+        "effect": 7.5
+      },
+      {
+        "factor": "Not fully exercised in 24 months",
+        "kind": "weakness",
+        "effect": 7.5
+      },
+      {
+        "factor": "Audit weakness: cyber hygiene",
+        "kind": "weakness",
+        "effect": 3.1
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 9,
+      "d90": 17
+    },
+    "dependent_plans": [],
+    "review": {
+      "proposed_checkup": false,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:e02fb57ee8f8ca0451699f7a656cc66ab0334c8dac0355741410d59620c0a070",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0017",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 58,
+    "score_exact": 58.4,
+    "band": "Elevated",
+    "override_applied": false,
+    "confidence": "C",
+    "pillars": {
+      "T": 8.07,
+      "V": 3.6,
+      "R": 5.0,
+      "C": 8
+    },
+    "drivers": [
+      {
+        "factor": "No long-lead spares on site",
+        "kind": "weakness",
+        "effect": 5.6
+      },
+      {
+        "factor": "Recovery time objective beyond maximum tolerable disruption",
+        "kind": "weakness",
+        "effect": 5.6
+      },
+      {
+        "factor": "Not fully exercised in 24 months",
+        "kind": "weakness",
+        "effect": 5.6
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 11,
+      "d90": 18
+    },
+    "dependent_plans": [],
+    "review": {
+      "proposed_checkup": false,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:ed2a0a08f2652f0e8ce202d40cad68d6069ac44cb66a49cde7d669b3cbc87e92",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0018",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 67,
+    "score_exact": 67.2,
+    "band": "High",
+    "override_applied": false,
+    "confidence": "B",
+    "pillars": {
+      "T": 6.41,
+      "V": 5.45,
+      "R": 5.83,
+      "C": 10.0
+    },
+    "drivers": [
+      {
+        "factor": "No long-lead spares on site",
+        "kind": "weakness",
+        "effect": 5.4
+      },
+      {
+        "factor": "No current approved protection plan",
+        "kind": "weakness",
+        "effect": 5.4
+      },
+      {
+        "factor": "Not fully exercised in 24 months",
+        "kind": "weakness",
+        "effect": 5.4
+      }
+    ],
+    "levers": [
+      {
+        "measure": "Cyber monitoring tested at the Data Centre",
+        "score_after": 66.3
+      }
+    ],
+    "trend": {
+      "d7": null,
+      "d30": 12,
+      "d90": 14
+    },
+    "dependent_plans": [],
+    "review": {
+      "proposed_checkup": true,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:f694a27fe3f3a002747b8b2ca7b9e1b4a14e74f8ab58b574f7122cfa3311cfea",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0019",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 62,
+    "score_exact": 61.6,
+    "band": "High",
+    "override_applied": false,
+    "confidence": "B",
+    "pillars": {
+      "T": 6.41,
+      "V": 4.83,
+      "R": 5.83,
+      "C": 8
+    },
+    "drivers": [
+      {
+        "factor": "Only partial redundancy",
+        "kind": "weakness",
+        "effect": 7.3
+      },
+      {
+        "factor": "No long-lead spares on site",
+        "kind": "weakness",
+        "effect": 5.0
+      },
+      {
+        "factor": "Buffer below target",
+        "kind": "weakness",
+        "effect": 5.0
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 12,
+      "d90": 14
+    },
+    "dependent_plans": [],
+    "review": {
+      "proposed_checkup": true,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:5997fa4ceb62521277cd540aec06401d12726325ecb05b129ec1d5d083b4d538",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0020",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 70,
+    "score_exact": 69.9,
+    "band": "High",
+    "override_applied": false,
+    "confidence": "B",
+    "pillars": {
+      "T": 8.25,
+      "V": 6.08,
+      "R": 7.92,
+      "C": 6
+    },
+    "drivers": [
+      {
+        "factor": "Single point of failure",
+        "kind": "weakness",
+        "effect": 10.1
+      },
+      {
+        "factor": "No long-lead spares on site",
+        "kind": "weakness",
+        "effect": 4.0
+      },
+      {
+        "factor": "Recovery time objective beyond maximum tolerable disruption",
+        "kind": "weakness",
+        "effect": 4.0
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 14,
+      "d90": 16
+    },
+    "dependent_plans": [],
+    "review": {
+      "proposed_checkup": true,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:76b5fe1121345a17454b57ffd69f33c190969cab4006ebaecbd010072a64f98e",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0021",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 60,
+    "score_exact": 59.9,
+    "band": "High",
+    "override_applied": false,
+    "confidence": "B",
+    "pillars": {
+      "T": 6.41,
+      "V": 4.83,
+      "R": 4.17,
+      "C": 10
+    },
+    "drivers": [
+      {
+        "factor": "No long-lead spares on site",
+        "kind": "weakness",
+        "effect": 7.2
+      },
+      {
+        "factor": "Buffer below target",
+        "kind": "weakness",
+        "effect": 7.2
+      },
+      {
+        "factor": "Audit weakness: cyber hygiene",
+        "kind": "weakness",
+        "effect": 3.4
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 11,
+      "d90": 13
+    },
+    "dependent_plans": [],
+    "review": {
+      "proposed_checkup": true,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:2117966579dc9280db4467a7826d90731b326b9b4105fe16f3f76b4996b400fd",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0022",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 40,
+    "score_exact": 40.5,
+    "band": "Elevated",
+    "override_applied": false,
+    "confidence": "C",
+    "pillars": {
+      "T": 1.01,
+      "V": 4.7,
+      "R": 7.08,
+      "C": 8
+    },
+    "drivers": [
+      {
+        "factor": "Only partial redundancy",
+        "kind": "weakness",
+        "effect": 4.2
+      },
+      {
+        "factor": "Recovery time objective beyond maximum tolerable disruption",
+        "kind": "weakness",
+        "effect": 2.6
+      },
+      {
+        "factor": "No current approved protection plan",
+        "kind": "weakness",
+        "effect": 2.6
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 0,
+      "d90": 0
+    },
+    "dependent_plans": [],
+    "review": {
+      "proposed_checkup": false,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:e9d6f8ab5268cbb46c5a7a7f5483d06c70d8b7fdec285e6a1e1a1e3fad15b693",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0023",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 39,
+    "score_exact": 38.6,
+    "band": "Guarded",
+    "override_applied": false,
+    "confidence": "C",
+    "pillars": {
+      "T": 1.01,
+      "V": 5.5,
+      "R": 6.67,
+      "C": 6
+    },
+    "drivers": [
+      {
+        "factor": "Only partial redundancy",
+        "kind": "weakness",
+        "effect": 4.0
+      },
+      {
+        "factor": "No long-lead spares on site",
+        "kind": "weakness",
+        "effect": 2.7
+      },
+      {
+        "factor": "Buffer below target",
+        "kind": "weakness",
+        "effect": 2.7
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 0,
+      "d90": 0
+    },
+    "dependent_plans": [],
+    "review": {
+      "proposed_checkup": false,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:08d4090becd6c5f5fb5aaeb4940f1710c3744bbeae03a3bad8bc7d59909a67ff",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0024",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 47,
+    "score_exact": 46.9,
+    "band": "Elevated",
+    "override_applied": false,
+    "confidence": "B",
+    "pillars": {
+      "T": 3.14,
+      "V": 4.88,
+      "R": 7.92,
+      "C": 4
+    },
+    "drivers": [
+      {
+        "factor": "Only partial redundancy",
+        "kind": "weakness",
+        "effect": 4.5
+      },
+      {
+        "factor": "No long-lead spares on site",
+        "kind": "weakness",
+        "effect": 2.7
+      },
+      {
+        "factor": "Recovery time objective beyond maximum tolerable disruption",
+        "kind": "weakness",
+        "effect": 2.7
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 0,
+      "d90": 12
+    },
+    "dependent_plans": [],
+    "review": {
+      "proposed_checkup": false,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:a312f33f81bb56e641ee6209a1c20c33b3d7899844f43b96778dc7dc3f49c3ee",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0025",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 43,
+    "score_exact": 43.4,
+    "band": "Elevated",
+    "override_applied": false,
+    "confidence": "C",
+    "pillars": {
+      "T": 3.14,
+      "V": 3.78,
+      "R": 5.0,
+      "C": 6
+    },
+    "drivers": [
+      {
+        "factor": "No long-lead spares on site",
+        "kind": "weakness",
+        "effect": 4.2
+      },
+      {
+        "factor": "No current approved protection plan",
+        "kind": "weakness",
+        "effect": 4.2
+      },
+      {
+        "factor": "Not fully exercised in 24 months",
+        "kind": "weakness",
+        "effect": 4.2
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 0,
+      "d90": 11
+    },
+    "dependent_plans": [],
+    "review": {
+      "proposed_checkup": false,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:7e4c67ee1230e125af7562718c77f70333b041a8d3b390046519a49a5b36c7ae",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0026",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 54,
+    "score_exact": 54.3,
+    "band": "Elevated",
+    "override_applied": false,
+    "confidence": "C",
+    "pillars": {
+      "T": 2.7,
+      "V": 4.65,
+      "R": 6.94,
+      "C": 10.0
+    },
+    "drivers": [
+      {
+        "factor": "No long-lead spares on site",
+        "kind": "weakness",
+        "effect": 3.6
+      },
+      {
+        "factor": "Recovery time objective beyond maximum tolerable disruption",
+        "kind": "weakness",
+        "effect": 3.6
+      },
+      {
+        "factor": "No current approved protection plan",
+        "kind": "weakness",
+        "effect": 3.6
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 4,
+      "d90": 1
+    },
+    "dependent_plans": [],
+    "review": {
+      "proposed_checkup": false,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:b15124c5ad48006e21ac74f54d19145d97e47e70e4461ef287106213a608e038",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0027",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 41,
+    "score_exact": 41.4,
+    "band": "Elevated",
+    "override_applied": false,
+    "confidence": "C",
+    "pillars": {
+      "T": 2.7,
+      "V": 3.72,
+      "R": 2.92,
+      "C": 10.0
+    },
+    "drivers": [
+      {
+        "factor": "No long-lead spares on site",
+        "kind": "weakness",
+        "effect": 7.9
+      },
+      {
+        "factor": "Not fully exercised in 24 months",
+        "kind": "weakness",
+        "effect": 3.3
+      },
+      {
+        "factor": "Backup power control absent",
+        "kind": "weakness",
+        "effect": 2.0
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 3,
+      "d90": 1
+    },
+    "dependent_plans": [],
+    "review": {
+      "proposed_checkup": false,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:9765607168570009ef88cd19585caf70fab45c742c5587a841811bdb9f9c26dc",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0028",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 38,
+    "score_exact": 38.5,
+    "band": "Guarded",
+    "override_applied": false,
+    "confidence": "C",
+    "pillars": {
+      "T": 2.7,
+      "V": 6.1,
+      "R": 3.33,
+      "C": 4
+    },
+    "drivers": [
+      {
+        "factor": "Buffer below target",
+        "kind": "weakness",
+        "effect": 6.1
+      },
+      {
+        "factor": "Not fully exercised in 24 months",
+        "kind": "weakness",
+        "effect": 6.1
+      },
+      {
+        "factor": "Only partial redundancy",
+        "kind": "weakness",
+        "effect": 1.2
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 2,
+      "d90": 0
+    },
+    "dependent_plans": [],
+    "review": {
+      "proposed_checkup": false,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:6d0a0ac1d61022e9ff3717ee497d0d12a8d2402ad8aa0fe4771e31ec7394bdc9",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0029",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 49,
+    "score_exact": 48.9,
+    "band": "Elevated",
+    "override_applied": false,
+    "confidence": "C",
+    "pillars": {
+      "T": 2.7,
+      "V": 6.35,
+      "R": 8.33,
+      "C": 4
+    },
+    "drivers": [
+      {
+        "factor": "Single point of failure",
+        "kind": "weakness",
+        "effect": 6.7
+      },
+      {
+        "factor": "No long-lead spares on site",
+        "kind": "weakness",
+        "effect": 2.7
+      },
+      {
+        "factor": "Buffer below target",
+        "kind": "weakness",
+        "effect": 2.7
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 4,
+      "d90": 1
+    },
+    "dependent_plans": [],
+    "review": {
+      "proposed_checkup": false,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:e8dafb79285603ca033e42e3304ae1ec21d6bb81f48292d992c1cdb0a5034e15",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0030",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 41,
+    "score_exact": 41.1,
+    "band": "Elevated",
+    "override_applied": false,
+    "confidence": "C",
+    "pillars": {
+      "T": 2.7,
+      "V": 4.22,
+      "R": 2.5,
+      "C": 10.0
+    },
+    "drivers": [
+      {
+        "factor": "Recovery time objective beyond maximum tolerable disruption",
+        "kind": "weakness",
+        "effect": 9.9
+      },
+      {
+        "factor": "Buffer below target",
+        "kind": "weakness",
+        "effect": 4.0
+      },
+      {
+        "factor": "Fire suppression control unknown",
+        "kind": "weakness",
+        "effect": 1.8
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 3,
+      "d90": 1
+    },
+    "dependent_plans": [],
+    "review": {
+      "proposed_checkup": false,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:470e4f3fffe4ff35e6936431d348737e027167f8b542e076c79d9601eb10bd92",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0031",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 43,
+    "score_exact": 43.0,
+    "band": "Elevated",
+    "override_applied": false,
+    "confidence": "B",
+    "pillars": {
+      "T": 1.09,
+      "V": 4.17,
+      "R": 7.5,
+      "C": 10.0
+    },
+    "drivers": [
+      {
+        "factor": "Only partial redundancy",
+        "kind": "weakness",
+        "effect": 4.6
+      },
+      {
+        "factor": "Buffer below target",
+        "kind": "weakness",
+        "effect": 2.6
+      },
+      {
+        "factor": "Recovery time objective beyond maximum tolerable disruption",
+        "kind": "weakness",
+        "effect": 2.6
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 0,
+      "d90": 0
+    },
+    "dependent_plans": [],
+    "review": {
+      "proposed_checkup": false,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:897786606f4013f3fe789c708553652ab5dd12b62fc476a9629342fb7b837e7d",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0032",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 33,
+    "score_exact": 32.9,
+    "band": "Guarded",
+    "override_applied": false,
+    "confidence": "B",
+    "pillars": {
+      "T": 1.09,
+      "V": 4.2,
+      "R": 6.39,
+      "C": 4
+    },
+    "drivers": [
+      {
+        "factor": "Only partial redundancy",
+        "kind": "weakness",
+        "effect": 3.9
+      },
+      {
+        "factor": "No long-lead spares on site",
+        "kind": "weakness",
+        "effect": 2.4
+      },
+      {
+        "factor": "No current approved protection plan",
+        "kind": "weakness",
+        "effect": 2.4
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 0,
+      "d90": 0
+    },
+    "dependent_plans": [],
+    "review": {
+      "proposed_checkup": false,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:faee85bcd6c71e7eda527d9badf5e499e0e50747e92c42d1ca63189ef653f0ef",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0033",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 46,
+    "score_exact": 46.4,
+    "band": "Elevated",
+    "override_applied": false,
+    "confidence": "B",
+    "pillars": {
+      "T": 1.09,
+      "V": 4.83,
+      "R": 8.75,
+      "C": 10.0
+    },
+    "drivers": [
+      {
+        "factor": "Only partial redundancy",
+        "kind": "weakness",
+        "effect": 4.2
+      },
+      {
+        "factor": "Audit weakness: cyber hygiene",
+        "kind": "weakness",
+        "effect": 2.6
+      },
+      {
+        "factor": "No long-lead spares on site",
+        "kind": "weakness",
+        "effect": 2.4
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 0,
+      "d90": 0
+    },
+    "dependent_plans": [],
+    "review": {
+      "proposed_checkup": false,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:06fa321b20b0d85448a04e7edf1a51d4ff60b7e012455d643477bb6cd68f1c3e",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0034",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 32,
+    "score_exact": 31.5,
+    "band": "Guarded",
+    "override_applied": false,
+    "confidence": "C",
+    "pillars": {
+      "T": 1.09,
+      "V": 4.83,
+      "R": 6.25,
+      "C": 3.0
+    },
+    "drivers": [
+      {
+        "factor": "No long-lead spares on site",
+        "kind": "weakness",
+        "effect": 2.4
+      },
+      {
+        "factor": "Recovery time objective beyond maximum tolerable disruption",
+        "kind": "weakness",
+        "effect": 2.4
+      },
+      {
+        "factor": "No current approved protection plan",
+        "kind": "weakness",
+        "effect": 2.4
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 0,
+      "d90": 0
+    },
+    "dependent_plans": [],
+    "review": {
+      "proposed_checkup": false,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:64f7d11c63a8aca16098a79bdaac077c76e2b6ce8ef695076ec3bc43bfca7a84",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0035",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 50,
+    "score_exact": 49.8,
+    "band": "Elevated",
+    "override_applied": false,
+    "confidence": "C",
+    "pillars": {
+      "T": 1.92,
+      "V": 4.83,
+      "R": 6.67,
+      "C": 10.0
+    },
+    "drivers": [
+      {
+        "factor": "No long-lead spares on site",
+        "kind": "weakness",
+        "effect": 3.5
+      },
+      {
+        "factor": "Recovery time objective beyond maximum tolerable disruption",
+        "kind": "weakness",
+        "effect": 3.5
+      },
+      {
+        "factor": "No current approved protection plan",
+        "kind": "weakness",
+        "effect": 3.5
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 6,
+      "d90": -3
+    },
+    "dependent_plans": [],
+    "review": {
+      "proposed_checkup": false,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:4986b8a6f0885070aad7e3416f9b46b840501e4b03525d977e7a147c69b7fc22",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0036",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 44,
+    "score_exact": 43.9,
+    "band": "Elevated",
+    "override_applied": false,
+    "confidence": "B",
+    "pillars": {
+      "T": 1.92,
+      "V": 4.85,
+      "R": 6.67,
+      "C": 6
+    },
+    "drivers": [
+      {
+        "factor": "Only partial redundancy",
+        "kind": "weakness",
+        "effect": 4.7
+      },
+      {
+        "factor": "No long-lead spares on site",
+        "kind": "weakness",
+        "effect": 3.0
+      },
+      {
+        "factor": "Recovery time objective beyond maximum tolerable disruption",
+        "kind": "weakness",
+        "effect": 3.0
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 6,
+      "d90": -3
+    },
+    "dependent_plans": [],
+    "review": {
+      "proposed_checkup": false,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:96c35e57cc2619a6fa1f7e853a882adbf323b46172b079a30b80a7009688a1aa",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0037",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 39,
+    "score_exact": 39.2,
+    "band": "Guarded",
+    "override_applied": false,
+    "confidence": "B",
+    "pillars": {
+      "T": 1.92,
+      "V": 4.2,
+      "R": 7.29,
+      "C": 4
+    },
+    "drivers": [
+      {
+        "factor": "Only partial redundancy",
+        "kind": "weakness",
+        "effect": 4.2
+      },
+      {
+        "factor": "No long-lead spares on site",
+        "kind": "weakness",
+        "effect": 2.5
+      },
+      {
+        "factor": "No current approved protection plan",
+        "kind": "weakness",
+        "effect": 2.5
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 5,
+      "d90": -3
+    },
+    "dependent_plans": [],
+    "review": {
+      "proposed_checkup": false,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:2588c00ab804b0b1b938753d89292d1a777743ddad787e515740d0cbdeea0743",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0038",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 30,
+    "score_exact": 30.0,
+    "band": "Guarded",
+    "override_applied": false,
+    "confidence": "B",
+    "pillars": {
+      "T": 1.92,
+      "V": 4.2,
+      "R": 5.0,
+      "C": 2
+    },
+    "drivers": [
+      {
+        "factor": "No long-lead spares on site",
+        "kind": "weakness",
+        "effect": 2.9
+      },
+      {
+        "factor": "Recovery time objective beyond maximum tolerable disruption",
+        "kind": "weakness",
+        "effect": 2.9
+      },
+      {
+        "factor": "No current approved protection plan",
+        "kind": "weakness",
+        "effect": 2.9
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 4,
+      "d90": -2
+    },
+    "dependent_plans": [],
+    "review": {
+      "proposed_checkup": false,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:a6fa29aff950aa271256d6ac4c6e9aa0f82efacf4c3aa0cf18e9d486add0d27e",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0039",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 54,
+    "score_exact": 53.7,
+    "band": "Elevated",
+    "override_applied": false,
+    "confidence": "C",
+    "pillars": {
+      "T": 1.92,
+      "V": 5.88,
+      "R": 7.36,
+      "C": 10
+    },
+    "drivers": [
+      {
+        "factor": "No long-lead spares on site",
+        "kind": "weakness",
+        "effect": 3.3
+      },
+      {
+        "factor": "Recovery time objective beyond maximum tolerable disruption",
+        "kind": "weakness",
+        "effect": 3.3
+      },
+      {
+        "factor": "No current approved protection plan",
+        "kind": "weakness",
+        "effect": 3.3
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 7,
+      "d90": -3
+    },
+    "dependent_plans": [],
+    "review": {
+      "proposed_checkup": false,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:44b5bc2cfc4762a0b3f9ea584a1e835b4450462f3ff7f062fcbe4a5a85862631",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0040",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 44,
+    "score_exact": 43.8,
+    "band": "Elevated",
+    "override_applied": false,
+    "confidence": "C",
+    "pillars": {
+      "T": 0.95,
+      "V": 6.7,
+      "R": 5.83,
+      "C": 10
+    },
+    "drivers": [
+      {
+        "factor": "Single point of failure",
+        "kind": "weakness",
+        "effect": 6.9
+      },
+      {
+        "factor": "Buffer below target",
+        "kind": "weakness",
+        "effect": 3.5
+      },
+      {
+        "factor": "No current approved protection plan",
+        "kind": "weakness",
+        "effect": 3.5
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 0,
+      "d90": 0
+    },
+    "dependent_plans": [],
+    "review": {
+      "proposed_checkup": false,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:15b4c580acb7754f077a497a68ed1839ab4c70aede9c35aa72c9dac4925804df",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0041",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 66,
+    "score_exact": 66.4,
+    "band": "High",
+    "override_applied": false,
+    "confidence": "C",
+    "pillars": {
+      "T": 5.58,
+      "V": 6.98,
+      "R": 5.0,
+      "C": 10.0
+    },
+    "drivers": [
+      {
+        "factor": "Single point of failure",
+        "kind": "weakness",
+        "effect": 11.1
+      },
+      {
+        "factor": "Buffer below target",
+        "kind": "weakness",
+        "effect": 6.4
+      },
+      {
+        "factor": "Recovery time objective beyond maximum tolerable disruption",
+        "kind": "weakness",
+        "effect": 6.4
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 17,
+      "d90": 17
+    },
+    "dependent_plans": [],
+    "review": {
+      "proposed_checkup": true,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:29862ee8781425a84668e5b24601cdcc51726e2542416f8ef5d2b76674c565f2",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0042",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 50,
+    "score_exact": 49.8,
+    "band": "Elevated",
+    "override_applied": false,
+    "confidence": "B",
+    "pillars": {
+      "T": 1.92,
+      "V": 6.4,
+      "R": 5.0,
+      "C": 10
+    },
+    "drivers": [
+      {
+        "factor": "Single point of failure",
+        "kind": "weakness",
+        "effect": 8.7
+      },
+      {
+        "factor": "No long-lead spares on site",
+        "kind": "weakness",
+        "effect": 4.8
+      },
+      {
+        "factor": "Not fully exercised in 24 months",
+        "kind": "weakness",
+        "effect": 4.8
+      }
+    ],
+    "levers": [
+      {
+        "measure": "Full-scale exercise at the Emergency Operations Centre",
+        "score_after": 45.0
+      }
+    ],
+    "trend": {
+      "d7": null,
+      "d30": 6,
+      "d90": -3
+    },
+    "dependent_plans": [],
+    "review": {
+      "proposed_checkup": false,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:ef8ed96b1c88e5b28766fb54f52954d46b1508243bbdf4db9021657d33bf49fa",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0043",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 35,
+    "score_exact": 34.7,
+    "band": "Guarded",
+    "override_applied": false,
+    "confidence": "C",
+    "pillars": {
+      "T": 0.95,
+      "V": 5.12,
+      "R": 5.0,
+      "C": 6
+    },
+    "drivers": [
+      {
+        "factor": "No long-lead spares on site",
+        "kind": "weakness",
+        "effect": 3.3
+      },
+      {
+        "factor": "No current approved protection plan",
+        "kind": "weakness",
+        "effect": 3.3
+      },
+      {
+        "factor": "Not fully exercised in 24 months",
+        "kind": "weakness",
+        "effect": 3.3
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 0,
+      "d90": 0
+    },
+    "dependent_plans": [],
+    "review": {
+      "proposed_checkup": false,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:0bb86716b6e506368b0dbea82a2ea15a2d31821226841d47b00a37f488eafa2c",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0044",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 38,
+    "score_exact": 37.7,
+    "band": "Guarded",
+    "override_applied": false,
+    "confidence": "B",
+    "pillars": {
+      "T": 0.95,
+      "V": 5.33,
+      "R": 6.67,
+      "C": 6
+    },
+    "drivers": [
+      {
+        "factor": "No long-lead spares on site",
+        "kind": "weakness",
+        "effect": 2.6
+      },
+      {
+        "factor": "Recovery time objective beyond maximum tolerable disruption",
+        "kind": "weakness",
+        "effect": 2.6
+      },
+      {
+        "factor": "No current approved protection plan",
+        "kind": "weakness",
+        "effect": 2.6
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 0,
+      "d90": 0
+    },
+    "dependent_plans": [],
+    "review": {
+      "proposed_checkup": false,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:97ff1cafcf2c90cbed795de7587991d4a320b2cac4a7cb867db397532a9ffa51",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0045",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 40,
+    "score_exact": 40.5,
+    "band": "Elevated",
+    "override_applied": false,
+    "confidence": "C",
+    "pillars": {
+      "T": 3.8,
+      "V": 3.53,
+      "R": 3.33,
+      "C": 6
+    },
+    "drivers": [
+      {
+        "factor": "Recovery time objective beyond maximum tolerable disruption",
+        "kind": "weakness",
+        "effect": 6.4
+      },
+      {
+        "factor": "Not fully exercised in 24 months",
+        "kind": "weakness",
+        "effect": 6.4
+      },
+      {
+        "factor": "Refrigeration monitoring control unknown",
+        "kind": "weakness",
+        "effect": 2.1
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 0,
+      "d90": 11
+    },
+    "dependent_plans": [],
+    "review": {
+      "proposed_checkup": false,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:5271907b8575b88967f811c9aa134d2338008e1191c93b80b464a5fbff197771",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0046",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 62,
+    "score_exact": 61.9,
+    "band": "High",
+    "override_applied": false,
+    "confidence": "B",
+    "pillars": {
+      "T": 6.01,
+      "V": 5.85,
+      "R": 4.17,
+      "C": 10.0
+    },
+    "drivers": [
+      {
+        "factor": "Only partial redundancy",
+        "kind": "weakness",
+        "effect": 9.3
+      },
+      {
+        "factor": "Buffer below target",
+        "kind": "weakness",
+        "effect": 7.4
+      },
+      {
+        "factor": "Not fully exercised in 24 months",
+        "kind": "weakness",
+        "effect": 3.4
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 13,
+      "d90": 18
+    },
+    "dependent_plans": [],
+    "review": {
+      "proposed_checkup": true,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:0c467bb2cf4caca5823252f932e98eca1d9d6fa009dd6a864f14e20929a0c3f0",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0047",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 53,
+    "score_exact": 53.3,
+    "band": "Elevated",
+    "override_applied": false,
+    "confidence": "B",
+    "pillars": {
+      "T": 1.82,
+      "V": 6.62,
+      "R": 6.67,
+      "C": 10.0
+    },
+    "drivers": [
+      {
+        "factor": "Single point of failure",
+        "kind": "weakness",
+        "effect": 7.8
+      },
+      {
+        "factor": "No long-lead spares on site",
+        "kind": "weakness",
+        "effect": 3.7
+      },
+      {
+        "factor": "Recovery time objective beyond maximum tolerable disruption",
+        "kind": "weakness",
+        "effect": 3.7
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 0,
+      "d90": 8
+    },
+    "dependent_plans": [],
+    "review": {
+      "proposed_checkup": false,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:24c21561f6a580b38e4ae97d3aa274c63bfcbb3dad338596391046439c5d4ea6",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0048",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 43,
+    "score_exact": 43.5,
+    "band": "Elevated",
+    "override_applied": false,
+    "confidence": "C",
+    "pillars": {
+      "T": 1.82,
+      "V": 5.6,
+      "R": 5.83,
+      "C": 6.0
+    },
+    "drivers": [
+      {
+        "factor": "No long-lead spares on site",
+        "kind": "weakness",
+        "effect": 3.5
+      },
+      {
+        "factor": "Recovery time objective beyond maximum tolerable disruption",
+        "kind": "weakness",
+        "effect": 3.5
+      },
+      {
+        "factor": "No current approved protection plan",
+        "kind": "weakness",
+        "effect": 3.5
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 0,
+      "d90": 6
+    },
+    "dependent_plans": [],
+    "review": {
+      "proposed_checkup": false,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:d2569ac469761c0c8d118c23e8fa316f0f019550677fef069573243750fe15c9",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0049",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 53,
+    "score_exact": 52.9,
+    "band": "Elevated",
+    "override_applied": false,
+    "confidence": "B",
+    "pillars": {
+      "T": 1.82,
+      "V": 5.42,
+      "R": 7.92,
+      "C": 10.0
+    },
+    "drivers": [
+      {
+        "factor": "Single point of failure",
+        "kind": "weakness",
+        "effect": 8.3
+      },
+      {
+        "factor": "No long-lead spares on site",
+        "kind": "weakness",
+        "effect": 3.0
+      },
+      {
+        "factor": "Recovery time objective beyond maximum tolerable disruption",
+        "kind": "weakness",
+        "effect": 3.0
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 0,
+      "d90": 8
+    },
+    "dependent_plans": [],
+    "review": {
+      "proposed_checkup": false,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:0161bacef75a66c94d97b0df5344c5893fbcc25b47a9a9069360c1ed988bce65",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0050",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 34,
+    "score_exact": 34.1,
+    "band": "Guarded",
+    "override_applied": false,
+    "confidence": "B",
+    "pillars": {
+      "T": 6.01,
+      "V": 4.5,
+      "R": 2.5,
+      "C": 2
+    },
+    "drivers": [
+      {
+        "factor": "Recovery time objective beyond maximum tolerable disruption",
+        "kind": "weakness",
+        "effect": 8.2
+      },
+      {
+        "factor": "Not fully exercised in 24 months",
+        "kind": "weakness",
+        "effect": 3.3
+      },
+      {
+        "factor": "Only partial redundancy",
+        "kind": "weakness",
+        "effect": 1.5
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 7,
+      "d90": 9
+    },
+    "dependent_plans": [],
+    "review": {
+      "proposed_checkup": false,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:f6a27f94f90db8498144abb93c9b159e6603851b1a45773ec1ad0d50eca23f90",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0051",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 44,
+    "score_exact": 44.5,
+    "band": "Elevated",
+    "override_applied": false,
+    "confidence": "B",
+    "pillars": {
+      "T": 1.92,
+      "V": 3.67,
+      "R": 5.56,
+      "C": 10.0
+    },
+    "drivers": [
+      {
+        "factor": "No long-lead spares on site",
+        "kind": "weakness",
+        "effect": 3.8
+      },
+      {
+        "factor": "Recovery time objective beyond maximum tolerable disruption",
+        "kind": "weakness",
+        "effect": 3.8
+      },
+      {
+        "factor": "No current approved protection plan",
+        "kind": "weakness",
+        "effect": 3.8
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 5,
+      "d90": -3
+    },
+    "dependent_plans": [],
+    "review": {
+      "proposed_checkup": false,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:4750a10055d423437c16d86a451dc95efc490678d529352fc36518291514b260",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0052",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 49,
+    "score_exact": 49.1,
+    "band": "Elevated",
+    "override_applied": false,
+    "confidence": "B",
+    "pillars": {
+      "T": 1.92,
+      "V": 5.18,
+      "R": 5.83,
+      "C": 10.0
+    },
+    "drivers": [
+      {
+        "factor": "No long-lead spares on site",
+        "kind": "weakness",
+        "effect": 4.0
+      },
+      {
+        "factor": "Buffer below target",
+        "kind": "weakness",
+        "effect": 4.0
+      },
+      {
+        "factor": "No current approved protection plan",
+        "kind": "weakness",
+        "effect": 4.0
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 6,
+      "d90": -3
+    },
+    "dependent_plans": [],
+    "review": {
+      "proposed_checkup": false,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:db1e16d2a5c4917a32828169f4fa8107fc98b66574861eef2ea7201a6eaff56c",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0053",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 50,
+    "score_exact": 50.0,
+    "band": "Elevated",
+    "override_applied": false,
+    "confidence": "B",
+    "pillars": {
+      "T": 1.92,
+      "V": 7.82,
+      "R": 4.17,
+      "C": 10.0
+    },
+    "drivers": [
+      {
+        "factor": "Single point of failure",
+        "kind": "weakness",
+        "effect": 9.0
+      },
+      {
+        "factor": "Buffer below target",
+        "kind": "weakness",
+        "effect": 6.0
+      },
+      {
+        "factor": "Not fully exercised in 24 months",
+        "kind": "weakness",
+        "effect": 2.7
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 6,
+      "d90": -3
+    },
+    "dependent_plans": [],
+    "review": {
+      "proposed_checkup": false,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:750384e91b727636cfacd21f74b0d53346c423a5ac30ab9435eeea4a1ced9403",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0054",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 34,
+    "score_exact": 34.5,
+    "band": "Guarded",
+    "override_applied": false,
+    "confidence": "B",
+    "pillars": {
+      "T": 1.92,
+      "V": 3.67,
+      "R": 5.0,
+      "C": 4
+    },
+    "drivers": [
+      {
+        "factor": "No long-lead spares on site",
+        "kind": "weakness",
+        "effect": 3.3
+      },
+      {
+        "factor": "Recovery time objective beyond maximum tolerable disruption",
+        "kind": "weakness",
+        "effect": 3.3
+      },
+      {
+        "factor": "Not fully exercised in 24 months",
+        "kind": "weakness",
+        "effect": 3.3
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 4,
+      "d90": -3
+    },
+    "dependent_plans": [],
+    "review": {
+      "proposed_checkup": false,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:912dd874b7ee585b7d257c12bceeb05aa519b908c3a559f8f667758b418b1289",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0055",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 45,
+    "score_exact": 44.8,
+    "band": "Elevated",
+    "override_applied": false,
+    "confidence": "C",
+    "pillars": {
+      "T": 3.87,
+      "V": 4.17,
+      "R": 4.17,
+      "C": 6
+    },
+    "drivers": [
+      {
+        "factor": "No long-lead spares on site",
+        "kind": "weakness",
+        "effect": 5.4
+      },
+      {
+        "factor": "No current approved protection plan",
+        "kind": "weakness",
+        "effect": 5.4
+      },
+      {
+        "factor": "Audit weakness: cyber hygiene",
+        "kind": "weakness",
+        "effect": 3.0
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 2,
+      "d90": 5
+    },
+    "dependent_plans": [],
+    "review": {
+      "proposed_checkup": false,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:bf4be42bb4b48344a3484d80f51e3e5630ce156bc0f3600b0f034a0fcfb182b1",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0056",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 40,
+    "score_exact": 39.9,
+    "band": "Elevated",
+    "override_applied": false,
+    "confidence": "B",
+    "pillars": {
+      "T": 1.92,
+      "V": 7.0,
+      "R": 4.72,
+      "C": 4
+    },
+    "drivers": [
+      {
+        "factor": "Single point of failure",
+        "kind": "weakness",
+        "effect": 6.9
+      },
+      {
+        "factor": "No long-lead spares on site",
+        "kind": "weakness",
+        "effect": 4.1
+      },
+      {
+        "factor": "Buffer below target",
+        "kind": "weakness",
+        "effect": 3.3
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 5,
+      "d90": -2
+    },
+    "dependent_plans": [],
+    "review": {
+      "proposed_checkup": false,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:272a0f1f8954002a91d136bf096e6a655451c2f535891fa40ac0d339821cf2d6",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0057",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 62,
+    "score_exact": 62.4,
+    "band": "High",
+    "override_applied": false,
+    "confidence": "B",
+    "pillars": {
+      "T": 5.98,
+      "V": 5.42,
+      "R": 6.67,
+      "C": 7.0
+    },
+    "drivers": [
+      {
+        "factor": "No long-lead spares on site",
+        "kind": "weakness",
+        "effect": 4.3
+      },
+      {
+        "factor": "Recovery time objective beyond maximum tolerable disruption",
+        "kind": "weakness",
+        "effect": 4.3
+      },
+      {
+        "factor": "No current approved protection plan",
+        "kind": "weakness",
+        "effect": 4.3
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 11,
+      "d90": 23
+    },
+    "dependent_plans": [],
+    "review": {
+      "proposed_checkup": true,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:3b033d6a2271c3361928760d7ca0aab54730181b93eeb0b7f048d892499ddf0f",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0058",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 68,
+    "score_exact": 68.1,
+    "band": "High",
+    "override_applied": false,
+    "confidence": "B",
+    "pillars": {
+      "T": 8.07,
+      "V": 5.28,
+      "R": 7.22,
+      "C": 7.0
+    },
+    "drivers": [
+      {
+        "factor": "Single point of failure",
+        "kind": "weakness",
+        "effect": 11.3
+      },
+      {
+        "factor": "No long-lead spares on site",
+        "kind": "weakness",
+        "effect": 4.3
+      },
+      {
+        "factor": "Recovery time objective beyond maximum tolerable disruption",
+        "kind": "weakness",
+        "effect": 4.3
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 14,
+      "d90": 22
+    },
+    "dependent_plans": [],
+    "review": {
+      "proposed_checkup": true,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:d43bcffe9782b9e47b78206edd73d729b3b586d25f3465202415bfd91f28a2f8",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0059",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 56,
+    "score_exact": 55.6,
+    "band": "Elevated",
+    "override_applied": false,
+    "confidence": "B",
+    "pillars": {
+      "T": 5.98,
+      "V": 4.55,
+      "R": 5.83,
+      "C": 6
+    },
+    "drivers": [
+      {
+        "factor": "No long-lead spares on site",
+        "kind": "weakness",
+        "effect": 4.5
+      },
+      {
+        "factor": "Recovery time objective beyond maximum tolerable disruption",
+        "kind": "weakness",
+        "effect": 4.5
+      },
+      {
+        "factor": "No current approved protection plan",
+        "kind": "weakness",
+        "effect": 4.5
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 11,
+      "d90": 21
+    },
+    "dependent_plans": [],
+    "review": {
+      "proposed_checkup": false,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:2a0557b857928f6db4fea4d2f0b09712f1df10731bad292c9f8a017291e31a97",
+    "model_version": "gen0-1.0.0"
+  },
+  {
+    "asset_id": "AST-0060",
+    "computed_at": "2026-09-10T08:00:00+04:00",
+    "score": 55,
+    "score_exact": 54.8,
+    "band": "Elevated",
+    "override_applied": false,
+    "confidence": "C",
+    "pillars": {
+      "T": 6.05,
+      "V": 4.47,
+      "R": 3.33,
+      "C": 10.0
+    },
+    "drivers": [
+      {
+        "factor": "Recovery time objective beyond maximum tolerable disruption",
+        "kind": "weakness",
+        "effect": 8.7
+      },
+      {
+        "factor": "No current approved protection plan",
+        "kind": "weakness",
+        "effect": 8.7
+      },
+      {
+        "factor": "Audit weakness: physical condition",
+        "kind": "weakness",
+        "effect": 2.6
+      }
+    ],
+    "levers": [],
+    "trend": {
+      "d7": null,
+      "d30": 10,
+      "d90": 19
+    },
+    "dependent_plans": [],
+    "review": {
+      "proposed_checkup": false,
+      "acknowledged_by": null
+    },
+    "inputs_hash": "sha256:b7239eb4415dcc55bd6e94056004a0279cf593c7a3ce18d9ffe7150c44ee919c",
+    "model_version": "gen0-1.0.0"
+  }
+]

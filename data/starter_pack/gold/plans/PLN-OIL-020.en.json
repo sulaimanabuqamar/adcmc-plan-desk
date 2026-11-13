@@ -1,0 +1,91 @@
+{
+  "plan_id": "PLN-OIL-020",
+  "version": "0.7",
+  "title_ar": "خطة مواجهة الانسكاب النفطي البحري",
+  "title_en": "Marine Oil Spill Plan",
+  "language": "en",
+  "risk_id": "RSK-OIL-020",
+  "approval_status": "draft",
+  "owner": null,
+  "expiry": "2027-12-31",
+  "drafted_by_model": null,
+  "sections": [
+    {
+      "section_ref": "1.1",
+      "heading": "Purpose",
+      "text": "This plan sets out the response to an oil spill at sea off Madinat Al Sahil, for example after a vessel runs aground in the approach channel. It addresses a spill of more than 100 tonnes that drifts towards the city shoreline and the seawater intake of Al Sahil Desalination Plant (AST-0001). The risk is rated High."
+    },
+    {
+      "section_ref": "1.2",
+      "heading": "Scope and legal basis",
+      "text": "The plan covers the 26 km city shoreline and the waters within 10 km of it. It is issued under Port Regulation No. 1 of 2016. The national marine pollution standard, 2021 edition, and the national emergency management standard, 2024 edition, apply. Powers may be delegated during a response."
+    },
+    {
+      "section_ref": "1.3",
+      "heading": "Assumptions",
+      "text": "A slick may reach the shore within 12 to 48 hours, depending on wind. Booms and skimmers are available locally."
+    },
+    {
+      "section_ref": "2",
+      "heading": "Mission",
+      "text": "To contain the spill, protect the desalination plant intake and the beaches, and clean the shoreline."
+    },
+    {
+      "section_ref": "3.1",
+      "heading": "Activation levels and triggers",
+      "text": "Level 1 is declared by the Duty Harbour Master on any spill of more than 1 tonne in port waters. Level 2 is declared on a spill of more than 100 tonnes. Level 3 is declared when oil is forecast to reach the shoreline or comes within 5 km of the intake. Levels are communicated to the relevant entities. National escalation takes place when a spill is beyond the booms and skimmers available in the city."
+    },
+    {
+      "section_ref": "3.2",
+      "heading": "Pre-impact actions",
+      "text": "Within 3 hours of a Level 2 declaration the Harbour Master deploys booms (RES-0484) around the source. On a Level 3 forecast the Plant Manager of Al Sahil Desalination Plant prepares to close the single seawater intake, and the Water Utility Distribution Manager tops up treated-water storage."
+    },
+    {
+      "section_ref": "3.3",
+      "heading": "Response and recovery",
+      "text": "Skimmers recover oil at sea. If oil reaches the shore, the Municipality cleans the beaches. The Plant Manager closes the intake if oil comes within 1 km. Decisions are taken by the incident command. The response ends when the oil has been removed."
+    },
+    {
+      "section_ref": "4",
+      "heading": "Roles and responsibilities",
+      "text": "Al Sahil Port leads the response through the Harbour Master. Al Sahil Water Utility protects the intake. The Municipality cleans beaches. Civil Defence and Police support as needed. Resources are committed by the Harbour Master. Each lead may act through a delegate."
+    },
+    {
+      "section_ref": "5",
+      "heading": "Coordination",
+      "text": "A spill coordination group meets at the Port. The Emergency Management Office keeps the national emergency authority informed."
+    },
+    {
+      "section_ref": "6",
+      "heading": "Administration and logistics",
+      "text": "Booms are held by the Port (RES-0484). Skimmers and beach clean-up teams are provided by contractors. They are called out under the Port's marine pollution response framework agreement, and costs are recovered from the vessel owner where possible. A shortfall of boom is likely in a large spill. Shortfalls will be addressed. Records are kept."
+    },
+    {
+      "section_ref": "7",
+      "heading": "Communications",
+      "text": "Entities communicate by radio and phone. The public is advised to avoid affected beaches through social media. Messages will be translated where needed."
+    },
+    {
+      "section_ref": "8",
+      "heading": "Approval",
+      "text": "This draft expires on 31 December 2027. This is draft version 0.7. Staff will be trained."
+    }
+  ],
+  "annexes": [
+    {
+      "annex_ref": "A",
+      "heading": "Contacts",
+      "text": "Port Operations Centre."
+    },
+    {
+      "annex_ref": "B",
+      "heading": "Resources",
+      "text": "Oil booms: 400 m (RES-0484)."
+    },
+    {
+      "annex_ref": "C",
+      "heading": "Facilities relied on",
+      "text": "AST-0001 Al Sahil Desalination Plant (single seawater intake); AST-0008 Al Sahil Port. The desalination plant and the Port have their own plans."
+    }
+  ]
+}

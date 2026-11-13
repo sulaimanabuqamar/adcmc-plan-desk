@@ -1,0 +1,171 @@
+{
+  "plan_id": "PLN-HEAT-002",
+  "version": "1.2-D02",
+  "title_ar": "خطة مواجهة الحرارة الشديدة",
+  "title_en": "Extreme Heat Plan",
+  "language": "en",
+  "risk_id": "RSK-HEAT-002",
+  "approval_status": "approved",
+  "owner": "Head of Emergency Planning, Madinat Al Sahil Emergency Management Office",
+  "expiry": "2028-04-30",
+  "drafted_by_model": null,
+  "sections": [
+    {
+      "section_ref": "1.1",
+      "heading": "Purpose",
+      "text": "This plan sets out how Madinat Al Sahil protects its population of about 1,000,000 from extreme heat and keeps critical services running during a heat event. It answers risk register entry RSK-HEAT-002, \"Extreme heat event: maximum temperatures of 48 °C or more for 3 or more consecutive days in the summer months, with high humidity on the coast\". The risk is rated High. The tolerable impact is no more than 120 heat-related emergency department attendances per day across the city's two hospitals, and no power interruption longer than 30 minutes to a hospital or an open cooling centre. The targets in Section 2 follow from these limits."
+    },
+    {
+      "section_ref": "1.2",
+      "heading": "Scope and scenario",
+      "text": "Hazard: extreme heat, alone or with high humidity. Area: the whole municipal area, 14 districts covering 410 km². Population: about 1,000,000 residents, including about 85,000 outdoor workers and about 40,000 residents aged over 65. Time frame: from the first heat forecast until 48 hours after temperatures fall below the Level 1 trigger, normally between May and October. The scenario unfolds in four phases: forecast, from 5 days before the event; onset, the first 48 hours of extreme temperatures; peak, lasting 3 to 7 days, when hospital attendances and power demand are highest, which becomes protracted if it lasts more than 7 days; and recovery, the 48 hours after temperatures fall below the Level 1 trigger. Knock-on hazards, taken from the city dependency analysis of January 2026 and the heat event of July 2025: (a) peak power demand can trip generating units at Al Sahil Power Station (AST-0011), handled by the Electricity Company Grid Control Manager through the load-management sequence in Section 3.5; (b) water demand rises by up to 10%, handled by the Water Utility Incident Commander, who runs all 5 reverse-osmosis trains at Al Sahil Desalination Plant (AST-0001); (c) heat illness among outdoor workers, handled by the Municipality Labour Inspection Manager through the midday work ban in Section 3.4."
+    },
+    {
+      "section_ref": "1.3",
+      "heading": "Legal basis and standards",
+      "text": "This plan is issued under Madinat Al Sahil Emergency Management Regulation No. 4 of 2022, Article 12 (power to activate emergency plans) and Article 15 (power to open public buildings as shelters and cooling centres), both held by the Emergency Management Office, and under Public Health Regulation No. 6 of 2020, Article 21 (power to issue public health warnings), held by the Health Authority. The Emergency Management Office legal adviser reviewed these instruments on 3 February 2026. Binding standards: the national emergency management standard, 2024 edition, which binds every entity in this plan; and the national occupational heat-stress standard, 2022 edition, which binds the Municipality and every employer of outdoor workers. Delegation on activation: at Level 2, the Director General of the Emergency Management Office delegates the Article 15 power to open cooling centres to the Emergency Operations Centre Manager; at Level 3, the Director General of the Health Authority delegates the Article 21 power to issue heat warnings to the Public Health Duty Director."
+    },
+    {
+      "section_ref": "1.4",
+      "heading": "Planning assumptions",
+      "text": "(a) 12 cooling centres with a combined capacity of 3,600 people can open within 6 hours; tested in exercise HOT SAND 2026. (b) Heat-related attendances peak 48 hours after the temperature peak; tested in the heat event of July 2025. (c) The two hospitals can add 60 surge beds between them within 12 hours; untested. (d) Peak power demand stays within available generation at temperatures up to 49 °C; tested in the heat event of July 2025. (e) Bottled water stock of 600,000 litres covers 5 days of cooling-centre and outreach distribution; untested."
+    },
+    {
+      "section_ref": "2",
+      "heading": "Mission",
+      "text": "The Emergency Management Office, with the entities in Section 4, will keep heat-related emergency attendances at or below 120 per day, keep power to both hospitals and every open cooling centre with no interruption longer than 30 minutes, and give every resident aged over 65 who lives alone a welfare contact at least once a day during Level 2 and Level 3."
+    },
+    {
+      "section_ref": "3.1",
+      "heading": "Activation levels and triggers",
+      "text": "This plan has three activation levels. Level 1 (Heat Alert) is declared when the city meteorological service forecasts a maximum temperature of 46 °C or more for 2 or more consecutive days. Level 2 (Heat Emergency) is declared when the forecast maximum reaches 48 °C or more, or when heat-related emergency attendances exceed 60 per day across both hospitals. Level 3 (Severe Heat Emergency) is declared when the forecast maximum reaches 50 °C or more, when heat-related attendances exceed 120 per day, or when forecast peak power demand exceeds 95% of available generation. These thresholds were validated against the heat event of July 2025, when attendances peaked at 134 per day at 49 °C, and confirmed in exercise HOT SAND 2026 on 12 March 2026. Level 1 activates heat messaging and outreach preparation; Level 2 opens the Emergency Operations Centre and the cooling centres; Level 3 brings every support entity into the Emergency Operations Centre and activates hospital surge measures."
+    },
+    {
+      "section_ref": "3.2",
+      "heading": "Notification and escalation",
+      "text": "The Emergency Management Office Duty Officer sends each declaration within 30 minutes through the city crisis information system, followed by a confirming SMS: Level 1 to the Health Authority, the Electricity Company, the Water Utility, the Municipality and both hospitals; Level 2 to the same entities plus Police and Civil Defence; Level 3 to every entity in Section 4 and the national emergency authority duty desk. National escalation: the Director General of the Emergency Management Office notifies the national emergency authority duty desk within 1 hour when heat-related attendances exceed 200 per day, when both hospitals declare surge at the same time, or when rotating power cuts affect more than 50,000 customers."
+    },
+    {
+      "section_ref": "3.3",
+      "heading": "Phase 1: Forecast and pre-impact actions",
+      "text": "Pre-impact actions are tied to the forecast. At D-5, on the first forecast of 46 °C or more, the Emergency Management Office Duty Officer briefs all entities and the Health Authority Outreach Coordinator checks the register of residents aged over 65 who live alone. At D-3 the Municipality Facilities Manager prepares the 12 cooling centres and the Electricity Company Grid Control Manager postpones planned maintenance. At D-2 the Water Utility Incident Commander brings every reverse-osmosis train to full availability and the Health Authority issues heat-health advice. At D-1 the Medical Directors of both hospitals confirm surge staffing. These lead times were validated in the heat event of July 2025, when cooling centres opened 6 hours after the decision."
+    },
+    {
+      "section_ref": "3.4",
+      "heading": "Phase 2: Onset",
+      "text": "At H+0 of Level 2 the Emergency Operations Centre Manager opens the Emergency Operations Centre. By H+6 the Municipality Facilities Manager opens all 12 cooling centres from 10:00 to 22:00. By H+12 the Health Authority Outreach Coordinator starts daily welfare calls and home visits to residents aged over 65 who live alone. From the first day of Level 2 the Municipality Labour Inspection Manager enforces the midday outdoor work ban from 12:30 to 15:00. Decision point: Level 3 follows when any Level 3 trigger is met."
+    },
+    {
+      "section_ref": "3.5",
+      "heading": "Phase 3: Peak and protracted heat",
+      "text": "At H+0 of Level 3 the Medical Directors of both hospitals activate their surge plans and open 60 surge beds by H+12. The Electricity Company Grid Control Manager applies the load-management sequence: voluntary demand reduction by large customers first, then rotating cuts of no more than 90 minutes, never to hospitals, cooling centres or the desalination plant. From H+6 the Civil Defence Duty Station Officer distributes bottled water to outdoor work sites. Hand-off: when a cooling centre reaches 90% of capacity, the Municipality Facilities Manager hands overflow to the Civil Defence Duty Station Officer, who opens a reserve hall within 3 hours. Protracted phase: if Level 3 lasts more than 7 days, the Emergency Operations Centre Manager reviews staffing every 24 hours, the hospitals rotate surge staff on 12-hour shifts, and the Health Authority Outreach Coordinator extends welfare calls to residents with chronic illness."
+    },
+    {
+      "section_ref": "3.6",
+      "heading": "Phase 4: Recovery and stand-down",
+      "text": "The Emergency Operations Centre Manager declares stand-down when the forecast maximum stays below 46 °C for 48 hours and heat-related attendances fall below 30 per day. Cooling centres close in this order: reserve halls first, then the centres with the lowest use, with the last 4 centres closing 24 hours after stand-down. Welfare calls continue for 48 hours after stand-down. Critical-service priorities in recovery: power to hospitals restored within 30 minutes of any interruption, by the Grid Control Manager; water pressure restored to every district within 12 hours, by the Water Utility Incident Commander; normal hospital admissions resumed within 72 hours, by the Medical Directors of both hospitals."
+    },
+    {
+      "section_ref": "4.1",
+      "heading": "Lead entity",
+      "text": "The Madinat Al Sahil Emergency Management Office is the lead entity for this plan at every level, as designated by Article 9 of Emergency Management Regulation No. 4 of 2022. The Emergency Operations Centre Manager exercises the lead from Level 2, and the Director General of the Emergency Management Office takes strategic command at Level 3."
+    },
+    {
+      "section_ref": "4.2",
+      "heading": "Support entities and tasks",
+      "text": "Al Sahil Health Authority: heat-health advice within 12 hours of Level 1; daily welfare calls to residents aged over 65 who live alone from Level 2; daily attendance figures to the Emergency Operations Centre by 08:00. Al Sahil General Hospital and Al Sahil East Hospital: surge staffing confirmed at D-1; 60 surge beds between them within 12 hours of Level 3. Al Sahil Electricity Company: planned maintenance postponed from D-3; load-management sequence at Level 3; forecast peak demand reported to the Emergency Operations Centre every 6 hours. Al Sahil Water Utility: full reverse-osmosis availability from D-2; pressure reports every 6 hours. Al Sahil Municipality: opens and runs the 12 cooling centres and enforces the midday outdoor work ban. Civil Defence: bottled-water distribution to work sites and reserve halls. Al Sahil Police: traffic management at cooling centres and welfare checks on request."
+    },
+    {
+      "section_ref": "4.3",
+      "heading": "Positions and deputies",
+      "text": "Each role is held by a position, with a named deputy: Emergency Management Office Duty Officer (deputy: Assistant Duty Officer); Emergency Operations Centre Manager (deputy: Duty Emergency Planning Officer); Director General, Emergency Management Office (deputy: Deputy Director General); Health Authority Outreach Coordinator (deputy: Community Health Supervisor); Public Health Duty Director (deputy: Environmental Health Manager); Medical Director of each hospital (deputy: Deputy Medical Director); Grid Control Manager, Electricity Company (deputy: Shift Grid Controller); Water Utility Incident Commander (deputy: Deputy Director of Water Operations); Municipality Facilities Manager (deputy: Assistant Facilities Manager); Municipality Labour Inspection Manager (deputy: Senior Labour Inspector); Civil Defence Duty Station Officer (deputy: Assistant Station Officer); Police Traffic Operations Commander (deputy: Duty Traffic Officer); Head of Emergency Communications (deputy: Media Duty Officer)."
+    },
+    {
+      "section_ref": "4.4",
+      "heading": "Authority to commit resources",
+      "text": "The Emergency Operations Centre Manager may commit cooling centres, bottled-water stock and mobile generators. The Medical Directors commit surge beds and hospital staff. The Grid Control Manager commits generation reserves and orders load management. Spending beyond the limit in Section 6.1 needs the approval of the Director General of the Emergency Management Office."
+    },
+    {
+      "section_ref": "5.1",
+      "heading": "Coordination points",
+      "text": "From Level 2 the Emergency Operations Centre Manager chairs a heat coordination meeting at 09:00 and 17:00 daily, attended by the Public Health Duty Director, the Medical Directors of both hospitals or their deputies, the Grid Control Manager, the Water Utility Incident Commander, the Municipality Facilities Manager, the Civil Defence Duty Station Officer and the Police Traffic Operations Commander. At Level 1 a daily call at 10:00 replaces the meeting."
+    },
+    {
+      "section_ref": "5.2",
+      "heading": "Link to the national emergency authority",
+      "text": "The Emergency Management Office National Liaison Officer is the contact with the national emergency authority duty desk. From Level 2 the National Liaison Officer sends a situation report by 12:00 each day, and at Level 3 every 6 hours."
+    },
+    {
+      "section_ref": "6.1",
+      "heading": "Finance and procurement",
+      "text": "From Level 2 the Emergency Operations Centre Manager may approve emergency spending up to AED 1 million per event through the emergency procurement route of the Emergency Management Office procurement regulation. The Director General approves spending above AED 1 million."
+    },
+    {
+      "section_ref": "6.2",
+      "heading": "Resources and agreements",
+      "text": "Resource needs, availability and shortfalls are in Annex B. Supplier and mutual-aid agreements: bottled water from Sahil Springs Bottling Company under agreement SUP-EMO-2025-04, valid until 31 May 2027; mobile generators from Coastline Power Rentals under agreement SUP-EMO-2024-09, valid until 31 December 2027; and surge nursing staff from neighbouring health authorities under mutual-aid agreement MAA-HLT-2024-01, valid until 30 June 2027."
+    },
+    {
+      "section_ref": "6.3",
+      "heading": "Records",
+      "text": "The Emergency Operations Centre Information Manager keeps the decision log, the resource log and the daily attendance figures in the city crisis information system; the hospitals keep patient records in their own systems. Response records are kept for 5 years."
+    },
+    {
+      "section_ref": "7.1",
+      "heading": "Command structure",
+      "text": "The Emergency Operations Centre Manager holds operational command from Level 2, and the Director General of the Emergency Management Office holds strategic command at Level 3. Each entity commands its own staff and reports through its representative at the Emergency Operations Centre."
+    },
+    {
+      "section_ref": "7.2",
+      "heading": "Communications plan",
+      "text": "Entities report to the Emergency Operations Centre through the city crisis information system: the hospitals send attendance figures by 08:00 daily, the Electricity Company sends demand forecasts every 6 hours and the Municipality sends cooling-centre occupancy every 4 hours. The Emergency Operations Centre issues a situation report to all entities at 18:00 daily. The primary channel is the crisis information system; the backup channels are the city emergency radio network and satellite phones, both tested in exercise HOT SAND 2026 on 12 March 2026, when every entity was connected within 20 minutes."
+    },
+    {
+      "section_ref": "7.3",
+      "heading": "Public warning and media",
+      "text": "The Head of Emergency Communications drafts heat warnings and the Emergency Operations Centre Manager approves them; at Level 3 the Public Health Duty Director approves them. Warnings are issued at each level through the city emergency SMS alert system, radio, television and social media. Pre-scripted media lines: Level 1, \"Extreme heat is forecast: avoid the sun between 11:00 and 16:00 and check on older neighbours\"; Level 2, \"Cooling centres are open from 10:00 to 22:00: find your nearest centre on the city website\"; Level 3, \"Severe heat emergency: stay indoors, drink water and call the emergency number if someone shows signs of heat illness\". These messages were pre-approved on 20 January 2026 and tested with resident focus groups in February 2026."
+    },
+    {
+      "section_ref": "7.4",
+      "heading": "Vulnerable people and non-Arabic speakers",
+      "text": "From Level 2 the Health Authority Outreach Coordinator calls residents aged over 65 who live alone and people on the home-care register every day, with a home visit where there is no answer. The Municipality Labour Inspection Manager sends heat messages to employers of outdoor workers for display at work sites. The Head of Emergency Communications issues every public message in Arabic, English, Urdu, Hindi, Malayalam, Tagalog and Bengali."
+    },
+    {
+      "section_ref": "8.1",
+      "heading": "Ownership, approval and review",
+      "text": "Plan owner: Head of Emergency Planning, Madinat Al Sahil Emergency Management Office, who keeps the plan current, updates Annex B every 6 months and reports on the plan to the Director General each year. The owner accepted ownership on 15 April 2026. Approved by the Director General, Madinat Al Sahil Emergency Management Office, on 30 April 2026. This plan expires on 30 April 2028. It is reviewed earlier after any Level 2 or Level 3 activation, after each exercise, or after a change in the lead or support entities. The review log shows the last scheduled review held on 10 April 2026."
+    },
+    {
+      "section_ref": "8.2",
+      "heading": "Distribution and version control",
+      "text": "Distribution by position is in Annex D. Version history: 1.0 (1 May 2024) first issue; 1.1 (15 October 2025) updated after the heat event of July 2025; 1.2 (30 April 2026) triggers confirmed after exercise HOT SAND 2026. The Arabic version is authoritative; the Head of Emergency Planning checks that the Arabic and English versions agree before each issue."
+    },
+    {
+      "section_ref": "8.3",
+      "heading": "Training and exercises",
+      "text": "A tabletop exercise is held each March before the heat season and a cooling-centre opening drill each May, with the Emergency Operations Centre Manager, the Public Health Duty Director, the Medical Directors of both hospitals, the Grid Control Manager and the Municipality Facilities Manager taking part. The next tabletop exercise is planned for March 2027."
+    }
+  ],
+  "annexes": [
+    {
+      "annex_ref": "A",
+      "heading": "Contacts",
+      "text": "The Emergency Management Office Duty Officer is on duty at all times and is the first point of contact for every entity. Telephone, radio and satellite phone numbers for every position in this plan are held in the city emergency contact directory, which the Emergency Management Office updates monthly."
+    },
+    {
+      "annex_ref": "B",
+      "heading": "Resources",
+      "text": "Cooling centres: need 12, available 12 (inventory record RES-0430), no shortfall. Bottled water: need 600,000 litres for 5 days, available 600,000 litres (RES-0421), no shortfall. Mobile generators for cooling centres: need 12, available 8 (RES-0445), shortfall of 4 during the peak phase; the Emergency Operations Centre Manager will hire 4 more under agreement SUP-EMO-2024-09 by 31 May 2027. Surge beds: need 60, available 60 across both hospitals (RES-0450), no shortfall. Outreach teams for home visits: need 30, available 22 (RES-0435), shortfall of 8 from Level 2 onwards; the Health Authority Outreach Coordinator will train 8 volunteer teams by 31 March 2027. Ambulances: need 40 at peak, available 40 (RES-0440), no shortfall. Interpreters on call: need 14, available 14 (RES-0436), no shortfall."
+    },
+    {
+      "annex_ref": "C",
+      "heading": "Facilities relied on",
+      "text": "AST-0001 Al Sahil Desalination Plant: water supply (facility plan PLN-WTR-001). AST-0011 Al Sahil Power Station: generation (facility plan PLN-PWR-005). AST-0002 Substation A and AST-0003 Substation B: supply to the hospitals and cooling centres (facility plan PLN-PWR-005). AST-0006 Al Sahil General Hospital and AST-0007 Al Sahil East Hospital: treatment of heat casualties (facility plan PLN-HLT-004). The Head of Emergency Planning checked the current score of each facility against the facility score records on 15 April 2026."
+    },
+    {
+      "annex_ref": "D",
+      "heading": "Distribution list",
+      "text": "Controlled copies go to: Director General, Emergency Management Office; Head of Emergency Planning; Emergency Operations Centre Manager; Emergency Management Office Duty Officer; Head of Emergency Communications; Public Health Duty Director and Health Authority Outreach Coordinator; Medical Directors of Al Sahil General Hospital and Al Sahil East Hospital; Grid Control Manager, Electricity Company; Water Utility Incident Commander; Municipality Facilities Manager and Labour Inspection Manager; Civil Defence Duty Station Officer; Police Traffic Operations Commander."
+    }
+  ]
+}

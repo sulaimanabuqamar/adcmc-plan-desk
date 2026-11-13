@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "plan_link.schema.json",
+  "title": "plan_link",
+  "description": "Which plan section relies on which facility, and what it claims about it. claim.field is 'sub_asset:<sub_asset_id>.<field>' or 'facility:<asset_id>.<dotted.field>'.",
+  "type": "object",
+  "required": [
+    "plan_id",
+    "plan_version",
+    "section_ref",
+    "asset_id",
+    "assumption",
+    "claim",
+    "reliance"
+  ],
+  "properties": {
+    "plan_id": {
+      "type": "string",
+      "pattern": "^PLN-[A-Z]+-[0-9]{3}$"
+    },
+    "plan_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "section_ref": {
+      "type": "string",
+      "pattern": "^([1-8](\\.[0-9]+)*|[A-Z])$"
+    },
+    "asset_id": {
+      "type": "string",
+      "pattern": "^AST-[0-9]{4}$"
+    },
+    "assumption": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "claim": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "required": [
+            "field",
+            "value"
+          ],
+          "properties": {
+            "field": {
+              "type": "string",
+              "pattern": "^(sub_asset:SA-[A-Z0-9-]+|facility:AST-[0-9]{4})\\.[A-Za-z0-9_]+(\\.[A-Za-z0-9_]+)*$"
+            },
+            "value": {}
+          }
+        }
+      ]
+    },
+    "reliance": {
+      "enum": [
+        "low",
+        "medium",
+        "high"
+      ]
+    }
+  }
+}

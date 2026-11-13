@@ -1,0 +1,166 @@
+{
+  "plan_id": "PLN-PRT-013",
+  "version": "3.1",
+  "title_ar": "خطة استمرارية الميناء أثناء العواصف",
+  "title_en": "Port Storm Continuity Plan",
+  "language": "en",
+  "risk_id": "RSK-PRT-013",
+  "approval_status": "approved",
+  "owner": "Harbour Master, Al Sahil Port",
+  "expiry": "2028-03-31",
+  "drafted_by_model": "family-B",
+  "sections": [
+    {
+      "section_ref": "1.1",
+      "heading": "Purpose",
+      "text": "This plan keeps Al Sahil Port (AST-0008) safe and keeps essential cargo moving during a severe shamal wind storm. It answers risk register entry RSK-PRT-013, \"Shamal storm with sustained winds of 35 knots or more for over 24 hours, closing the port to vessel movements and stopping fuel and food imports\", rated Medium-High in the port risk assessment of 2 February 2026. The tolerable impact, set in that assessment, is no more than 72 hours without food and fuel discharge."
+    },
+    {
+      "section_ref": "1.2",
+      "heading": "Scope and scenario",
+      "text": "Hazard: shamal winds, high seas and reduced visibility from blowing sand. Area: the port basin, the 4 km approach channel and the 9 berths. Population: about 2,400 port workers and the crews of up to 20 vessels, as recorded in the port access register for 2025. Time frame: from the first storm forecast until normal operations resume, for up to 5 days. Phases: forecast (from 72 hours ahead); storm closure (24 to 72 hours); protracted closure (beyond 72 hours); reopening (12 to 24 hours of channel survey). The timings come from the shamal of 18 to 21 March 2025, when the port closed for 61 hours. Knock-on hazards, from the port dependency review of 2025: fuel shortage at the Coastal Fuel Terminal (AST-0010), handled by the Terminal Manager through stock rationing; and food shortages in shops, handled by the Emergency Operations Centre Logistics Cell Lead through released stock."
+    },
+    {
+      "section_ref": "1.3",
+      "heading": "Legal basis and standards",
+      "text": "This plan is issued under Port Regulation No. 1 of 2016, Article 23 (power to close the port and direct vessels), held by the Harbour Master, and Madinat Al Sahil Emergency Management Regulation No. 4 of 2022, Article 12, held by the Emergency Management Office. The Port legal counsel reviewed both on 20 January 2026. Binding standards: the national emergency management standard, 2024 edition, for all entities; and the national port safety standard, 2022 edition, for the Port and every berth operator, whose compliance was audited on 9 December 2025. Delegation: at Level 2 the Port Chief Executive delegates the Article 23 power to close the channel to the Duty Harbour Master."
+    },
+    {
+      "section_ref": "1.4",
+      "heading": "Planning assumptions",
+      "text": "(a) A storm is forecast at least 48 hours ahead; tested in the shamal of March 2025. (b) All vessels can leave or secure within 12 hours; tested in exercise SAFE BERTH 2025. (c) The city holds 7 days of food stock; untested. (d) The Coastal Fuel Terminal holds 6 days of fuel; untested."
+    },
+    {
+      "section_ref": "2",
+      "heading": "Mission",
+      "text": "Al Sahil Port will secure every vessel and berth before the storm, keep port workers safe, and restart food and fuel discharge within 72 hours of closure."
+    },
+    {
+      "section_ref": "3.1",
+      "heading": "Activation levels and triggers",
+      "text": "The levels follow the city common activation scale in Emergency Management Office guidance EMO-G-01. Level 1 (Storm Watch) is declared by the Duty Harbour Master when winds of 30 knots or more are forecast within 72 hours. Level 2 (Port Closure) is declared by the Harbour Master when winds of 35 knots or more are forecast within 24 hours or waves in the channel exceed 2.5 m. Level 3 (Extended Closure) is declared by the Port Chief Executive when closure is expected to exceed 72 hours. These thresholds were confirmed in the shamal of March 2025. Level 1 alerts vessels and berth operators; Level 2 closes the channel and opens the Port Operations Centre; Level 3 brings the Emergency Operations Centre into supply planning."
+    },
+    {
+      "section_ref": "3.2",
+      "heading": "Notification and escalation",
+      "text": "The Duty Harbour Master sends each declaration within 30 minutes by the port vessel traffic system to vessels and by the city crisis information system to the Emergency Management Office, the Coastal Fuel Terminal and the berth operators. National escalation: the Port Chief Executive notifies the national emergency authority duty desk when closure is expected to exceed 96 hours, a threshold agreed in writing with the national emergency authority in agreement NA-PRT-2025-01."
+    },
+    {
+      "section_ref": "3.3",
+      "heading": "Phase 1: Forecast and pre-impact actions",
+      "text": "At T-72 hours the Duty Harbour Master alerts vessels. At T-48 hours the Berth Operations Manager stops new berthing and the Terminal Manager tops up fuel tanks. At T-24 hours the Pilotage Manager moves vessels to anchorage or secures them with extra lines, and the Port Safety Officer clears loose cargo. At T-12 hours the channel closes. These lead times were met in exercise SAFE BERTH 2025 on 6 October 2025."
+    },
+    {
+      "section_ref": "3.4",
+      "heading": "Phase 2: Storm closure",
+      "text": "During closure the Port Safety Officer keeps workers out of exposed areas, the Port Operations Centre monitors vessels every hour, and Civil Defence stands by for rescue at the quay. Decision point: the Harbour Master decides each 6 hours whether to keep the channel closed, using wind and wave readings. Hand-off: if a vessel drags anchor, the Duty Harbour Master hands the rescue to the Civil Defence Duty Station Officer."
+    },
+    {
+      "section_ref": "3.5",
+      "heading": "Phase 3: Protracted closure",
+      "text": "If closure exceeds 72 hours, the Emergency Operations Centre Logistics Cell Lead releases food stock from the city strategic reserve (RES-0490) and the Terminal Manager rations fuel to priority users. Port staff work 12-hour shifts."
+    },
+    {
+      "section_ref": "3.6",
+      "heading": "Phase 4: Reopening and stand-down",
+      "text": "The Harbour Master reopens the channel when winds fall below 25 knots for 6 hours and the channel survey (RES-0491) finds no obstruction. Priority berthing goes to fuel tankers, then food vessels. The response stands down when the backlog of waiting vessels falls below 5."
+    },
+    {
+      "section_ref": "4.1",
+      "heading": "Lead entity",
+      "text": "Al Sahil Port is the lead entity, as designated by Port Regulation No. 1 of 2016, Article 23. The Harbour Master exercises the lead at all levels."
+    },
+    {
+      "section_ref": "4.2",
+      "heading": "Support entities and tasks",
+      "text": "Coastal Fuel Terminal: tops up tanks at T-48 hours and rations fuel at Level 3. Emergency Management Office: releases food reserve at Level 3. Civil Defence: rescue standby at the quay at Level 2. Al Sahil Police: road access control at the port gate. Each entity confirmed its tasks in writing in the port emergency memorandum of 1 December 2025."
+    },
+    {
+      "section_ref": "4.3",
+      "heading": "Positions and deputies",
+      "text": "Every role is assigned to a position in the Port organisation chart, revision 12 of January 2026: Harbour Master (deputy: Deputy Harbour Master); Duty Harbour Master (deputy: Assistant Duty Harbour Master); Berth Operations Manager (deputy: Berth Supervisor); Pilotage Manager (deputy: Senior Pilot); Port Safety Officer (deputy: Safety Inspector); Port Chief Executive (deputy: Chief Operating Officer); Terminal Manager, Coastal Fuel Terminal (deputy: Operations Superintendent); Emergency Operations Centre Logistics Cell Lead (deputy: Logistics Officer)."
+    },
+    {
+      "section_ref": "4.4",
+      "heading": "Authority to commit resources",
+      "text": "The Harbour Master commits tugs, pilots and port crews; the Emergency Operations Centre Logistics Cell Lead commits the food reserve; the Terminal Manager commits terminal stock."
+    },
+    {
+      "section_ref": "5.1",
+      "heading": "Coordination points",
+      "text": "The Port Operations Centre, chaired by the Harbour Master, meets every 6 hours from Level 2 with the Berth Operations Manager, the Pilotage Manager, the Port Safety Officer, the Terminal Manager and a liaison from the Emergency Operations Centre. Its terms of reference are in Port procedure PP-OPS-14."
+    },
+    {
+      "section_ref": "5.2",
+      "heading": "Link to the national emergency authority",
+      "text": "The Port Chief Executive's office is the link to the national emergency authority duty desk, sending a situation report every 12 hours from Level 3 under agreement NA-PRT-2025-01."
+    },
+    {
+      "section_ref": "6.1",
+      "heading": "Finance",
+      "text": "Costs are met from the Port operating budget."
+    },
+    {
+      "section_ref": "6.2",
+      "heading": "Resources and agreements",
+      "text": "Food reserve release is covered by the Emergency Management Office reserve protocol ERP-2024-03. Channel survey vessels are provided by Gulf Survey Services under agreement SUP-PRT-2025-02."
+    },
+    {
+      "section_ref": "6.3",
+      "heading": "Records",
+      "text": "The Port Operations Centre keeps a log of vessel movements and decisions."
+    },
+    {
+      "section_ref": "7.1",
+      "heading": "Communications plan",
+      "text": "Vessels report position every hour by VHF radio; the Port Operations Centre sends a situation report to the Emergency Operations Centre every 6 hours through the crisis information system. Backup is satellite phone, tested in exercise SAFE BERTH 2025."
+    },
+    {
+      "section_ref": "7.2",
+      "heading": "Public warning and media",
+      "text": "The Port Communications Manager drafts notices and the Harbour Master approves them. Notices to mariners are issued at each level by VHF and the port website; public statements on supplies are issued by the Emergency Operations Centre. Pre-scripted lines: Level 2, \"The port is closed to all vessel movements until further notice\"; Level 3, \"Food and fuel stocks are sufficient; please buy only what you need\"."
+    },
+    {
+      "section_ref": "7.3",
+      "heading": "Vulnerable people and non-Arabic speakers",
+      "text": "Notices to mariners are issued in English and Arabic by the Port Communications Manager; berth operators brief their crews in Hindi, Urdu and Tagalog using the port's translated safety cards."
+    },
+    {
+      "section_ref": "8.1",
+      "heading": "Ownership, approval and review",
+      "text": "Plan owner: Harbour Master, Al Sahil Port, who keeps the plan current and reports to the Port Chief Executive each year. The owner accepted ownership on 15 January 2026. Approved by the Port Chief Executive on 31 March 2026. This plan expires on 31 March 2028 and is reviewed after any Level 2 closure or exercise."
+    },
+    {
+      "section_ref": "8.2",
+      "heading": "Distribution and version control",
+      "text": "Distribution by position is in Annex D. Versions: 3.0 (May 2024); 3.1 (31 March 2026) updated after the shamal of March 2025."
+    },
+    {
+      "section_ref": "8.3",
+      "heading": "Training and exercises",
+      "text": "Exercise SAFE BERTH is held each October with the positions in Section 4.3; a notification test is held each quarter."
+    }
+  ],
+  "annexes": [
+    {
+      "annex_ref": "A",
+      "heading": "Contacts",
+      "text": "Port Operations Centre, staffed at all times by the Duty Harbour Master. Numbers are in the port emergency directory."
+    },
+    {
+      "annex_ref": "B",
+      "heading": "Resources",
+      "text": "Tugs: need 4, available 4 (RES-0492). Food strategic reserve: 7 days for the city (RES-0490). Channel survey vessels: need 2, available 1 (RES-0491), shortfall of 1 for reopening; the Harbour Master will charter 1 more under SUP-PRT-2025-02 by 31 January 2027."
+    },
+    {
+      "annex_ref": "C",
+      "heading": "Facilities relied on",
+      "text": "AST-0008 Al Sahil Port; AST-0010 Coastal Fuel Terminal (facility plan PLN-CHM-012). Current scores checked against the facility score records on 25 March 2026."
+    },
+    {
+      "annex_ref": "D",
+      "heading": "Distribution list",
+      "text": "Port Chief Executive; Harbour Master; Duty Harbour Masters; Berth Operations Manager; Pilotage Manager; Port Safety Officer; Terminal Manager; Emergency Operations Centre Manager."
+    }
+  ]
+}

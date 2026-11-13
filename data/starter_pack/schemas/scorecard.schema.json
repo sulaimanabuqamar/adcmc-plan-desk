@@ -1,0 +1,296 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "scorecard.schema.json",
+  "title": "scorecard",
+  "description": "One scorecard record per run.",
+  "type": "object",
+  "required": [
+    "plan_id",
+    "plan_version",
+    "rubric_version",
+    "run_id",
+    "judges",
+    "criteria",
+    "domain_scores",
+    "total",
+    "automatic_fails",
+    "facility_flags",
+    "verdict_proposed",
+    "conditions",
+    "untested_assumptions",
+    "review",
+    "computed_at"
+  ],
+  "properties": {
+    "plan_id": {
+      "type": "string",
+      "pattern": "^PLN-[A-Z]+-[0-9]{3}$"
+    },
+    "plan_version": {
+      "type": "string"
+    },
+    "rubric_version": {
+      "type": "string"
+    },
+    "run_id": {
+      "type": "string"
+    },
+    "judges": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": [
+          "model",
+          "family",
+          "local"
+        ],
+        "properties": {
+          "model": {
+            "type": "string"
+          },
+          "family": {
+            "type": "string"
+          },
+          "local": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "criteria": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "score",
+          "judge_scores",
+          "quote",
+          "section_ref",
+          "flags"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[0-9]+\\.[0-9]+$"
+          },
+          "score": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0,
+            "maximum": 4
+          },
+          "judge_scores": {
+            "type": "array",
+            "items": {
+              "anyOf": [
+                {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 4
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "quote": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "section_ref": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "flags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "domain_scores": {
+      "type": "object",
+      "patternProperties": {
+        "^[0-9]+$": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        }
+      },
+      "additionalProperties": false
+    },
+    "total": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "automatic_fails": {
+      "type": "array",
+      "items": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "object",
+            "required": [
+              "criterion"
+            ],
+            "properties": {
+              "criterion": {
+                "type": "string"
+              },
+              "reason": {
+                "type": "string"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "facility_flags": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "section_ref",
+          "asset_id",
+          "claim",
+          "record_value"
+        ],
+        "properties": {
+          "section_ref": {
+            "type": "string"
+          },
+          "asset_id": {
+            "type": "string",
+            "pattern": "^AST-[0-9]{4}$"
+          },
+          "claim": {
+            "type": "object",
+            "required": [
+              "field",
+              "value"
+            ]
+          },
+          "record_value": {}
+        }
+      }
+    },
+    "verdict_proposed": {
+      "enum": [
+        "Pass",
+        "Conditional",
+        "Refused"
+      ]
+    },
+    "conditions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "criterion",
+          "text",
+          "owner",
+          "due"
+        ],
+        "properties": {
+          "criterion": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "text": {
+            "type": "string"
+          },
+          "owner": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "due": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "untested_assumptions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "review": {
+      "type": "object",
+      "required": [
+        "reviewer",
+        "verdict_final",
+        "overrides"
+      ],
+      "properties": {
+        "reviewer": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "verdict_final": {
+          "enum": [
+            "Pass",
+            "Conditional",
+            "Refused",
+            null
+          ]
+        },
+        "overrides": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "criterion",
+              "reason"
+            ],
+            "properties": {
+              "criterion": {
+                "type": "string"
+              },
+              "from": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 4
+              },
+              "to": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 4
+              },
+              "reason": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    "computed_at": {
+      "type": "string"
+    }
+  }
+}

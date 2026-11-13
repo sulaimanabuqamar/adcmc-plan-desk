@@ -1,0 +1,166 @@
+"""The single data adapter. Every record enters the system through here, so a real
+plan store (a database, a document system) can be plugged in later by writing one
+new adapter class with the same methods — no change to core code.
+
+`StarterPackAdapter` reads the ADCMC starter-pack layout, and also any folder that
+follows the same file formats (e.g. the hidden test plans).
+"""
+from __future__ import annotations
+
+import json
+from dataclasses import dataclass, field
+from pathlib import Path
+from typing import Any, Iterable
+
+from .rubric import Rubric
+
+SCHEMA_FILES = {
+    "plan": "plan.schema.json",
+    "plan_link": "plan_link.schema.json",
+    "inventory": "inventory.schema.json",
+    "rubric": "rubric.schema.json",
+    "scorecard": "scorecard.schema.json",
+    "facility": "facility.schema.json",
+    "sub_asset": "sub_asset.schema.json",
+    "score": "score.schema.json",
+}
+
+
+def _load(path: Path) -> Any:
+    with open(path, encoding="utf-8") as f:
+        return json.load(f)
+
+
+@dataclass
+class Plan:
+    """One plan, possibly with both language versions."""
+    plan_id: str
+    version: str
+    versions: dict[str, dict[str, Any]] = field(default_factory=dict)  # lang -> raw record
+    paths: dict[str, str] = field(default_factory=dict)
+
+    @property
+    def primary_lang(self) -> str:
+        return "en" if "en" in self.versions else next(iter(self.versions))
+
+    @property
+    def record(self) -> dict[str, Any]:
+        return self.versions[self.primary_lang]
+
+    def get(self, key: str, default: Any = None) -> Any:
+        return self.record.get(key, default)
+
+    def blocks(self, lang: str | None = None) -> list[dict[str, str]]:
+        """Sections then annexes as uniform {ref, heading, text, kind}."""
+        rec = self.versions[lang or self.primary_lang]
+        out = [{"ref": s["section_ref"], "heading": s.get("heading", ""), "text": s.get("text", ""), "kind": "section"}
+               for s in rec.get("sections", [])]
+        out += [{"ref": a["annex_ref"], "heading": a.get("heading", ""), "text": a.get("text", ""), "kind": "annex"}
+                for a in rec.get("annexes", [])]
+        return out
+
+    def block(self, ref: str, lang: str | None = None) -> dict[str, str] | None:
+        for b in self.blocks(lang):
+            if b["ref"] == ref:
+                return b
+        return None
+
+    def full_text(self, lang: str | None = None) -> str:
+        return "\n".join(f"{b['ref']} {b['heading']}\n{b['text']}" for b in self.blocks(lang))
+
+
+class StarterPackAdapter:
+    """Reads plans and reference records from a folder in the starter-pack layout."""
+
+    def __init__(self, root: str | Path, schemas_dir: str | Path | None = None):
+        self.root = Path(root)
+        self.schemas_dir = Path(schemas_dir) if schemas_dir else self.root / "schemas"
+        self._cache: dict[str, Any] = {}
+
+    # ---- reference data ----------------------------------------------------
+    def rubric(self, path: str | None = None) -> Rubric:
+        p = Path(path) if path else self.root / "rubric" / "rubric_v1.0.json"
+        return Rubric(_load(p))
+
+    def _list(self, key: str, rel: str) -> list[dict[str, Any]]:
+        if key not in self._cache:
+            p = self.root / rel
+            self._cache[key] = _load(p) if p.exists() else []
+        return self._cache[key]
+
+    def facilities(self) -> list[dict[str, Any]]:
+        return self._list("facilities", "data/facilities.json")
+
+    def sub_assets(self) -> list[dict[str, Any]]:
+        return self._list("sub_assets", "data/sub_assets.json")
+
+    def facility_scores(self) -> list[dict[str, Any]]:
+        return self._list("scores", "data/scores.json")
+
+    def inventory(self) -> list[dict[str, Any]]:
+        return self._list("inventory", "inventory/inventory.json")
+
+    def plan_links(self) -> list[dict[str, Any]]:
+        if "links" not in self._cache:
+            links: list[dict[str, Any]] = []
+            for rel in ("plan_links/plan_links.json", "defects/defect_plan_links.json", "gold/gold_plan_links.json"):
+                p = self.root / rel
+                if p.exists():
+                    links += _load(p)
+            # Any extra plan_link files dropped next to plans (e.g. a hidden test set).
+            for p in sorted(self.root.glob("**/*plan_links*.json")):
+                rel = p.relative_to(self.root).as_posix()
+                if rel not in ("plan_links/plan_links.json", "defects/defect_plan_links.json", "gold/gold_plan_links.json"):
+                    data = _load(p)
+                    if isinstance(data, list):
+                        links += data
+            self._cache["links"] = links
+        return self._cache["links"]
+
+    def links_for(self, plan: Plan) -> list[dict[str, Any]]:
+        return [l for l in self.plan_links() if l["plan_id"] == plan.plan_id and str(l["plan_version"]) == str(plan.version)]
+
+    # ---- plans -------------------------------------------------------------
+    @staticmethod
+    def load_plan_files(files: Iterable[str | Path]) -> Plan:
+        plan: Plan | None = None
+        for f in files:
+            rec = _load(Path(f))
+            if plan is None:
+                plan = Plan(rec["plan_id"], str(rec["version"]))
+            if rec["plan_id"] != plan.plan_id or str(rec["version"]) != plan.version:
+                raise ValueError(f"{f}: language files disagree on plan_id/version")
+            plan.versions[rec.get("language", "en")] = rec
+            plan.paths[rec.get("language", "en")] = str(f)
+        if plan is None:
+            raise ValueError("no plan files given")
+        return plan
+
+    def discover_plans(self, folder: str | Path) -> list[Plan]:
+        """Group every *.json plan file in a folder by (plan_id, version)."""
+        groups: dict[tuple[str, str], list[Path]] = {}
+        for p in sorted(Path(folder).glob("*.json")):
+            try:
+                rec = _load(p)
+            except Exception:
+                continue
+            if not isinstance(rec, dict) or "sections" not in rec or "plan_id" not in rec:
+                continue
+            groups.setdefault((rec["plan_id"], str(rec["version"])), []).append(p)
+        return [self.load_plan_files(fs) for fs in groups.values()]
+
+    def find_plan(self, plan_id: str, version: str | None = None) -> Plan:
+        for folder in ("plans", "gold/plans", "defects"):
+            for plan in self.discover_plans(self.root / folder):
+                if plan.plan_id == plan_id and (version is None or plan.version == version):
+                    return plan
+        raise KeyError(f"plan {plan_id} {version or ''} not found under {self.root}")
+
+    # ---- schemas -------------------------------------------------------------
+    def schema(self, name: str) -> dict[str, Any]:
+        return _load(self.schemas_dir / SCHEMA_FILES[name])
+
+    def validate(self, name: str, record: Any) -> list[str]:
+        import jsonschema
+        v = jsonschema.Draft202012Validator(self.schema(name))
+        return [f"{'/'.join(map(str, e.path))}: {e.message}" for e in v.iter_errors(record)]

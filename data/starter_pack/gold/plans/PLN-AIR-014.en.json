@@ -1,0 +1,156 @@
+{
+  "plan_id": "PLN-AIR-014",
+  "version": "1.4",
+  "title_ar": "خطة مواجهة العواصف الترابية ورعاية المسافرين العالقين في المطار",
+  "title_en": "Airport Dust Storm and Stranded Passengers Plan",
+  "language": "en",
+  "risk_id": "RSK-AIR-014",
+  "approval_status": "approved",
+  "owner": "Airport Operations Director, Al Sahil International Airport",
+  "expiry": "2027-10-31",
+  "drafted_by_model": null,
+  "sections": [
+    {
+      "section_ref": "1.1",
+      "heading": "Purpose",
+      "text": "This plan sets out how Al Sahil International Airport (AST-0009) protects and looks after passengers when a severe dust storm stops flights. It answers the registered risk of a severe dust storm that reduces visibility at the airport below 800 m for more than 6 hours, stopping flights and stranding passengers in the terminal. The risk is rated Medium."
+    },
+    {
+      "section_ref": "1.2",
+      "heading": "Scope and scenario",
+      "text": "Hazard: severe dust storm. Area: the airport site of 22 km², including the terminal, the apron and the airport road. Population: up to 9,000 passengers and 3,500 staff on site at peak times. Time frame: from the first dust forecast until the flight backlog clears, normally up to 48 hours. Phases: forecast, 24 to 6 hours before the dust arrives; disruption, 6 to 24 hours of suspended flights, ending when visibility returns above 800 m; backlog recovery, up to 24 hours after reopening. Knock-on hazards: road accidents on the airport road in poor visibility, handled by the Police Traffic Operations Commander through speed limits and escorts; and breathing problems among passengers, handled by the Airport Medical Centre Manager."
+    },
+    {
+      "section_ref": "1.3",
+      "heading": "Legal basis and standards",
+      "text": "This plan is issued under Civil Aviation Regulation No. 2 of 2015, Article 31 (airport emergency powers), held by the Airport Authority, and Madinat Al Sahil Emergency Management Regulation No. 4 of 2022, Article 12, held by the Emergency Management Office. Binding standards: the national emergency management standard, 2024 edition, for all entities; and the national aerodrome emergency planning standard, 2022 edition, for the Airport Authority and every airline. On activation, the Airport Operations Director may use the airport emergency powers."
+    },
+    {
+      "section_ref": "1.4",
+      "heading": "Planning assumptions",
+      "text": "(a) Dust storms are forecast at least 12 hours ahead. (b) Up to 4,500 passengers may be stranded overnight. (c) Airlines provide meals for their own passengers after 6 hours of delay. (d) The airport road stays open with Police escorts."
+    },
+    {
+      "section_ref": "2",
+      "heading": "Mission",
+      "text": "The Airport Authority will keep stranded passengers safe, fed and informed, and restart flights as soon as visibility allows."
+    },
+    {
+      "section_ref": "3.1",
+      "heading": "Activation levels and triggers",
+      "text": "Level 1 (Dust Watch) is declared by the Airport Duty Manager when visibility below 1,500 m is forecast within 12 hours. Level 2 (Flight Suspension) is declared by the Airport Operations Director when visibility falls below 800 m. Level 3 (Passenger Welfare Emergency) is declared by the Airport Operations Director when more than 3,000 passengers are expected to stay overnight. Level 1 alerts airlines and ground handlers; Level 2 opens the Airport Emergency Operations Room; Level 3 opens the passenger rest areas and calls in the city Emergency Operations Centre."
+    },
+    {
+      "section_ref": "3.2",
+      "heading": "Notification and escalation",
+      "text": "The Airport Duty Manager sends each declaration within 30 minutes through the airport operations messaging system to airlines, ground handlers and the Airport Medical Centre, and at Level 3 also to the Emergency Operations Centre through the city crisis information system. If stranded passengers exceed what the airport and city hotels can hold, the national level is informed."
+    },
+    {
+      "section_ref": "3.3",
+      "heading": "Phase 1: Forecast and pre-impact actions",
+      "text": "At T-12 hours the Airport Duty Manager asks airlines to rebook passengers who are not yet at the airport. At T-6 hours the Terminal Services Manager prepares rest areas for 4,500 people and the Catering Contracts Manager orders 9,000 extra meals."
+    },
+    {
+      "section_ref": "3.4",
+      "heading": "Phase 2: Disruption",
+      "text": "Once flights are suspended, the Terminal Services Manager opens the rest areas within 3 hours, airlines provide meals after 6 hours of delay, and the Airport Medical Centre Manager places a nurse in each rest area. Decision point: at 22:00 the Airport Operations Director decides, from the visibility forecast, whether passengers stay overnight in the terminal or go to city hotels. Hand-off: passengers going to hotels are handed over by the Terminal Services Manager to the Police Traffic Operations Commander for escorted bus transfer."
+    },
+    {
+      "section_ref": "3.5",
+      "heading": "Phase 3: Protracted disruption, recovery and stand-down",
+      "text": "If flights stay suspended for more than 24 hours, airlines move passengers to city hotels under agreement SUP-AIR-2025-04 and the Terminal Services Manager runs the rest areas on 12-hour shifts. Recovery: the Airport Operations Director restarts flights when visibility stays above 800 m for 1 hour; stranded passengers get priority on departures, with the aim of clearing the backlog within 24 hours. The Airport Operations Director stands the response down when fewer than 500 passengers are waiting for a flight; rest areas then close in the order they opened."
+    },
+    {
+      "section_ref": "4.1",
+      "heading": "Lead entity",
+      "text": "The Airport Authority is the lead entity; the Airport Operations Director exercises the lead at every level."
+    },
+    {
+      "section_ref": "4.2",
+      "heading": "Support entities and tasks",
+      "text": "Airlines: rebook passengers from T-12 hours and provide meals after 6 hours of delay. Ground handlers: return baggage within 4 hours of a cancellation. Al Sahil Police: escorts on the airport road from Level 2. Al Sahil Health Authority: ambulance standby at the terminal at Level 3. Emergency Management Office: hotel and bus support at Level 3."
+    },
+    {
+      "section_ref": "4.3",
+      "heading": "Positions and deputies",
+      "text": "Airport Operations Director (deputy: Deputy Operations Director); Airport Duty Manager; Terminal Services Manager (deputy: Terminal Duty Supervisor); Catering Contracts Manager; Airport Medical Centre Manager; Airport Communications Manager; Police Traffic Operations Commander."
+    },
+    {
+      "section_ref": "4.4",
+      "heading": "Authority to commit resources",
+      "text": "The Airport Operations Director commits rest areas, buses and airport staff. The Terminal Services Manager commits blankets and water from airport stores up to 5,000 sets. Airlines commit their own meals and hotel rooms."
+    },
+    {
+      "section_ref": "5.1",
+      "heading": "Coordination points",
+      "text": "From Level 2 the Airport Operations Director chairs a meeting every 4 hours in the Airport Emergency Operations Room, attended by the airline station managers, the Terminal Services Manager, the Airport Medical Centre Manager and a Police liaison officer."
+    },
+    {
+      "section_ref": "5.2",
+      "heading": "Link to the national emergency authority",
+      "text": "The Emergency Management Office keeps the national emergency authority informed of the situation through its liaison arrangements."
+    },
+    {
+      "section_ref": "6.1",
+      "heading": "Finance and procurement",
+      "text": "The Airport Operations Director may approve emergency spending up to AED 750,000 through the Airport Authority emergency purchasing route."
+    },
+    {
+      "section_ref": "6.2",
+      "heading": "Resources and agreements",
+      "text": "Resources are listed in Annex B. Agreements: hotel rooms under SUP-AIR-2025-04 and buses under SUP-AIR-2024-07."
+    },
+    {
+      "section_ref": "6.3",
+      "heading": "Records",
+      "text": "The Airport Emergency Operations Room keeps a log of decisions."
+    },
+    {
+      "section_ref": "7.1",
+      "heading": "Communications plan",
+      "text": "Airline station managers report passenger numbers to the Airport Emergency Operations Room every hour through the airport operations messaging system, with airport radio as backup. At Level 3 the Airport Duty Manager sends a situation report to the Emergency Operations Centre every 4 hours."
+    },
+    {
+      "section_ref": "7.2",
+      "heading": "Public information",
+      "text": "The Airport Communications Manager drafts messages and the Airport Operations Director approves them. Messages go out at Level 1 and Level 2 through the airport website, flight information screens, social media and terminal announcements. Pre-scripted lines: Level 1, \"Dust is forecast: check your flight status before travelling to the airport\"; Level 2, \"All flights are suspended: please stay in the terminal and follow staff directions\"."
+    },
+    {
+      "section_ref": "7.3",
+      "heading": "Vulnerable people and non-Arabic speakers",
+      "text": "The Terminal Services Manager makes terminal announcements in Arabic, English, Hindi and Urdu. The Terminal Duty Supervisor moves passengers with reduced mobility, families with infants and unaccompanied minors to a separate rest area, using the airlines' special-assistance lists."
+    },
+    {
+      "section_ref": "8.1",
+      "heading": "Ownership, approval and review",
+      "text": "Plan owner: Airport Operations Director, Al Sahil International Airport, who keeps the plan current. Approved by the Airport Authority Chief Executive on 15 October 2025. This plan expires on 31 October 2027 and is reviewed after any Level 3 activation or any change in airline operations."
+    },
+    {
+      "section_ref": "8.2",
+      "heading": "Distribution, versions and training",
+      "text": "Distribution by position is in Annex D. Versions: 1.3 (June 2024); 1.4 (15 October 2025) updated after the dust storm season of 2025. The Arabic version is authoritative, and the Airport Communications Manager checks that both versions match. Staff are trained in passenger welfare procedures."
+    }
+  ],
+  "annexes": [
+    {
+      "annex_ref": "A",
+      "heading": "Contacts",
+      "text": "The Airport Duty Manager is on duty at all times in the airport operations centre. Numbers are held in the airport emergency directory."
+    },
+    {
+      "annex_ref": "B",
+      "heading": "Resources",
+      "text": "Rest areas: need 4,500 places, available 4,500 (RES-0494). Blankets and water sets: need 9,000, available 5,000 (RES-0495), a shortfall of 4,000. Buses for hotel transfers: need 40, available 40 under SUP-AIR-2024-07. Meals: provided by the airlines. The shortfall in blankets will be covered by buying more when needed."
+    },
+    {
+      "annex_ref": "C",
+      "heading": "Facilities relied on",
+      "text": "AST-0009 Al Sahil International Airport (terminal continuity plan TCP-AIR-02); AST-0006 Al Sahil General Hospital (receiving hospital; facility plan PLN-HLT-004)."
+    },
+    {
+      "annex_ref": "D",
+      "heading": "Distribution list",
+      "text": "Airport Authority Chief Executive; Airport Operations Director; Airport Duty Managers; Terminal Services Manager; Catering Contracts Manager; Airport Medical Centre Manager; Airport Communications Manager; airline station managers; Police Traffic Operations Commander; Emergency Operations Centre Manager."
+    }
+  ]
+}

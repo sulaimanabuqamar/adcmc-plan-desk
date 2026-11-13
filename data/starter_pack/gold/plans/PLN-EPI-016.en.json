@@ -1,0 +1,156 @@
+{
+  "plan_id": "PLN-EPI-016",
+  "version": "1.0",
+  "title_ar": "خطة مواجهة تفشي حمى الضنك",
+  "title_en": "Dengue Outbreak Plan",
+  "language": "en",
+  "risk_id": "RSK-EPI-016",
+  "approval_status": "reviewed",
+  "owner": "Director of Communicable Disease Control, Al Sahil Health Authority",
+  "expiry": "2027-05-31",
+  "drafted_by_model": "family-A",
+  "sections": [
+    {
+      "section_ref": "1.1",
+      "heading": "Purpose",
+      "text": "This plan sets out how Madinat Al Sahil detects and controls an outbreak of dengue fever after heavy rain leaves standing water in which mosquitoes breed. It answers the registered risk of a dengue outbreak with more than 50 confirmed cases in 2 weeks following rainfall, rated Medium. The tolerable impact is fewer than 200 confirmed cases in any 4-week period, and the plan's targets are set from this limit."
+    },
+    {
+      "section_ref": "1.2",
+      "heading": "Scope and scenario",
+      "text": "Hazard: locally transmitted dengue. Area: the whole municipal area of 410 km², with priority on Districts 9 to 12. Population: about 1,000,000 residents. Time frame: from the first rain warning until 8 weeks after the last local case. The outbreak develops through a breeding period after rain, a rise in cases and a decline. Knock-on hazards: pressure on hospital emergency departments, handled by the Medical Directors of both hospitals through their surge measures; and shortage of blood platelets, handled by the Blood Bank Manager through donor appeals."
+    },
+    {
+      "section_ref": "1.3",
+      "heading": "Legal basis and standards",
+      "text": "This plan is issued under Public Health Regulation No. 6 of 2020, Article 21 (public health warnings) and Article 25 (vector control on private property), held by the Health Authority. Binding standards: the national emergency management standard, 2024 edition, for all entities; and the national vector control standard, 2021 edition, for the Municipality and the Health Authority. On activation, vector control powers are used by the outbreak team."
+    },
+    {
+      "section_ref": "1.4",
+      "heading": "Planning assumptions",
+      "text": "Cases begin to appear 2 to 3 weeks after heavy rain. The Municipality has enough spraying capacity for the priority districts. Laboratory capacity is sufficient."
+    },
+    {
+      "section_ref": "2",
+      "heading": "Mission",
+      "text": "Al Sahil Health Authority, with the Municipality and both hospitals, will keep confirmed cases below 200 in any 4-week period and end local transmission within 8 weeks of the first case."
+    },
+    {
+      "section_ref": "3.1",
+      "heading": "Activation levels and triggers",
+      "text": "Level 1 (Watch) is declared by the Communicable Disease Duty Officer when more than 30 mm of rain falls in 24 hours between October and April. Level 2 (Outbreak) is declared by the Director of Communicable Disease Control when 10 or more locally acquired cases are confirmed in 2 weeks. Level 3 (Major Outbreak) is declared by the Director General of the Health Authority when more than 50 cases are confirmed in 2 weeks. Level 1 starts mosquito surveillance; Level 2 starts spraying and case finding; Level 3 opens the Emergency Operations Centre."
+    },
+    {
+      "section_ref": "3.2",
+      "heading": "Notification and escalation",
+      "text": "The Communicable Disease Duty Officer sends each declaration within 3 hours through the disease notification system and by email: Level 1 to the Municipality; Level 2 also to both hospitals; Level 3 also to the Emergency Management Office. The national emergency authority is informed if the outbreak grows beyond the city's capacity."
+    },
+    {
+      "section_ref": "3.3",
+      "heading": "Phase 1: Watch and pre-impact actions",
+      "text": "Within 48 hours of Level 1 the Municipality Vector Control Manager inspects and treats standing water in Districts 9 to 12 and sets mosquito traps (RES-0497). Within 72 hours the Health Authority Head of Communications issues advice on removing standing water around homes."
+    },
+    {
+      "section_ref": "3.4",
+      "heading": "Phase 2: Outbreak",
+      "text": "At Level 2 the Vector Control Manager sprays within 200 m of every confirmed case within 48 hours of notification. Hospitals report suspected cases daily. Decision point: the Director of Communicable Disease Control recommends Level 3 to the Director General when weekly cases rise for 2 weeks in a row. Hand-off: the Vector Control Manager hands each treated area back to the District Health Officer, who tracks new cases there."
+    },
+    {
+      "section_ref": "3.5",
+      "heading": "Phase 3: Sustained outbreak and stand-down",
+      "text": "If cases continue beyond 4 weeks, the Director of Communicable Disease Control extends spraying to all districts and the Blood Bank Manager runs donor appeals each week. The Director of Communicable Disease Control stands the response down when no local case has been confirmed for 4 weeks. Service priorities in a major outbreak: hospital emergency departments are kept open throughout by the Medical Directors of both hospitals; platelet stock is restored to 3 days of use within 7 days by the Blood Bank Manager; routine clinics restart within 14 days by the District Health Officers."
+    },
+    {
+      "section_ref": "4.1",
+      "heading": "Lead entity",
+      "text": "Al Sahil Health Authority leads this plan; the Director of Communicable Disease Control exercises the lead from Level 2."
+    },
+    {
+      "section_ref": "4.2",
+      "heading": "Support entities and tasks",
+      "text": "Al Sahil Municipality: standing-water treatment within 48 hours of Level 1 and spraying within 48 hours of each case notification. Both hospitals: daily reports of suspected cases and treatment of severe cases. Emergency Management Office: Emergency Operations Centre at Level 3. Blood Bank: donor appeals from Level 3."
+    },
+    {
+      "section_ref": "4.3",
+      "heading": "Positions and deputies",
+      "text": "Communicable Disease Duty Officer (deputy: Senior Epidemiologist); Director of Communicable Disease Control (deputy: Deputy Director); Municipality Vector Control Manager (deputy: Vector Control Supervisor); District Health Officers (deputy: District Nursing Lead); Blood Bank Manager (deputy: Senior Blood Bank Scientist). Hospital tasks are carried out by the hospitals."
+    },
+    {
+      "section_ref": "4.4",
+      "heading": "Authority to commit resources",
+      "text": "The Director of Communicable Disease Control commits Health Authority teams and laboratory capacity. The Vector Control Manager commits spraying teams and insecticide stock up to the limit in Section 6.1."
+    },
+    {
+      "section_ref": "5.1",
+      "heading": "Coordination points",
+      "text": "From Level 2 the Director of Communicable Disease Control chairs a weekly outbreak meeting with the Vector Control Manager, the hospital infection control leads and the District Health Officers."
+    },
+    {
+      "section_ref": "5.2",
+      "heading": "Link to the national emergency authority",
+      "text": "The Health Authority liaison officer sends a weekly situation report to the national emergency authority duty desk from Level 2."
+    },
+    {
+      "section_ref": "6.1",
+      "heading": "Finance and procurement",
+      "text": "The Director of Communicable Disease Control may approve emergency purchases of insecticide and test kits up to AED 400,000; larger sums need the Director General. Costs are tracked separately."
+    },
+    {
+      "section_ref": "6.2",
+      "heading": "Resources and agreements",
+      "text": "Insecticide is supplied under agreement SUP-MUN-2024-12. Additional laboratory testing is provided by Gulf Diagnostic Laboratories under agreement SUP-HLT-2025-07. Resources are in Annex B."
+    },
+    {
+      "section_ref": "6.3",
+      "heading": "Records",
+      "text": "Case records and spraying records are kept during the response."
+    },
+    {
+      "section_ref": "7.1",
+      "heading": "Communications plan",
+      "text": "Hospitals report suspected cases to the Communicable Disease Duty Officer by 10:00 each day through the disease notification system; the Director of Communicable Disease Control sends a weekly report to all entities. Backup is email."
+    },
+    {
+      "section_ref": "7.2",
+      "heading": "Public warning and media",
+      "text": "The Health Authority Head of Communications drafts messages and the Director of Communicable Disease Control approves them. Messages go out at Level 1 and Level 2 by social media, radio and SMS: \"Empty standing water around your home every week\" and \"See a doctor if you have a high fever with severe headache or joint pain\"."
+    },
+    {
+      "section_ref": "7.3",
+      "heading": "Vulnerable people and non-Arabic speakers",
+      "text": "From Level 2 the District Health Officers visit workers' accommodation and the care homes in Districts 9 to 12 each week, and the Health Authority Head of Communications issues messages in Arabic, English, Urdu, Hindi and Bengali."
+    },
+    {
+      "section_ref": "8.1",
+      "heading": "Ownership, approval and review",
+      "text": "Plan owner: Director of Communicable Disease Control, Al Sahil Health Authority, who keeps the plan current and updates it after each rainy season. Reviewed by the Health Authority planning committee on 10 May 2025. This plan expires on 31 May 2027 and is reviewed after any Level 2 or Level 3 activation."
+    },
+    {
+      "section_ref": "8.2",
+      "heading": "Distribution, versions and exercises",
+      "text": "Distribution by position is in Annex D. Version 1.0 (10 May 2025) is the first issue. A tabletop exercise is held each September with the positions in Section 4.3."
+    }
+  ],
+  "annexes": [
+    {
+      "annex_ref": "A",
+      "heading": "Contacts",
+      "text": "The Communicable Disease Duty Officer is on duty at all times. Numbers are held in the city emergency contact directory."
+    },
+    {
+      "annex_ref": "B",
+      "heading": "Resources",
+      "text": "Spraying teams: need 16, available 10 (RES-0498). Mosquito traps: 400 (RES-0497). Test kits: need 5,000, available 3,000 (RES-0499). More test kits can be bought through the laboratory agreement, and extra spraying teams can be drawn from Municipality cleansing staff."
+    },
+    {
+      "annex_ref": "C",
+      "heading": "Facilities relied on",
+      "text": "AST-0006 Al Sahil General Hospital and AST-0007 Al Sahil East Hospital (treatment of severe cases); the hospitals keep their own surge plans."
+    },
+    {
+      "annex_ref": "D",
+      "heading": "Distribution list",
+      "text": "Director General, Health Authority; Director of Communicable Disease Control; Communicable Disease Duty Officers; Municipality Vector Control Manager; District Health Officers; hospital infection control leads; Blood Bank Manager."
+    }
+  ]
+}
