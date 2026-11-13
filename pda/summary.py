@@ -14,6 +14,8 @@ def _load(p: Path) -> Any:
 
 
 def write_summary(out: Path, cfg: dict[str, Any]) -> Path:
+    """Fill the summary from the runs in `out`. It is written next to the runs; it is copied
+    to docs/ only when every judge in those runs is a real model (never test doubles)."""
     cal = _load(out / "calibration.json") or {}
     defects = _load(out / "defects.json") or []
     demo = _load(out / "PLN-WTR-001_demo.scorecard.json") or {}
@@ -34,7 +36,10 @@ def write_summary(out: Path, cfg: dict[str, Any]) -> Path:
 
 **How AI tools were used.** The code, tests and documentation were written with Claude (Anthropic) as an AI coding assistant, directed and reviewed by the entrant. At run time, language models only propose 0–4 marks with quotes; every number — scores, totals, verdicts, facility comparisons — is computed by code, and a human signs the verdict.
 """
-    p = ROOT / "docs" / "TECHNICAL_SUMMARY.md"
+    p = out / "TECHNICAL_SUMMARY.md"
     p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(text, encoding="utf-8")
+    real = demo.get("judges") and all(not str(j.get("model", "")).startswith("fake-") for j in demo["judges"]) and cal
+    if real and Path(out).resolve() == (ROOT / "runs").resolve():
+        (ROOT / "docs" / "TECHNICAL_SUMMARY.md").write_text(text, encoding="utf-8")
     return p

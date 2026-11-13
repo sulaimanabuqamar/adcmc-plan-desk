@@ -93,3 +93,43 @@ _TOKEN = re.compile(r"[a-z0-9ء-ي]+")
 
 def tokens(text: str | None) -> list[str]:
     return _TOKEN.findall(normalise(text))
+
+
+_WORD = re.compile(r"\S+")
+
+
+def find_span(quote: str | None, text: str | None) -> list[int] | None:
+    """Character span [start, end) of `quote` in the ORIGINAL `text`, matching word by word
+    after normalisation (so a verified quote with diacritics, m3 vs m³ or curly quotes is
+    still located for highlighting). None when not found."""
+    if not quote or not text:
+        return None
+    qw = [w for w in (strip_edges(normalise(x)) for x in strip_edges(quote).split()) if w]
+    if not qw:
+        return None
+    words = [(m.start(), m.end(), strip_edges(normalise(m.group(0)))) for m in _WORD.finditer(text)]
+    n = len(qw)
+    for i in range(len(words) - n + 1):
+        ok = True
+        for j in range(n):
+            w = words[i + j][2]
+            q = qw[j]
+            if j == 0 and j == n - 1:
+                ok = q in w
+            elif j == 0:
+                ok = w.endswith(q)
+            elif j == n - 1:
+                ok = w.startswith(q)
+            else:
+                ok = w == q
+            if not ok:
+                break
+        if ok:
+            start, end = words[i][0], words[i + n - 1][1]
+            # trim surrounding punctuation of the matched words
+            while start < end and text[start] in " \"'(“‘«":
+                start += 1
+            while end > start and text[end - 1] in " .,;:\"')”’»":
+                end -= 1
+            return [start, end]
+    return None

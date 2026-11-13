@@ -38,6 +38,7 @@ class CriterionResult:
     def record(self) -> dict[str, Any]:
         """The scorecard-schema shape (plus additive fields — never renamed or dropped)."""
         return {"id": self.id, "score": self.score, "judge_scores": self.judge_scores, "quote": self.quote,
+                "auto_fail_not_applied": bool(self.auto_fail and self.auto_fail.get("source") == "not_applied"),
                 "section_ref": self.section_ref, "flags": self.flags, "source": self.source,
                 "reasons": self.reasons, "judge_evidence": self.judge_quotes, "mapped_sections": self.mapped_refs}
 
@@ -139,6 +140,7 @@ def aggregate(rubric: Rubric, runs: list[JudgeRun], checks: CheckReport, mapped:
                 res.auto_fail = autofails[-1]
             else:
                 flags.append("automatic fail proposed by some judges only: not applied (needs every judge); reviewer to decide")
+                res.auto_fail = {"criterion": cid, "reason": crit.auto_fail_en or "automatic fail", "source": "not_applied"}
         res.flags = flags
         results[cid] = res
     return results, autofails

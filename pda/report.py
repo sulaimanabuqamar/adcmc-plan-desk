@@ -64,6 +64,9 @@ def apply_review(scorecard: dict[str, Any], review: dict[str, Any], rubric: Rubr
     reason or the review is unsigned."""
     if not review.get("reviewer"):
         raise ValueError("the review is not signed: a named reviewer is required")
+    for k in ("plan_id", "plan_version", "run_id"):
+        if review.get(k) is not None and review.get(k) != scorecard.get(k):
+            raise ValueError(f"this review is for {k} {review.get(k)!r}, but the scorecard is {scorecard.get(k)!r}")
     final = json.loads(json.dumps(scorecard))
     overrides = []
     by_id = {c["id"]: c for c in final["criteria"]}
@@ -83,12 +86,29 @@ def apply_review(scorecard: dict[str, Any], review: dict[str, Any], rubric: Rubr
                           "reviewer": review["reviewer"], "at": review.get("signed_at") or dt.datetime.now(TZ).replace(microsecond=0).isoformat()})
     scores = {c["id"]: c["score"] for c in final["criteria"]}
     sr = scoring.compute(rubric, scores)
-    # Automatic fails: keep code-found ones; recompute score-based ones from the final scores.
+    # Automatic fails. The system's decisions stand for criteria the reviewer did not touch
+    # (including "proposed by some judges only: not applied"); for an overridden criterion the
+    # reviewer's score decides. A code-found fail stays unless the reviewer dismisses it with a reason.
     ctx = final.get("context", {})
-    afs = [a for a in final.get("automatic_fails", []) if isinstance(a, dict) and a.get("source") == "found"]
-    for cid in rubric.criterion_ids():
-        if scoring.auto_fail_from_score(rubric, cid, scores.get(cid), ctx) and not any(a["criterion"] == cid for a in afs):
-            afs.append({"criterion": cid, "reason": rubric.criteria[cid].auto_fail_en or "automatic fail", "source": "score"})
+    overridden = {o["criterion"] for o in overrides}
+    dismissed = {}
+    for d in review.get("dismissed_auto_fails", []) or []:
+        if not str(d.get("reason", "")).strip():
+            raise ValueError(f"dismissal of the {d.get('criterion')} automatic fail has no reason")
+        dismissed[str(d["criterion"])] = str(d["reason"]).strip()
+    afs = []
+    for a in final.get("automatic_fails", []):
+        if not isinstance(a, dict):
+            continue
+        cid = a["criterion"]
+        if cid in dismissed:
+            continue
+        if a.get("source") != "found" and cid in overridden:
+            continue  # re-decided from the reviewer's score below
+        afs.append(a)
+    for cid in overridden:
+        if scoring.auto_fail_from_score(rubric, cid, scores.get(cid), ctx) and cid not in dismissed and not any(a["criterion"] == cid for a in afs):
+            afs.append({"criterion": cid, "reason": rubric.criteria[cid].auto_fail_en or "automatic fail", "source": "reviewer score"})
     resolved = set(review.get("resolved_facility_flags", []))
     open_flags = [f for f in final.get("facility_flags", []) if f"{f['section_ref']}|{f['asset_id']}" not in resolved]
     recomputed = scoring.verdict(rubric, sr.total, sr.domain_scores, bool(afs), sr.weight_scored_4_pct, bool(open_flags))
@@ -118,11 +138,13 @@ def apply_review(scorecard: dict[str, Any], review: dict[str, Any], rubric: Rubr
         final["conditions"] = []
     owners = {str(k): v for k, v in (review.get("conditions") or {}).items()}
     for c in final.get("conditions", []):
-        key = str(c.get("criterion") or "facility")
+        ff = c.get("facility_flag") or {}
+        key = str(c.get("criterion") or f"facility:{ff.get('section_ref')}|{ff.get('asset_id')}")
         if key in owners:
             c["owner"] = owners[key].get("owner")
             c["due"] = owners[key].get("due")
     final["review"] = {"reviewer": review["reviewer"], "verdict_final": verdict_final, "overrides": overrides,
+                       "dismissed_auto_fails": [{"criterion": k, "reason": v} for k, v in dismissed.items()],
                        "signed_at": review.get("signed_at") or dt.datetime.now(TZ).replace(microsecond=0).isoformat(),
                        "verdict_reason": review.get("verdict_reason"), "accepted": review.get("accepted", [])}
     return final
@@ -181,7 +203,7 @@ mark{background:var(--hl);border-bottom:2px solid #f2c94c;padding:0 1px}mark.m0{
 const D = __DATA__;
 const SC = D.scorecard, R = D.rubric;
 let L = 'en';
-const state = {overrides:{}, reviewer:'', verdict:'', verdictReason:'', resolved:{}, cond:{}};
+const state = {overrides:{}, reviewer:'', verdict:'', verdictReason:'', resolved:{}, cond:{}, dismissed:{}};
 const lab = k => D.labels[L][k] || k;
 const esc = s => (s==null?'':String(s)).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const judgeNames = SC.judges.map(j => j.name || j.model);
@@ -192,7 +214,8 @@ function compute(s){const out={dom:{},total:0,w4:0};let totw=0;
   out.dom[id]=Math.round(10000*m/4)/100;out.total+=d.weight*m/4;totw+=d.weight;d.criteria.forEach(c=>{if(s[c]===4)out.w4+=d.weight/d.criteria.length})}
  out.total=Math.round(out.total*100)/100;out.w4=100*out.w4/totw;return out}
 function verdict(c,s){const vr=R.verdict_rules||{};const P=vr.Pass||{},C=vr.Conditional||{};
- const af=SC.automatic_fails.some(a=>a.source==='found')||Object.keys(R.criteria).some(id=>{const k=R.criteria[id];if(k.af==null||s[id]==null)return false;if(k.af_when&&SC.context&&SC.context[k.af_when]===false)return false;return s[id]<=k.af});
+ const scoreAF=id=>{const k=R.criteria[id];if(k.af==null||s[id]==null)return false;if(k.af_when&&SC.context&&SC.context[k.af_when]===false)return false;return s[id]<=k.af};
+ const af=SC.automatic_fails.some(a=>!state.dismissed[a.criterion]&&!(a.source!=='found'&&state.overrides[a.criterion]))||Object.keys(state.overrides).some(id=>!state.dismissed[id]&&scoreAF(id));
  const low=Math.min(...Object.values(c.dom));const flags=SC.facility_flags.filter(f=>!state.resolved[f.section_ref+'|'+f.asset_id]).length>0;
  if(af)return'Refused';if(c.total>=(P.min_total||80)&&low>=(P.min_domain_score||60)&&c.w4>=(P.min_weight_scored_4_pct||20)&&!flags)return'Pass';
  if(c.total>=(C.min_total||65)&&low>=(C.min_domain_score||40))return'Conditional';return'Refused'}
@@ -207,17 +230,20 @@ function renderTop(){document.documentElement.lang=L;document.documentElement.di
   <div class="kpi">${lab('live')}<b>${c.total}</b><span class="small v-${v}">${v}</span></div>
   <div class="kpi">${lab('judges')}<b style="font-size:13px">${SC.judges.map((j,i)=>`<span class="js j${i}">${esc(j.name||j.model)}</span> ${esc(j.model)} · family ${esc(j.family)}${j.local?' · local':''}`).join('<br>')}</b></div>`;
  document.getElementById('bars').innerHTML=Object.entries(R.domains).map(([id,d])=>`<div class="row"><span>${id}. ${esc(L==='ar'?d.name_ar:d.name_en)} <span class="small">(${d.weight})</span></span><div class="bar"><i style="width:${c.dom[id]}%;background:${c.dom[id]<40?'var(--ref)':c.dom[id]<60?'var(--cond)':'var(--a)'}"></i><span class="l40"></span><span class="l60"></span></div><b>${c.dom[id]}</b></div>`).join('');
- const af=SC.automatic_fails.length?SC.automatic_fails.map(a=>`<li><b>${esc(a.criterion)}</b> ${esc(a.reason)} <span class="tag">${esc(a.source)}</span></li>`).join(''):`<li>${lab('none')}</li>`;
+ const af=SC.automatic_fails.length?SC.automatic_fails.map(a=>{const d=state.dismissed[a.criterion];return `<li><b>${esc(a.criterion)}</b> ${esc(a.reason)} <span class="tag">${esc(a.source)}</span>${a.quote?` <span class="quote">“${esc(a.quote)}”</span>`:''}
+   <div class="rv"><label class="small"><input type="checkbox" data-dis="${esc(a.criterion)}" ${d!=null?'checked':''}> dismiss (reviewer)</label>${d!=null?`<textarea placeholder="Reason for dismissing this automatic fail" data-diswhy="${esc(a.criterion)}">${esc(d)}</textarea>`:''}</div></li>`}).join(''):`<li>${lab('none')}</li>`;
  const ff=SC.facility_flags.length?SC.facility_flags.map(f=>{const k=f.section_ref+'|'+f.asset_id;return `<li>§${esc(f.section_ref)} · ${esc(f.asset_id)}: <code>${esc(f.claim.field)}</code> = ${esc(f.claim.value)}, record = <b>${esc(f.record_value)}</b> <label class="small"><input type="checkbox" data-res="${esc(k)}" ${state.resolved[k]?'checked':''}> resolved</label></li>`}).join(''):`<li>${lab('none')}</li>`;
  const rf=(SC.resource_flags||[]).length?SC.resource_flags.map(r=>`<li>§${esc(r.section_ref)}: the plan claims <b>${Number(r.claimed).toLocaleString()} ${esc(r.unit)}</b> from ${esc(r.records.join(', '))}; those inventory records add up to <b>${Number(r.records_total).toLocaleString()} ${esc(r.unit)}</b> (${Number(r.records_ready_total).toLocaleString()} ready${r.not_ready.length?'; not ready: '+esc(r.not_ready.join(', ')):''}).</li>`).join(''):`<li>${lab('none')}</li>`;
  const pf=(SC.plan_flags||[]).length?SC.plan_flags.map(x=>`<li>${esc(x)}</li>`).join(''):`<li>${lab('none')}</li>`;
- const conds=SC.conditions.length?SC.conditions.map(x=>{const key=x.criterion||'facility';const o=state.cond[key]||{};return `<li><b>${esc(x.criterion||'facility')}</b> ${esc(L==='ar'&&x.text_ar?x.text_ar:x.text)}<div class="rv"><input placeholder="owner" data-cown="${esc(key)}" value="${esc(o.owner||'')}"><input type="date" data-cdue="${esc(key)}" value="${esc(o.due||'')}"></div></li>`}).join(''):`<li>${lab('none')}</li>`;
+ const conds=SC.conditions.length?SC.conditions.map(x=>{const key=x.criterion||('facility:'+(x.facility_flag?x.facility_flag.section_ref+'|'+x.facility_flag.asset_id:''));const o=state.cond[key]||{};return `<li><b>${esc(x.criterion||'facility')}</b> ${esc(L==='ar'&&x.text_ar?x.text_ar:x.text)}<div class="rv"><input placeholder="owner" data-cown="${esc(key)}" value="${esc(o.owner||'')}"><input type="date" data-cdue="${esc(key)}" value="${esc(o.due||'')}"></div></li>`}).join(''):`<li>${lab('none')}</li>`;
  const un=SC.untested_assumptions.length?SC.untested_assumptions.map(x=>`<li>${esc(x)}</li>`).join(''):`<li>${lab('none')}</li>`;
  document.getElementById('alerts').innerHTML=`<h2>${lab('autofails')}</h2><ul class="clean">${af}</ul><h2 style="margin-top:12px">${lab('flags')}</h2><ul class="clean">${ff}</ul>
   <h2 style="margin-top:12px">${lab('rflags')}</h2><ul class="clean">${rf}</ul>
   <h2 style="margin-top:12px">${lab('planflags')}</h2><ul class="clean">${pf}</ul><h2 style="margin-top:12px">${lab('conditions')}</h2><ul class="clean">${conds}</ul>
   <h2 style="margin-top:12px">${lab('untested')}</h2><ul class="clean">${un}</ul>`;
  document.querySelectorAll('[data-res]').forEach(el=>el.onchange=e=>{state.resolved[el.dataset.res]=el.checked;render()});
+ document.querySelectorAll('[data-dis]').forEach(el=>el.onchange=()=>{if(el.checked)state.dismissed[el.dataset.dis]='';else delete state.dismissed[el.dataset.dis];render()});
+ document.querySelectorAll('[data-diswhy]').forEach(el=>el.oninput=()=>{state.dismissed[el.dataset.diswhy]=el.value;renderSign()});
  document.querySelectorAll('[data-cown]').forEach(el=>el.onchange=()=>{(state.cond[el.dataset.cown]=state.cond[el.dataset.cown]||{}).owner=el.value});
  document.querySelectorAll('[data-cdue]').forEach(el=>el.onchange=()=>{(state.cond[el.dataset.cdue]=state.cond[el.dataset.cdue]||{}).due=el.value});
  renderSign(v)}
@@ -238,29 +264,41 @@ function renderCriteria(){const tb=document.querySelector('#crit tbody');tb.inne
  tb.querySelectorAll('[data-sel]').forEach(el=>el.onchange=()=>{state.overrides[el.dataset.sel].to=+el.value;render()});
  tb.querySelectorAll('[data-why]').forEach(el=>el.oninput=()=>{state.overrides[el.dataset.why].reason=el.value;renderSign()})}
 function renderPlan(c){const lang=(L==='ar'&&D.plan.ar)?'ar':(SC.plan_language_judged||'en');const P=D.plan[lang]||D.plan[Object.keys(D.plan)[0]];
- const marks={};if(c){Object.entries(c.judge_evidence||{}).forEach(([name,e],i)=>{if(e&&e.quote&&e.section_ref&&e.status==='verified'){(marks[e.section_ref]=marks[e.section_ref]||[]).push([e.quote,judgeNames.indexOf(name)])}})}
  const el=document.getElementById('plan');el.dir=lang==='ar'?'rtl':'ltr';
- el.innerHTML=Object.entries(P).map(([ref,b])=>{let t=esc(b.text);(marks[ref]||[]).forEach(([q,i])=>{const qq=esc(q);const k=t.indexOf(qq);if(k>=0)t=t.slice(0,k)+`<mark class="m${i}">`+qq+'</mark>'+t.slice(k+qq.length)});
-  (SC.facility_flag_details||[]).forEach(fd=>{if(fd.section_ref===ref&&fd.sentence&&lang===(SC.plan_language_judged||'en')){const qq=esc(fd.sentence);const k=t.indexOf(qq);if(k>=0)t=t.slice(0,k)+`<mark class="ff" title="Facility flag: contradicts the record for ${esc(fd.asset_id)}">`+qq+'</mark>'+t.slice(k+qq.length)}});
-  (SC.resource_flags||[]).forEach(rf=>{if(rf.section_ref===ref&&rf.sentence&&lang===(SC.plan_language_judged||'en')){const qq=esc(rf.sentence);const k=t.indexOf(qq);if(k>=0)t=t.slice(0,k)+`<mark class="rf" title="Inventory records add up to ${rf.records_total} ${esc(rf.unit)}">`+qq+'</mark>'+t.slice(k+qq.length)}});
+ const judged=(SC.plan_language_judged||'en'), base=(SC.languages_supplied||[]).includes('en')?'en':judged;
+ el.innerHTML=Object.entries(P).map(([ref,b])=>{const spans=[];
+  if(c&&lang===judged){Object.entries(c.judge_evidence||{}).forEach(([name,e])=>{if(e&&e.span&&e.section_ref===ref&&e.status==='verified')spans.push([e.span[0],e.span[1],'m'+judgeNames.indexOf(name),name+': '+(e.score)])})}
+  if(lang===base){(SC.facility_flag_details||[]).forEach(fd=>{if(fd.section_ref===ref&&fd.span)spans.push([fd.span[0],fd.span[1],'ff','Facility flag: contradicts the record for '+fd.asset_id])});
+   (SC.resource_flags||[]).forEach(rf=>{if(rf.section_ref===ref&&rf.span)spans.push([rf.span[0],rf.span[1],'rf','Inventory records add up to '+rf.records_total+' '+rf.unit])})}
+  spans.sort((a,b)=>a[0]-b[0]);let t='',pos=0;
+  spans.forEach(([s0,s1,cls,title])=>{if(s0<pos)return;t+=esc(b.text.slice(pos,s0))+`<mark class="${cls}" title="${esc(title)}">`+esc(b.text.slice(s0,s1))+'</mark>';pos=s1});
+  t+=esc(b.text.slice(pos));
   const ffl=(SC.facility_flags||[]).some(f=>f.section_ref===ref);
-  return `<div class="sec ${marks[ref]?'focus':''}" id="sec-${esc(ref)}"><h3>${esc(ref)} ${esc(b.heading)} ${ffl?'<span class="tag bad">facility flag</span>':''}</h3><p>${t}</p></div>`}).join('');
+  return `<div class="sec ${spans.some(x=>x[2][0]==='m')?'focus':''}" id="sec-${esc(ref)}"><h3>${esc(ref)} ${esc(b.heading)} ${ffl?'<span class="tag bad">facility flag</span>':''}</h3><p>${t}</p></div>`}).join('');
  const f=el.querySelector('.focus');if(f)f.scrollIntoView({block:'center'})}
+function problems(v){const p=[];
+ Object.entries(state.overrides).forEach(([id,o])=>{if(!o.reason||!o.reason.trim())p.push('reason for override '+id)});
+ Object.entries(state.dismissed).forEach(([id,r])=>{if(!r||!r.trim())p.push('reason for dismissing the '+id+' automatic fail')});
+ if(!state.reviewer||!state.reviewer.trim())p.push('reviewer name');
+ if(state.verdict&&state.verdict!==v&&!state.verdictReason.trim())p.push('reason the signed verdict differs from the rules');
+ return p}
 function renderSign(v){const s=finalScores(),c=compute(s);v=v||verdict(c,s);
- const missing=Object.entries(state.overrides).filter(([id,o])=>!o.reason||!o.reason.trim()).map(([id])=>id);
- const card=document.getElementById('signcard');
+ const card=document.getElementById('signcard');const pr=problems(v);
  card.innerHTML=`<h2>${lab('final')}</h2><div class="rv"><input id="rvname" placeholder="${esc(lab('reviewer'))}" value="${esc(state.reviewer)}">
   <select id="rvverdict">${['','Pass','Conditional','Refused'].map(x=>`<option ${state.verdict===x?'selected':''} value="${x}">${x||('rules: '+v)}</option>`).join('')}</select></div>
   ${state.verdict&&state.verdict!==v?`<textarea id="rvwhy" placeholder="Reason the signed verdict differs from the rules">${esc(state.verdictReason)}</textarea>`:''}
-  <p class="small">${Object.keys(state.overrides).length} override(s). ${missing.length?'<b style="color:var(--ref)">Missing reason for: '+missing.join(', ')+'</b>':''}</p>
-  <button class="btn pri" id="signbtn" ${(!state.reviewer||missing.length||(state.verdict&&state.verdict!==v&&!state.verdictReason.trim()))?'disabled':''}>${lab('sign')}</button>`;
- document.getElementById('rvname').oninput=e=>{state.reviewer=e.target.value;document.getElementById('signbtn').disabled=!state.reviewer||missing.length>0};
+  <p class="small" id="rvmiss">${Object.keys(state.overrides).length} override(s). ${pr.length?'<b style="color:var(--ref)">Still needed: '+esc(pr.join(', '))+'</b>':''}</p>
+  <button class="btn pri" id="signbtn" ${pr.length?'disabled':''}>${lab('sign')}</button>`;
+ const refresh=()=>{const q=problems(v);document.getElementById('signbtn').disabled=q.length>0;
+  document.getElementById('rvmiss').innerHTML=`${Object.keys(state.overrides).length} override(s). ${q.length?'<b style="color:var(--ref)">Still needed: '+esc(q.join(', '))+'</b>':''}`};
+ document.getElementById('rvname').oninput=e=>{state.reviewer=e.target.value;refresh()};
  document.getElementById('rvverdict').onchange=e=>{state.verdict=e.target.value;renderSign()};
- const w=document.getElementById('rvwhy');if(w)w.oninput=e=>{state.verdictReason=e.target.value;document.getElementById('signbtn').disabled=!e.target.value.trim()};
- document.getElementById('signbtn').onclick=()=>{const review={plan_id:SC.plan_id,plan_version:SC.plan_version,run_id:SC.run_id,reviewer:state.reviewer,
+ const w=document.getElementById('rvwhy');if(w)w.oninput=e=>{state.verdictReason=e.target.value;refresh()};
+ document.getElementById('signbtn').onclick=()=>{if(problems(v).length)return;const review={plan_id:SC.plan_id,plan_version:SC.plan_version,run_id:SC.run_id,reviewer:state.reviewer.trim(),
    verdict_final:state.verdict||v,verdict_reason:state.verdictReason||null,signed_at:new Date().toISOString(),
    overrides:Object.entries(state.overrides).map(([id,o])=>({criterion:id,from:SC.criteria.find(x=>x.id===id).score,to:o.to,reason:o.reason.trim()})),
    accepted:SC.criteria.filter(c=>!state.overrides[c.id]).map(c=>c.id),
+   dismissed_auto_fails:Object.entries(state.dismissed).map(([id,r])=>({criterion:id,reason:r.trim()})),
    resolved_facility_flags:Object.keys(state.resolved).filter(k=>state.resolved[k]),conditions:state.cond};
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(review,null,1)],{type:'application/json'}));
   a.download=`review_${SC.run_id}.json`;a.click()}}

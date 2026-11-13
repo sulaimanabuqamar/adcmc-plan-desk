@@ -517,7 +517,9 @@ def check_scenario(plan: Plan, rep: CheckReport) -> str | None:
     # from the whole purpose and scope text, not just from the hazard statement.
     purpose = [b for b in blocks if re.search(r"purpose", b["heading"], re.I)] or blocks[:1]
     wider = hazard_hits(" ".join(b["text"] for b in purpose + scope))
-    if hits and not (set(hits) & near) and not (set(wider) & set(registered_set)):
+    # An explicit "Hazard:" statement is decisive; without one, the registered hazard must also
+    # be absent from the whole purpose and scope text before code calls it a different scenario.
+    if hits and not (set(hits) & near) and (hazard_stmt or not (set(wider) & set(registered_set))):
         quote = hazard_stmt.strip() if hazard_stmt else desc
         rep.add(Finding("2.1", "scenario", f"It covers a different scenario: risk {risk_id} ('{plan.get('title_en')}') is "
                         f"{'/'.join(sorted(registered_set))}, but the scope describes {', '.join(sorted(hits))}",

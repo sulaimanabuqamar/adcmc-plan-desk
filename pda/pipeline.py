@@ -239,7 +239,7 @@ class Assessor:
                                  ". Fix the judge (python -m pda check-keys) and run again; answers already received are cached.")
             results, autofails = aggregate(self.rubric, runs, checks, {k: [b.ref for b in v] for k, v in mapped.items()},
                                            zero_by_code, int(self.cfg.get("run", {}).get("disagreement", 2)), self.tie_break())
-            judges_public = [c.spec.public() | {"name": c.spec.name, "provider": c.spec.provider} for c in panel]
+            judges_public = [c.spec.public() | {"name": c.spec.name} for c in panel]
         return self._assemble(plan, lang, results, autofails, checks, runs, judges_public, panel_notes, run_id, links)
 
     # ---- step 7 output --------------------------------------------------------------------
@@ -282,6 +282,16 @@ class Assessor:
         stamps = sorted(c.get("created_at") for r in runs for c in r.calls if c.get("created_at"))
         now = _iso(stamps[-1]) if stamps else dt.datetime.now(TZ).replace(microsecond=0).isoformat()
         crit_records = [results[c].record() for c in self.rubric.criterion_ids()]
+        # Highlight positions for the reviewer view, located in the judged text by code.
+        from .textnorm import find_span
+        for rec in crit_records:
+            for ev in rec["judge_evidence"].values():
+                if ev.get("status") == "verified" and ev.get("quote") and ev.get("section_ref"):
+                    blk = plan.block(ev["section_ref"], lang)
+                    ev["span"] = find_span(ev["quote"], blk["text"]) if blk else None
+        for rf in checks.resource_flags:
+            blk = plan.block(rf["section_ref"], "en" if "en" in plan.versions else None)
+            rf["span"] = find_span(rf.get("sentence"), blk["text"]) if blk else None
         scorecard = {
             "plan_id": plan.plan_id,
             "plan_version": plan.version,
@@ -309,9 +319,7 @@ class Assessor:
             "panel_notes": panel_notes,
             "context": {k: v for k, v in checks.context.items() if k in ("hazard_forecastable", "relies_on_outside_help", "registered_hazard")},
             "relied_on_facilities": checks.relied_on,
-            "facility_flag_details": [{"section_ref": f["section_ref"], "asset_id": f["asset_id"], "assumption": f.get("assumption"),
-                                       "reliance": f.get("reliance"), "sentence": _best_sentence(plan, f["section_ref"], f.get("assumption"))}
-                                      for f in checks.facility_flags],
+            "facility_flag_details": [_flag_detail(plan, f) for f in checks.facility_flags],
             "facility_notes": checks.facility_notes,
             "resource_flags": checks.resource_flags,
             "code_checks": [{"criterion": f.criterion, "check": f.check, "message": f.message, "score": f.score, "max_score": f.max_score,
@@ -322,6 +330,14 @@ class Assessor:
                       "log": checks.log + [l for r in runs for l in r.log]},
         }
         return Assessment(scorecard, results, checks, runs, plan, sr)
+
+
+def _flag_detail(plan: Plan, f: dict) -> dict:
+    from .textnorm import find_span
+    sent = _best_sentence(plan, f["section_ref"], f.get("assumption"))
+    blk = plan.block(f["section_ref"], "en" if "en" in plan.versions else None)
+    return {"section_ref": f["section_ref"], "asset_id": f["asset_id"], "assumption": f.get("assumption"),
+            "reliance": f.get("reliance"), "sentence": sent, "span": find_span(sent, blk["text"]) if (sent and blk) else None}
 
 
 def _best_sentence(plan: Plan, ref: str, assumption: str | None) -> str | None:

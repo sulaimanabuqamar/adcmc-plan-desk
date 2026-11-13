@@ -188,7 +188,12 @@ def test_rerun_with_cache_is_identical(cfg, answers):
               make_client(ModelSpec("j2", "replay", "fake-j2", "B"), cache, offline=True)]
     B = make_assessor(cfg, replay)
     second = B.assess(plan).scorecard
-    strip = lambda s: {k: v for k, v in s.items() if k not in ("trace", "judges")}  # noqa: E731
+    # Identical scorecard: every field, the trace included, except the per-call "cached" marker.
+    def strip(s):
+        s = json.loads(json.dumps(s))
+        for c in s["trace"]["calls"]:
+            c.pop("cached", None)
+        return s
     assert json.dumps(strip(first), sort_keys=True) == json.dumps(strip(second), sort_keys=True)
     assert all(c["cached"] for c in second["trace"]["calls"])
 
@@ -372,3 +377,14 @@ def test_calibration_report_has_kappa_confusion_and_false_pass_rate(cfg, answers
     titles = {p["title_en"] for p in json.loads((PACK / "gold" / "gold_scores.json").read_text(encoding="utf-8"))["plans"]
               if p["plan_id"] in cfg["calibration"]["test"]}
     assert not any(e["plan_title"] in titles for ex in A.exemplars().values() for e in ex)
+
+
+def test_highlight_spans_survive_normalisation(adapter):
+    from pda.textnorm import find_span
+    plan = adapter.find_plan("PLN-WTR-001")
+    ar = plan.block("3.1", "ar")["text"]
+    span = find_span("يُعلِنُ مُدِيرُ المناوبة في هيئة مياه الساحل المستوى ١", ar)
+    assert span and ar[span[0]:span[1]].startswith("يعلن مدير المناوبة")
+    en = plan.block("1.4", "en")["text"]
+    span = find_span("Treated-water storage of 450,000 m3, equal to 24 hours of demand", en)
+    assert span and en[span[0]:span[1]].endswith("24 hours of demand")

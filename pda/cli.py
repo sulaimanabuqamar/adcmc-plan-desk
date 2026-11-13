@@ -216,7 +216,11 @@ def cmd_review(args, cfg) -> int:
     A = Assessor(cfg, clients=[])
     sc = json.loads(Path(args.scorecard).read_text(encoding="utf-8"))
     rv = json.loads(Path(args.review).read_text(encoding="utf-8"))
-    final = apply_review(sc, rv, A.rubric)
+    try:
+        final = apply_review(sc, rv, A.rubric)
+    except ValueError as e:
+        print(f"Review not applied: {e}", file=sys.stderr)
+        return 1
     problems = A.adapter.validate("scorecard", final)
     if problems:
         raise SystemExit(f"final scorecard does not validate: {problems[:3]}")
