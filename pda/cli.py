@@ -260,6 +260,18 @@ def main(argv=None) -> int:
     al.add_argument("--lang", default=None)
     args = ap.parse_args(argv)
     cfg = load_config(args.config)
+    from .models import CacheMiss, ModelError
+    try:
+        return _dispatch(args, cfg)
+    except CacheMiss as e:
+        print(f"\nNot in the call cache: {e}\nSet the API keys (see README) and run again without --offline.", file=sys.stderr)
+        return 2
+    except ModelError as e:
+        print(f"\nModel set-up problem: {e}", file=sys.stderr)
+        return 2
+
+
+def _dispatch(args, cfg) -> int:
     fn = {"demo": cmd_demo, "assess": cmd_assess, "calibrate": cmd_calibrate, "defects": cmd_defects, "review": cmd_review,
           "check-keys": cmd_check_keys, "all": cmd_all, "tune": cmd_tune}[args.cmd]
     return fn(args, cfg)

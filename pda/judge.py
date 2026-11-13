@@ -18,7 +18,7 @@ from typing import Any
 
 from .adapter import Plan
 from .mapping import MappedBlock
-from .models import ModelClient, ModelError
+from .models import CacheMiss, ModelClient, ModelError
 from .rubric import Rubric
 from .textnorm import quote_in_text
 
@@ -156,7 +156,11 @@ class Judge:
     def _ask(self, user: str, run: JudgeRun, purpose: str) -> dict[str, Any]:
         try:
             text, meta = self.client.complete(SYSTEM_PROMPT, user)
+        except CacheMiss:
+            raise
         except ModelError as e:
+            if "environment variable" in str(e):
+                raise
             run.log.append(f"{purpose}: model error: {e}")
             run.calls.append({"purpose": purpose, "error": str(e)})
             return {}

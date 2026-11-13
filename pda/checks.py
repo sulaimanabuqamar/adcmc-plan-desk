@@ -205,8 +205,10 @@ def check_declarers(plan: Plan, rep: CheckReport) -> None:
             if who:
                 names.append((ref, who, s))
     if lv:
-        rep.fact("3.3", "Code found declaring positions named in level sentences: "
-                 + ("; ".join(sorted({w for _, w, _ in names})) if names else "none") + ".")
+        levels = sorted({m.group(1).lower() for _, s in lv for m in _LEVEL_RE.finditer(s)})
+        with_decl = sorted({m.group(1).lower() for _, _, s in names for m in _LEVEL_RE.finditer(s)})
+        rep.fact("3.3", f"Code found {len(levels)} declared level(s) ({', '.join(levels)}); a declarer is named in the sentences for "
+                        f"level(s) {', '.join(with_decl) or 'none'}: " + ("; ".join(sorted({w for _, w, _ in names})) if names else "nobody") + ".")
     if lv and not names:
         ref, s = lv[0]
         rep.add(Finding("3.3", "declarers", "No one is named as declaring any level", max_score=0, auto_fail=True,
