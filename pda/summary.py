@@ -32,7 +32,7 @@ def write_summary(out: Path, cfg: dict[str, Any]) -> Path:
 
 **Limitations.** Detectors are tuned on 27 synthetic plans and are deliberately conservative: they fire only on clear absences, so subtler failures fall to the judges. With six held-out plans, per-criterion kappas are noisy; the pooled figure is the reliable one. The untested-assumption list is extracted by rules and may include items a reviewer would treat as evidenced.
 
-**How AI tools were used.** Claude (Anthropic) helped design and write the code, tests and documentation, reviewed by the author. At run time, language models only propose 0–4 marks with quotes; every number — scores, totals, verdicts, facility comparisons — is computed by code, and a human signs the verdict.
+**How AI tools were used.** The code, tests and documentation were written with Claude (Anthropic) as an AI coding assistant, directed and reviewed by the entrant. At run time, language models only propose 0–4 marks with quotes; every number — scores, totals, verdicts, facility comparisons — is computed by code, and a human signs the verdict.
 """
     p = ROOT / "docs" / "TECHNICAL_SUMMARY.md"
     p.parent.mkdir(parents=True, exist_ok=True)

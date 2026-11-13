@@ -1,0 +1,4 @@
+# Runtime: standard library + one validator. Licences: jsonschema (MIT).
+jsonschema>=4.18
+# Tests: pytest (MIT).
+pytest>=7

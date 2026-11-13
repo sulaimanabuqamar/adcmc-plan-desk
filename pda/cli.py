@@ -209,8 +209,19 @@ def cmd_check_keys(args, cfg) -> int:
             text = c._with_retries("Reply with JSON only.", 'Return {"ok": true}', attempts=2)
             print(f"  OK    {c.spec.name:<12} {c.spec.model:<26} family {c.spec.family}  ({c.spec.role}) -> {text.strip()[:40]}")
         except Exception as e:  # noqa: BLE001
-            print(f"  FAIL  {c.spec.name:<12} {c.spec.model:<26} ({c.spec.role}) -> {str(e)[:160]}")
+            print(f"  FAIL  {c.spec.name:<12} {c.spec.model:<26} ({c.spec.role}) -> {str(e)[:200]}")
             ok = ok and c.spec.role == "reserve"
+            if c.spec.provider == "gemini" and "404" in str(e):
+                try:
+                    import os, urllib.request
+                    req = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200",
+                                                 headers={"x-goog-api-key": os.environ.get(c.spec.api_key_env or "", "")})
+                    names = [m["name"].split("/")[-1] for m in json.loads(urllib.request.urlopen(req, timeout=30).read())["models"]]
+                    print("        Gemini models your key can use (put one in config/default.toml):", ", ".join(n for n in names if "flash" in n))
+                except Exception as e2:  # noqa: BLE001
+                    print(f"        (could not list Gemini models: {e2})")
+            if c.spec.provider == "anthropic" and ("404" in str(e) or "not_found" in str(e)):
+                print("        Check the Claude model id in config/default.toml (e.g. claude-sonnet-5-5).")
     return 0 if ok else 1
 
 
