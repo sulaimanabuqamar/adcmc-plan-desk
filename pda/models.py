@@ -156,8 +156,10 @@ class ModelClient:
 class AnthropicClient(ModelClient):
     def _call(self, system: str, user: str) -> str:
         url = (self.spec.base_url or "https://api.anthropic.com") + "/v1/messages"
-        payload = {"model": self.spec.model, "max_tokens": self.spec.max_tokens, "temperature": 0,
+        payload = {"model": self.spec.model, "max_tokens": self.spec.max_tokens,
                    "system": system, "messages": [{"role": "user", "content": user}]}
+        if not self.spec.extra.get("omit_temperature"):
+            payload["temperature"] = 0
         out = _http_json(url, payload, {"x-api-key": self._key(), "anthropic-version": "2023-06-01"}, self.spec.timeout_s)
         parts = [b.get("text", "") for b in out.get("content", []) if b.get("type") == "text"]
         if not parts:

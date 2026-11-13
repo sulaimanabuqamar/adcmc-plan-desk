@@ -34,19 +34,19 @@ api_key_env = "ANTHROPIC_API_KEY"
 granularity = "domain"                     # one call per rubric domain (10 per plan)
 max_tokens = 4096
 max_workers = 5                            # domains judged in parallel
+omit_temperature = true                    # this Claude model rejects a temperature setting; exact re-runs come from the call cache
 role = "panel"
 
 [[judges]]
 name = "gemini"
 provider = "gemini"
-model = "gemini-2.5-flash"
+model = "gemini-3.8-flash"
 family = "B"
 aliases = ["google", "gemini", "gemma"]
 local = false
 api_key_env = "GEMINI_API_KEY"
 granularity = "plan"                       # one call per plan: fits the free tier's daily limit
 max_tokens = 32768
-thinking_budget = 4096                     # cap Gemini's thinking so the JSON answer always fits
 min_interval_s = 7                         # stay under the free tier's requests-per-minute limit
 role = "panel"
 
