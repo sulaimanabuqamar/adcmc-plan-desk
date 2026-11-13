@@ -14,7 +14,8 @@ if [ -z "$PY" ]; then echo "Python 3.11+ is needed. On a Mac: brew install pytho
 if [ ! -d .venv ]; then "$PY" -m venv .venv; fi
 .venv/bin/pip install -q --upgrade pip >/dev/null
 .venv/bin/pip install -q -r requirements.txt
-.venv/bin/python -m pytest -q
+.venv/bin/python -m pytest -q -p no:cacheprovider
+if [ "${1:-}" = "test" ]; then exit 0; fi   # ./run.sh test  -> install and run the tests only
 .venv/bin/python -m pda "$@" all
 echo
 echo "Open the reviewer view: runs/PLN-WTR-001_demo.report.html"

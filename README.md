@@ -19,7 +19,7 @@ A first-pass reviewer for emergency response plans. Code checks everything code 
 ./run.sh
 ```
 
-This creates a virtual environment, installs the two dependencies, runs the test suite, then:
+This creates a virtual environment, installs the two dependencies, runs the test suite (`./run.sh test` stops there), then:
 
 1. **tune** — picks the panel's tie-break rule on the *tuning* half of the gold set;
 2. **demo** — the worked example end to end (PLN-WTR-001), writing the scorecard and the reviewer view;
