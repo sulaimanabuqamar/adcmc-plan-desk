@@ -1,0 +1,63 @@
+# Plan Desk Assessment — configuration.
+# Everything that might change without a code change lives here: data location, rubric
+# file, the judge panel, model families and the calibration split.
+
+[data]
+root = "data/starter_pack"                 # any folder in the starter-pack layout
+rubric = "data/starter_pack/rubric/rubric_v1.0.json"
+
+[run]
+cache_dir = "cache"                        # every model call is cached here (exact re-runs)
+output_dir = "runs"
+language = "en"                            # language the panel judges ("en" or "ar")
+mapping_k = 6                              # sections mapped per criterion
+proximity_margin = 3.0                     # flag totals/domains within this many points of a line
+disagreement = 2                           # flag a criterion when judges differ by this much
+
+# ---- The judge panel -------------------------------------------------------------
+# role = "panel": always judges.  role = "reserve": joins only when a panel judge is
+# barred because its family drafted the plan, so at least two families always judge.
+# `family` is matched against a plan's drafted_by_model ("family-A" -> "A").
+# Add any model by adding a block — no code change.
+
+[[judges]]
+name = "claude"
+provider = "anthropic"
+model = "claude-sonnet-5-5"
+family = "A"
+local = false
+api_key_env = "ANTHROPIC_API_KEY"
+granularity = "domain"                     # one call per rubric domain (10 per plan)
+max_tokens = 4096
+role = "panel"
+
+[[judges]]
+name = "gemini"
+provider = "gemini"
+model = "gemini-2.5-flash"
+family = "B"
+local = false
+api_key_env = "GEMINI_API_KEY"
+granularity = "plan"                       # one call per plan: fits the free tier's daily limit
+max_tokens = 16384
+min_interval_s = 7                         # stay under the free tier's requests-per-minute limit
+role = "panel"
+
+[[judges]]
+name = "local-qwen"
+provider = "openai_compat"                 # Ollama, LM Studio, llama.cpp server, vLLM ...
+base_url = "http://localhost:11434/v1"
+model = "qwen2.5:7b-instruct"
+family = "C"
+local = true
+granularity = "domain"
+max_tokens = 4096
+timeout_s = 600
+role = "reserve"
+
+[calibration]
+# The gold set split in half, stratified by verdict. Tune on `tune`, report on `test`.
+# Calibration examples shown to judges come from `tune` only.
+tune = ["PLN-FLD-011", "PLN-PRT-013", "PLN-AIR-014", "PLN-FUE-018", "PLN-SEI-017", "PLN-TEL-022"]
+test = ["PLN-CHM-012", "PLN-PMP-015", "PLN-EPI-016", "PLN-FOG-019", "PLN-OIL-020", "PLN-SND-021"]
+examples_per_criterion = 3
