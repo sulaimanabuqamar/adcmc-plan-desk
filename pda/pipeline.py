@@ -112,6 +112,15 @@ class Assessor:
         title = plan.get("title_en")
         return {cid: [e for e in ex if e["plan_title"] != title] for cid, ex in self.exemplars().items()}
 
+    def tie_break(self) -> str:
+        tb = str(self.cfg.get("run", {}).get("tie_break", "down"))
+        if tb == "auto":
+            p = resolve(self.cfg.get("run", {}).get("output_dir", "runs")) / "tuning.json"
+            if p.exists():
+                return json.loads(p.read_text(encoding="utf-8")).get("tie_break", "down")
+            return "down"
+        return tb
+
     # ---- panel selection ---------------------------------------------------------------
     def panel_for(self, plan: Plan) -> tuple[list[ModelClient], list[str]]:
         drafted = family_label(plan.get("drafted_by_model"))
@@ -167,7 +176,7 @@ class Assessor:
             panel, panel_notes = self.panel_for(plan)
             exemplars = self.exemplars_for(plan)
             facts = checks.facts
-            for client in panel:
+            def run_one(client):
                 judge = Judge(client, self.rubric)
                 todo = [c for c in self.rubric.criterion_ids() if c not in zero_by_code]
                 if client.spec.granularity == "plan":
@@ -188,9 +197,13 @@ class Assessor:
                         refs.sort(key=lambda r: order.index(r) if r in order else 999)
                         groups.append(cids)
                         blocks.append([plan.block(r, lang) for r in refs if plan.block(r, lang)])
-                runs.append(judge.judge(plan, groups, blocks, facts, exemplars, lang))
+                return judge.judge(plan, groups, blocks, facts, exemplars, lang)
+            # Judges are independent: run them side by side.
+            from concurrent.futures import ThreadPoolExecutor
+            with ThreadPoolExecutor(max_workers=max(1, len(panel))) as ex:
+                runs = list(ex.map(run_one, panel))
             results, autofails = aggregate(self.rubric, runs, checks, {k: [b.ref for b in v] for k, v in mapped.items()},
-                                           zero_by_code, int(self.cfg.get("run", {}).get("disagreement", 2)))
+                                           zero_by_code, int(self.cfg.get("run", {}).get("disagreement", 2)), self.tie_break())
             judges_public = [c.spec.public() | {"name": c.spec.name, "provider": c.spec.provider} for c in panel]
         return self._assemble(plan, lang, results, autofails, checks, runs, judges_public, panel_notes, run_id, links)
 
@@ -261,6 +274,10 @@ class Assessor:
             "panel_notes": panel_notes,
             "context": {k: v for k, v in checks.context.items() if k in ("hazard_forecastable", "relies_on_outside_help", "registered_hazard")},
             "relied_on_facilities": checks.relied_on,
+            "facility_flag_details": [{"section_ref": f["section_ref"], "asset_id": f["asset_id"], "assumption": f.get("assumption"),
+                                       "reliance": f.get("reliance"), "sentence": _best_sentence(plan, f["section_ref"], f.get("assumption"))}
+                                      for f in checks.facility_flags],
+            "facility_notes": checks.facility_notes,
             "code_checks": [{"criterion": f.criterion, "check": f.check, "message": f.message, "score": f.score, "max_score": f.max_score,
                              "min_score": f.min_score, "auto_fail": f.auto_fail, "section_ref": f.section_ref, "quote": f.quote}
                             for f in checks.findings],
@@ -269,6 +286,20 @@ class Assessor:
                       "log": checks.log + [l for r in runs for l in r.log]},
         }
         return Assessment(scorecard, results, checks, runs, plan, sr)
+
+
+def _best_sentence(plan: Plan, ref: str, assumption: str | None) -> str | None:
+    """The sentence in the flagged section that makes the claim (most words in common with
+    the plan link's assumption) — highlighted in the reviewer view."""
+    blk = plan.block(ref, "en" if "en" in plan.versions else None)
+    if not blk:
+        return None
+    sents = sentences(blk["text"])
+    if not sents:
+        return None
+    if not assumption:
+        return None
+    return max(sents, key=lambda s: _overlap(s, assumption))
 
 
 def _iso(stamp: str) -> str:

@@ -169,6 +169,15 @@ class Judge:
         items = data.get("scores", data if isinstance(data, list) else [])
         return {str(i.get("criterion_id") or i.get("id") or i.get("criterion")): i for i in items if isinstance(i, dict)}
 
+    def _ask_many(self, jobs: list[tuple[str, str]], run: JudgeRun) -> list[dict[str, Any]]:
+        """Run independent calls concurrently (up to spec.max_workers); results keep job order."""
+        workers = int(self.spec.extra.get("max_workers", 1) or 1)
+        if workers <= 1 or len(jobs) <= 1:
+            return [self._ask(u, run, p) for u, p in jobs]
+        from concurrent.futures import ThreadPoolExecutor
+        with ThreadPoolExecutor(max_workers=workers) as ex:
+            return list(ex.map(lambda j: self._ask(j[0], run, j[1]), jobs))
+
     def _validate(self, plan: Plan, lang: str, cid: str, item: dict | None) -> JudgeScore:
         name = self.spec.name
         if not item:
@@ -198,11 +207,14 @@ class Judge:
               facts: dict[str, list[str]], exemplars: dict[str, list[dict]], lang: str) -> JudgeRun:
         run = JudgeRun(self.spec.name, self.spec.family, self.spec.model)
         headings = [(b["ref"], b["heading"]) for b in plan.blocks(lang)]
+        prompts = []
         for cids, blocks in zip(cids_by_group, blocks_by_group):
             user = (f"[{PROMPT_VERSION}]\n## Criteria to score ({len(cids)})\n\n" + build_criteria_block(self.rubric, cids, facts, exemplars) +
                     "\n\n## The plan\n\n" + build_plan_block(plan, blocks, headings, lang) +
                     f"\n\nReturn JSON with exactly {len(cids)} entries, one per criterion: {', '.join(cids)}.")
-            items = self._ask(user, run, f"score {','.join(cids)}")
+            prompts.append((cids, user))
+        answers = self._ask_many([(u, f"score {','.join(c)}") for c, u in prompts], run)
+        for (cids, _), items in zip(prompts, answers):
             for cid in cids:
                 run.scores[cid] = self._validate(plan, lang, cid, items.get(cid))
         # Repair round: one chance to copy the exact words for any rejected or missing answer.

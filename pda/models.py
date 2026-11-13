@@ -81,6 +81,8 @@ class ModelClient:
         self.cache_dir = Path(cache_dir) if cache_dir else None
         self.offline = offline
         self._last = 0.0
+        import threading
+        self._lock = threading.Lock()
         self.stats = {"calls": 0, "cache_hits": 0, "errors": 0}
 
     # ---- cache ---------------------------------------------------------------
@@ -106,11 +108,13 @@ class ModelClient:
             return rec["response"], {"cache_key": key, "cached": True, "model": self.spec.model, "created_at": rec.get("created_at")}
         if self.offline:
             raise CacheMiss(f"{self.spec.name}: no cached answer for this request (offline/replay mode)")
-        wait = self.spec.min_interval_s - (time.time() - self._last)
-        if wait > 0:
-            time.sleep(wait)
+        if self.spec.min_interval_s > 0:
+            with self._lock:  # space out calls for rate-limited free tiers
+                wait = self.spec.min_interval_s - (time.time() - self._last)
+                if wait > 0:
+                    time.sleep(wait)
+                self._last = time.time()
         text = self._with_retries(system, user)
-        self._last = time.time()
         self.stats["calls"] += 1
         created = time.strftime("%Y-%m-%dT%H:%M:%S%z")
         if path:

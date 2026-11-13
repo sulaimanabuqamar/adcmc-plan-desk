@@ -13,6 +13,7 @@ language = "en"                            # language the panel judges ("en" or 
 mapping_k = 6                              # sections mapped per criterion
 proximity_margin = 3.0                     # flag totals/domains within this many points of a line
 disagreement = 2                           # flag a criterion when judges differ by this much
+tie_break = "auto"                         # 2 judges a level apart: "down" | "up" | "judge:<name>" | "auto" (chosen by `pda tune`)
 
 # ---- The judge panel -------------------------------------------------------------
 # role = "panel": always judges.  role = "reserve": joins only when a panel judge is
@@ -29,6 +30,7 @@ local = false
 api_key_env = "ANTHROPIC_API_KEY"
 granularity = "domain"                     # one call per rubric domain (10 per plan)
 max_tokens = 4096
+max_workers = 5                            # domains judged in parallel
 role = "panel"
 
 [[judges]]

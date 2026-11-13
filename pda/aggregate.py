@@ -47,8 +47,26 @@ def median_down(vals: list[int]) -> int:
     return int(math.floor(m))
 
 
+def combine(valid: list[tuple[Any, Any]], tie_break: str = "down") -> int:
+    """Median of the valid judge scores. When the median falls between two levels (an even
+    number of judges disagreeing), `tie_break` decides: "down" (default, the safe side),
+    "up", or "judge:<name>" (take that judge's level). Chosen on the tuning half only."""
+    vals = [j.score for _, j in valid]
+    m = statistics.median(vals)
+    if m == int(m):
+        return int(m)
+    if tie_break == "up":
+        return int(math.ceil(m))
+    if tie_break.startswith("judge:"):
+        name = tie_break.split(":", 1)[1]
+        for r, j in valid:
+            if r.judge == name:
+                return int(j.score)
+    return int(math.floor(m))
+
+
 def aggregate(rubric: Rubric, runs: list[JudgeRun], checks: CheckReport, mapped: dict[str, list[str]],
-              zero_by_code: set[str], disagreement: int = 2) -> tuple[dict[str, CriterionResult], list[dict[str, Any]]]:
+              zero_by_code: set[str], disagreement: int = 2, tie_break: str = "down") -> tuple[dict[str, CriterionResult], list[dict[str, Any]]]:
     results: dict[str, CriterionResult] = {}
     autofails: list[dict[str, Any]] = []
     ctx = checks.context
@@ -72,7 +90,7 @@ def aggregate(rubric: Rubric, runs: list[JudgeRun], checks: CheckReport, mapped:
             flags.append("nothing in the plan to point at: scored 0 by code without a model call")
         elif valid:
             vals = [j.score for _, j in valid]
-            res.score = median_down(vals)
+            res.score = combine(valid, tie_break)
             if max(vals) - min(vals) >= disagreement:
                 flags.append(f"judges disagree by {max(vals) - min(vals)} points")
             if len(valid) < len(runs):

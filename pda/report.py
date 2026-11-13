@@ -141,6 +141,7 @@ th{font-size:12px;color:var(--mut);font-weight:600}
 .j0{background:var(--a)}.j1{background:var(--b)}.j2{background:var(--c)}.jx{background:#98a2b3}
 .quote{color:#333;font-style:italic}.small{font-size:12px;color:var(--mut)}
 .plan{max-height:78vh;overflow:auto}.sec{margin:0 0 12px}.sec h3{font-size:13px;margin:0 0 3px}.sec p{margin:0;white-space:pre-wrap}
+mark.ff{background:#fde8e7;border-bottom:2px solid var(--ref)}
 mark{background:var(--hl);border-bottom:2px solid #f2c94c;padding:0 1px}mark.m0{border-color:var(--a)}mark.m1{border-color:var(--b)}mark.m2{border-color:var(--c)}
 .sec.focus{outline:2px solid var(--a);outline-offset:4px;border-radius:4px}
 .rv{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin-top:6px}.rv textarea{width:100%;min-height:38px}
@@ -222,7 +223,9 @@ function renderPlan(c){const lang=(L==='ar'&&D.plan.ar)?'ar':(SC.plan_language_j
  const marks={};if(c){Object.entries(c.judge_evidence||{}).forEach(([name,e],i)=>{if(e&&e.quote&&e.section_ref&&e.status==='verified'){(marks[e.section_ref]=marks[e.section_ref]||[]).push([e.quote,judgeNames.indexOf(name)])}})}
  const el=document.getElementById('plan');el.dir=lang==='ar'?'rtl':'ltr';
  el.innerHTML=Object.entries(P).map(([ref,b])=>{let t=esc(b.text);(marks[ref]||[]).forEach(([q,i])=>{const qq=esc(q);const k=t.indexOf(qq);if(k>=0)t=t.slice(0,k)+`<mark class="m${i}">`+qq+'</mark>'+t.slice(k+qq.length)});
-  return `<div class="sec ${marks[ref]?'focus':''}" id="sec-${esc(ref)}"><h3>${esc(ref)} ${esc(b.heading)}</h3><p>${t}</p></div>`}).join('');
+  (SC.facility_flag_details||[]).forEach(fd=>{if(fd.section_ref===ref&&fd.sentence&&lang===(SC.plan_language_judged||'en')){const qq=esc(fd.sentence);const k=t.indexOf(qq);if(k>=0)t=t.slice(0,k)+`<mark class="ff" title="Facility flag: contradicts the record for ${esc(fd.asset_id)}">`+qq+'</mark>'+t.slice(k+qq.length)}});
+  const ffl=(SC.facility_flags||[]).some(f=>f.section_ref===ref);
+  return `<div class="sec ${marks[ref]?'focus':''}" id="sec-${esc(ref)}"><h3>${esc(ref)} ${esc(b.heading)} ${ffl?'<span class="tag bad">facility flag</span>':''}</h3><p>${t}</p></div>`}).join('');
  const f=el.querySelector('.focus');if(f)f.scrollIntoView({block:'center'})}
 function renderSign(v){const s=finalScores(),c=compute(s);v=v||verdict(c,s);
  const missing=Object.entries(state.overrides).filter(([id,o])=>!o.reason||!o.reason.trim()).map(([id])=>id);

@@ -2,6 +2,7 @@
 
   python -m pda demo                 the worked example end to end (WTR-001), report + scorecard
   python -m pda assess <files|folder> [--lang ar]   assess any plan(s) in the standard format
+  python -m pda tune                 choose the tie-break rule on the tuning half of the gold set
   python -m pda calibrate            gold set: tune/test split, kappa, confusion matrix, false passes
   python -m pda defects              every planted defect against its expected result
   python -m pda review <scorecard.json> <review.json>   apply a signed review, recompute, log overrides
@@ -32,6 +33,7 @@ def _out(cfg) -> Path:
 
 def _save(assessor: Assessor, a, out: Path, stem: str | None = None) -> tuple[Path, Path]:
     stem = stem or f"{a.scorecard['plan_id']}_{a.scorecard['plan_version']}"
+    out.mkdir(parents=True, exist_ok=True)
     problems = assessor.adapter.validate("scorecard", a.scorecard)
     if problems:
         raise SystemExit(f"scorecard does not validate against the schema: {problems[:3]}")
@@ -89,7 +91,7 @@ def cmd_assess(args, cfg) -> int:
     return 0
 
 
-def _gold_pairs(A: Assessor, ids: list[str]) -> list[dict]:
+def _gold_pairs(A: Assessor, ids: list[str], save: bool = True) -> list[dict]:
     gold = json.loads((A.adapter.root / "gold" / "gold_scores.json").read_text(encoding="utf-8"))
     pairs = []
     for g in gold["plans"]:
@@ -97,13 +99,40 @@ def _gold_pairs(A: Assessor, ids: list[str]) -> list[dict]:
             continue
         plan = A.adapter.load_plan_files([A.adapter.root / "gold" / f for f in g["files"]])
         a = A.assess(plan)
-        _save(A, a, _out(A.cfg) / "calibration")
+        if save:
+            _save(A, a, _out(A.cfg) / "calibration")
         pairs.append({"plan_id": g["plan_id"], "human_scores": g["scores"],
                       "system_scores": {c["id"]: c["score"] for c in a.scorecard["criteria"]},
                       "human_verdict": g["verdict"], "system_verdict": a.scorecard["verdict_proposed"],
                       "human_total": g["total"], "system_total": a.scorecard["total"]})
         print(f"  {g['plan_id']}: human {g['verdict']} {g['total']} | system {a.scorecard['verdict_proposed']} {a.scorecard['total']}")
     return pairs
+
+
+def cmd_tune(args, cfg) -> int:
+    """Choose the tie-break rule on the TUNING half only (the held-out half is never used).
+    Re-uses cached answers, so it costs no extra model calls after the first run."""
+    cal = cfg.get("calibration", {})
+    names = [j["name"] for j in cfg.get("judges", []) if j.get("role", "panel") == "panel"]
+    options = ["down", "up"] + [f"judge:{n}" for n in names]
+    rows = []
+    for opt in options:
+        c = json.loads(json.dumps(cfg))
+        c["run"]["tie_break"] = opt
+        A = Assessor(c, offline=args.offline)
+        print(f"tie_break = {opt}:")
+        m = metrics(_gold_pairs(A, cal.get("tune", []), save=False), A.rubric.criterion_ids())
+        rows.append({"tie_break": opt, "false_pass_rate": m["false_pass_rate"], "verdict_exact": m["verdict_exact"],
+                     "pooled_qwk": m["pooled"]["qwk"], "total_mae": m["total_mae"]})
+    best = sorted(rows, key=lambda r: (r["false_pass_rate"], -r["verdict_exact"], -(r["pooled_qwk"] or 0), r["total_mae"]))[0]
+    out = _out(cfg)
+    (out / "tuning.json").write_text(json.dumps({"tie_break": best["tie_break"], "candidates": rows,
+                                                 "split": "tune", "plans": cal.get("tune", [])}, indent=1), encoding="utf-8")
+    for r in rows:
+        print(f"  {r['tie_break']:<16} false-pass {r['false_pass_rate']:.0%}  verdict agreement {r['verdict_exact']:.0%}  "
+              f"pooled QWK {r['pooled_qwk']}  total MAE {r['total_mae']}")
+    print(f"chosen on the tuning half: tie_break = {best['tie_break']} -> {out / 'tuning.json'}")
+    return 0
 
 
 def cmd_calibrate(args, cfg) -> int:
@@ -186,7 +215,9 @@ def cmd_check_keys(args, cfg) -> int:
 
 
 def cmd_all(args, cfg) -> int:
-    rc = cmd_demo(args, cfg)
+    rc = cmd_tune(args, cfg)
+    print()
+    rc |= cmd_demo(args, cfg)
     print()
     rc |= cmd_defects(args, cfg)
     print()
@@ -208,6 +239,7 @@ def main(argv=None) -> int:
     s.add_argument("paths", nargs="*")
     s.add_argument("--lang", default=None)
     sub.add_parser("calibrate")
+    sub.add_parser("tune")
     sub.add_parser("defects")
     r = sub.add_parser("review")
     r.add_argument("scorecard")
@@ -218,7 +250,7 @@ def main(argv=None) -> int:
     args = ap.parse_args(argv)
     cfg = load_config(args.config)
     fn = {"demo": cmd_demo, "assess": cmd_assess, "calibrate": cmd_calibrate, "defects": cmd_defects, "review": cmd_review,
-          "check-keys": cmd_check_keys, "all": cmd_all}[args.cmd]
+          "check-keys": cmd_check_keys, "all": cmd_all, "tune": cmd_tune}[args.cmd]
     return fn(args, cfg)
 
 
