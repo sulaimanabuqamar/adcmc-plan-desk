@@ -68,6 +68,19 @@ def cmd_demo(args, cfg) -> int:
     return 0
 
 
+def cmd_city(args, cfg) -> int:
+    """The other four city plans (two of them drafted by a model family: that family steps aside)."""
+    A = Assessor(cfg, offline=args.offline)
+    print("City plans:")
+    for pid in ("PLN-HEAT-002", "PLN-FLD-003", "PLN-HLT-004", "PLN-PWR-005"):
+        a = A.assess(A.adapter.find_plan(pid))
+        _save(A, a, _out(cfg) / "city")
+        print("  " + _summary_line(a.scorecard))
+        for n in a.scorecard.get("panel_notes", []):
+            print("     · " + n)
+    return 0
+
+
 def cmd_assess(args, cfg) -> int:
     A = Assessor(cfg, offline=args.offline)
     plans = []
@@ -229,6 +242,8 @@ def cmd_all(args, cfg) -> int:
     rc = cmd_tune(args, cfg)
     print()
     rc |= cmd_demo(args, cfg)
+    print()
+    rc |= cmd_city(args, cfg)
     print()
     rc |= cmd_defects(args, cfg)
     print()
