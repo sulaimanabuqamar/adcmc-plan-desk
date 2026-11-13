@@ -9,7 +9,7 @@ A first-pass reviewer for emergency response plans. Code checks everything code 
 | Worked example (PLN-WTR-001) | **71.15, Conditional**, false "second intake" claim flagged on §3.2 and listed as the first condition — reproduced exactly |
 | Planted defects | **10 / 10** produce their expected result — even when both judges are made to give every criterion a 4 |
 | Calibration | Gold set split in half; kappa, exact and within-one agreement, verdict confusion matrix and false-pass rate reported on the held-out half → `runs/calibration.md` |
-| Tests | 51 automated tests: every acceptance test in the brief (`tests/test_acceptance.py`), plus robustness tests on reworded and Arabic-only plans (`tests/test_robustness.py`) |
+| Tests | 67 automated tests: every acceptance test in the brief (`tests/test_acceptance.py`), robustness tests on reworded and Arabic-only plans (`tests/test_robustness.py`), and the reviewer page checked against the Python review rules in a headless browser (`tests/test_reviewer_page.py`) |
 
 ---
 
@@ -81,7 +81,7 @@ plan (EN/AR) ─► 1 Intake ─► 2 Map ─► 3 Code checks ─► 4 Judge pa
    - **Arabic vs English** — every number compared section by section (10.4). Arabic-Indic digits, separators, and Arabic prefixes such as و are handled.
    - Whether a hazard can be forecast, and whether the plan relies on outside help, are inferred when no context is supplied. Both matched the sponsor's labels on all 12 gold plans.
    - Every detector was checked against all 27 starter-pack plans with known scores. It catches all 10 planted defects and all 3 gold-set automatic fails, with **zero false alarms** (`scripts/eval_checks.py`).
-   - A code-found automatic fail forces Refused, so these checks fire only on strong evidence. Eleven rewordings of a Pass plan, as a different author might write it, trip none of them (`tests/test_robustness.py`).
+   - A code-found automatic fail forces Refused, so these checks fire only on strong evidence. Seventeen rewordings of a Pass plan, as a different author might write it, trip none of them (`tests/test_robustness.py`).
    - English-pattern checks never penalise an Arabic-only plan: those plans go to the judges.
 4. **Judge panel** (`pda/judge.py`, `pda/models.py`). At least two model families, each in its own context and blind to the others, at temperature 0.
    - Each judge receives the criterion, its five anchors, the scoring notes, the code-verified facts, calibration examples from the tuning half of the gold set only, and the mapped sections.
