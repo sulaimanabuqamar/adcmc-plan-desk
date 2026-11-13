@@ -406,3 +406,25 @@ def test_highlight_spans_survive_normalisation(adapter):
     en = plan.block("1.4", "en")["text"]
     span = find_span("Treated-water storage of 450,000 m3, equal to 24 hours of demand", en)
     assert span and en[span[0]:span[1]].endswith("24 hours of demand")
+
+
+def test_failed_whole_plan_call_falls_back_to_per_domain_calls(cfg, answers):
+    """A plan-granularity judge whose single big call fails (overload, timeout, truncated
+    output) is retried as per-domain calls, so the plan is still judged by two families."""
+    from pda.models import ModelError
+    good = oracle(answers, "jfb", "B", cfg["run"]["cache_dir"], granularity="plan")
+    inner = good.responder
+
+    def flaky(system, user):
+        import re
+        n = int(re.search(r"Criteria to score \((\d+)\)", user).group(1))
+        if n > 8:
+            calls.append(n)
+            raise ModelError("HTTP 400 from test: output too long")
+        return inner(system, user)
+    calls: list[int] = []
+    good.responder = flaky
+    A = make_assessor(cfg, [oracle(answers, "j1", "A", cfg["run"]["cache_dir"]), good])
+    sc = A.assess(A.adapter.find_plan("PLN-WTR-001")).scorecard
+    assert sc["total"] == 71.15 and sc["verdict_proposed"] == "Conditional"
+    assert calls, "the whole-plan call was never attempted"

@@ -246,7 +246,7 @@ class Assessor:
             if len({family_label(r.family) for r in runs if healthy(r)}) < 2 and not self.cfg.get("run", {}).get("allow_partial_panel", False):
                 from .models import ModelError
                 raise ModelError(f"{plan.plan_id}: fewer than two model families gave usable answers — " +
-                                 " | ".join(f"{r.judge}: {(r.log or ['no verified answers'])[0][:200]}" for r in bad) +
+                                 " | ".join(f"{r.judge}: {'; '.join(r.log[-2:] or ['no verified answers'])[:400]}" for r in bad) +
                                  ". Fix the judge (python -m pda check-keys) and run again; answers already received are cached.")
             results, autofails = aggregate(self.rubric, runs, checks, {k: [b.ref for b in v] for k, v in mapped.items()},
                                            zero_by_code, int(self.cfg.get("run", {}).get("disagreement", 2)), self.tie_break())

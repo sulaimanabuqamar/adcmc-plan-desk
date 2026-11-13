@@ -161,7 +161,7 @@ class Judge:
         except ModelError as e:
             if "environment variable" in str(e):
                 raise
-            run.log.append(f"{purpose}: model error: {e}")
+            run.log.append(f"model error: {str(e)[:300]} (while: {purpose[:40]})")
             run.calls.append({"purpose": purpose, "error": str(e)})
             return {}
         run.calls.append({"purpose": purpose, **meta})
@@ -218,6 +218,27 @@ class Judge:
                     f"\n\nReturn JSON with exactly {len(cids)} entries, one per criterion: {', '.join(cids)}.")
             prompts.append((cids, user))
         answers = self._ask_many([(u, f"score {','.join(c)}") for c, u in prompts], run)
+        # Fallback: a whole-plan call that failed (overload, timeout, truncated output) is
+        # retried as smaller per-domain calls, so one bad request does not lose the judge.
+        if len(prompts) == 1 and not answers[0] and len(prompts[0][0]) > 8:
+            cids_all, blocks_all = cids_by_group[0], blocks_by_group[0]
+            doms: dict[str, list[str]] = {}
+            for c in cids_all:
+                doms.setdefault(c.split(".")[0], []).append(c)
+            run.log.append(f"{self.spec.name}: whole-plan call failed; retrying as {len(doms)} per-domain calls")
+            sub = []
+            for cids in doms.values():
+                user = (f"[{PROMPT_VERSION}]\n## Criteria to score ({len(cids)})\n\n" + build_criteria_block(self.rubric, cids, facts, exemplars) +
+                        "\n\n## The plan\n\n" + build_plan_block(plan, blocks_all, headings, lang) +
+                        f"\n\nReturn JSON with exactly {len(cids)} entries, one per criterion: {', '.join(cids)}.")
+                sub.append((cids, user))
+            got: dict[str, Any] = {}
+            first = self._ask(sub[0][1], run, f"score {','.join(sub[0][0])}")
+            if first:  # the model answers small requests: do the rest; otherwise it is down
+                got.update(first)
+                for items in self._ask_many([(u, f"score {','.join(c)}") for c, u in sub[1:]], run):
+                    got.update(items)
+            answers = [got]
         for (cids, _), items in zip(prompts, answers):
             for cid in cids:
                 run.scores[cid] = self._validate(plan, lang, cid, items.get(cid))
