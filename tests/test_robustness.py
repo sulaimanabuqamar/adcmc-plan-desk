@@ -115,3 +115,53 @@ def test_odd_fields_do_not_crash(A):
     # The text still names the owner and the expiry date, so neither is a found failure.
     assert not {"10.1", "10.2"} & {a["criterion"] for a in sc["automatic_fails"] if a.get("source") == "found"}
     assert "C" not in [j["family"] for j in sc["judges"]]
+
+
+MORE_GOOD = {
+    "trigger in its own sentence": lambda p: rep(
+        p, "3.1", sec(p, "3.1")["text"],
+        "This plan has three activation levels. Level 1 (Heat Alert) is declared by the Emergency Management Office Duty Officer. "
+        "Level 2 (Heat Emergency) is declared by the Emergency Operations Centre Manager. Level 3 (Severe Heat Emergency) is declared by the "
+        "Director General of the Emergency Management Office. Triggers: Level 1 at a forecast maximum of 46 °C or more; Level 2 at a forecast "
+        "maximum of 48 °C or more; Level 3 at a forecast maximum of 50 °C or more."),
+    "declaring authority as 'rests with'": lambda p: rep(
+        p, "3.1", sec(p, "3.1")["text"],
+        "This plan has three activation levels. Level 1 (Heat Alert) is declared when the city meteorological service forecasts a maximum "
+        "temperature of 46 °C or more for 2 or more consecutive days. Level 2 is declared when the forecast maximum reaches 48 °C or more. "
+        "Level 3 is declared when the forecast maximum reaches 50 °C or more. The decision to declare each level rests with the Emergency "
+        "Management Office Duty Officer (Level 1), the Emergency Operations Centre Manager (Level 2) and the Director General (Level 3)."),
+    "agreement 'does not lapse'": lambda p: rep(p, "6.2", "valid until 30 June 2027.", "which does not lapse before 30 June 2027."),
+    "mutual aid with a cost note": lambda p: rep(p, "6.2", "valid until 30 June 2027.", "valid until 30 June 2027, with no separate cost-recovery arrangement."),
+    "mutual-aid agreement listed in Annex B": lambda p: (
+        rep(p, "6.2", "and surge nursing staff from neighbouring health authorities under mutual-aid agreement MAA-HLT-2024-01, valid until 30 June 2027.",
+            "and surge nursing staff from neighbouring health authorities (Annex B)."),
+        rep(p, "B", "Cooling centres:", "Surge nursing staff: 40 nurses under MAA-HLT-2024-01. Cooling centres:")),
+    "a 'preparedness' heading elsewhere": lambda p: (sec(p, "3.3").__setitem__("heading", "Before the heat arrives"),
+                                                     sec(p, "8.3").__setitem__("heading", "Training, exercises and preparedness")),
+}
+
+
+@pytest.mark.parametrize("name", list(MORE_GOOD))
+def test_more_good_variants(A, name):
+    _, sc = afs(A, variant(A, MORE_GOOD[name]))
+    assert [a["criterion"] for a in sc["automatic_fails"] if a.get("source") == "found"] == [], name
+
+
+@pytest.mark.parametrize("stmt", ["Hazard: a sudden surge of patients after a major fire, an industrial accident or an aircraft crash.",
+                                  "Hazard: a mass-casualty incident such as a building collapse or a port explosion."])
+def test_consequence_plan_hazard_statements_are_not_a_scenario_fail(A, stmt):
+    base = A.adapter.find_plan("PLN-HLT-004")
+    p = Plan(base.plan_id, base.version)
+    p.versions["en"] = copy.deepcopy(base.versions["en"])
+    s = sec(p, "1.2")
+    s["text"] = __import__("re").sub(r"Hazard:[^.]*\.", stmt, s["text"], count=1)
+    sc = A.assess(p).scorecard
+    assert "2.1" not in [a["criterion"] for a in sc["automatic_fails"] if a.get("source") == "found"]
+
+
+@pytest.mark.parametrize("stmt", ["Hazard: failure of the desalination plant intake and loss of drinking water supply.",
+                                  "Hazard: a city-wide blackout after a substation failure."])
+def test_heat_plan_describing_another_scenario_is_caught(A, stmt):
+    p = variant(A, lambda p: rep(p, "1.2", "Hazard: extreme heat, alone or with high humidity.", stmt))
+    found, _ = afs(A, p)
+    assert "2.1" in found

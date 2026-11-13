@@ -131,9 +131,11 @@ def test_baseline_plan_has_no_false_alarms(cfg):
 # --- Quotes -------------------------------------------------------------------------------
 def test_fabricated_quote_rejected_and_never_reaches_scorecard(cfg, answers):
     cache = cfg["run"]["cache_dir"]
-    A = make_assessor(cfg, [oracle(answers, "j1", "A", cache), fabricator("liar", "B", cache)])
+    A = make_assessor(cfg, [oracle(answers, "j1", "A", cache), fabricator("liar", "B", cache), oracle(answers, "spare", "C", cache, role="reserve")])
     plan = A.adapter.find_plan("PLN-WTR-001")
     sc = A.assess(plan).scorecard
+    # A judge whose quotes are all fabricated is not a usable second family: the reserve joins.
+    assert any("joined" in n for n in sc["panel_notes"]) and sc["judges"][-1]["family"] == "C"
     log = sc["trace"]["log"]
     assert any("fabricated quote discarded" in l and "two intakes" in l for l in log)
     for c in sc["criteria"]:
@@ -296,6 +298,7 @@ def test_arabic_plan_judged_and_arabic_quotes_verified(cfg):
                                         "section_ref": ref, "reason": "en"} for c in ids]})
 
     cache = cfg["run"]["cache_dir"]
+    cfg["run"]["allow_partial_panel"] = True   # the English judge is meant to fail here
     A = make_assessor(cfg, [ScriptedClient(spec("ar1", "A"), arabic_judge, cache), ScriptedClient(spec("en1", "B"), english_judge, cache)])
     sc = A.assess(A.adapter.find_plan("PLN-WTR-001"), lang="ar").scorecard
     assert sc["plan_language_judged"] == "ar"
@@ -334,7 +337,7 @@ def test_failed_judge_stops_the_run_instead_of_single_family_scoring(cfg, answer
         A.assess(A.adapter.find_plan("PLN-WTR-001"))
     B = make_assessor(cfg, [oracle(answers, "j1", "A", cache), dead, oracle(answers, "spare", "C", cache, role="reserve")])
     sc = B.assess(B.adapter.find_plan("PLN-WTR-001")).scorecard
-    assert any("joined because a panel judge failed" in n for n in sc["panel_notes"])
+    assert any("joined because a panel judge gave too few usable answers" in n for n in sc["panel_notes"])
     assert sc["total"] == 71.15
 
 

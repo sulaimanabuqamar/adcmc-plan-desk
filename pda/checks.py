@@ -85,7 +85,7 @@ HAZARDS: dict[str, dict[str, Any]] = {
     "aviation":  {"words": ["aircraft", "airport", "air crash", "aviation"], "forecastable": False},
     "port":      {"words": ["port", "vessel", "harbour", "ship"], "forecastable": False},
     "cyber":     {"words": ["cyber", "ransomware", "malware"], "forecastable": False},
-    "hospital":  {"words": ["mass casualty", "hospital surge", "patient surge", "hospital"], "forecastable": False},
+    "hospital":  {"words": ["mass casualty", "mass-casualty", "hospital surge", "patient surge", "surge of patients", "patients", "hospital"], "forecastable": False},
 }
 # Risk-ID codes seen in the pack, mapped to hazard keys (unknown codes fall back to the title).
 RISK_CODES = {"HEAT": "heat", "FLD": "flood", "SND": "dust", "FOG": "fog", "EPI": "epidemic", "SEI": "seismic",
@@ -204,6 +204,20 @@ def check_triggers(plan: Plan, rep: CheckReport) -> None:
                     f"{len(conditioned)} carry a trigger condition, {len(quantified)} of them quantified"
                     + (f"; {len(vague)} only vague ('when the situation requires')" if vague else "") + ".")
     if not conditioned:
+        # Before failing, look wider: a trigger may sit in its own sentence ("Triggers: Level 1
+        # at a forecast maximum of 46 °C") or in the activation section rather than the
+        # declaring sentence.
+        # A level tied to a measured threshold: "Level N ... when/if/above/at a forecast ... 46 °C".
+        measure = (r"\d[\d,.]*\s*(?:°|%|mm\b|cm\b|m\b|km\b|knots|kt\b|hours? of|per (?:day|hour)|people|persons|patients|"
+                   r"attendances|cases|metres|meters|m3|m³|litres|ppm|mg|µg|psi|bar\b|MW|kV|degrees|or more|or less|and above)")
+        tied = re.compile(r"\b(?:Level|Stage|Tier)\s*(?:\d+|[IVX]+|one|two|three|four)\b[^.;]{0,100}?"
+                          r"\b(?:when|whenever|if|once|where|above|below|exceeds?|exceeding|reaches?|falls?|rises?|drops?|on reaching|"
+                          r"at (?:a|an|the)?\s*(?:forecast|measured|recorded|reading|level of|rate of|depth of))\b"
+                          r"[^.;]{0,80}?" + measure, re.I)
+        for ref2, s2 in _all_sentences(plan):
+            if tied.search(s2) and not _VAGUE.search(s2):
+                conditioned.append((ref2, s2))
+    if not conditioned:
         ref, s = (vague or lv)[0]
         rep.add(Finding("3.2", "triggers", "No defined trigger: levels are declared, but no level has a trigger condition"
                         + (" (only vague wording)" if vague else ""), max_score=0 if not vague else 1, auto_fail=True,
@@ -233,7 +247,11 @@ def check_declarers(plan: Plan, rep: CheckReport) -> None:
         with_decl = sorted({m.group(1).lower() for _, _, s in names for m in _LEVEL_RE.finditer(s)})
         rep.fact("3.3", f"Code found {len(levels)} declared level(s) ({', '.join(levels)}); a declarer is named in the sentences for "
                         f"level(s) {', '.join(with_decl) or 'none'}: " + ("; ".join(sorted({w for _, w, _ in names})) if names else "nobody") + ".")
-    if lv and not names and not any(re.search(r"\bby\b", s, re.I) for _, s in lv):
+    act = {b["ref"] for b in plan.blocks("en") if re.search(r"activation|trigger|levels?|declar", b["heading"], re.I)}
+    declaring_positions = [s for r, s in _all_sentences(plan)
+                           if re.search(r"\bdeclar(?:es?|ed|ing)\b[^.;]{0,40}\b(?:level|stage|tier)s?\b|\b(?:level|stage)s?\b[^.;]{0,60}\bdeclared\b|\bdecision to declare\b|\bdeclaring authority\b", s, re.I)
+                           and re.search(rf"\b(?:{POSITION_WORDS})\b", s, re.I)]
+    if lv and not names and not declaring_positions:
         ref, s = lv[0]
         rep.add(Finding("3.3", "declarers", "No one is named as declaring any level", max_score=0, auto_fail=True,
                         section_ref=ref, quote=s))
@@ -402,8 +420,11 @@ def check_mutual_aid(plan: Plan, rep: CheckReport) -> bool:
                 if len(c.split()) < 6 and re.search(r"agreements?$", c.strip(), re.I):
                     continue  # a heading-style label, not a reliance
                 relies = True
-                if re.search(r"\bno\b[^.;]{0,40}\b(?:agreement|arrangement)\b|\bwithout (?:an? )?(?:agreement|arrangement)|"
-                             r"\b(?:agreement|arrangement)\b[^.;]{0,30}\b(?:not|yet to be|pending)\b", c, re.I):
+                if not _AGREEMENT_ID.search(c) and re.search(
+                        r"\bno\s+(?:mutual[- ]aid\s+|written\s+|formal\s+|signed\s+)?(?:agreement|arrangement)s?\s+(?:is|are|has been|have been|exists?|in place|yet)|"
+                        r"\bwithout\s+(?:an?\s+|any\s+)?(?:mutual[- ]aid\s+|written\s+|formal\s+|signed\s+)?(?:agreement|arrangement)|"
+                        r"\bnot\s+(?:yet\s+)?covered\s+by\s+(?:an?\s+|any\s+)?(?:agreement|arrangement)|"
+                        r"\b(?:agreement|arrangement)\s+(?:is|has)\s+(?:not|yet to be)\s+(?:been\s+)?(?:signed|agreed|in place)", c, re.I):
                     denied.append((b["ref"], c))
                 elif _AGREEMENT_ID.search(c) or re.search(r"\b(?:agreement|arrangement|memorandum|MoU|protocol|compact)\b", c, re.I):
                     agreed.append((b["ref"], c))
@@ -411,6 +432,11 @@ def check_mutual_aid(plan: Plan, rep: CheckReport) -> bool:
                     agreed.append((b["ref"], c))
                 else:
                     unagreed.append((b["ref"], c))
+    # A mutual-aid agreement reference anywhere in the plan (e.g. listed in Annex B) covers a
+    # reliance stated elsewhere without one.
+    plan_text = plan.full_text("en" if "en" in plan.versions else None)
+    if unagreed and (re.search(r"\bMAA-[A-Z0-9-]+", plan_text) or re.search(r"mutual[- ]aid agreement\s+[A-Z]{2,}-", plan_text, re.I)):
+        agreed.append((unagreed[0][0], "plan-wide mutual-aid agreement reference"))
     if denied:
         ref, c = denied[0]
         rep.add(Finding("9.2", "mutual_aid", "Mutual aid with no agreement: the plan says no agreement is in place",
@@ -455,7 +481,7 @@ def check_preimpact(plan: Plan, rep: CheckReport, forecastable: bool) -> None:
         rep.fact("7.1", "Arabic-only plan: pre-impact actions are judged by the panel.")
         return
     blocks = plan.blocks("en")
-    pre = [b for b in blocks if re.search(r"pre-impact|phase 1\b|forecast|watch|alert phase|warning phase|preparedness|pre-event", b["heading"], re.I)]
+    pre = [b for b in blocks if re.search(r"pre-impact|pre-event|phase 1\b|forecast|(?:watch|alert|warning)\s+phase|phase[^.]*\b(?:watch|alert|warning)\b", b["heading"], re.I)]
     concrete = []
     for b in pre:
         for s in sentences(b["text"]):
@@ -509,7 +535,7 @@ def check_scenario(plan: Plan, rep: CheckReport) -> str | None:
                "water": {"algal", "pump"}, "algal": {"water"}, "pump": {"water", "power", "flood"},
                "hospital": {"epidemic", "heat", "flood", "power", "water"}, "power": {"heat"}, "fuel": {"oil", "chemical", "fire"},
                "oil": {"fuel", "port"}, "chemical": {"fire", "fuel"}, "port": {"storm", "oil"}, "aviation": {"dust", "fog", "storm"},
-               "heat": {"power", "water", "hospital", "epidemic"}}
+               "heat": set()}
     near = set(registered_set)
     for r in registered_set:
         near |= related.get(r, set())
@@ -519,7 +545,11 @@ def check_scenario(plan: Plan, rep: CheckReport) -> str | None:
     wider = hazard_hits(" ".join(b["text"] for b in purpose + scope))
     # An explicit "Hazard:" statement is decisive; without one, the registered hazard must also
     # be absent from the whole purpose and scope text before code calls it a different scenario.
-    if hits and not (set(hits) & near) and (hazard_stmt or not (set(wider) & set(registered_set))):
+    # Consequence-type plans (a hospital surge, a water or power outage...) are caused by other
+    # hazards by nature, so their hazard statement alone is never decisive.
+    consequence = {"hospital", "water", "power", "telecom", "pump", "fuel", "port", "aviation"}
+    decisive = bool(hazard_stmt) and not (set(registered_set) & consequence)
+    if hits and not (set(hits) & near) and (decisive or not (set(wider) & set(registered_set))):
         quote = hazard_stmt.strip() if hazard_stmt else desc
         rep.add(Finding("2.1", "scenario", f"It covers a different scenario: risk {risk_id} ('{plan.get('title_en')}') is "
                         f"{'/'.join(sorted(registered_set))}, but the scope describes {', '.join(sorted(hits))}",

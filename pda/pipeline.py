@@ -128,10 +128,14 @@ class Assessor:
     # ---- panel selection ---------------------------------------------------------------
     @staticmethod
     def _usable(c: ModelClient) -> bool:
-        """A reserve that needs an API key is only considered when the key is set (or when
-        replaying from the cache)."""
+        """A reserve that needs an API key is only considered when the key is set. When
+        replaying from the cache, only a reserve that has cached answers is considered, so a
+        replay picks the same reserve the original run used."""
         import os
-        return c.offline or not c.spec.api_key_env or bool(os.environ.get(c.spec.api_key_env))
+        if c.offline:
+            d = c.cache_dir / c.spec.model.replace("/", "_").replace(":", "_") if c.cache_dir else None
+            return bool(d and d.exists() and any(d.rglob("*.json")))
+        return not c.spec.api_key_env or bool(os.environ.get(c.spec.api_key_env))
 
     @staticmethod
     def _families(c: ModelClient) -> set[str]:
@@ -225,20 +229,20 @@ class Assessor:
             # the run stops instead of producing a single-family scorecard.
             todo_n = max(1, len([c for c in self.rubric.criterion_ids() if c not in zero_by_code]))
             def healthy(r):
-                # Answered at all (a fabricated quote is a judged answer, rejected on its merits;
-                # missing/unparseable answers mean the judge itself failed).
-                return sum(1 for js in r.scores.values() if js.status not in ("missing", "invalid")) >= 0.5 * todo_n
+                # Usable answers: verified quotes or a verified "absent". A judge whose answers were
+                # mostly missing, unparseable or fabricated does not count as a second family.
+                return sum(1 for js in r.scores.values() if js.valid) >= 0.5 * todo_n
             used = {c.spec.name for c in panel}
             drafted = family_label(plan.get("drafted_by_model"))
             spare = [c for c in self.clients if c.spec.role == "reserve" and c.spec.name not in used and drafted not in self._families(c) and self._usable(c)]
             while len({family_label(r.family) for r in runs if healthy(r)}) < 2 and spare:
                 c = spare.pop(0)
-                panel_notes.append(f"reserve judge {c.spec.name} (family {c.spec.family}) joined because a panel judge failed to answer")
+                panel_notes.append(f"reserve judge {c.spec.name} (family {c.spec.family}) joined because a panel judge gave too few usable answers")
                 panel.append(c)
                 runs.append(run_one(c))
             bad = [r for r in runs if not healthy(r)]
             for r in bad:
-                panel_notes.append(f"judge {r.judge} answered fewer than half the criteria: " + "; ".join(r.log[:2]))
+                panel_notes.append(f"judge {r.judge} gave usable answers for fewer than half the criteria: " + "; ".join(r.log[:2]))
             if len({family_label(r.family) for r in runs if healthy(r)}) < 2 and not self.cfg.get("run", {}).get("allow_partial_panel", False):
                 from .models import ModelError
                 raise ModelError(f"{plan.plan_id}: fewer than two model families gave usable answers — " +
