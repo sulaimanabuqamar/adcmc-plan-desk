@@ -219,8 +219,20 @@ class Assessor:
                 conditions.append({"criterion": c, "text": crit.condition_en or f"Raise criterion {c} to at least 3",
                                    "text_ar": crit.condition_ar, "owner": None, "due": None})
         untested = untested_assumptions(plan, links)
-        now = dt.datetime.now(TZ).replace(microsecond=0).isoformat()
-        rid = run_id or f"RA-{dt.datetime.now(TZ):%Y%m%d-%H%M%S}-{plan.plan_id}"
+        # Deterministic run identity: the same plan, rubric, panel and prompts always give the
+        # same run_id, and computed_at is the time of the latest model answer used — so a
+        # re-run from the call cache reproduces the scorecard byte for byte.
+        import hashlib
+        h = hashlib.sha256()
+        for lang in sorted(plan.versions):
+            h.update(json.dumps(plan.versions[lang], sort_keys=True, ensure_ascii=False).encode())
+        h.update(json.dumps(self.rubric.data, sort_keys=True, ensure_ascii=False).encode())
+        h.update(json.dumps([{k: j[k] for k in ("model", "family", "local")} for j in judges_public], sort_keys=True).encode())
+        h.update(PROMPT_VERSION.encode())
+        h.update(lang.encode())
+        rid = run_id or f"RA-{plan.plan_id}-{h.hexdigest()[:10]}"
+        stamps = sorted(c.get("created_at") for r in runs for c in r.calls if c.get("created_at"))
+        now = _iso(stamps[-1]) if stamps else dt.datetime.now(TZ).replace(microsecond=0).isoformat()
         crit_records = [results[c].record() for c in self.rubric.criterion_ids()]
         scorecard = {
             "plan_id": plan.plan_id,
@@ -257,6 +269,13 @@ class Assessor:
                       "log": checks.log + [l for r in runs for l in r.log]},
         }
         return Assessment(scorecard, results, checks, runs, plan, sr)
+
+
+def _iso(stamp: str) -> str:
+    try:
+        return dt.datetime.strptime(stamp, "%Y-%m-%dT%H:%M:%S%z").isoformat()
+    except ValueError:
+        return stamp
 
 
 def untested_assumptions(plan: Plan, links: list[dict]) -> list[str]:

@@ -103,7 +103,7 @@ class ModelClient:
         if path and path.exists():
             rec = json.loads(path.read_text(encoding="utf-8"))
             self.stats["cache_hits"] += 1
-            return rec["response"], {"cache_key": key, "cached": True, "model": self.spec.model}
+            return rec["response"], {"cache_key": key, "cached": True, "model": self.spec.model, "created_at": rec.get("created_at")}
         if self.offline:
             raise CacheMiss(f"{self.spec.name}: no cached answer for this request (offline/replay mode)")
         wait = self.spec.min_interval_s - (time.time() - self._last)
@@ -112,13 +112,14 @@ class ModelClient:
         text = self._with_retries(system, user)
         self._last = time.time()
         self.stats["calls"] += 1
+        created = time.strftime("%Y-%m-%dT%H:%M:%S%z")
         if path:
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text(json.dumps({"key": key, "provider": self.spec.provider, "model": self.spec.model,
                                         "family": self.spec.family, "temperature": 0, "system": system, "user": user,
-                                        "response": text, "created_at": time.strftime("%Y-%m-%dT%H:%M:%S%z")},
+                                        "response": text, "created_at": created},
                                        ensure_ascii=False, indent=1), encoding="utf-8")
-        return text, {"cache_key": key, "cached": False, "model": self.spec.model}
+        return text, {"cache_key": key, "cached": False, "model": self.spec.model, "created_at": created}
 
     def _with_retries(self, system: str, user: str, attempts: int = 6) -> str:
         delay = 5.0
