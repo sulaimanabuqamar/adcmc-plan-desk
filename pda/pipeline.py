@@ -237,8 +237,8 @@ class Assessor:
         # re-run from the call cache reproduces the scorecard byte for byte.
         import hashlib
         h = hashlib.sha256()
-        for lang in sorted(plan.versions):
-            h.update(json.dumps(plan.versions[lang], sort_keys=True, ensure_ascii=False).encode())
+        for lg in sorted(plan.versions):
+            h.update(json.dumps(plan.versions[lg], sort_keys=True, ensure_ascii=False).encode())
         h.update(json.dumps(self.rubric.data, sort_keys=True, ensure_ascii=False).encode())
         h.update(json.dumps([{k: j[k] for k in ("model", "family", "local")} for j in judges_public], sort_keys=True).encode())
         h.update(PROMPT_VERSION.encode())

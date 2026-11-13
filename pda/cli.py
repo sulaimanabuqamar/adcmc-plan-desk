@@ -83,16 +83,23 @@ def cmd_city(args, cfg) -> int:
 
 def cmd_assess(args, cfg) -> int:
     A = Assessor(cfg, offline=args.offline)
-    plans = []
+    plans, singles = [], []
     for p in args.paths:
         pp = Path(p)
         if pp.is_dir():
-            plans += A.adapter.discover_plans(pp)
-            for lf in pp.glob("*plan_link*.json"):
-                A.adapter._cache.setdefault("links", A.adapter.plan_links())
-                A.adapter._cache["links"] += json.loads(lf.read_text(encoding="utf-8"))
+            plans += A.adapter.discover_plans(pp, recursive=True)
         else:
-            plans.append(StarterPackAdapter.load_plan_files([pp]))
+            rec = json.loads(pp.read_text(encoding="utf-8"))
+            if isinstance(rec, list):
+                A.adapter.add_links(rec)          # a plan_link file given on the command line
+            else:
+                singles.append(pp)
+    # Files given one by one: group the language versions of the same plan together.
+    groups: dict = {}
+    for f in singles:
+        rec = json.loads(f.read_text(encoding="utf-8"))
+        groups.setdefault((rec["plan_id"], str(rec["version"])), []).append(f)
+    plans += [StarterPackAdapter.load_plan_files(fs) for fs in groups.values()]
     if not args.paths:
         raise SystemExit("give plan files or a folder")
     out = _out(cfg)

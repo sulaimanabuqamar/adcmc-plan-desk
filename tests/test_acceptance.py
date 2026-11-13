@@ -252,3 +252,34 @@ def test_hidden_style_folder_loads_unchanged(cfg, tmp_path, answers):
 def test_second_plan_set_loads_through_the_adapter(adapter):
     plans = adapter.discover_plans(PACK / "gold" / "plans")
     assert len(plans) == 12
+
+
+# --- Stretch goal 1: Arabic plans -------------------------------------------------------------
+def test_arabic_plan_judged_and_arabic_quotes_verified(cfg):
+    """The panel judges the Arabic version; quotes copied with added diacritics still verify,
+    and an English quote cited against Arabic text is rejected."""
+    import json as _json
+    from pda.models import ScriptedClient
+    from fakes import parse_prompt, spec
+
+    def arabic_judge(system, user):
+        _, ids, blocks = parse_prompt(user)
+        ref = next(iter(blocks))
+        words = blocks[ref].split()[:6]
+        quote = " ".join(words).replace("ا", "اَ", 1)       # add a diacritic the plan does not have
+        return _json.dumps({"scores": [{"criterion_id": c, "score": 3, "quote": quote, "section_ref": ref, "reason": "ar"} for c in ids]})
+
+    def english_judge(system, user):
+        _, ids, blocks = parse_prompt(user)
+        ref = next(iter(blocks))
+        return _json.dumps({"scores": [{"criterion_id": c, "score": 3, "quote": "This plan sets out how Madinat Al Sahil keeps drinking water",
+                                        "section_ref": ref, "reason": "en"} for c in ids]})
+
+    cache = cfg["run"]["cache_dir"]
+    A = make_assessor(cfg, [ScriptedClient(spec("ar1", "A"), arabic_judge, cache), ScriptedClient(spec("en1", "B"), english_judge, cache)])
+    sc = A.assess(A.adapter.find_plan("PLN-WTR-001"), lang="ar").scorecard
+    assert sc["plan_language_judged"] == "ar"
+    judged = [c for c in sc["criteria"] if c["source"] != "code"]
+    assert all(c["judge_scores"][0] == 3 for c in judged)      # Arabic quotes verified
+    assert all(c["judge_scores"][1] is None for c in judged)   # English quote against Arabic text rejected
+    assert A.adapter.validate("scorecard", sc) == []

@@ -107,13 +107,6 @@ class StarterPackAdapter:
                 p = self.root / rel
                 if p.exists():
                     links += _load(p)
-            # Any extra plan_link files dropped next to plans (e.g. a hidden test set).
-            for p in sorted(self.root.glob("**/*plan_links*.json")):
-                rel = p.relative_to(self.root).as_posix()
-                if rel not in ("plan_links/plan_links.json", "defects/defect_plan_links.json", "gold/gold_plan_links.json"):
-                    data = _load(p)
-                    if isinstance(data, list):
-                        links += data
             self._cache["links"] = links
         return self._cache["links"]
 
@@ -136,18 +129,32 @@ class StarterPackAdapter:
             raise ValueError("no plan files given")
         return plan
 
-    def discover_plans(self, folder: str | Path) -> list[Plan]:
-        """Group every *.json plan file in a folder by (plan_id, version)."""
+    def discover_plans(self, folder: str | Path, recursive: bool = False) -> list[Plan]:
+        """Group every plan file in a folder by (plan_id, version). Any JSON list of
+        plan_link records found alongside is registered too, whatever the file is called."""
         groups: dict[tuple[str, str], list[Path]] = {}
-        for p in sorted(Path(folder).glob("*.json")):
+        files = sorted(Path(folder).rglob("*.json") if recursive else Path(folder).glob("*.json"))
+        for p in files:
             try:
                 rec = _load(p)
             except Exception:
+                continue
+            if isinstance(rec, list) and rec and all(isinstance(x, dict) and {"plan_id", "section_ref", "asset_id"} <= set(x) for x in rec):
+                self.add_links(rec)
                 continue
             if not isinstance(rec, dict) or "sections" not in rec or "plan_id" not in rec:
                 continue
             groups.setdefault((rec["plan_id"], str(rec["version"])), []).append(p)
         return [self.load_plan_files(fs) for fs in groups.values()]
+
+    def add_links(self, links: list[dict[str, Any]]) -> None:
+        known = self.plan_links()
+        seen = {json.dumps(l, sort_keys=True) for l in known}
+        for l in links:
+            k = json.dumps(l, sort_keys=True)
+            if k not in seen:
+                known.append(l)
+                seen.add(k)
 
     def find_plan(self, plan_id: str, version: str | None = None) -> Plan:
         for folder in ("plans", "gold/plans", "defects"):
