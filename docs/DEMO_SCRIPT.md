@@ -24,7 +24,7 @@ Run:
 
 While it runs, say:
 
-> "One command installs everything, runs 26 automated tests — one for every acceptance test in the brief — then runs the demo scenario, the ten planted defects and the calibration."
+> "One command installs everything, runs 28 automated tests — one for every acceptance test in the brief — then runs the demo scenario, the ten planted defects and the calibration."
 
 Point at these lines as they print:
 - **Tests:** `26 passed`.
@@ -38,11 +38,12 @@ Open `runs/PLN-WTR-001_demo.report.html`.
 
 1. **Top cards:** "Proposed verdict Conditional, 71.15. The system only proposes — no verdict without a named reviewer."
 2. **Facility flags:** "Code compared the plan's claim — 2 intakes — with the facility record — 1. It's a facility flag, it caps the verdict at Conditional and becomes the first condition." Scroll to §3.2 in the plan pane and show the sentence highlighted in red.
-3. **Click criterion 3.2.** "Each judge's quote is highlighted in the plan, in its own colour. Every quote was checked against the plan text by code. If a judge invents a sentence, it's thrown away — no quote, no score."
-4. **Show a flag** ("judges disagree" or "close to a verdict line") and explain it in one sentence.
-5. **Override.** Pick a criterion, choose *Override to*, and show that the sign button stays disabled until you type a reason. Type a reason, then watch the **live total** update.
-6. **Arabic.** Click العربية: "The whole report is bilingual, right to left."
-7. Type a reviewer name, then press **Sign**, and `review.json` downloads.
+3. **Resource arithmetic:** "Code also added up the inventory records the plan cites for its tankers. The plan claims 42,000 cubic metres a day. The records it cites add up to 31,500, and one of them is only partly ready. No model did this sum — code did." Show Annex B, highlighted in amber.
+4. **Click criterion 3.2.** "Each judge's quote is highlighted in the plan, in its own colour. Every quote was checked against the plan text by code. If a judge invents a sentence, it's thrown away — no quote, no score."
+5. **Show a flag** ("judges disagree" or "close to a verdict line") and explain it in one sentence.
+6. **Override.** Pick a criterion, choose *Override to*, and show that the sign button stays disabled until you type a reason. Type a reason, then watch the **live total** update.
+7. **Arabic.** Click العربية: "The whole report is bilingual, right to left."
+8. Type a reviewer name, then press **Sign**, and `review.json` downloads.
 
 ### 3:30–4:15 — Close the loop
 

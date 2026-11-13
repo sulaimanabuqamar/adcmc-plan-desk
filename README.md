@@ -9,7 +9,7 @@ A first-pass reviewer for emergency response plans. Code checks everything code 
 | Worked example (PLN-WTR-001) | **71.15, Conditional**, false "second intake" claim flagged on §3.2 and listed as the first condition — reproduced exactly |
 | Planted defects | **10 / 10** produce their expected result — even when both judges are made to give every criterion a 4 |
 | Calibration | Gold set split in half; kappa, exact and within-one agreement, verdict confusion matrix and false-pass rate reported on the held-out half → `runs/calibration.md` |
-| Tests | 26 automated tests, one or more per acceptance test in the brief (`tests/test_acceptance.py`) |
+| Tests | 28 automated tests, one or more per acceptance test in the brief (`tests/test_acceptance.py`) |
 
 ---
 
@@ -70,6 +70,7 @@ plan (EN/AR) ─► 1 Intake ─► 2 Map ─► 3 Code checks ─► 4 Judge pa
 3. **Deterministic checks** (`pda/checks.py`, `pda/facility.py`). Code decides what code can decide, and passes verified facts to the judges:
    - **Facility check** — each plan-link claim (`sub_asset:SA-INTAKE.units = 2`) is resolved against the facility records and compared by code. A mismatch is a facility flag, which caps the verdict at Conditional and becomes the first condition. Relied-on facilities and their current scores are read for 8.4.
    - **Inventory** — every cited `RES-` ID (including ranges such as RES-0417 to RES-0420) must exist (5.1).
+   - **Resource arithmetic** — when a sentence claims a quantity and cites inventory records, code adds up those records in the same unit and checks their readiness. The worked example's Annex B claims tankers deliver *42,000 m³/day* from RES-0417 to RES-0420. Those records add up to **31,500 m³/day**, and one of them has only limited readiness. This is raised for the reviewer and passed to the judges for 5.2 and 5.3. It is the only such flag across all 27 starter-pack plans, and it never changes a score by itself.
    - **Activation** — every level-declaration sentence is found; levels with no trigger (3.2) or no declaring position (3.3) are detected.
    - **Owner, expiry, review triggers** (10.1, 10.2); **roles held by positions** (4.3); **mutual aid with no agreement** (9.2); **pre-impact actions** for forecastable hazards (7.1); **the registered scenario** against the scope's hazard statement (2.1); **relied-on facilities named** (8.4).
    - **Arabic vs English** — every number compared section by section (10.4). Arabic-Indic digits, separators, and Arabic prefixes such as و are handled.
