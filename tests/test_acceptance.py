@@ -203,11 +203,18 @@ def test_overrides_need_reasons_and_are_logged(cfg, answers, rubric, tmp_path):
     cache = cfg["run"]["cache_dir"]
     A = make_assessor(cfg, [oracle(answers, "j1", "A", cache), oracle(answers, "j2", "B", cache)])
     sc = A.assess(A.adapter.find_plan("PLN-WTR-001")).scorecard
+    ids = {k: sc[k] for k in ("plan_id", "plan_version", "run_id")}
     with pytest.raises(ValueError):
-        apply_review(sc, {"reviewer": "Assessor 1", "overrides": [{"criterion": "3.3", "to": 3, "reason": "  "}]}, rubric)
+        apply_review(sc, {**ids, "reviewer": "Assessor 1", "overrides": [{"criterion": "3.3", "to": 3, "reason": "  "}]}, rubric)
     with pytest.raises(ValueError):
-        apply_review(sc, {"reviewer": None, "overrides": []}, rubric)
-    final = apply_review(sc, {"reviewer": "Assessor 1", "verdict_final": "Conditional",
+        apply_review(sc, {**ids, "reviewer": "Assessor 1", "overrides": [{"criterion": "3.3", "to": 3, "reason": None}]}, rubric)
+    with pytest.raises(ValueError):
+        apply_review(sc, {**ids, "reviewer": "  ", "overrides": []}, rubric)
+    with pytest.raises(ValueError):   # a review for another plan or run
+        apply_review(sc, {"plan_id": "PLN-OTHER-999", "plan_version": "1", "run_id": "x", "reviewer": "A", "overrides": []}, rubric)
+    with pytest.raises(ValueError):   # resolving a facility flag needs a reason
+        apply_review(sc, {**ids, "reviewer": "A", "overrides": [], "resolved_facility_flags": [{"flag": "3.2|AST-0001", "reason": ""}]}, rubric)
+    final = apply_review(sc, {**ids, "reviewer": "Assessor 1", "verdict_final": "Conditional",
                               "overrides": [{"criterion": "3.3", "to": 3, "reason": "Levels 2 and 3 are declared by the Incident Commander per 3.3"}]}, rubric)
     assert final["review"]["reviewer"] == "Assessor 1"
     assert final["review"]["overrides"][0]["reason"].startswith("Levels 2")
@@ -222,8 +229,16 @@ def test_verdict_cannot_be_signed_against_the_rules_without_reason(cfg, answers,
     cache = cfg["run"]["cache_dir"]
     A = make_assessor(cfg, [oracle(answers, "j1", "A", cache), oracle(answers, "j2", "B", cache)])
     sc = A.assess(A.adapter.find_plan("PLN-WTR-001")).scorecard
+    ids = {k: sc[k] for k in ("plan_id", "plan_version", "run_id")}
     with pytest.raises(ValueError):
-        apply_review(sc, {"reviewer": "Assessor 1", "verdict_final": "Pass", "overrides": []}, rubric)
+        apply_review(sc, {**ids, "reviewer": "Assessor 1", "verdict_final": "Pass", "overrides": []}, rubric)
+    with pytest.raises(ValueError):
+        apply_review(sc, {**ids, "reviewer": "Assessor 1", "verdict_final": "Pass", "verdict_reason": None, "overrides": []}, rubric)
+    # A flag resolved with a reason lifts the cap; a dismissed found fail needs a reason too.
+    final = apply_review(sc, {**ids, "reviewer": "A", "overrides": [],
+                              "resolved_facility_flags": [{"flag": "3.2|AST-0001", "reason": "Plan corrected to one intake in v1.0"}]}, rubric)
+    assert final["review"]["resolved_facility_flags"][0]["reason"].startswith("Plan corrected")
+    assert not any(c["criterion"] is None for c in final["conditions"])
 
 
 # --- Schemas and adapters --------------------------------------------------------------------
