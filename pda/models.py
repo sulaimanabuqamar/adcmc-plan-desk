@@ -125,7 +125,7 @@ class ModelClient:
                                        ensure_ascii=False, indent=1), encoding="utf-8")
         return text, {"cache_key": key, "cached": False, "model": self.spec.model, "created_at": created}
 
-    def _with_retries(self, system: str, user: str, attempts: int = 6) -> str:
+    def _with_retries(self, system: str, user: str, attempts: int = 10) -> str:
         delay = 5.0
         for i in range(attempts):
             try:
@@ -139,7 +139,7 @@ class ModelClient:
                 if not retryable or i == attempts - 1:
                     raise
                 time.sleep(delay)
-                delay = min(delay * 2, 90)
+                delay = min(delay * 2, 120)
         raise ModelError("unreachable")
 
     def _call(self, system: str, user: str) -> str:  # pragma: no cover - abstract
