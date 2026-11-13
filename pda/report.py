@@ -100,7 +100,22 @@ def apply_review(scorecard: dict[str, Any], review: dict[str, Any], rubric: Rubr
         raise ValueError(f"unknown verdict {verdict_final!r}")
     if verdict_final != recomputed and not str(review.get("verdict_reason", "")).strip():
         raise ValueError("the signed verdict differs from the rules' verdict: a reason is required")
-    # Conditions: owners and due dates from the reviewer.
+    # Conditions follow the reviewed scores: criteria raised to 3+ drop out, criteria lowered
+    # below 3 join; facility-flag conditions stay unless the reviewer resolved the flag.
+    if verdict_final in ("Pass", "Conditional"):
+        keep = [c for c in final.get("conditions", []) if c.get("criterion") is None and
+                f"{c.get('facility_flag', {}).get('section_ref')}|{c.get('facility_flag', {}).get('asset_id')}" not in resolved]
+        low = [cid for cid in rubric.criterion_ids() if (scores.get(cid) or 0) < 3]
+        if open_flags and "8.4" in low:
+            low.remove("8.4")
+            low.insert(0, "8.4")
+        for cid in low:
+            crit = rubric.criteria[cid]
+            keep.append({"criterion": cid, "text": crit.condition_en or f"Raise criterion {cid} to at least 3",
+                         "text_ar": crit.condition_ar, "owner": None, "due": None})
+        final["conditions"] = keep
+    else:
+        final["conditions"] = []
     owners = {str(k): v for k, v in (review.get("conditions") or {}).items()}
     for c in final.get("conditions", []):
         key = str(c.get("criterion") or "facility")
