@@ -209,10 +209,12 @@ const esc = s => (s==null?'':String(s)).replace(/[&<>"]/g, c => ({'&':'&amp;','<
 const judgeNames = SC.judges.map(j => j.name || j.model);
 function critText(id){const c=R.criteria[id];return L==='ar'?c.text_ar:c.text_en}
 function finalScores(){const s={};SC.criteria.forEach(c=>{s[c.id]=(state.overrides[c.id]&&state.overrides[c.id].to!=null)?state.overrides[c.id].to:c.score});return s}
+// Same rounding as Python's round(x, 2) (half to even on exact halves), so the live total matches the scorecard.
+function r2(x){const v=x*100,f=Math.floor(v),d=v-f;if(Math.abs(d-0.5)<1e-9)return(f%2===0?f:f+1)/100;return Math.round(v)/100}
 function compute(s){const out={dom:{},total:0,w4:0};let totw=0;
  for(const [id,d] of Object.entries(R.domains)){const v=d.criteria.map(c=>s[c]==null?0:s[c]);const m=v.reduce((a,b)=>a+b,0)/v.length;
-  out.dom[id]=Math.round(10000*m/4)/100;out.total+=d.weight*m/4;totw+=d.weight;d.criteria.forEach(c=>{if(s[c]===4)out.w4+=d.weight/d.criteria.length})}
- out.total=Math.round(out.total*100)/100;out.w4=100*out.w4/totw;return out}
+  out.dom[id]=r2(100*m/4);out.total+=d.weight*m/4;totw+=d.weight;d.criteria.forEach(c=>{if(s[c]===4)out.w4+=d.weight/d.criteria.length})}
+ out.total=r2(out.total);out.w4=100*out.w4/totw;return out}
 function verdict(c,s){const vr=R.verdict_rules||{};const P=vr.Pass||{},C=vr.Conditional||{};
  const scoreAF=id=>{const k=R.criteria[id];if(k.af==null||s[id]==null)return false;if(k.af_when&&SC.context&&SC.context[k.af_when]===false)return false;return s[id]<=k.af};
  const af=SC.automatic_fails.some(a=>!state.dismissed[a.criterion]&&!(a.source!=='found'&&state.overrides[a.criterion]))||Object.keys(state.overrides).some(id=>!state.dismissed[id]&&scoreAF(id));
