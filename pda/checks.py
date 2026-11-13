@@ -492,6 +492,38 @@ def check_sections(plan: Plan, rep: CheckReport) -> None:
         rep.fact("10.3", "Code found no Annex D (distribution list).")
 
 
+def check_facts(plan: Plan, rep: CheckReport) -> None:
+    """Cheap, verifiable facts passed to the judges (never caps or fails)."""
+    sents = _all_sentences(plan)
+    blocks = plan.blocks("en" if "en" in plan.versions else None)
+    d = next((b for b in blocks if b["kind"] == "annex" and re.search(r"distribution", b["heading"], re.I)), None)
+    vh = [s for _, s in sents if re.search(r"version history|version control|\bversion \d", s, re.I)]
+    rep.fact("10.3", ("A distribution list annex exists" if d else "Code found no distribution-list annex") +
+             (f"; version history/control is stated ({len(re.findall(r'\d+\.\d+(?:-[\w]+)?\s*\(', ' '.join(vh)))} dated versions found)." if vh else "; code found no version history."))
+    ex = [s for _, s in sents if re.search(r"\b(?:exercise|drill|tabletop|training)\b", s, re.I)]
+    sched = [s for s in ex if re.search(r"\b(?:each|every|annual|yearly|twice|quarterly|next)\b", s, re.I)]
+    rep.fact("10.5", f"Code found {len(ex)} sentence(s) about exercises/training; {len(sched)} state a schedule or the next date.")
+    sd = [(r, s) for r, s in sents if re.search(r"stand[- ]?down|stands down|demobili", s, re.I)]
+    if sd:
+        rep.fact("8.2", f"Code found stand-down/demobilisation sentences in section(s) {', '.join(sorted({r for r, _ in sd}))}; judge whether their criteria are measurable.")
+    else:
+        rep.fact("8.2", "Code found no stand-down or demobilisation sentence.")
+    asm = next((b for b in blocks if re.search(r"assumption", b["heading"], re.I)), None)
+    if asm:
+        items = [x for x in re.split(r"\s*\([a-z]\)\s*", asm["text"]) if len(x.split()) >= 4]
+        tested = [x for x in items if re.search(r"tested in|validated|confirmed in|event of", x, re.I) and not re.search(r"\buntested\b", x, re.I)]
+        untested = [x for x in items if re.search(r"\buntested\b|not (?:yet )?tested", x, re.I)]
+        rep.fact("1.5", f"Section {asm['ref']} lists {len(items)} assumption(s); {len(tested)} cite a test/exercise/event, {len(untested)} are marked untested.")
+    else:
+        rep.fact("1.5", "Code found no section headed as planning assumptions.")
+    aed = sorted({m.group(0) for _, s in sents for m in re.finditer(r"AED\s?[\d.,]+\s?(?:million|thousand|m|k)?", s, re.I)})
+    if aed:
+        rep.fact("9.1", "Spending limits stated: " + ", ".join(aed) + ".")
+    media = [s for _, s in sents if re.search(r"pre-?scripted|media lines?|holding statement", s, re.I)]
+    if media:
+        rep.fact("6.3", f"Code found {len(media)} sentence(s) about pre-scripted media lines.")
+
+
 # ----------------------------------------------------------------------------
 def run_checks(plan: Plan, links: list[dict], inventory: list[dict], reg: FacilityRegistry,
                context: dict[str, Any] | None = None) -> CheckReport:
@@ -522,4 +554,5 @@ def run_checks(plan: Plan, links: list[dict], inventory: list[dict], reg: Facili
     check_preimpact(plan, rep, bool(ctx.get("hazard_forecastable")))
     check_facilities(plan, links, reg, rep)
     check_bilingual(plan, rep)
+    check_facts(plan, rep)
     return rep
