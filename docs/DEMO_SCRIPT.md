@@ -27,7 +27,7 @@ While it runs, say:
 > "One command installs everything, runs 51 automated tests — every acceptance test in the brief plus robustness checks — then runs the demo scenario, the ten planted defects and the calibration."
 
 Point at these lines as they print:
-- **Tests:** `26 passed`.
+- **Tests:** `51 passed`.
 - **Worked example:** "71.15, domain 8 at 50, Conditional, facility flag on section 3.2 — exactly the brief's numbers."
 - **Defects:** "Ten out of ten. These are caught by code, not by models. I tested it with judges forced to give every criterion a 4, and code still catches every defect."
 - **Calibration:** "On the held-out half of the gold set: kappa ___, false-pass rate ___." Read the numbers off the screen.
@@ -59,7 +59,7 @@ python -m pda review runs/PLN-WTR-001_demo.scorecard.json ~/Downloads/review_*.j
 
 Show `config/default.toml` and say:
 
-> "Any model is added here, with no code change: Claude, Gemini, or a local open-weight model. The family that drafted a plan never judges it — this hospital plan was drafted by family A, so Claude steps aside and a local model joins. Every call is cached, so a re-run reproduces the scorecard byte for byte. The rubric is a data file: change a weight and the scores change. The hidden test plans load through the same adapter."
+> "Any model is added here, with no code change: Claude, Gemini, or a local open-weight model. The family that drafted a plan never judges it — this hospital plan was drafted by family A, so Claude steps aside and a reserve model from another family joins. Every call is cached, so a re-run reproduces the scorecard byte for byte. The rubric is a data file: change a weight and the scores change. The hidden test plans load through the same adapter."
 
 ### 4:50–5:00 — Close
 
