@@ -13,6 +13,7 @@ language = "en"                            # language the panel judges ("en" or 
 mapping_k = 6                              # sections mapped per criterion
 proximity_margin = 3.0                     # flag totals/domains within this many points of a line
 disagreement = 2                           # flag a criterion when judges differ by this much
+allow_partial_panel = false                # never publish a scorecard judged by fewer than two families
 tie_break = "auto"                         # 2 judges a level apart: "down" | "up" | "judge:<name>" | "auto" (chosen by `pda tune`)
 
 # ---- The judge panel -------------------------------------------------------------
@@ -43,7 +44,8 @@ aliases = ["google", "gemini", "gemma"]
 local = false
 api_key_env = "GEMINI_API_KEY"
 granularity = "plan"                       # one call per plan: fits the free tier's daily limit
-max_tokens = 16384
+max_tokens = 32768
+thinking_budget = 4096                     # cap Gemini's thinking so the JSON answer always fits
 min_interval_s = 7                         # stay under the free tier's requests-per-minute limit
 role = "panel"
 

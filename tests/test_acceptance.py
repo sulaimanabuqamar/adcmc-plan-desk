@@ -298,3 +298,77 @@ def test_resource_arithmetic_flags_the_tanker_claim(cfg, answers):
         for plan in A.adapter.discover_plans(PACK / folder):
             rep = run_checks(plan, A.adapter.links_for(plan), A.adapter.inventory(), A.registry)
             assert (len(rep.resource_flags) == 1) == (plan.plan_id == "PLN-WTR-001"), plan.plan_id
+
+
+def test_failed_judge_stops_the_run_instead_of_single_family_scoring(cfg, answers):
+    """A judge that cannot answer (quota, server down, wrong model id) must not leave a
+    one-family scorecard: a reserve takes its place, or the run stops."""
+    from pda.models import ModelError, ModelSpec, ScriptedClient
+
+    def broken(system, user):
+        raise ModelError("HTTP 401 from test: invalid key")
+    cache = cfg["run"]["cache_dir"]
+    dead = ScriptedClient(ModelSpec("dead", "scripted", "fake-dead", "B"), broken, cache)
+    A = make_assessor(cfg, [oracle(answers, "j1", "A", cache), dead])
+    with pytest.raises(ModelError):
+        A.assess(A.adapter.find_plan("PLN-WTR-001"))
+    B = make_assessor(cfg, [oracle(answers, "j1", "A", cache), dead, oracle(answers, "spare", "C", cache, role="reserve")])
+    sc = B.assess(B.adapter.find_plan("PLN-WTR-001")).scorecard
+    assert any("joined because a panel judge failed" in n for n in sc["panel_notes"])
+    assert sc["total"] == 71.15
+
+
+def test_hidden_set_through_the_cli_with_its_own_links_and_records(cfg, tmp_path, monkeypatch, capsys):
+    """A plan the system has never seen (new ID), with its plan links, an inventory record
+    and a facility record shipped alongside it, assessed through the command line."""
+    import pda.cli as cli
+    hidden = tmp_path / "hidden"
+    hidden.mkdir()
+    for lang in ("en", "ar"):
+        rec = json.loads((PACK / "plans" / f"PLN-FLD-003.{lang}.json").read_text(encoding="utf-8"))
+        rec["plan_id"], rec["version"] = "PLN-TST-901", "1.0"
+        for a in rec["annexes"]:
+            if a["annex_ref"] == "B":
+                a["text"] += " Sandbag stock: 5,000 bags (inventory record RES-9001)."
+            if a["annex_ref"] == "C":
+                a["text"] += " AST-0099 Coastal Pumping Shed: drainage."
+        (hidden / f"PLN-TST-901.{lang}.json").write_text(json.dumps(rec, ensure_ascii=False), encoding="utf-8")
+    links = [{"plan_id": "PLN-TST-901", "plan_version": "1.0", "section_ref": "1.2", "asset_id": "AST-0001", "assumption": "Seven RO trains run",
+              "claim": {"field": "sub_asset:SA-RO.units", "value": 7}, "reliance": "high"},
+             {"plan_id": "PLN-TST-901", "plan_version": "1.0", "section_ref": "1.2", "asset_id": "AST-0099", "assumption": "Shed pumps drain the coast road",
+              "claim": None, "reliance": "medium"}]
+    (hidden / "links.json").write_text(json.dumps(links), encoding="utf-8")
+    (hidden / "inventory_extra.json").write_text(json.dumps([{"resource_id": "RES-9001", "owner": "Municipality", "type": "Sandbags", "quantity": 5000,
+                                                              "unit": "bag", "location": "Depot", "readiness": "ready", "last_verified": "2026-10-01"}]), encoding="utf-8")
+    (hidden / "facilities_extra.json").write_text(json.dumps([{"asset_id": "AST-0099", "name_en": "Coastal Pumping Shed", "name_ar": "مضخات الساحل", "category": 3,
+                                                               "status": "operating"}]), encoding="utf-8")
+    c = cfg["run"]["cache_dir"]
+    A = make_assessor(cfg, [lenient("l1", "A", c), lenient("l2", "B", c)])
+    monkeypatch.setattr(cli, "Assessor", lambda cfg, offline=False, clients=None: A)
+    monkeypatch.setattr(cli, "load_config", lambda path=None: cfg)
+    assert cli.main(["assess", str(hidden)]) == 0
+    sc = json.loads((tmp_path / "runs" / "PLN-TST-901_1.0.scorecard.json").read_text(encoding="utf-8"))
+    assert sc["facility_flags"] == [{"section_ref": "1.2", "asset_id": "AST-0001", "claim": {"field": "sub_asset:SA-RO.units", "value": 7}, "record_value": 5}]
+    assert "5.1" not in [a["criterion"] for a in sc["automatic_fails"]]          # RES-9001 came with the hidden set
+    assert any(f["asset_id"] == "AST-0099" and f["known"] for f in sc["relied_on_facilities"])
+    assert sc["verdict_proposed"] == "Conditional"                             # capped by the facility flag
+    assert (tmp_path / "runs" / "PLN-TST-901_1.0.report.html").exists()
+
+
+def test_calibration_report_has_kappa_confusion_and_false_pass_rate(cfg, answers):
+    """Calibration on the held-out half with imperfect judges (one scores a level high)."""
+    from pda.calibrate import metrics, to_markdown
+    from pda.cli import _gold_pairs
+    c = cfg["run"]["cache_dir"]
+    A = make_assessor(cfg, [oracle(answers, "j1", "A", c), oracle(answers, "j2", "B", c, shift=1), oracle(answers, "j3", "C", c, role="reserve")])
+    m = metrics(_gold_pairs(A, cfg["calibration"]["test"], save=False), A.rubric.criterion_ids())
+    assert m["n_plans"] == 6 and set(cfg["calibration"]["test"]).isdisjoint(cfg["calibration"]["tune"])
+    assert len(m["per_criterion"]) == 44 and all({"qwk", "exact", "within_one"} <= set(v) for v in m["per_criterion"].values())
+    assert sum(sum(r.values()) for r in m["verdict_confusion"].values()) == 6
+    assert 0 <= m["false_pass_rate"] <= 1 and m["pooled"]["qwk"] is not None
+    md = to_markdown({"test": m}, "Calibration")
+    assert "False-pass rate" in md and "confusion matrix" in md
+    # Calibration examples shown to judges never come from the held-out half.
+    titles = {p["title_en"] for p in json.loads((PACK / "gold" / "gold_scores.json").read_text(encoding="utf-8"))["plans"]
+              if p["plan_id"] in cfg["calibration"]["test"]}
+    assert not any(e["plan_title"] in titles for ex in A.exemplars().values() for e in ex)

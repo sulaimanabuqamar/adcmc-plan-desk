@@ -139,13 +139,43 @@ class StarterPackAdapter:
                 rec = _load(p)
             except Exception:
                 continue
-            if isinstance(rec, list) and rec and all(isinstance(x, dict) and {"plan_id", "section_ref", "asset_id"} <= set(x) for x in rec):
-                self.add_links(rec)
+            if isinstance(rec, list) and rec and all(isinstance(x, dict) for x in rec):
+                kind = self._record_kind(rec)
+                if kind == "links":
+                    self.add_links(rec)
+                elif kind:
+                    self.add_records(kind, rec)
                 continue
             if not isinstance(rec, dict) or "sections" not in rec or "plan_id" not in rec:
                 continue
             groups.setdefault((rec["plan_id"], str(rec["version"])), []).append(p)
         return [self.load_plan_files(fs) for fs in groups.values()]
+
+    @staticmethod
+    def _record_kind(rec: list[dict[str, Any]]) -> str | None:
+        keys = set().union(*(set(x) for x in rec))
+        if {"plan_id", "section_ref", "asset_id"} <= keys:
+            return "links"
+        if "resource_id" in keys:
+            return "inventory"
+        if "sub_asset_id" in keys:
+            return "sub_assets"
+        if {"asset_id", "score", "band"} <= keys:
+            return "scores"
+        if {"asset_id", "name_en"} <= keys:
+            return "facilities"
+        return None
+
+    def add_records(self, kind: str, recs: list[dict[str, Any]]) -> None:
+        """Merge reference records shipped with a plan folder (inventory, facilities,
+        sub-assets, facility scores). A record with the same ID replaces the pack's."""
+        key = {"inventory": "resource_id", "sub_assets": "sub_asset_id", "scores": "asset_id", "facilities": "asset_id"}[kind]
+        getter = {"inventory": self.inventory, "sub_assets": self.sub_assets, "scores": self.facility_scores,
+                  "facilities": self.facilities}[kind]
+        current = {r[key]: r for r in getter()}
+        for r in recs:
+            current[r[key]] = r
+        self._cache[kind] = list(current.values())
 
     def add_links(self, links: list[dict[str, Any]]) -> None:
         known = self.plan_links()

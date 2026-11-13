@@ -93,7 +93,11 @@ def cmd_assess(args, cfg) -> int:
         else:
             rec = json.loads(pp.read_text(encoding="utf-8"))
             if isinstance(rec, list):
-                A.adapter.add_links(rec)          # a plan_link file given on the command line
+                kind = A.adapter._record_kind(rec)   # plan links or reference records given on the command line
+                if kind == "links":
+                    A.adapter.add_links(rec)
+                elif kind:
+                    A.adapter.add_records(kind, rec)
             else:
                 singles.append(pp)
     # Files given one by one: group the language versions of the same plan together.
@@ -102,6 +106,7 @@ def cmd_assess(args, cfg) -> int:
         rec = json.loads(f.read_text(encoding="utf-8"))
         groups.setdefault((rec["plan_id"], str(rec["version"])), []).append(f)
     plans += [StarterPackAdapter.load_plan_files(fs) for fs in groups.values()]
+    A.refresh_registry()
     if not args.paths:
         raise SystemExit("give plan files or a folder")
     out = _out(cfg)
