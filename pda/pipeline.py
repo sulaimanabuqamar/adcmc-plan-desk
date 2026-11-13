@@ -278,6 +278,7 @@ class Assessor:
                                        "reliance": f.get("reliance"), "sentence": _best_sentence(plan, f["section_ref"], f.get("assumption"))}
                                       for f in checks.facility_flags],
             "facility_notes": checks.facility_notes,
+            "resource_flags": checks.resource_flags,
             "code_checks": [{"criterion": f.criterion, "check": f.check, "message": f.message, "score": f.score, "max_score": f.max_score,
                              "min_score": f.min_score, "auto_fail": f.auto_fail, "section_ref": f.section_ref, "quote": f.quote}
                             for f in checks.findings],

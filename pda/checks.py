@@ -123,6 +123,7 @@ class Finding:
 @dataclass
 class CheckReport:
     findings: list[Finding] = field(default_factory=list)
+    resource_flags: list[dict] = field(default_factory=list)
     facility_flags: list[dict] = field(default_factory=list)
     facility_notes: list[dict] = field(default_factory=list)
     relied_on: list[dict] = field(default_factory=list)
@@ -285,6 +286,68 @@ def check_inventory(plan: Plan, inventory: list[dict], rep: CheckReport) -> None
         rid, (ref, s) = sorted(missing.items())[0]
         rep.add(Finding("5.1", "inventory", f"Cites inventory record(s) {', '.join(sorted(missing))} that do not exist",
                         max_score=3, auto_fail=True, section_ref=ref, quote=rid))
+
+
+_UNIT_ALIASES = [
+    (r"m(?:3|³)\s*(?:per|/)\s*day|cubic met(?:re|er)s? (?:per|a) day", "m3/day"),
+    (r"lit(?:re|er)s?\b", "litre"), (r"\bunits?\b", "unit"), (r"\bsites?\b", "site"), (r"\bbeds?\b", "bed"),
+    (r"\bteams?\b", "team"), (r"\bvehicles?\b", "vehicle"), (r"\bgenerators?\b", "unit"), (r"\bpumps?\b", "unit"),
+    (r"\btankers?\b", "tanker"), (r"\bcentres?\b|\bcenters?\b", "site"), (r"\bpeople\b|\bpersons?\b", "person"),
+]
+
+
+def _unit(text: str) -> str | None:
+    for pat, u in _UNIT_ALIASES:
+        if re.search(pat, text, re.I):
+            return u
+    return None
+
+
+def check_resource_claims(plan: Plan, inventory: list[dict], rep: CheckReport) -> None:
+    """Resource arithmetic, by code: when a sentence claims a quantity and cites inventory
+    records for it, the cited records must add up to at least the claim (same unit), and
+    should be ready. A shortfall the plan does not state is raised as a resource flag for
+    the reviewer and a fact for the judges (5.2/5.3). It does not change any score."""
+    inv = {r["resource_id"]: r for r in inventory}
+    for ref, s in _all_sentences(plan):
+        ids: list[str] = []
+        for m in _INVENTORY_RANGE.finditer(s):
+            a, b = int(m.group(2)), int(m.group(4))
+            if 0 <= b - a <= 50:
+                ids += [f"RES-{n:0{len(m.group(2))}d}" for n in range(a, b + 1)]
+        ids += [x for x in _INVENTORY_ID.findall(s) if x not in ids]
+        ids = [i for i in ids if i in inv]
+        if not ids:
+            continue
+        # The claimed quantity: the first number+unit before the inventory citation.
+        head = s[: s.find(ids[0]) if ids[0] in s else len(s)]
+        head = re.split(r"\b(?:inventory|record|RES-)", head)[0]
+        # Prefer the stated available quantity ("need 12, available 8"): a declared shortfall is honest.
+        m = re.search(r"\bavailable\s*:?\s*(\d{1,3}(?:,\d{3})+|\d+(?:\.\d+)?)\s*([^\d(;,]{0,25})", head, re.I) or \
+            re.search(r"(\d{1,3}(?:,\d{3})+|\d+(?:\.\d+)?)\s*([^\d(;,]{0,25})", head)
+        if not m or re.match(r"\s*(?:hours?|days?|minutes?|weeks?|months?|years?|%|per cent|km\b)", m.group(2), re.I):
+            continue
+        claimed = float(m.group(1).replace(",", ""))
+        label = head[: m.start()].split(":")[-1] if ":" in head[: m.start()] else ""
+        unit = _unit(m.group(2)) or _unit(label)
+        recs = [inv[i] for i in ids]
+        same = [r for r in recs if _unit(str(r.get("unit", ""))) == unit or str(r.get("unit")).lower() == (unit or "")]
+        if not unit or not same or len(same) != len(recs):
+            continue
+        total = sum(float(r.get("quantity") or 0) for r in same)
+        ready = sum(float(r.get("quantity") or 0) for r in same if r.get("readiness") == "ready")
+        not_ready = [r["resource_id"] + f" ({r.get('readiness')})" for r in same if r.get("readiness") != "ready"]
+        if claimed > total * 1.01:
+            rep.resource_flags.append({"section_ref": ref, "claim": m.group(0).strip(), "claimed": claimed, "unit": unit,
+                                       "records": ids, "records_total": total, "records_ready_total": ready,
+                                       "not_ready": not_ready, "sentence": s})
+            msg = (f"Section {ref} claims {claimed:,.0f} {unit} from {', '.join(ids)}, but those inventory records add up to "
+                   f"{total:,.0f} {unit} ({ready:,.0f} ready" + (f"; not ready: {', '.join(not_ready)}" if not_ready else "") + ").")
+            for cid in ("5.1", "5.2", "5.3"):
+                rep.fact(cid, "Resource arithmetic by code: " + msg)
+            rep.log.append("resource flag: " + msg)
+        elif not_ready:
+            rep.fact("5.2", f"Section {ref} relies on {', '.join(not_ready)} — not fully ready in the inventory.")
 
 
 def check_mutual_aid(plan: Plan, rep: CheckReport) -> bool:
@@ -550,6 +613,7 @@ def run_checks(plan: Plan, links: list[dict], inventory: list[dict], reg: Facili
     check_owner(plan, rep)
     check_expiry(plan, rep)
     check_inventory(plan, inventory, rep)
+    check_resource_claims(plan, inventory, rep)
     check_positions(plan, rep)
     check_preimpact(plan, rep, bool(ctx.get("hazard_forecastable")))
     check_facilities(plan, links, reg, rep)

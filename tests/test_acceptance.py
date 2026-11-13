@@ -283,3 +283,18 @@ def test_arabic_plan_judged_and_arabic_quotes_verified(cfg):
     assert all(c["judge_scores"][0] == 3 for c in judged)      # Arabic quotes verified
     assert all(c["judge_scores"][1] is None for c in judged)   # English quote against Arabic text rejected
     assert A.adapter.validate("scorecard", sc) == []
+
+
+def test_resource_arithmetic_flags_the_tanker_claim(cfg, answers):
+    """Code adds up the inventory records a claim cites: WTR-001 claims 42,000 m3/day from
+    RES-0417..0420, which total 31,500 m3/day. No other starter-pack plan raises a flag."""
+    A = make_assessor(cfg, [oracle(answers, "j1", "A", cfg["run"]["cache_dir"]), oracle(answers, "j2", "B", cfg["run"]["cache_dir"])])
+    sc = A.assess(A.adapter.find_plan("PLN-WTR-001")).scorecard
+    rf = sc["resource_flags"]
+    assert len(rf) == 1 and rf[0]["claimed"] == 42000 and rf[0]["records_total"] == 31500 and rf[0]["section_ref"] == "B"
+    assert sc["total"] == 71.15                      # a resource flag informs; it never changes a score
+    from pda.checks import run_checks
+    for folder in ("plans", "gold/plans", "defects"):
+        for plan in A.adapter.discover_plans(PACK / folder):
+            rep = run_checks(plan, A.adapter.links_for(plan), A.adapter.inventory(), A.registry)
+            assert (len(rep.resource_flags) == 1) == (plan.plan_id == "PLN-WTR-001"), plan.plan_id

@@ -46,7 +46,9 @@ def _save(assessor: Assessor, a, out: Path, stem: str | None = None) -> tuple[Pa
 def _summary_line(sc) -> str:
     af = ", ".join(x["criterion"] for x in sc["automatic_fails"]) or "none"
     ff = "; ".join(f"§{f['section_ref']} {f['claim']['field']}={f['claim']['value']} (record {f['record_value']})" for f in sc["facility_flags"]) or "none"
-    return f"{sc['plan_id']} v{sc['plan_version']}: total {sc['total']}, verdict proposed {sc['verdict_proposed']}; automatic fails: {af}; facility flags: {ff}"
+    rf = "; ".join(f"§{r['section_ref']} claims {r['claimed']:,.0f} {r['unit']}, records total {r['records_total']:,.0f}" for r in sc.get("resource_flags", []))
+    return (f"{sc['plan_id']} v{sc['plan_version']}: total {sc['total']}, verdict proposed {sc['verdict_proposed']}; automatic fails: {af}; facility flags: {ff}"
+            + (f"; resource arithmetic: {rf}" if rf else ""))
 
 
 def cmd_demo(args, cfg) -> int:

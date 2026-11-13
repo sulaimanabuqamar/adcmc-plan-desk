@@ -23,13 +23,13 @@ TZ = dt.timezone(dt.timedelta(hours=4))
 
 LABELS = {
     "en": {"title": "Plan Desk Assessment — reviewer view", "proposed": "Proposed verdict", "total": "Total", "domains": "Domains",
-           "flags": "Facility flags", "autofails": "Automatic fails", "planflags": "Close to a verdict line", "conditions": "Conditions",
+           "flags": "Facility flags", "rflags": "Resource arithmetic (checked by code)", "autofails": "Automatic fails", "planflags": "Close to a verdict line", "conditions": "Conditions",
            "untested": "Untested assumptions", "criteria": "Criteria", "accept": "Accept", "override": "Override to",
            "reason": "Reason (required for an override)", "reviewer": "Reviewer name", "sign": "Sign verdict and download review.json",
            "final": "Final verdict (reviewer)", "plan": "Plan text", "judges": "Judges", "none": "None", "code": "Code checks",
            "live": "Live total with your overrides", "notice": "The system only proposes. A named reviewer issues the verdict."},
     "ar": {"title": "تقييم الخطط المكتبي — واجهة المراجع", "proposed": "الحكم المقترح", "total": "المجموع", "domains": "المجالات",
-           "flags": "تنبيهات المنشآت", "autofails": "الرسوب التلقائي", "planflags": "قريب من حد الحكم", "conditions": "الشروط",
+           "flags": "تنبيهات المنشآت", "rflags": "حساب الموارد (تحقق برمجي)", "autofails": "الرسوب التلقائي", "planflags": "قريب من حد الحكم", "conditions": "الشروط",
            "untested": "افتراضات غير مختبرة", "criteria": "المعايير", "accept": "قبول", "override": "تعديل إلى",
            "reason": "السبب (مطلوب عند التعديل)", "reviewer": "اسم المراجع", "sign": "اعتماد الحكم وتنزيل ملف المراجعة",
            "final": "الحكم النهائي (المراجع)", "plan": "نص الخطة", "judges": "المحكّمون", "none": "لا يوجد", "code": "فحوص برمجية",
@@ -142,6 +142,7 @@ th{font-size:12px;color:var(--mut);font-weight:600}
 .quote{color:#333;font-style:italic}.small{font-size:12px;color:var(--mut)}
 .plan{max-height:78vh;overflow:auto}.sec{margin:0 0 12px}.sec h3{font-size:13px;margin:0 0 3px}.sec p{margin:0;white-space:pre-wrap}
 mark.ff{background:#fde8e7;border-bottom:2px solid var(--ref)}
+mark.rf{background:#fff4e5;border-bottom:2px solid var(--cond)}
 mark{background:var(--hl);border-bottom:2px solid #f2c94c;padding:0 1px}mark.m0{border-color:var(--a)}mark.m1{border-color:var(--b)}mark.m2{border-color:var(--c)}
 .sec.focus{outline:2px solid var(--a);outline-offset:4px;border-radius:4px}
 .rv{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin-top:6px}.rv textarea{width:100%;min-height:38px}
@@ -193,10 +194,12 @@ function renderTop(){document.documentElement.lang=L;document.documentElement.di
  document.getElementById('bars').innerHTML=Object.entries(R.domains).map(([id,d])=>`<div class="row"><span>${id}. ${esc(L==='ar'?d.name_ar:d.name_en)} <span class="small">(${d.weight})</span></span><div class="bar"><i style="width:${c.dom[id]}%;background:${c.dom[id]<40?'var(--ref)':c.dom[id]<60?'var(--cond)':'var(--a)'}"></i><span class="l40"></span><span class="l60"></span></div><b>${c.dom[id]}</b></div>`).join('');
  const af=SC.automatic_fails.length?SC.automatic_fails.map(a=>`<li><b>${esc(a.criterion)}</b> ${esc(a.reason)} <span class="tag">${esc(a.source)}</span></li>`).join(''):`<li>${lab('none')}</li>`;
  const ff=SC.facility_flags.length?SC.facility_flags.map(f=>{const k=f.section_ref+'|'+f.asset_id;return `<li>§${esc(f.section_ref)} · ${esc(f.asset_id)}: <code>${esc(f.claim.field)}</code> = ${esc(f.claim.value)}, record = <b>${esc(f.record_value)}</b> <label class="small"><input type="checkbox" data-res="${esc(k)}" ${state.resolved[k]?'checked':''}> resolved</label></li>`}).join(''):`<li>${lab('none')}</li>`;
+ const rf=(SC.resource_flags||[]).length?SC.resource_flags.map(r=>`<li>§${esc(r.section_ref)}: the plan claims <b>${Number(r.claimed).toLocaleString()} ${esc(r.unit)}</b> from ${esc(r.records.join(', '))}; those inventory records add up to <b>${Number(r.records_total).toLocaleString()} ${esc(r.unit)}</b> (${Number(r.records_ready_total).toLocaleString()} ready${r.not_ready.length?'; not ready: '+esc(r.not_ready.join(', ')):''}).</li>`).join(''):`<li>${lab('none')}</li>`;
  const pf=(SC.plan_flags||[]).length?SC.plan_flags.map(x=>`<li>${esc(x)}</li>`).join(''):`<li>${lab('none')}</li>`;
  const conds=SC.conditions.length?SC.conditions.map(x=>{const key=x.criterion||'facility';const o=state.cond[key]||{};return `<li><b>${esc(x.criterion||'facility')}</b> ${esc(L==='ar'&&x.text_ar?x.text_ar:x.text)}<div class="rv"><input placeholder="owner" data-cown="${esc(key)}" value="${esc(o.owner||'')}"><input type="date" data-cdue="${esc(key)}" value="${esc(o.due||'')}"></div></li>`}).join(''):`<li>${lab('none')}</li>`;
  const un=SC.untested_assumptions.length?SC.untested_assumptions.map(x=>`<li>${esc(x)}</li>`).join(''):`<li>${lab('none')}</li>`;
  document.getElementById('alerts').innerHTML=`<h2>${lab('autofails')}</h2><ul class="clean">${af}</ul><h2 style="margin-top:12px">${lab('flags')}</h2><ul class="clean">${ff}</ul>
+  <h2 style="margin-top:12px">${lab('rflags')}</h2><ul class="clean">${rf}</ul>
   <h2 style="margin-top:12px">${lab('planflags')}</h2><ul class="clean">${pf}</ul><h2 style="margin-top:12px">${lab('conditions')}</h2><ul class="clean">${conds}</ul>
   <h2 style="margin-top:12px">${lab('untested')}</h2><ul class="clean">${un}</ul>`;
  document.querySelectorAll('[data-res]').forEach(el=>el.onchange=e=>{state.resolved[el.dataset.res]=el.checked;render()});
@@ -224,6 +227,7 @@ function renderPlan(c){const lang=(L==='ar'&&D.plan.ar)?'ar':(SC.plan_language_j
  const el=document.getElementById('plan');el.dir=lang==='ar'?'rtl':'ltr';
  el.innerHTML=Object.entries(P).map(([ref,b])=>{let t=esc(b.text);(marks[ref]||[]).forEach(([q,i])=>{const qq=esc(q);const k=t.indexOf(qq);if(k>=0)t=t.slice(0,k)+`<mark class="m${i}">`+qq+'</mark>'+t.slice(k+qq.length)});
   (SC.facility_flag_details||[]).forEach(fd=>{if(fd.section_ref===ref&&fd.sentence&&lang===(SC.plan_language_judged||'en')){const qq=esc(fd.sentence);const k=t.indexOf(qq);if(k>=0)t=t.slice(0,k)+`<mark class="ff" title="Facility flag: contradicts the record for ${esc(fd.asset_id)}">`+qq+'</mark>'+t.slice(k+qq.length)}});
+  (SC.resource_flags||[]).forEach(rf=>{if(rf.section_ref===ref&&rf.sentence&&lang===(SC.plan_language_judged||'en')){const qq=esc(rf.sentence);const k=t.indexOf(qq);if(k>=0)t=t.slice(0,k)+`<mark class="rf" title="Inventory records add up to ${rf.records_total} ${esc(rf.unit)}">`+qq+'</mark>'+t.slice(k+qq.length)}});
   const ffl=(SC.facility_flags||[]).some(f=>f.section_ref===ref);
   return `<div class="sec ${marks[ref]?'focus':''}" id="sec-${esc(ref)}"><h3>${esc(ref)} ${esc(b.heading)} ${ffl?'<span class="tag bad">facility flag</span>':''}</h3><p>${t}</p></div>`}).join('');
  const f=el.querySelector('.focus');if(f)f.scrollIntoView({block:'center'})}
