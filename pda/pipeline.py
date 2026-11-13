@@ -127,6 +127,13 @@ class Assessor:
 
     # ---- panel selection ---------------------------------------------------------------
     @staticmethod
+    def _usable(c: ModelClient) -> bool:
+        """A reserve that needs an API key is only considered when the key is set (or when
+        replaying from the cache)."""
+        import os
+        return c.offline or not c.spec.api_key_env or bool(os.environ.get(c.spec.api_key_env))
+
+    @staticmethod
     def _families(c: ModelClient) -> set[str]:
         """A judge's family label plus any aliases (e.g. "anthropic", "claude")."""
         names = {family_label(c.spec.family)}
@@ -137,7 +144,7 @@ class Assessor:
         drafted = family_label(plan.get("drafted_by_model"))
         notes = []
         panel = [c for c in self.clients if c.spec.role == "panel"]
-        reserve = [c for c in self.clients if c.spec.role == "reserve"]
+        reserve = [c for c in self.clients if c.spec.role == "reserve" and self._usable(c)]
         if drafted:
             barred = [c for c in panel if drafted in self._families(c)]
             for c in barred:
@@ -223,7 +230,7 @@ class Assessor:
                 return sum(1 for js in r.scores.values() if js.status not in ("missing", "invalid")) >= 0.5 * todo_n
             used = {c.spec.name for c in panel}
             drafted = family_label(plan.get("drafted_by_model"))
-            spare = [c for c in self.clients if c.spec.role == "reserve" and c.spec.name not in used and drafted not in self._families(c)]
+            spare = [c for c in self.clients if c.spec.role == "reserve" and c.spec.name not in used and drafted not in self._families(c) and self._usable(c)]
             while len({family_label(r.family) for r in runs if healthy(r)}) < 2 and spare:
                 c = spare.pop(0)
                 panel_notes.append(f"reserve judge {c.spec.name} (family {c.spec.family}) joined because a panel judge failed to answer")

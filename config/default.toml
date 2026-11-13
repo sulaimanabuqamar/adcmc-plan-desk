@@ -18,7 +18,8 @@ tie_break = "auto"                         # 2 judges a level apart: "down" | "u
 
 # ---- The judge panel -------------------------------------------------------------
 # role = "panel": always judges.  role = "reserve": joins only when a panel judge is
-# barred because its family drafted the plan, so at least two families always judge.
+# barred because its family drafted the plan, or fails to answer, so at least two families
+# always judge. Reserves are tried in the order listed.
 # `family` is matched against a plan's drafted_by_model ("family-A" -> "A").
 # Add any model by adding a block — no code change.
 
@@ -48,6 +49,21 @@ max_tokens = 32768
 thinking_budget = 4096                     # cap Gemini's thinking so the JSON answer always fits
 min_interval_s = 7                         # stay under the free tier's requests-per-minute limit
 role = "panel"
+
+[[judges]]
+name = "groq-llama"                        # hosted reserve (free key at console.groq.com); used only if GROQ_API_KEY is set
+provider = "openai_compat"
+base_url = "https://api.groq.com/openai/v1"
+model = "llama-3.3-70b-versatile"
+family = "D"
+aliases = ["meta", "llama"]
+local = false
+api_key_env = "GROQ_API_KEY"
+granularity = "domain"
+max_tokens = 4096
+max_workers = 2
+min_interval_s = 2.5
+role = "reserve"
 
 [[judges]]
 name = "local-qwen"
