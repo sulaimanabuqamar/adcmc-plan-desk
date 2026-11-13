@@ -54,9 +54,9 @@ _TRIGGER_CLAUSE = re.compile(r"\b(?:when|whenever|if|once|as soon as|on (?:the )
                              r"upon|after)\b", re.I)
 _DECLARER = re.compile(r"\b(?:declared|activated|raised|called|ordered|issued)\s+by\s+(?:the\s+)?([A-Z][\w\- ,()]+?)(?=\s+(?:when|if|once|on|after|at|within|upon|as soon)\b|[.;,]|$)"
                        r"|\b(?:the\s+)?([A-Z][\w\- ()]+?)\s+(?:declares|activates|may declare|will declare|shall declare)\s+(?:the\s+|each\s+)?(?:Level|Stage|level|activation)", re.M)
-_AGREEMENT_ID = re.compile(r"\b[A-Z]{2,6}(?:-[A-Z0-9]{2,8}){1,4}-\d{2,4}(?:-\d{1,4})?\b")
+_AGREEMENT_ID = re.compile(r"\b(?!PLN-|RSK-|AST-|RES-|SA-)[A-Z]{2,6}(?:-[A-Z0-9]{2,8}){1,4}-\d{2,4}(?:-\d{1,4})?\b")
 _INVENTORY_ID = re.compile(r"\bRES-\d{3,5}\b")
-_INVENTORY_RANGE = re.compile(r"\b(RES-(\d{3,5}))\s*(?:to|-|–|through|and)\s*(RES-(\d{3,5}))\b")
+_INVENTORY_RANGE = re.compile(r"\b(RES-(\d{3,5}))\s*(?:to|-|–|through)\s*(RES-(\d{3,5}))\b")
 _ASSET_ID = re.compile(r"\bAST-\d{4}\b")
 _LEAD_TIME = re.compile(r"\b(?:D|H|T)\s?-\s?\d+\b|\b\d+\s*(?:hours?|days?|minutes?)\s+(?:before|ahead|prior)\b|"
                         r"\bwithin\s+\d+\s*(?:hours?|minutes?|days?)\b|\bby\s+[DH]-\d+\b|\bat\s+[DH]-\d+\b", re.I)
@@ -66,7 +66,7 @@ _MUTUAL_AID = re.compile(r"mutual[- ]aid|neighbou?ring\s+[\w\s]{0,30}?(?:authori
 # Hazard lexicon: hazard key -> words that signal it. Used for the scenario check (2.1)
 # and to infer whether a hazard can be forecast (7.1) when no context is supplied.
 HAZARDS: dict[str, dict[str, Any]] = {
-    "heat":      {"words": ["extreme heat", "heatwave", "heat wave", "heat event", "high temperature", "°c"], "forecastable": True},
+    "heat":      {"words": ["extreme heat", "heatwave", "heat wave", "heat event", "high temperature", "°c", "hot spell", "degrees", "temperature", "heat"], "forecastable": True},
     "flood":     {"words": ["flood", "flooding", "flash flood", "wadi", "heavy rain", "rainfall", "rainwater", "storm surge", "inundation"], "forecastable": True},
     "dust":      {"words": ["dust storm", "sandstorm", "sand storm", "airborne dust", "dust"], "forecastable": True},
     "fog":       {"words": ["fog", "low visibility", "visibility"], "forecastable": True},
@@ -96,6 +96,7 @@ RISK_CODES = {"HEAT": "heat", "FLD": "flood", "SND": "dust", "FOG": "fog", "EPI"
 
 def hazard_hits(text: str) -> dict[str, int]:
     t = " " + normalise(text) + " "
+    t = re.sub(r"\b[a-z]{2,4}-[a-z]{2,5}-\d{2,4}\b", " ", t)  # identifiers such as RSK-HEAT-002 are not hazard words
     hits = {}
     for key, h in HAZARDS.items():
         n = 0
@@ -166,51 +167,73 @@ def _level_sentences(plan: Plan) -> list[tuple[str, str]]:
     return [(r, s) for r, s in _all_sentences(plan) if _LEVEL_DECL.search(s)]
 
 
+_COND_WORDS = re.compile(r"\b(?:when|whenever|if|once|where|while|as soon as|upon|after|on (?:reaching|receipt|detection|the first)|"
+                         r"at (?:a|the|any)?\s*(?:forecast|level|threshold|reading|temperature|depth|rate)|above|below|exceeds?|exceeding|"
+                         r"reaches?|falls?|rises?|drops?|forecasts?|detected|reported|reports? of|threshold)\b", re.I)
+
+
+def _without_levels(s: str) -> str:
+    return _LEVEL_RE.sub(" ", s)
+
+
 def check_triggers(plan: Plan, rep: CheckReport) -> None:
-    """3.2: a trigger for each level. Found automatic fail when levels exist but no level
-    has any trigger condition at all (or only vague ones)."""
+    """3.2: a trigger for each level. Found automatic fail only on very strong evidence:
+    levels are declared, and no level-declaration sentence anywhere in the plan carries a
+    number (other than the level number) or any condition word at all — or only vague
+    wording ("when the situation requires")."""
+    if "en" not in plan.versions:
+        return  # English patterns; an Arabic-only plan is left to the judges
     lv = _level_sentences(plan)
     if not lv:
         rep.fact("3.2", "Code found no sentence that declares or activates a numbered level.")
         return
-    with_trigger, quantified, vague = [], [], []
+    quantified, conditioned, vague = [], [], []
     for ref, s in lv:
-        m = _TRIGGER_CLAUSE.search(s)
-        if not m:
-            continue
-        clause = s[m.start():]
-        if _VAGUE.search(clause) and not re.search(r"\d", clause):
+        rest = _without_levels(s)
+        has_num = bool(re.search(r"\d", rest))
+        has_cond = bool(_COND_WORDS.search(rest))
+        if _VAGUE.search(rest) and not has_num:
             vague.append((ref, s))
             continue
-        with_trigger.append((ref, s))
-        if re.search(r"\d", clause):
+        if has_num and has_cond:
             quantified.append((ref, s))
+        if has_num or has_cond:
+            conditioned.append((ref, s))
     levels = sorted({m.group(1).lower() for _, s in lv for m in _LEVEL_RE.finditer(s)})
     rep.fact("3.2", f"Code found {len(lv)} level-declaration sentences covering levels {', '.join(levels)}; "
-                    f"{len(with_trigger)} carry a trigger condition, {len(quantified)} of them quantified"
+                    f"{len(conditioned)} carry a trigger condition, {len(quantified)} of them quantified"
                     + (f"; {len(vague)} only vague ('when the situation requires')" if vague else "") + ".")
-    if not with_trigger:
+    if not conditioned:
         ref, s = (vague or lv)[0]
         rep.add(Finding("3.2", "triggers", "No defined trigger: levels are declared, but no level has a trigger condition"
                         + (" (only vague wording)" if vague else ""), max_score=0 if not vague else 1, auto_fail=True,
                         section_ref=ref, quote=s))
 
 
+_DECLARER_CI = re.compile(r"\b(?:declared|activated|raised|called|ordered|issued|invoked)\s+(?:\w+ly\s+)?by\s+(?:the\s+)?([\w][\w\- ,()]+?)"
+                          r"(?=\s+(?:when|if|once|on|after|at|within|upon|as soon|where|for)\b|[.;,]|$)", re.I)
+_DECLARES_CI = re.compile(r"\b(?:the\s+)?([\w][\w\- ()]{2,80}?)\s+(?:declares|activates|may declare|will declare|shall declare|decides)\s+"
+                          r"(?:the\s+|each\s+|an?\s+)?(?:level|stage|activation)", re.I)
+
+
 def check_declarers(plan: Plan, rep: CheckReport) -> None:
-    """3.3: who declares each level. Found automatic fail when no one is named for any level."""
+    """3.3: who declares each level. Found automatic fail only when no level-declaration
+    sentence names anyone at all (no "by ...", no "<someone> declares")."""
+    if "en" not in plan.versions:
+        return  # English patterns; an Arabic-only plan is left to the judges
     lv = _level_sentences(plan)
     names = []
     for ref, s in lv:
-        for m in _DECLARER.finditer(s):
-            who = (m.group(1) or m.group(2) or "").strip()
-            if who:
+        for m in list(_DECLARER_CI.finditer(s)) + list(_DECLARES_CI.finditer(s)):
+            who = m.group(1).strip()
+            if who and not _LEVEL_RE.fullmatch(who):
                 names.append((ref, who, s))
     if lv:
         levels = sorted({m.group(1).lower() for _, s in lv for m in _LEVEL_RE.finditer(s)})
         with_decl = sorted({m.group(1).lower() for _, _, s in names for m in _LEVEL_RE.finditer(s)})
         rep.fact("3.3", f"Code found {len(levels)} declared level(s) ({', '.join(levels)}); a declarer is named in the sentences for "
                         f"level(s) {', '.join(with_decl) or 'none'}: " + ("; ".join(sorted({w for _, w, _ in names})) if names else "nobody") + ".")
-    if lv and not names:
+    if lv and not names and not any(re.search(r"\bby\b", s, re.I) for _, s in lv):
         ref, s = lv[0]
         rep.add(Finding("3.3", "declarers", "No one is named as declaring any level", max_score=0, auto_fail=True,
                         section_ref=ref, quote=s))
@@ -240,11 +263,11 @@ def check_expiry(plan: Plan, rep: CheckReport) -> None:
     exp_sent = [(r, s) for r, s in _all_sentences(plan)
                 if re.search(r"\bexpir|\bvalid until\b|\bin force until\b", s, re.I) and re.search(r"\b(19|20)\d{2}\b", s)
                 and re.search(r"\bplan\b", s, re.I) and not _AGREEMENT_ID.search(s)]
-    review_triggers = [(r, s) for r, s in _all_sentences(plan) if re.search(r"\breview(?:ed)?\b", s, re.I)
-                       and re.search(r"\bafter\b|\bfollowing\b|\bearlier\b", s, re.I)]
+    review_triggers = [(r, s) for r, s in _all_sentences(plan) if re.search(r"\breview", s, re.I)
+                       and re.search(r"\bafter\b|\bfollowing\b|\bearlier\b|\bwhen(?:ever)?\b|\bon (?:any|each|every)\b|\btriggers?\b|\bif\b|\bany (?:activation|exercise|change)", s, re.I)]
     if exp:
         rep.fact("10.2", f"Expiry field: {exp}." + (" Review triggers are stated." if review_triggers else " Code found no review triggers."))
-        if not review_triggers:
+        if not review_triggers and "en" in plan.versions:
             rep.add(Finding("10.2", "expiry", "Expiry date set, but code found no review triggers", max_score=2))
     elif exp_sent:
         r, s = exp_sent[0]
@@ -353,37 +376,61 @@ def check_resource_claims(plan: Plan, inventory: list[dict], rep: CheckReport) -
 def check_mutual_aid(plan: Plan, rep: CheckReport) -> bool:
     """9.2: mutual aid relied on with no agreement is a found automatic fail.
 
-    Fires when the plan relies on mutual aid somewhere without an agreement, and nowhere
-    ties mutual aid to an agreement (by reference, or by a named agreement/arrangement).
-    A bare list label such as "Supplier and mutual-aid agreements" is not reliance.
+    A mutual-aid reliance counts as covered when its own section (or the plan anywhere,
+    tied to mutual-aid wording) cites an agreement reference or names an agreement. It is a
+    found automatic fail only when the plan relies on mutual aid and nowhere ties it to an
+    agreement — or says outright that no agreement is in place. A bare list label such as
+    "Supplier and mutual-aid agreements" is not reliance.
     Returns whether the plan relies on outside help (context when none is supplied)."""
     relies = False
-    unagreed, agreed = [], []
-    for ref, s in _all_sentences(plan):
-        for c in clauses(s):
-            if _MUTUAL_AID.search(c) and not re.search(r"\bno\b.{0,20}mutual|not rel(?:y|ied)", c, re.I):
+    unagreed, agreed, denied = [], [], []
+    blocks = plan.blocks("en" if "en" in plan.versions else None)
+    for b in blocks:
+        sents = sentences(b["text"])
+        for si, s in enumerate(sents):
+            # An agreement cited in the next two sentences of the same section covers this reliance
+            # ("…surge nurses from neighbouring authorities. They come under agreement MAA-…").
+            following = " ".join(sents[si + 1: si + 3])
+            follow_has = bool(_AGREEMENT_ID.search(following)) and bool(re.search(r"\bagreement|arrangement|under\b", following, re.I))
+            for c in clauses(s):
+                if not _MUTUAL_AID.search(c):
+                    if re.search(r"\b(?:supplier|contracted|contractor|under agreement|supply agreement|hire|rental)\b", c, re.I):
+                        relies = True
+                    continue
+                if re.search(r"not rel(?:y|ied)|\bno\s+(?:need|reliance)\b", c, re.I):
+                    continue
                 if len(c.split()) < 6 and re.search(r"agreements?$", c.strip(), re.I):
                     continue  # a heading-style label, not a reliance
                 relies = True
-                if _AGREEMENT_ID.search(c) or re.search(r"\b(?:agreement|arrangement|memorandum|MoU|protocol|compact)\b", c, re.I):
-                    agreed.append((ref, c))
+                if re.search(r"\bno\b[^.;]{0,40}\b(?:agreement|arrangement)\b|\bwithout (?:an? )?(?:agreement|arrangement)|"
+                             r"\b(?:agreement|arrangement)\b[^.;]{0,30}\b(?:not|yet to be|pending)\b", c, re.I):
+                    denied.append((b["ref"], c))
+                elif _AGREEMENT_ID.search(c) or re.search(r"\b(?:agreement|arrangement|memorandum|MoU|protocol|compact)\b", c, re.I):
+                    agreed.append((b["ref"], c))
+                elif follow_has:
+                    agreed.append((b["ref"], c))
                 else:
-                    unagreed.append((ref, c))
-            elif re.search(r"\b(?:supplier|contracted|contractor|under agreement|supply agreement|hire|rental)\b", c, re.I):
-                relies = True
-    if unagreed and not agreed:
+                    unagreed.append((b["ref"], c))
+    if denied:
+        ref, c = denied[0]
+        rep.add(Finding("9.2", "mutual_aid", "Mutual aid with no agreement: the plan says no agreement is in place",
+                        auto_fail=True, section_ref=ref, quote=c))
+    elif unagreed and not agreed:
         ref, c = unagreed[0]
         rep.add(Finding("9.2", "mutual_aid", "Mutual aid with no agreement: the plan relies on mutual aid without naming an agreement",
                         auto_fail=True, section_ref=ref, quote=c))
     elif unagreed:
-        rep.fact("9.2", f"Code note: Section {unagreed[0][0]} relies on mutual aid without citing the agreement in that sentence; "
+        rep.fact("9.2", f"Code note: Section {unagreed[0][0]} relies on mutual aid without citing an agreement there; "
                         f"an agreement is cited in Section {agreed[0][0]}.")
     return relies
 
 
 def check_positions(plan: Plan, rep: CheckReport) -> None:
-    """4.3: roles held by positions. Caps 4.3 at 1 when the plan names (almost) no positions."""
-    text = plan.full_text("en" if "en" in plan.versions else None)
+    """4.3: roles held by positions. Caps 4.3 at 1 when the plan names (almost) no positions.
+    English position words only: an Arabic-only plan is left to the judges."""
+    if "en" not in plan.versions:
+        return
+    text = plan.full_text("en")
     pos = {m.group(0) for m in _POSITION_RE.finditer(text)}
     hits = len(_POSITION_RE.findall(text))
     rep.fact("4.3", f"Code counted {hits} mentions of position titles ({len(pos)} distinct role words).")
@@ -393,20 +440,32 @@ def check_positions(plan: Plan, rep: CheckReport) -> None:
         rep.add(Finding("4.4", "positions", "No positions, so no deputies for key positions can be named", max_score=1))
 
 
+_ORG_WORDS = r"Municipality|Authority|Office|Company|Utility|Police|Civil Defence|Hospital|Hospitals|Centre|Service|Ministry|Department|Directorate|Council|Operator|Port|Airport|Team|Cell|Unit|Agency|Corporation|Station"
+_ACTION_VERBS = re.compile(r"\b(?:orders?|opens?|prepares?|checks?|briefs?|issues?|deploys?|tops? up|places?|confirms?|closes?|moves?|"
+                           r"pre-positions?|stocks?|tests?|evacuat\w*|warns?|sends?|starts?|activates?|postpones?|brings?|raises?|"
+                           r"alerts?|notif\w+|inspects?|clears?|fills?|secures?|stages?|positions?|recalls?|cancels?|suspends?|reduces?|increases?|"
+                           r"distributes?|publishes?|contacts?|calls?|arranges?|readies|readys?|restricts?|lowers?|shuts?|switches?)\b", re.I)
+
+
 def check_preimpact(plan: Plan, rep: CheckReport, forecastable: bool) -> None:
-    """7.1: pre-impact actions where the hazard can be forecast. Found automatic fail when
-    the forecastable plan's pre-impact phase has no concrete action."""
-    blocks = plan.blocks("en" if "en" in plan.versions else None)
+    """7.1: pre-impact actions where the hazard can be forecast. Found automatic fail only
+    when the forecastable plan's pre-impact phase holds no concrete action at all: no
+    sentence with an action verb and an actor (a position or an organisation) or a lead time."""
+    if "en" not in plan.versions:
+        rep.fact("7.1", "Arabic-only plan: pre-impact actions are judged by the panel.")
+        return
+    blocks = plan.blocks("en")
     pre = [b for b in blocks if re.search(r"pre-impact|phase 1\b|forecast|watch|alert phase|warning phase|preparedness|pre-event", b["heading"], re.I)]
     concrete = []
     for b in pre:
         for s in sentences(b["text"]):
-            if _LEAD_TIME.search(s) or (_POSITION_RE.search(s) and re.search(r"\b(?:orders?|opens?|prepares?|checks?|briefs?|issues?|deploys?|tops? up|places?|confirms?|closes?|moves?|pre-positions?|stocks?|tests?|evacuat\w*|warns?|sends?|starts?|activates?)\b", s, re.I)):
+            actor = _POSITION_RE.search(s) or re.search(rf"\b(?:{_ORG_WORDS})\b", s) or re.search(r"\b(?:the )?[A-Z][a-z]+(?: [A-Z][a-z]+)+\b", s[1:])
+            if _LEAD_TIME.search(s) or (_ACTION_VERBS.search(s) and actor and not (_VAGUE.search(s) and not _LEAD_TIME.search(s))):
                 concrete.append((b["ref"], s))
     if not forecastable:
         rep.fact("7.1", "Code treats this hazard as one that cannot be forecast; score 7.1 on the first actions after an alarm or first report (rubric scoring note). No 7.1 automatic fail applies.")
         return
-    rep.fact("7.1", f"Hazard can be forecast. Code found {len(pre)} pre-impact/phase-1 section(s) and {len(concrete)} concrete pre-impact action sentence(s) with an owner or lead time.")
+    rep.fact("7.1", f"Hazard can be forecast. Code found {len(pre)} pre-impact/phase-1 section(s) and {len(concrete)} concrete pre-impact action sentence(s) with an actor or lead time.")
     if pre and not concrete:
         b = pre[0]
         rep.add(Finding("7.1", "pre_impact", "A forecastable hazard with no pre-impact actions: the pre-impact phase lists no concrete action",
@@ -449,11 +508,16 @@ def check_scenario(plan: Plan, rep: CheckReport) -> str | None:
     related = {"dust": {"storm", "fog"}, "storm": {"dust", "flood", "fog"}, "flood": {"storm"}, "fog": {"dust", "storm"},
                "water": {"algal", "pump"}, "algal": {"water"}, "pump": {"water", "power", "flood"},
                "hospital": {"epidemic", "heat", "flood", "power", "water"}, "power": {"heat"}, "fuel": {"oil", "chemical", "fire"},
-               "oil": {"fuel", "port"}, "chemical": {"fire", "fuel"}, "port": {"storm", "oil"}, "aviation": {"dust", "fog", "storm"}}
+               "oil": {"fuel", "port"}, "chemical": {"fire", "fuel"}, "port": {"storm", "oil"}, "aviation": {"dust", "fog", "storm"},
+               "heat": {"power", "water", "hospital", "epidemic"}}
     near = set(registered_set)
     for r in registered_set:
         near |= related.get(r, set())
-    if hits and not (set(hits) & near):
+    # Strong evidence only: the registered hazard (or a close relative) must also be absent
+    # from the whole purpose and scope text, not just from the hazard statement.
+    purpose = [b for b in blocks if re.search(r"purpose", b["heading"], re.I)] or blocks[:1]
+    wider = hazard_hits(" ".join(b["text"] for b in purpose + scope))
+    if hits and not (set(hits) & near) and not (set(wider) & set(registered_set)):
         quote = hazard_stmt.strip() if hazard_stmt else desc
         rep.add(Finding("2.1", "scenario", f"It covers a different scenario: risk {risk_id} ('{plan.get('title_en')}') is "
                         f"{'/'.join(sorted(registered_set))}, but the scope describes {', '.join(sorted(hits))}",
@@ -486,7 +550,8 @@ def check_facilities(plan: Plan, links: list[dict], reg: FacilityRegistry, rep: 
     text = normalise(plan.full_text("en" if "en" in plan.versions else None))
     unnamed = []
     for f in relied:
-        named = f["asset_id"].lower() in text or (f.get("name_en") and normalise(f["name_en"]) in text)
+        named = (f["asset_id"].lower() in text or (f.get("name_en") and normalise(f["name_en"]) in text)
+                 or (f.get("name_ar") and any(normalise(f["name_ar"]) in normalise(plan.full_text(l)) for l in plan.versions)))
         f["named_in_plan"] = bool(named)
         if not named:
             unnamed.append(f)
@@ -497,8 +562,11 @@ def check_facilities(plan: Plan, links: list[dict], reg: FacilityRegistry, rep: 
         rep.fact("8.4", "Facilities this plan relies on (from its plan links), checked by code: " + desc + ".")
         rep.fact("8.3", "Facilities relied on: " + ", ".join(f["asset_id"] for f in relied) + ".")
     if unnamed:
-        rep.add(Finding("8.4", "facilities", "A relied-on facility unnamed: " + ", ".join(f["asset_id"] for f in unnamed),
-                        max_score=1, auto_fail=True))
+        # Name matching cannot be exhaustive ("Substations A and B"), so code does not fail the
+        # plan here: it tells the judges and the reviewer, who decide.
+        rep.fact("8.4", "Code could not find these relied-on facilities named in the plan text (by ID or name): "
+                 + ", ".join(f"{f['asset_id']} {f.get('name_en') or ''}".strip() for f in unnamed) + ". Check before scoring 2 or more.")
+        rep.log.append("8.4: relied-on facilities not found by name: " + ", ".join(f["asset_id"] for f in unnamed))
     for fl in flags:
         rep.log.append(f"facility flag: section {fl['section_ref']} claims {fl['claim']['field']} = {fl['claim']['value']}, record says {fl['record_value']}")
 

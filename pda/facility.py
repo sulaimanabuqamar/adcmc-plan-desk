@@ -52,6 +52,10 @@ class FacilityRegistry:
             claim = l.get("claim")
             if not claim or claim.get("field") is None:
                 continue
+            if claim.get("value") is None:
+                notes.append({"section_ref": l.get("section_ref"), "asset_id": l.get("asset_id"),
+                              "note": f"claim on {claim['field']} has no value (unknown): nothing to compare"})
+                continue
             found, rec_val = self.resolve(claim["field"])
             if not found:
                 notes.append({"section_ref": l.get("section_ref"), "asset_id": l.get("asset_id"),
