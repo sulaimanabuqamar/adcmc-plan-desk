@@ -35,6 +35,7 @@ granularity = "domain"                     # one call per rubric domain (10 per 
 max_tokens = 4096
 max_workers = 5                            # domains judged in parallel
 omit_temperature = true                    # this Claude model rejects a temperature setting; exact re-runs come from the call cache
+omit_temperature = true                    # this Claude model rejects a temperature setting; exact re-runs come from the call cache
 role = "panel"
 
 [[judges]]
