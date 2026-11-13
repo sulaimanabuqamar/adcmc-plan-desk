@@ -24,7 +24,7 @@ Run:
 
 While it runs, say:
 
-> "One command installs everything, runs 28 automated tests — one for every acceptance test in the brief — then runs the demo scenario, the ten planted defects and the calibration."
+> "One command installs everything, runs 51 automated tests — every acceptance test in the brief plus robustness checks — then runs the demo scenario, the ten planted defects and the calibration."
 
 Point at these lines as they print:
 - **Tests:** `26 passed`.

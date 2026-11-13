@@ -9,7 +9,7 @@ A first-pass reviewer for emergency response plans. Code checks everything code 
 | Worked example (PLN-WTR-001) | **71.15, Conditional**, false "second intake" claim flagged on §3.2 and listed as the first condition — reproduced exactly |
 | Planted defects | **10 / 10** produce their expected result — even when both judges are made to give every criterion a 4 |
 | Calibration | Gold set split in half; kappa, exact and within-one agreement, verdict confusion matrix and false-pass rate reported on the held-out half → `runs/calibration.md` |
-| Tests | 28 automated tests, one or more per acceptance test in the brief (`tests/test_acceptance.py`) |
+| Tests | 51 automated tests: every acceptance test in the brief (`tests/test_acceptance.py`), plus robustness tests on reworded and Arabic-only plans (`tests/test_robustness.py`) |
 
 ---
 
@@ -29,7 +29,7 @@ This creates a virtual environment, installs the two dependencies, runs the test
 
 Then open **`runs/PLN-WTR-001_demo.report.html`** in a browser.
 
-**API keys.** Every model call is cached in `cache/`, and the shipped cache holds every answer the demo, defects and calibration need — so `./run.sh` reproduces the submitted results with **no keys and no network**. To score a new plan (or the hidden test plans), set keys first:
+**API keys.** Every model call is cached in `cache/`. The repository includes the cache from the submitted run, so `./run.sh` reproduces the submitted results, the demo, defects and calibration, with **no keys and no network**. To score a new plan (or the hidden test plans), set keys first:
 
 ```bash
 export ANTHROPIC_API_KEY=...      # Claude — family A
@@ -37,7 +37,12 @@ export GEMINI_API_KEY=...         # Gemini — family B (free tier is enough)
 python -m pda check-keys          # one tiny call per judge
 ```
 
-The reserve judge (family C) is a local open-weight model through [Ollama](https://ollama.com): `ollama pull qwen2.5:7b-instruct`. It joins only when a plan was drafted by one of the panel's own families, so that two families always judge. Requires Python 3.11+.
+**Reserve judge.** A reserve joins only when a plan was drafted by one of the panel's own families, or a panel judge fails to answer, so that two families always judge. Without a working reserve the run stops rather than publish a one-family scorecard. The reserves, tried in order, are:
+
+- Llama 3.3 on Groq (family D), used only if `GROQ_API_KEY` is set, with a free key;
+- a local open-weight model through [Ollama](https://ollama.com) (family C): `ollama pull qwen2.5:7b-instruct`.
+
+Requires Python 3.11+.
 
 ### Other commands
 
@@ -66,7 +71,7 @@ plan (EN/AR) ─► 1 Intake ─► 2 Map ─► 3 Code checks ─► 4 Judge pa
 ```
 
 1. **Intake** (`pda/adapter.py`). One adapter loads every record; plan version, rubric version and the drafting model family are pinned to the run.
-2. **Map** (`pda/mapping.py`). BM25 keyword search over every section and annex in both languages, boosted by per-criterion key terms. Local, no network. A criterion with nothing in the plan to point at scores 0 without a model call. Measured recall: the section the assessors quoted is in the judge's view for 99% of gold-set criteria.
+2. **Map** (`pda/mapping.py`). BM25 keyword search over every section and annex in both languages, boosted by per-criterion key terms. Local, no network. A criterion with nothing in the plan to point at scores 0 without a model call. Measured recall: the section the assessors quoted is in the judge's view for 99.3% of the 559 gold-set and reference criteria scored 1 or more (`scripts/eval_mapping.py`).
 3. **Deterministic checks** (`pda/checks.py`, `pda/facility.py`). Code decides what code can decide, and passes verified facts to the judges:
    - **Facility check** — each plan-link claim (`sub_asset:SA-INTAKE.units = 2`) is resolved against the facility records and compared by code. A mismatch is a facility flag, which caps the verdict at Conditional and becomes the first condition. Relied-on facilities and their current scores are read for 8.4.
    - **Inventory** — every cited `RES-` ID (including ranges such as RES-0417 to RES-0420) must exist (5.1).
@@ -75,7 +80,9 @@ plan (EN/AR) ─► 1 Intake ─► 2 Map ─► 3 Code checks ─► 4 Judge pa
    - **Owner, expiry, review triggers** (10.1, 10.2); **roles held by positions** (4.3); **mutual aid with no agreement** (9.2); **pre-impact actions** for forecastable hazards (7.1); **the registered scenario** against the scope's hazard statement (2.1); **relied-on facilities named** (8.4).
    - **Arabic vs English** — every number compared section by section (10.4). Arabic-Indic digits, separators, and Arabic prefixes such as و are handled.
    - Whether a hazard can be forecast, and whether the plan relies on outside help, are inferred when no context is supplied. Both matched the sponsor's labels on all 12 gold plans.
-   - Every detector was checked against all 27 starter-pack plans with known scores. It catches all 10 planted defects with **zero false alarms** (`scripts/eval_checks.py`).
+   - Every detector was checked against all 27 starter-pack plans with known scores. It catches all 10 planted defects and all 3 gold-set automatic fails, with **zero false alarms** (`scripts/eval_checks.py`).
+   - A code-found automatic fail forces Refused, so these checks fire only on strong evidence. Eleven rewordings of a Pass plan, as a different author might write it, trip none of them (`tests/test_robustness.py`).
+   - English-pattern checks never penalise an Arabic-only plan: those plans go to the judges.
 4. **Judge panel** (`pda/judge.py`, `pda/models.py`). At least two model families, each in its own context and blind to the others, at temperature 0.
    - Each judge receives the criterion, its five anchors, the scoring notes, the code-verified facts, calibration examples from the tuning half of the gold set only, and the mapped sections.
    - Each judge returns `criterion_id, score, quote, section_ref, reason`.
@@ -89,7 +96,7 @@ plan (EN/AR) ─► 1 Intake ─► 2 Map ─► 3 Code checks ─► 4 Judge pa
    - With two judges a level apart, the tie-break rule is chosen on the tuning half (`pda tune`). The default is round down, the safe side for false passes.
 6. **Human review** (`pda/report.py`). One self-contained HTML file, bilingual (English/العربية, right-to-left).
    - It shows each criterion's proposed score, every judge's score and quote highlighted in the plan text, the contradicting sentence highlighted in red, and all the flags.
-   - The reviewer accepts or overrides each score. An override cannot be saved without a reason. The reviewer names themselves, sets an owner and due date for each condition, signs, and downloads `review.json`.
+   - The reviewer accepts or overrides each score, can dismiss a code-found automatic fail, and can mark a facility flag resolved. An override or dismissal cannot be signed without a reason, both in the page and when `pda review` checks it again. The reviewer names themselves, sets an owner and due date for each condition, signs, and downloads `review.json`.
    - `pda review` recomputes everything in Python, writes the final scorecard, and appends every override to `runs/overrides.jsonl`, a growing labelled set.
 7. **Output.** A scorecard per run that validates against `scorecard.schema.json`.
    - Fields are added, never renamed or dropped: per-judge evidence, code checks, flags, domain contributions and a full trace.
@@ -117,12 +124,12 @@ plan (EN/AR) ─► 1 Intake ─► 2 Map ─► 3 Code checks ─► 4 Judge pa
 | Rubric loads: 10 domains, 44 criteria, weights 100, anchors in both languages | `test_rubric_loads` |
 | Worked example: 71.15, domain 8 at 50, facility flag §3.2, Conditional | `test_worked_example_from_reference`, `test_worked_example_through_the_panel` |
 | Every planted defect produces its expected result | `test_every_planted_defect_even_with_lenient_judges` (+ `test_baseline_plan_has_no_false_alarms`) |
-| A fabricated quote is rejected; no unverified quote reaches the scorecard | `test_fabricated_quote_rejected_and_never_reaches_scorecard`, `test_arabic_quote_verification_…` |
-| ≥ 2 families; the drafting family never judges | `test_panel_uses_two_families_and_drafting_family_never_judges` |
-| Re-run with the cache gives an identical scorecard | `test_rerun_with_cache_is_identical` |
-| Calibration on the held-out half | `python -m pda calibrate` → `runs/calibration.md` |
+| A fabricated quote is rejected; no unverified quote reaches the scorecard | `test_fabricated_quote_rejected_and_never_reaches_scorecard`, `test_arabic_quote_verification_…`, `test_arabic_plan_judged_and_arabic_quotes_verified` |
+| ≥ 2 families; the drafting family never judges | `test_panel_uses_two_families_and_drafting_family_never_judges`, `test_failed_judge_stops_the_run_instead_of_single_family_scoring` |
+| Re-run with the cache gives an identical scorecard | `test_rerun_with_cache_is_identical` (every field compared) |
+| Calibration on the held-out half | `test_calibration_report_has_kappa_confusion_and_false_pass_rate`; real figures from `python -m pda calibrate` → `runs/calibration.md` |
 | Every override logged with a reason | `test_overrides_need_reasons_and_are_logged` |
-| Outputs validate; hidden plans load unchanged | `test_hidden_style_folder_loads_unchanged`, schema checks in every save |
+| Outputs validate; hidden plans load unchanged | `test_hidden_set_through_the_cli_with_its_own_links_and_records` (a never-seen plan ID, its own plan links, inventory and facility records), `test_hidden_style_folder_loads_unchanged`, schema checks in every save |
 
 ## Licences
 
@@ -134,6 +141,7 @@ plan (EN/AR) ─► 1 Intake ─► 2 Map ─► 3 Code checks ─► 4 Judge pa
 | pytest (tests only) | MIT |
 | Claude API (Anthropic) | Commercial API, used only on synthetic or public plans |
 | Gemini API (Google) | Commercial API, used only on synthetic or public plans |
+| Llama 3.3 on Groq (reserve, optional) | Llama 3.3 Community Licence |
 | Qwen 2.5 (reserve / offline) | Apache 2.0 |
 | Llama 3.1 (offline config) | Llama 3.1 Community Licence |
 | Gemma 2 (offline config) | Gemma Terms of Use |
@@ -145,7 +153,7 @@ pda/            the system (adapter, rubric, checks, facility, mapping, models, 
 config/         default.toml (Claude + Gemini + local reserve), offline.toml (all local)
 data/           the ADCMC starter pack, unchanged
 tests/          acceptance tests and test doubles
-scripts/        eval_checks.py — the code checks against every plan with known scores
+scripts/        eval_checks.py, eval_mapping.py — the code checks and the mapping against every plan with known scores
 cache/          every model call, keyed by a hash of the request
 runs/           scorecards, reviewer views, calibration, defects
 docs/           TECHNICAL_SUMMARY.md, DEMO_SCRIPT.md
