@@ -122,17 +122,24 @@ class Assessor:
         return tb
 
     # ---- panel selection ---------------------------------------------------------------
+    @staticmethod
+    def _families(c: ModelClient) -> set[str]:
+        """A judge's family label plus any aliases (e.g. "anthropic", "claude")."""
+        names = {family_label(c.spec.family)}
+        names |= {family_label(a) for a in c.spec.extra.get("aliases", [])}
+        return {n for n in names if n}
+
     def panel_for(self, plan: Plan) -> tuple[list[ModelClient], list[str]]:
         drafted = family_label(plan.get("drafted_by_model"))
         notes = []
         panel = [c for c in self.clients if c.spec.role == "panel"]
         reserve = [c for c in self.clients if c.spec.role == "reserve"]
         if drafted:
-            barred = [c for c in panel if family_label(c.spec.family) == drafted]
+            barred = [c for c in panel if drafted in self._families(c)]
             for c in barred:
                 notes.append(f"{c.spec.name} (family {c.spec.family}) barred: the plan was drafted by family {drafted}")
-            panel = [c for c in panel if family_label(c.spec.family) != drafted]
-            reserve = [c for c in reserve if family_label(c.spec.family) != drafted]
+            panel = [c for c in panel if drafted not in self._families(c)]
+            reserve = [c for c in reserve if drafted not in self._families(c)]
         while len({family_label(c.spec.family) for c in panel}) < 2 and reserve:
             c = reserve.pop(0)
             panel.append(c)
