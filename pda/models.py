@@ -133,6 +133,8 @@ class ModelClient:
             except ModelError as e:
                 self.stats["errors"] += 1
                 msg = str(e)
+                if "per day" in msg or "PerDay" in msg:
+                    raise  # a daily quota is spent: waiting minutes will not help, fail fast
                 retryable = any(t in msg for t in ("HTTP 429", "HTTP 500", "HTTP 502", "HTTP 503", "HTTP 504", "HTTP 529", "overloaded", "timed out", "cannot reach"))
                 if "cannot reach" in msg and ("localhost" in msg or "127.0.0.1" in msg) and i >= 1:
                     retryable = False  # a local server that is not running will not appear by waiting

@@ -220,7 +220,8 @@ class Judge:
         answers = self._ask_many([(u, f"score {','.join(c)}") for c, u in prompts], run)
         # Fallback: a whole-plan call that failed (overload, timeout, truncated output) is
         # retried as smaller per-domain calls, so one bad request does not lose the judge.
-        if len(prompts) == 1 and not answers[0] and len(prompts[0][0]) > 8:
+        quota_spent = any("per day" in str(c.get("error", "")) or "PerDay" in str(c.get("error", "")) for c in run.calls)
+        if len(prompts) == 1 and not answers[0] and len(prompts[0][0]) > 8 and not quota_spent:
             cids_all, blocks_all = cids_by_group[0], blocks_by_group[0]
             doms: dict[str, list[str]] = {}
             for c in cids_all:
@@ -244,7 +245,8 @@ class Judge:
                 run.scores[cid] = self._validate(plan, lang, cid, items.get(cid))
         # Repair round: one chance to copy the exact words for any rejected or missing answer.
         bad = [cid for cids in cids_by_group for cid in cids if run.scores[cid].status in ("fabricated", "missing", "invalid")]
-        if bad:
+        quota_spent = quota_spent or any("per day" in str(c.get("error", "")) or "PerDay" in str(c.get("error", "")) for c in run.calls)
+        if bad and not quota_spent:
             for cids, blocks in zip(cids_by_group, blocks_by_group):
                 todo = [c for c in cids if c in bad]
                 if not todo:

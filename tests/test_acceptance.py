@@ -428,3 +428,20 @@ def test_failed_whole_plan_call_falls_back_to_per_domain_calls(cfg, answers):
     sc = A.assess(A.adapter.find_plan("PLN-WTR-001")).scorecard
     assert sc["total"] == 71.15 and sc["verdict_proposed"] == "Conditional"
     assert calls, "the whole-plan call was never attempted"
+
+
+def test_spent_daily_quota_fails_fast_without_fallback(cfg, answers):
+    """A free-tier daily quota (HTTP 429, requests per day) is not retried for minutes and
+    does not trigger the per-domain fallback, which would only spend more of the quota."""
+    from pda.models import ModelError, ModelSpec, ScriptedClient
+    calls: list[int] = []
+
+    def spent(system, user):
+        calls.append(1)
+        raise ModelError("HTTP 429 from test: Generate content requests per day limit exceeded on Free Tier")
+    cache = cfg["run"]["cache_dir"]
+    dead = ScriptedClient(ModelSpec("quota", "scripted", "fake-quota", "B", granularity="plan"), spent, cache)
+    A = make_assessor(cfg, [oracle(answers, "j1", "A", cache), dead])
+    with pytest.raises(ModelError, match="per day"):
+        A.assess(A.adapter.find_plan("PLN-WTR-001"))
+    assert len(calls) == 1
