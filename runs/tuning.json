@@ -1,0 +1,42 @@
+{
+ "tie_break": "up",
+ "candidates": [
+  {
+   "tie_break": "down",
+   "false_pass_rate": 0.0,
+   "verdict_exact": 0.833,
+   "pooled_qwk": 0.884,
+   "total_mae": 4.47
+  },
+  {
+   "tie_break": "up",
+   "false_pass_rate": 0.0,
+   "verdict_exact": 0.833,
+   "pooled_qwk": 0.945,
+   "total_mae": 1.87
+  },
+  {
+   "tie_break": "judge:claude",
+   "false_pass_rate": 0.0,
+   "verdict_exact": 0.833,
+   "pooled_qwk": 0.931,
+   "total_mae": 2.547
+  },
+  {
+   "tie_break": "judge:gemini",
+   "false_pass_rate": 0.0,
+   "verdict_exact": 0.833,
+   "pooled_qwk": 0.893,
+   "total_mae": 3.953
+  }
+ ],
+ "split": "tune",
+ "plans": [
+  "PLN-FLD-011",
+  "PLN-PRT-013",
+  "PLN-AIR-014",
+  "PLN-FUE-018",
+  "PLN-SEI-017",
+  "PLN-TEL-022"
+ ]
+}

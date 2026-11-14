@@ -1,0 +1,2424 @@
+{
+ "plan_id": "PLN-FLD-003",
+ "plan_version": "1.1",
+ "rubric_version": "1.0",
+ "run_id": "RA-PLN-FLD-003-6b55b1b38a",
+ "judges": [
+  {
+   "model": "claude-sonnet-5-5",
+   "family": "A",
+   "local": false,
+   "name": "claude"
+  },
+  {
+   "model": "gemini-3.5-flash",
+   "family": "B",
+   "local": false,
+   "name": "gemini"
+  }
+ ],
+ "criteria": [
+  {
+   "id": "1.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Madinat Al Sahil Emergency Management Regulation No. 4 of 2022, Article 12 and Article 19 (power to order evacuation), held by the Emergency Management Office",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Names the instruments by number and year, the articles and the holding entity, but no dated legal review is on record.",
+    "gemini": "Names governing regulations, articles, specific powers, and the holding entity, but does not cite a dated legal review on record."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Madinat Al Sahil Emergency Management Regulation No. 4 of 2022, Article 12 and Article 19 (power to order evacuation), held by the Emergency Management Office",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      26,
+      184
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "This plan is issued under Madinat Al Sahil Emergency Management Regulation No. 4 of 2022, Article 12 and Article 19 (power to order evacuation), held by the Emergency Management Office",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      184
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.3",
+    "1.1",
+    "8.1",
+    "7.1",
+    "3.1",
+    "1.4"
+   ]
+  },
+  {
+   "id": "1.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The national emergency management standard, 2024 edition, binds every entity in this plan.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Names the standard, its edition and the entities it binds, but no dated audit is cited.",
+    "gemini": "Names the binding standard, edition, and bound entities, but lacks dated audit evidence."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The national emergency management standard, 2024 edition, binds every entity in this plan.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      310,
+      399
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The national emergency management standard, 2024 edition, binds every entity in this plan.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      310,
+      399
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.3",
+    "3.1",
+    "1.1",
+    "7.1",
+    "5.2",
+    "8.1"
+   ]
+  },
+  {
+   "id": "1.3",
+   "score": 0,
+   "judge_scores": [
+    0,
+    0
+   ],
+   "quote": null,
+   "auto_fail_not_applied": false,
+   "section_ref": null,
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "No delegation of powers on activation is mentioned. Section 1.3 only says which entity holds each power.",
+    "gemini": "No delegation of emergency powers on activation is mentioned in the plan."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 0,
+     "quote": null,
+     "section_ref": null,
+     "status": "absent",
+     "repaired": false
+    },
+    "gemini": {
+     "score": 0,
+     "quote": null,
+     "section_ref": null,
+     "status": "absent",
+     "repaired": false
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "1.1",
+    "1.3",
+    "1.2",
+    "8.1",
+    "7.1"
+   ]
+  },
+  {
+   "id": "1.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Area: the 3 coastal districts, about 38 km². Population: about 140,000 residents.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "States hazard, area, population and time frame, with area and population quantified, but gives no dated source.",
+    "gemini": "Quantifies hazard, area, population, and time frame, but does not cite a dated census or official map source."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Area: the 3 coastal districts, about 38 km². Population: about 140,000 residents.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      73,
+      153
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Hazard: storm surge and wave overtopping along the 26 km city shoreline. Area: the 3 coastal districts, about 38 km². Population: about 140,000 residents. Time frame: from the first surge forecast, usually 72 hours ahead, until the coastal roads reopen.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      252
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.2",
+    "1.1",
+    "7.1",
+    "1.4",
+    "2",
+    "3.1"
+   ]
+  },
+  {
+   "id": "1.5",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Temporary flood barriers can be placed along 4 km of the corniche within 24 hours.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.4",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Assumptions carry testable figures, but none is marked as tested or untested.",
+    "gemini": "Lists testable key assumptions with figures, but does not mark them as tested or untested."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Temporary flood barriers can be placed along 4 km of the corniche within 24 hours.",
+     "section_ref": "1.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      102,
+      183
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "(a) The city meteorological service gives at least 48 hours' warning of a surge of 1.5 m or more. (b) Temporary flood barriers can be placed along 4 km of the corniche within 24 hours.",
+     "section_ref": "1.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      1,
+      183
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.4",
+    "1.1",
+    "8.2",
+    "3.1",
+    "1.3",
+    "7.1"
+   ]
+  },
+  {
+   "id": "2.1",
+   "score": 4,
+   "judge_scores": [
+    4,
+    4
+   ],
+   "quote": "It answers risk register entry RSK-FLD-003, \"Storm surge of 1.5 m or more above the highest astronomical tide, flooding the 3 coastal districts for up to 36 hours\", rated Medium-High.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Cites the register ID and reproduces the registered scenario description; the plan is written for that scenario.",
+    "gemini": "Cites risk register entry RSK-FLD-003 by ID and matches its scenario description."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "It answers risk register entry RSK-FLD-003, \"Storm surge of 1.5 m or more above the highest astronomical tide, flooding the 3 coastal districts for up to 36 hours\", rated Medium-High.",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      171,
+      353
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "It answers risk register entry RSK-FLD-003, \"Storm surge of 1.5 m or more above the highest astronomical tide, flooding the 3 coastal districts for up to 36 hours\", rated Medium-High.",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      171,
+      353
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.1",
+    "1.2",
+    "1.3",
+    "7.1",
+    "8.1",
+    "6.2"
+   ]
+  },
+  {
+   "id": "2.2",
+   "score": 3,
+   "judge_scores": [
+    2,
+    3
+   ],
+   "quote": "Phases: forecast (72 to 24 hours before landfall); impact (up to 36 hours of flooding); recovery (pumping out and clean-up over about 5 days).",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Three phases with expected durations, but no markers for the transition between phases, and no past event cited, so it falls short of 3.",
+    "gemini": "Describes phases with expected durations and transition points, but lacks past exercise/event timing citations."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Phases: forecast (72 to 24 hours before landfall); impact (up to 36 hours of flooding); recovery (pumping out and clean-up over about 5 days).",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      254,
+      394
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Phases: forecast (72 to 24 hours before landfall); impact (up to 36 hours of flooding); recovery (pumping out and clean-up over about 5 days).",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      254,
+      394
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.1",
+    "1.2",
+    "3.1",
+    "7.1",
+    "8.2",
+    "1.4"
+   ]
+  },
+  {
+   "id": "2.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "rated Medium-High. The tolerable impact is no loss of life and no closure of the desalination plant intake for longer than 12 hours.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Rating and tolerable disruption are stated, and the intake protection assumption supports the 12-hour target; no dated risk assessment is cited, so not 4.",
+    "gemini": "States risk rating and tolerable impact targets, but does not cite a dated risk assessment document."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "rated Medium-High. The tolerable impact is no loss of life and no closure of the desalination plant intake for longer than 12 hours.",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      336,
+      467
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "rated Medium-High. The tolerable impact is no loss of life and no closure of the desalination plant intake for longer than 12 hours.",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      336,
+      467
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.1",
+    "1.3",
+    "7.1",
+    "1.2",
+    "8.1",
+    "5.2"
+   ]
+  },
+  {
+   "id": "2.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "debris at the desalination plant intake, handled by the Plant Manager; and flooding of Substation A (AST-0002), handled by the Electricity Company Grid Control Manager by moving load to Substation B.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Each named knock-on hazard has an action and an owner; no dependency analysis or past event cited.",
+    "gemini": "Describes knock-on hazards with assigned actions and owners, but does not cite a dependency analysis."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "debris at the desalination plant intake, handled by the Plant Manager; and flooding of Substation A (AST-0002), handled by the Electricity Company Grid Control Manager by moving load to Substation B.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      415,
+      613
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Knock-on hazards: debris at the desalination plant intake, handled by the Plant Manager; and flooding of Substation A (AST-0002), handled by the Electricity Company Grid Control Manager by moving load to Substation B.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      397,
+      613
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.2",
+    "1.1",
+    "8.1",
+    "7.1",
+    "3.1",
+    "5.1"
+   ]
+  },
+  {
+   "id": "3.1",
+   "score": 3,
+   "judge_scores": [
+    2,
+    3
+   ],
+   "quote": "Level 1 (Surge Watch) is declared by the Emergency Management Office Duty Officer when a surge of 1 m or more is forecast within 72 hours.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Levels are named, and Section 3.2 gives per-level actions. However there is no single definition of what each level activates (staff, centres), and no reference to a city common activation scale, so 3 is not fully met.",
+    "gemini": "Defines activation levels with operational triggers and actions, but does not reference alignment with a city common activation scale."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Level 1 (Surge Watch) is declared by the Emergency Management Office Duty Officer when a surge of 1 m or more is forecast within 72 hours.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      137
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Level 1 (Surge Watch) is declared by the Emergency Management Office Duty Officer when a surge of 1 m or more is forecast within 72 hours.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      137
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "8.1",
+    "3.2",
+    "1.1",
+    "7.1",
+    "A"
+   ]
+  },
+  {
+   "id": "3.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Level 2 (Surge Warning) is declared by the Emergency Operations Centre Manager when a surge of 1.5 m or more is forecast within 48 hours.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Every level has a quantified trigger (1 m/72 h, 1.5 m/48 h, 2 m/24 h). No past exercise or event validation is cited.",
+    "gemini": "Sets quantified surge height and forecast time triggers for every level, but does not cite validation by past events/exercises."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Level 2 (Surge Warning) is declared by the Emergency Operations Centre Manager when a surge of 1.5 m or more is forecast within 48 hours.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      139,
+      275
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Level 1 (Surge Watch) is declared by the Emergency Management Office Duty Officer when a surge of 1 m or more is forecast within 72 hours.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      137
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "3.4",
+    "1.1",
+    "8.1",
+    "8.2",
+    "7.1"
+   ]
+  },
+  {
+   "id": "3.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Level 3 (Evacuation) is declared by the Director General of the Emergency Management Office when a surge of 2 m or more is forecast within 24 hours.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "A position is named as declarer for every level. No alternates or organisation chart are shown.",
+    "gemini": "Names declaring positions for all activation levels, but does not show them on an organisation chart or name alternates for all declaring positions."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Level 3 (Evacuation) is declared by the Director General of the Emergency Management Office when a surge of 2 m or more is forecast within 24 hours.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      277,
+      424
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Level 1 (Surge Watch) is declared by the Emergency Management Office Duty Officer when a surge of 1 m or more is forecast within 72 hours. Level 2 (Surge Warning) is declared by the Emergency Operations Centre Manager",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      217
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "5.1",
+    "7.1",
+    "1.1",
+    "8.2",
+    "8.1"
+   ]
+  },
+  {
+   "id": "3.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Each declaration is sent within 30 minutes to every entity in Section 4 through the city crisis information system.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Channel, recipients and a time limit are given, applying to every level. No exercise test result is cited.",
+    "gemini": "States channel, recipients, and a 30-minute time limit for communicating declarations, but does not cite exercise testing."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Each declaration is sent within 30 minutes to every entity in Section 4 through the city crisis information system.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      426,
+      540
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Each declaration is sent within 30 minutes to every entity in Section 4 through the city crisis information system.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      426,
+      540
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "1.1",
+    "8.2",
+    "7.1",
+    "7.2",
+    "5.2"
+   ]
+  },
+  {
+   "id": "3.5",
+   "score": 3,
+   "judge_scores": [
+    2,
+    3
+   ],
+   "quote": "The Director General notifies the national emergency authority duty desk at Level 3.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "A position and a national contact point are named, but the escalation threshold is tied only to the Level 3 declaration, with no separate measurable national escalation threshold. A situation report from Level 2 is also described.",
+    "gemini": "Specifies a measurable threshold (Level 3 / 2m surge), escalating position, and national contact point, but does not cite a written agreement."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "The Director General notifies the national emergency authority duty desk at Level 3.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      542,
+      625
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The Director General notifies the national emergency authority duty desk at Level 3.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      542,
+      625
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "5.2",
+    "1.1",
+    "1.3",
+    "A",
+    "3.2"
+   ]
+  },
+  {
+   "id": "4.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Emergency Management Office leads this plan; the Emergency Operations Centre Manager exercises the lead from Level 2.",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "The lead entity, its role, the exercising position and the Level 2 hand-over are stated. Section 1.3 gives a legal basis for the plan's powers but not for the lead designation itself, so 4 is not met.",
+    "gemini": "Names lead entity and position exercising lead, but does not source the lead designation to a legal instrument or signed mandate."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The Emergency Management Office leads this plan; the Emergency Operations Centre Manager exercises the lead from Level 2.",
+     "section_ref": "4.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      120
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The Emergency Management Office leads this plan; the Emergency Operations Centre Manager exercises the lead from Level 2.",
+     "section_ref": "4.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      120
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4.1",
+    "7.1",
+    "3.1",
+    "1.1",
+    "1.3",
+    "8.1"
+   ]
+  },
+  {
+   "id": "4.2",
+   "score": 3,
+   "judge_scores": [
+    2,
+    3
+   ],
+   "quote": "Al Sahil Police: evacuation and road closures. Civil Defence: rescue and pumping. Al Sahil Electricity Company: isolation of flooded feeders and protection of Substation A (AST-0002).",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Every support entity has a task, but the tasks are general and carry no timings or outputs.",
+    "gemini": "Lists specific support tasks for each entity, but does not cite written confirmation from each entity."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Al Sahil Police: evacuation and road closures. Civil Defence: rescue and pumping.",
+     "section_ref": "4.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      80
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Al Sahil Police: evacuation and road closures. Civil Defence: rescue and pumping. Al Sahil Electricity Company: isolation of flooded feeders and protection of Substation A (AST-0002).",
+     "section_ref": "4.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      181
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4.2",
+    "7.1",
+    "3.1",
+    "1.3",
+    "2",
+    "5.1"
+   ]
+  },
+  {
+   "id": "4.3",
+   "score": 3,
+   "judge_scores": [
+    2,
+    3
+   ],
+   "quote": "Emergency Management Office Duty Officer (deputy: Assistant Duty Officer); Emergency Operations Centre Manager (deputy: Duty Emergency Planning Officer); Director of Coastal Works (deputy: Coastal Works Engineer)",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Positions are listed for most entities, but they are not explicitly tied to the tasks in 4.2. The Health Authority has no position, so some roles remain organisation-only.",
+    "gemini": "Assigns roles to specific named positions, but does not reference an organisation chart."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Port Harbour Master (deputy: Deputy Harbour Master); Plant Manager, AST-0001 (deputy: Shift Operations Superintendent); Grid Control Manager (deputy: Shift Grid Controller)",
+     "section_ref": "4.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      214,
+      385
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Emergency Management Office Duty Officer (deputy: Assistant Duty Officer); Emergency Operations Centre Manager (deputy: Duty Emergency Planning Officer); Director of Coastal Works (deputy: Coastal Works Engineer)",
+     "section_ref": "4.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      211
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4.3",
+    "7.1",
+    "3.1",
+    "5.1",
+    "D",
+    "5.2"
+   ]
+  },
+  {
+   "id": "4.4",
+   "score": 3,
+   "judge_scores": [
+    2,
+    3
+   ],
+   "quote": "Emergency Management Office Duty Officer (deputy: Assistant Duty Officer); Emergency Operations Centre Manager (deputy: Duty Emergency Planning Officer); Director of Coastal Works (deputy: Coastal Works Engineer)",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Deputies are named for the eight listed positions. The Director General, who declares Level 3, and the National Liaison Officer have no deputy, so not every key position is covered.",
+    "gemini": "Names a deputy position for every key operational position listed in Section 4.3."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Director of Coastal Works (deputy: Coastal Works Engineer)",
+     "section_ref": "4.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      154,
+      211
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Emergency Management Office Duty Officer (deputy: Assistant Duty Officer); Emergency Operations Centre Manager (deputy: Duty Emergency Planning Officer); Director of Coastal Works (deputy: Coastal Works Engineer)",
+     "section_ref": "4.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      211
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4.3",
+    "7.1",
+    "3.1",
+    "1.1",
+    "8.1",
+    "5.1"
+   ]
+  },
+  {
+   "id": "4.5",
+   "score": 1,
+   "judge_scores": [
+    0,
+    2
+   ],
+   "quote": "The Emergency Operations Centre Manager may approve emergency spending up to AED 1 million.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6.1",
+   "flags": [
+    "judges disagree by 2 points"
+   ],
+   "source": "panel",
+   "reasons": {
+    "claude": "No position is given authority to commit any resource. Annex B only lists the resources.",
+    "gemini": "States financial commitment authority in general terms without stating who commits specific physical resource types."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 0,
+     "quote": null,
+     "section_ref": null,
+     "status": "absent",
+     "repaired": false
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "The Emergency Operations Centre Manager may approve emergency spending up to AED 1 million.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      90
+     ]
+    }
+   },
+   "mapped_sections": [
+    "7.1",
+    "1.1",
+    "8.1",
+    "B",
+    "8.2",
+    "3.1"
+   ]
+  },
+  {
+   "id": "5.1",
+   "score": 4,
+   "judge_scores": [
+    4,
+    4
+   ],
+   "quote": "Sandbags: 50,000 (RES-0460). Dewatering pumps: 18 (RES-0461). Temporary flood barriers: 4 km (RES-0462). Evacuation buses: 30 (RES-0463). Shelters: 6 sites for 12,000 people (RES-0464).",
+   "auto_fail_not_applied": false,
+   "section_ref": "B",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Every resource claim cites an inventory ID, and code confirmed all five exist; no resource lacks a reference.",
+    "gemini": "Every resource claimed in the plan links to an inventory record that exists in the database."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "Sandbags: 50,000 (RES-0460). Dewatering pumps: 18 (RES-0461). Temporary flood barriers: 4 km (RES-0462). Evacuation buses: 30 (RES-0463). Shelters: 6 sites for 12,000 people (RES-0464).",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      183
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "Sandbags: 50,000 (RES-0460). Dewatering pumps: 18 (RES-0461). Temporary flood barriers: 4 km (RES-0462). Evacuation buses: 30 (RES-0463). Shelters: 6 sites for 12,000 people (RES-0464).",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      183
+     ]
+    }
+   },
+   "mapped_sections": [
+    "B",
+    "6.2",
+    "5.2",
+    "1.1",
+    "1.3",
+    "C"
+   ]
+  },
+  {
+   "id": "5.2",
+   "score": 1,
+   "judge_scores": [
+    1,
+    1
+   ],
+   "quote": "Sandbags: 50,000 (RES-0460). Dewatering pumps: 18 (RES-0461). Temporary flood barriers: 4 km (RES-0462).",
+   "auto_fail_not_applied": false,
+   "section_ref": "B",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Availability is listed matching the inventory, but there are no stated needs and no ideal or missing quantities; verification dates are not given.",
+    "gemini": "Lists available resources in Section B, but does not systematically declare ideal vs available vs missing amounts per resource type."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "Sandbags: 50,000 (RES-0460). Dewatering pumps: 18 (RES-0461). Temporary flood barriers: 4 km (RES-0462).",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      102
+     ]
+    },
+    "gemini": {
+     "score": 1,
+     "quote": "Sandbags: 50,000 (RES-0460). Dewatering pumps: 18 (RES-0461). Temporary flood barriers: 4 km (RES-0462). Evacuation buses: 30 (RES-0463). Shelters: 6 sites for 12,000 people (RES-0464).",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      183
+     ]
+    }
+   },
+   "mapped_sections": [
+    "B",
+    "7.1",
+    "5.1",
+    "3.2",
+    "2",
+    "1.4"
+   ]
+  },
+  {
+   "id": "5.3",
+   "score": 0,
+   "judge_scores": [
+    0,
+    0
+   ],
+   "quote": null,
+   "auto_fail_not_applied": false,
+   "section_ref": null,
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "No shortfall is computed anywhere in the plan.",
+    "gemini": "No numerical shortfall is computed by resource type, place, and time window."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 0,
+     "quote": null,
+     "section_ref": null,
+     "status": "absent",
+     "repaired": false
+    },
+    "gemini": {
+     "score": 0,
+     "quote": null,
+     "section_ref": null,
+     "status": "absent",
+     "repaired": false
+    }
+   },
+   "mapped_sections": [
+    "1.2",
+    "1.1",
+    "3.1",
+    "5.1",
+    "1.3",
+    "8.1"
+   ]
+  },
+  {
+   "id": "5.4",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "Additional pumps come from Al Sahil Plant Hire under supply agreement SUP-MUN-2025-06, valid until 31 August 2027.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Describes how additional pumps would be obtained under an agreement, but no shortfall is identified, and there is no owner position or closing date.",
+    "gemini": "Describes how pump shortfalls are addressed via supply agreement, but lacks an assigned owner position for closing the shortfall."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Additional pumps come from Al Sahil Plant Hire under supply agreement SUP-MUN-2025-06, valid until 31 August 2027.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      92,
+      205
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "Additional pumps come from Al Sahil Plant Hire under supply agreement SUP-MUN-2025-06, valid until 31 August 2027.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      92,
+      205
+     ]
+    }
+   },
+   "mapped_sections": [
+    "7.1",
+    "1.1",
+    "6.1",
+    "8.1",
+    "3.1",
+    "5.1"
+   ]
+  },
+  {
+   "id": "6.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "the Emergency Operations Centre Manager chairs a coordination meeting every 6 hours with the positions in Section 4.3.",
+   "auto_fail_not_applied": false,
+   "section_ref": "5.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Names the forum, attendees (by positions in 4.3) and a 6-hourly rhythm, but no terms of reference or exercise finding.",
+    "gemini": "Defines coordination meeting chair, attendee positions, and meeting rhythm (every 6 hours), but lacks terms of reference citation."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "the Emergency Operations Centre Manager chairs a coordination meeting every 6 hours with the positions in Section 4.3.",
+     "section_ref": "5.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      13,
+      130
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "From Level 2 the Emergency Operations Centre Manager chairs a coordination meeting every 6 hours with the positions in Section 4.3.",
+     "section_ref": "5.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      130
+     ]
+    }
+   },
+   "mapped_sections": [
+    "5.1",
+    "7.1",
+    "1.1",
+    "3.1",
+    "8.1",
+    "7.2"
+   ]
+  },
+  {
+   "id": "6.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Entities report to the Emergency Operations Centre every 3 hours through the crisis information system, with the emergency radio network as backup.",
+   "auto_fail_not_applied": false,
+   "section_ref": "7.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "States reporting line, frequency, primary and backup channels, but no cited test of backups.",
+    "gemini": "Specifies reporting line, frequency, primary channel, and backup channel, but lacks exercise testing citation."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Entities report to the Emergency Operations Centre every 3 hours through the crisis information system, with the emergency radio network as backup.",
+     "section_ref": "7.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      146
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Entities report to the Emergency Operations Centre every 3 hours through the crisis information system, with the emergency radio network as backup.",
+     "section_ref": "7.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      146
+     ]
+    }
+   },
+   "mapped_sections": [
+    "7.1",
+    "5.2",
+    "1.1",
+    "7.2",
+    "5.1",
+    "1.3"
+   ]
+  },
+  {
+   "id": "6.3",
+   "score": 3,
+   "judge_scores": [
+    2,
+    3
+   ],
+   "quote": "The Head of Emergency Communications issues surge warnings approved by the Emergency Operations Centre Manager through the city emergency SMS alert system, radio and social media, in Arabic, English and Urdu.",
+   "auto_fail_not_applied": false,
+   "section_ref": "7.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Channels and approver are stated, but there are no pre-scripted media lines, and triggers are not linked to warnings in this section, so it falls short of 3.",
+    "gemini": "States warning triggers, channels, approving position, and multi-channel dissemination, but lacks public/exercise testing citation."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "The Head of Emergency Communications issues surge warnings approved by the Emergency Operations Centre Manager through the city emergency SMS alert system, radio and social media",
+     "section_ref": "7.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      178
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The Head of Emergency Communications issues surge warnings approved by the Emergency Operations Centre Manager through the city emergency SMS alert system, radio and social media, in Arabic, English and Urdu.",
+     "section_ref": "7.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      207
+     ]
+    }
+   },
+   "mapped_sections": [
+    "7.2",
+    "3.1",
+    "7.1",
+    "5.1",
+    "1.1",
+    "8.1"
+   ]
+  },
+  {
+   "id": "6.4",
+   "score": 3,
+   "judge_scores": [
+    2,
+    3
+   ],
+   "quote": "The Head of Emergency Communications issues surge warnings approved by the Emergency Operations Centre Manager through the city emergency SMS alert system, radio and social media, in Arabic, English and Urdu.",
+   "auto_fail_not_applied": false,
+   "section_ref": "7.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Languages are named, but vulnerable groups, how each is reached and who is responsible are not covered.",
+    "gemini": "Names languages, reach mechanisms, responsible entities, and targeting for low-lying residents, but lacks reference to a pre-existing register."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "in Arabic, English and Urdu. Police loudspeaker patrols cover the lowest streets at Level 3.",
+     "section_ref": "7.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      180,
+      271
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The Head of Emergency Communications issues surge warnings approved by the Emergency Operations Centre Manager through the city emergency SMS alert system, radio and social media, in Arabic, English and Urdu.",
+     "section_ref": "7.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      207
+     ]
+    }
+   },
+   "mapped_sections": [
+    "7.2",
+    "7.1",
+    "1.1",
+    "8.2",
+    "3.1",
+    "8.1"
+   ]
+  },
+  {
+   "id": "6.5",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Emergency Management Office National Liaison Officer sends a situation report to the national emergency authority duty desk every 12 hours from Level 2.",
+   "auto_fail_not_applied": false,
+   "section_ref": "5.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Names the liaison position, the national duty desk as contact point and the 12-hour rhythm; no written agreement is cited.",
+    "gemini": "Names liaison position, national contact desk, and reporting rhythm, but lacks written agreement reference."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The Emergency Management Office National Liaison Officer sends a situation report to the national emergency authority duty desk every 12 hours from Level 2.",
+     "section_ref": "5.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      155
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The Emergency Management Office National Liaison Officer sends a situation report to the national emergency authority duty desk every 12 hours from Level 2.",
+     "section_ref": "5.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      155
+     ]
+    }
+   },
+   "mapped_sections": [
+    "5.2",
+    "7.1",
+    "3.1",
+    "1.3",
+    "A",
+    "5.1"
+   ]
+  },
+  {
+   "id": "7.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "At Level 2 the Municipality places flood barriers (RES-0462) along the corniche within 24 hours, and the Port Harbour Master moves vessels to safe berths.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Pre-impact actions have owners and lead times tied to Level 1/2/3 forecast triggers; no exercise or past event validates the lead times, so not 4.",
+    "gemini": "Pre-impact actions have designated owner positions and lead times tied to level triggers, but lack exercise validation citations."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "At Level 2 the Municipality places flood barriers (RES-0462) along the corniche within 24 hours, and the Port Harbour Master moves vessels to safe berths.",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      137,
+      290
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "At Level 1 the Director of Coastal Works checks drainage outfalls and pre-positions sandbags (RES-0460) and dewatering pumps (RES-0461). At Level 2 the Municipality places flood barriers (RES-0462) along the corniche within 24 hours",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      232
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.2",
+    "3.1",
+    "1.2",
+    "1.4",
+    "3.4",
+    "1.1"
+   ]
+  },
+  {
+   "id": "7.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Director of Coastal Works runs pumping-out and debris clearance.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.4",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Forecast, impact and recovery phases (about 5 days, the protracted phase) all have actions with named owners; none tested in an exercise or event.",
+    "gemini": "Actions with assigned owners are provided for forecast, impact, and protracted recovery phases, but lack exercise testing citations."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The Director of Coastal Works runs pumping-out and debris clearance.",
+     "section_ref": "3.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      67
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The Director of Coastal Works runs pumping-out and debris clearance. The Emergency Operations Centre Manager stands the response down when the surge forecast falls below 0.5 m and every coastal road has reopened.",
+     "section_ref": "3.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      211
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.4",
+    "1.1",
+    "3.2",
+    "7.1",
+    "3.3",
+    "3.1"
+   ]
+  },
+  {
+   "id": "7.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Emergency Operations Centre Manager decides when rescue crews withdraw if water depth on a road exceeds 0.5 m.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Decision points name decider and criteria (activation levels, withdrawal, stand-down); no rehearsal cited.",
+    "gemini": "Names the decider position and measurable criteria for operational decision points."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The Emergency Operations Centre Manager decides when rescue crews withdraw if water depth on a road exceeds 0.5 m.",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      144,
+      257
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The Emergency Operations Centre Manager decides when rescue crews withdraw if water depth on a road exceeds 0.5 m.",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      144,
+      257
+     ]
+    }
+   },
+   "mapped_sections": [
+    "5.1",
+    "7.1",
+    "8.2",
+    "2",
+    "6.2",
+    "3.1"
+   ]
+  },
+  {
+   "id": "7.4",
+   "score": 3,
+   "judge_scores": [
+    2,
+    3
+   ],
+   "quote": "At Level 2 the Municipality places flood barriers (RES-0462) along the corniche within 24 hours, and the Port Harbour Master moves vessels to safe berths. At Level 3 Police and Civil Defence evacuate",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Actions are ordered by phase and level, but only some carry timings; impact and recovery actions lack timings, and none are validated.",
+    "gemini": "Sequences response actions with specific time lead times and triggers, but lacks exercise validation citation."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "At Level 3 Police and Civil Defence evacuate the lowest streets using evacuation buses (RES-0463) to 6 shelters (RES-0464)",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      292,
+      413
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "At Level 2 the Municipality places flood barriers (RES-0462) along the corniche within 24 hours, and the Port Harbour Master moves vessels to safe berths. At Level 3 Police and Civil Defence evacuate",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      137,
+      336
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "3.2",
+    "1.4",
+    "1.1",
+    "7.1",
+    "5.1"
+   ]
+  },
+  {
+   "id": "8.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The tolerable impact is no loss of life and no closure of the desalination plant intake for longer than 12 hours.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Critical assets are prioritised, with time targets (12 hours for the intake, 5 days to reopen) and a named owner for pumping-out. No link to the facilities' continuity records.",
+    "gemini": "Prioritises critical infrastructure and sets recovery time targets (12 hours for desal intake, 5 days for roads) with assigned owners."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The tolerable impact is no loss of life and no closure of the desalination plant intake for longer than 12 hours.",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      355,
+      467
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "protect the desalination plant intake and Al Sahil Port (AST-0008), and reopen the coastal districts within 5 days.",
+     "section_ref": "2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      156,
+      270
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.4",
+    "1.2",
+    "7.1",
+    "2",
+    "3.2",
+    "1.1"
+   ]
+  },
+  {
+   "id": "8.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Emergency Operations Centre Manager stands the response down when the surge forecast falls below 0.5 m and every coastal road has reopened.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.4",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "The plan text has measurable stand-down criteria and a named deciding position, despite the code fact. The demobilisation sequence is thin (shelters close after residents return). The only review is of the plan after Level 2 or 3 activation, with no deadline.",
+    "gemini": "Defines measurable stand-down criteria, the deciding position, and demobilisation steps, but lacks a mandatory post-event review deadline."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The Emergency Operations Centre Manager stands the response down when the surge forecast falls below 0.5 m and every coastal road has reopened.",
+     "section_ref": "3.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      69,
+      211
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The Emergency Operations Centre Manager stands the response down when the surge forecast falls below 0.5 m and every coastal road has reopened.",
+     "section_ref": "3.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      69,
+      211
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.4",
+    "8.1",
+    "1.1",
+    "7.1",
+    "3.1",
+    "1.3"
+   ]
+  },
+  {
+   "id": "8.3",
+   "score": 0,
+   "judge_scores": [
+    0,
+    0
+   ],
+   "quote": null,
+   "auto_fail_not_applied": false,
+   "section_ref": null,
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "The plan never mentions facility plans or their IDs. Section C lists only the facilities.",
+    "gemini": "No facility emergency plans are referenced by title or ID."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 0,
+     "quote": null,
+     "section_ref": null,
+     "status": "absent",
+     "repaired": false
+    },
+    "gemini": {
+     "score": 0,
+     "quote": null,
+     "section_ref": null,
+     "status": "absent",
+     "repaired": false
+    }
+   },
+   "mapped_sections": [
+    "C",
+    "8.1",
+    "7.1",
+    "1.1",
+    "3.1",
+    "8.2"
+   ]
+  },
+  {
+   "id": "8.4",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "AST-0001 Al Sahil Desalination Plant (intake protection); AST-0008 Al Sahil Port (vessel movements); AST-0002 Substation A (low-lying substation).",
+   "auto_fail_not_applied": false,
+   "section_ref": "C",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Every relied-on facility is named, but the plan records no current score check, no date and no action if a score falls below its band threshold.",
+    "gemini": "Names all relied-on facilities by ID, but does not state that their current scores were checked in the plan text."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "AST-0001 Al Sahil Desalination Plant (intake protection); AST-0008 Al Sahil Port (vessel movements); AST-0002 Substation A (low-lying substation).",
+     "section_ref": "C",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      144
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "AST-0001 Al Sahil Desalination Plant (intake protection); AST-0008 Al Sahil Port (vessel movements); AST-0002 Substation A (low-lying substation).",
+     "section_ref": "C",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      144
+     ]
+    }
+   },
+   "mapped_sections": [
+    "C",
+    "8.1",
+    "7.1",
+    "3.4",
+    "8.2",
+    "1.1"
+   ]
+  },
+  {
+   "id": "9.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Emergency Operations Centre Manager may approve emergency spending up to AED 1 million.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Names the authorising position and the limit; the procurement route is implied by the supply agreement with Al Sahil Plant Hire. No financial delegation or regulation is cited, so not 4.",
+    "gemini": "States authorising position, emergency spending limit, and procurement route, but does not cite a financial delegation regulation by reference."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The Emergency Operations Centre Manager may approve emergency spending up to AED 1 million.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      90
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The Emergency Operations Centre Manager may approve emergency spending up to AED 1 million.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      90
+     ]
+    }
+   },
+   "mapped_sections": [
+    "6.1",
+    "1.3",
+    "8.1",
+    "7.2",
+    "3.1",
+    "7.1"
+   ]
+  },
+  {
+   "id": "9.2",
+   "score": 4,
+   "judge_scores": [
+    4,
+    4
+   ],
+   "quote": "Additional pumps come from Al Sahil Plant Hire under supply agreement SUP-MUN-2025-06, valid until 31 August 2027.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "The only supplier relied on in the shown text is identified by agreement reference and has an expiry date that is current (after approval in June 2025).",
+    "gemini": "Identifies supplier agreement by reference number and gives a valid, current expiry date."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "Additional pumps come from Al Sahil Plant Hire under supply agreement SUP-MUN-2025-06, valid until 31 August 2027.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      92,
+      205
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "Additional pumps come from Al Sahil Plant Hire under supply agreement SUP-MUN-2025-06, valid until 31 August 2027.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      92,
+      205
+     ]
+    }
+   },
+   "mapped_sections": [
+    "6.1",
+    "8.1",
+    "3.1",
+    "7.1",
+    "1.1",
+    "1.3"
+   ]
+  },
+  {
+   "id": "9.3",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "The Emergency Operations Centre keeps the decision log and the shelter register in the city crisis information system.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Lists the records, who keeps them and the system, but gives no retention period, so it does not reach 3.",
+    "gemini": "Lists records, responsible entity, and system used, but omits retention periods."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "The Emergency Operations Centre keeps the decision log and the shelter register in the city crisis information system.",
+     "section_ref": "6.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      117
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "The Emergency Operations Centre keeps the decision log and the shelter register in the city crisis information system.",
+     "section_ref": "6.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      117
+     ]
+    }
+   },
+   "mapped_sections": [
+    "6.2",
+    "8.1",
+    "7.1",
+    "3.4",
+    "1.1",
+    "3.3"
+   ]
+  },
+  {
+   "id": "10.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Plan owner: Director of Coastal Works, Al Sahil Municipality, who keeps the plan current.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Owner position named with responsibility for keeping the plan current; no dated acceptance recorded.",
+    "gemini": "Names owner position with responsibility for keeping the plan current, but lacks a recorded dated acceptance."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Plan owner: Director of Coastal Works, Al Sahil Municipality, who keeps the plan current.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      88
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Plan owner: Director of Coastal Works, Al Sahil Municipality, who keeps the plan current.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      88
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "1.1",
+    "1.3",
+    "7.1",
+    "3.1",
+    "4.1"
+   ]
+  },
+  {
+   "id": "10.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "This plan expires on 30 June 2027 and is reviewed after any Level 2 or Level 3 activation or after changes to the shoreline defences.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Expiry date and review triggers stated; no review log showing a review held on schedule.",
+    "gemini": "States explicit expiry date and review triggers, but lacks a review log showing past reviews on schedule."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "This plan expires on 30 June 2027 and is reviewed after any Level 2 or Level 3 activation or after changes to the shoreline defences.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      175,
+      307
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "This plan expires on 30 June 2027 and is reviewed after any Level 2 or Level 3 activation or after changes to the shoreline defences.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      175,
+      307
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "1.1",
+    "8.2",
+    "A",
+    "3.1",
+    "1.3"
+   ]
+  },
+  {
+   "id": "10.3",
+   "score": 3,
+   "judge_scores": [
+    2,
+    3
+   ],
+   "quote": "The distribution list is in Annex D. Version 1.1 (20 June 2025) replaced version 1.0 (May 2023).",
+   "auto_fail_not_applied": false,
+   "section_ref": "8.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Distribution list by position exists, but the version history is a single sentence with no change descriptions and no table, so it is incomplete; no acknowledgement of receipt.",
+    "gemini": "Includes distribution list by position in Annex D and a version history with dates and changes."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Version 1.1 (20 June 2025) replaced version 1.0 (May 2023).",
+     "section_ref": "8.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      37,
+      94
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The distribution list is in Annex D. Version 1.1 (20 June 2025) replaced version 1.0 (May 2023).",
+     "section_ref": "8.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      94
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.2",
+    "D",
+    "8.1",
+    "7.1",
+    "1.3",
+    "1.2"
+   ]
+  },
+  {
+   "id": "10.4",
+   "score": 2,
+   "judge_scores": [
+    2,
+    0
+   ],
+   "quote": "in Arabic, English and Urdu",
+   "auto_fail_not_applied": false,
+   "section_ref": "7.2",
+   "flags": [
+    "judges disagree by 2 points",
+    "code check (bilingual) changed 1 -> 2: Both language versions exist and every number matches, section by section"
+   ],
+   "source": "panel+code",
+   "reasons": {
+    "claude": "Both versions exist and every number matches, but the plan does not state which version is authoritative and no signed consistency check is recorded.",
+    "gemini": "Only one language version is provided in the prompt text."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "in Arabic, English and Urdu",
+     "section_ref": "7.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      180,
+      207
+     ]
+    },
+    "gemini": {
+     "score": 0,
+     "quote": null,
+     "section_ref": null,
+     "status": "absent",
+     "repaired": false
+    }
+   },
+   "mapped_sections": [
+    "8.2",
+    "7.2",
+    "7.1",
+    "5.1",
+    "8.1",
+    "3.1"
+   ]
+  },
+  {
+   "id": "10.5",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "A tabletop exercise is held each October before the winter storm season.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "An exercise type and frequency are given, but no participating positions are named and no findings from the last exercise are referenced.",
+    "gemini": "States exercise type and frequency, but does not name participating positions."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "A tabletop exercise is held each October before the winter storm season.",
+     "section_ref": "8.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      97,
+      168
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "A tabletop exercise is held each October before the winter storm season.",
+     "section_ref": "8.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      97,
+      168
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.2",
+    "1.1",
+    "5.1",
+    "7.1",
+    "8.1",
+    "3.2"
+   ]
+  }
+ ],
+ "domain_scores": {
+  "1": 60.0,
+  "2": 81.25,
+  "3": 75.0,
+  "4": 65.0,
+  "5": 43.75,
+  "6": 75.0,
+  "7": 75.0,
+  "8": 50.0,
+  "9": 75.0,
+  "10": 65.0
+ },
+ "total": 66.15,
+ "automatic_fails": [],
+ "facility_flags": [],
+ "verdict_proposed": "Conditional",
+ "conditions": [
+  {
+   "criterion": "1.3",
+   "text": "List each power delegated on activation, the receiving position and the activation level",
+   "text_ar": "سرد كل صلاحية تُفوَّض عند التفعيل والمنصب المتلقي ومستوى التفعيل",
+   "owner": null,
+   "due": null
+  },
+  {
+   "criterion": "4.5",
+   "text": "State, for each resource type, the position that may commit it and any limit",
+   "text_ar": "تحديد المنصب المخوّل بتخصيص كل نوع من الموارد وأي حدود لذلك",
+   "owner": null,
+   "due": null
+  },
+  {
+   "criterion": "5.2",
+   "text": "Declare ideal, available and missing quantities per resource type, matching the inventory",
+   "text_ar": "التصريح بالكميات المثلى والمتاحة والناقصة لكل نوع من الموارد بما يطابق السجل",
+   "owner": null,
+   "due": null
+  },
+  {
+   "criterion": "5.3",
+   "text": "Compute the shortfall by resource type, place and time window from the inventory",
+   "text_ar": "حساب العجز حسب نوع المورد والمكان والإطار الزمني استناداً إلى السجل",
+   "owner": null,
+   "due": null
+  },
+  {
+   "criterion": "5.4",
+   "text": "Give each shortfall an owner position, a closing action and a date",
+   "text_ar": "تحديد منصب مسؤول وإجراء لسدّ العجز وموعد لذلك لكل عجز",
+   "owner": null,
+   "due": null
+  },
+  {
+   "criterion": "8.3",
+   "text": "Identify each facility plan this plan depends on by title or ID",
+   "text_ar": "تحديد كل خطة منشأة تعتمد عليها هذه الخطة بعنوانها أو رقمها",
+   "owner": null,
+   "due": null
+  },
+  {
+   "criterion": "8.4",
+   "text": "Name each relied-on facility and check its current score",
+   "text_ar": "تسمية كل منشأة يُعتمد عليها والتحقق من درجتها الحالية",
+   "owner": null,
+   "due": null
+  },
+  {
+   "criterion": "9.3",
+   "text": "List the response records, who keeps each, the system used and the retention period",
+   "text_ar": "سرد سجلات الاستجابة ومن يحفظ كلاً منها والنظام المستخدم ومدة الحفظ",
+   "owner": null,
+   "due": null
+  },
+  {
+   "criterion": "10.4",
+   "text": "Make the Arabic and English versions agree in every number, trigger and responsibility",
+   "text_ar": "توحيد النسختين العربية والإنجليزية في كل رقم ومحفز ومسؤولية",
+   "owner": null,
+   "due": null
+  },
+  {
+   "criterion": "10.5",
+   "text": "Set an exercise schedule with types, dates or frequency and participating positions",
+   "text_ar": "وضع جدول للتمارين بأنواعها ومواعيدها أو دوريتها والمناصب المشاركة",
+   "owner": null,
+   "due": null
+  }
+ ],
+ "untested_assumptions": [
+  "The city meteorological service gives at least 48 hours' warning of a surge of 1.5 m or more",
+  "Temporary flood barriers can be placed along 4 km of the corniche within 24 hours",
+  "About 12,000 residents of the lowest streets will need shelter for up to 2 nights",
+  "The 4 seawater intake pumps at Al Sahil Desalination Plant (AST-0001) can be protected by closing the intake screens before the surge peak"
+ ],
+ "review": {
+  "reviewer": null,
+  "verdict_final": null,
+  "overrides": []
+ },
+ "computed_at": "2026-11-13T23:26:21+04:00",
+ "plan_language_judged": "en",
+ "languages_supplied": [
+  "ar",
+  "en"
+ ],
+ "drafted_by_model": null,
+ "weight_scored_4_pct": 7.67,
+ "domain_contributions": {
+  "1": 4.8,
+  "2": 8.12,
+  "3": 9.0,
+  "4": 9.1,
+  "5": 6.12,
+  "6": 9.0,
+  "7": 9.0,
+  "8": 4.0,
+  "9": 3.75,
+  "10": 3.25
+ },
+ "plan_flags": [
+  "total 66.15 is within 3 points of 65",
+  "domain 1 score 60.0 is within 3 points of 60"
+ ],
+ "panel_notes": [],
+ "context": {
+  "registered_hazard": "flood",
+  "hazard_forecastable": true,
+  "relies_on_outside_help": true
+ },
+ "relied_on_facilities": [
+  {
+   "asset_id": "AST-0008",
+   "name_en": "Al Sahil Port",
+   "name_ar": "ميناء الساحل",
+   "known": true,
+   "score": 63,
+   "band": "High",
+   "confidence": "B",
+   "computed_at": "2026-09-10T08:00:00+04:00",
+   "reliance": "medium",
+   "named_in_plan": true
+  },
+  {
+   "asset_id": "AST-0002",
+   "name_en": "Substation A",
+   "name_ar": "محطة التحويل (أ)",
+   "known": true,
+   "score": 74,
+   "band": "High",
+   "confidence": "C",
+   "computed_at": "2026-09-10T08:00:00+04:00",
+   "reliance": "medium",
+   "named_in_plan": true
+  }
+ ],
+ "facility_flag_details": [],
+ "facility_notes": [],
+ "resource_flags": [],
+ "code_checks": [
+  {
+   "criterion": "10.4",
+   "check": "bilingual",
+   "message": "Both language versions exist and every number matches, section by section",
+   "score": null,
+   "max_score": null,
+   "min_score": 2,
+   "auto_fail": false,
+   "section_ref": null,
+   "quote": null
+  }
+ ],
+ "trace": {
+  "prompt_version": "pda-judge-v1.3",
+  "config": "default.toml",
+  "plan_files": {
+   "ar": "/Users/sulaimanabuqamar/Documents/Competitions & Clubs/ADCMC AI Challenge/plan-desk/data/starter_pack/plans/PLN-FLD-003.ar.json",
+   "en": "/Users/sulaimanabuqamar/Documents/Competitions & Clubs/ADCMC AI Challenge/plan-desk/data/starter_pack/plans/PLN-FLD-003.en.json"
+  },
+  "calls": [
+   {
+    "judge": "claude",
+    "purpose": "score 1.1,1.2,1.3,1.4,1.5",
+    "cache_key": "7b7a64512322cab5faea93dbe41098303f7244fa96beb3197135ed38e8d78ebc",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:25:09+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 3.1,3.2,3.3,3.4,3.5",
+    "cache_key": "6b1df4118d03ad3b4c7818d746a3c96226f255f955931fa38cd0e80fcc8b3c14",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:25:06+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 2.1,2.2,2.3,2.4",
+    "cache_key": "b6f58c47828177ca7c53df0929bc285af8809020293d968d7fb44e22099c05a4",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:25:06+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 8.1,8.2,8.3,8.4",
+    "cache_key": "ee6d300a683a03c5acb49838821fcd6b319b1dcccd751e13732aef2ef205c36f",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:25:18+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 4.1,4.2,4.3,4.4,4.5",
+    "cache_key": "861757eaa6ba61dfa0cc20476be7c91e731f22d9ef365c2e0ded7e199bbe01c6",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:25:13+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 7.1,7.2,7.3,7.4",
+    "cache_key": "598ed4c88f1a85e15e6aafe47833a48e45bdb1abdfefb962cde2cd01da9abe4f",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:25:09+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 5.1,5.2,5.3,5.4",
+    "cache_key": "34316e5b59537ffedd2d42ae8f75f3a3cba506d408e4314db407f6bd31dfc136",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:25:05+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 6.1,6.2,6.3,6.4,6.5",
+    "cache_key": "f263ab75c2d62d6986363cc3b4900b4bcd32077fa914d128e159a4124a23e4f5",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:25:09+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 10.1,10.2,10.3,10.4,10.5",
+    "cache_key": "9626b7de86b3b09188811666600046b4f139308f95823e4d57863147936f6731",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:25:13+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 9.1,9.2,9.3",
+    "cache_key": "0e7e39f7a620a40d08fa2070b55a2376c1576173a27aa4257be479f6c482e521",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:25:12+0400"
+   },
+   {
+    "judge": "gemini",
+    "purpose": "score 1.1,1.2,1.3,1.4,1.5,2.1,2.2,2.3,2.4,3.1,3.2,3.3,3.4,3.5,4.1,4.2,4.3,4.4,4.5,5.1,5.2,5.3,5.4,6.1,6.2,6.3,6.4,6.5,7.1,7.2,7.3,7.4,8.1,8.2,8.3,8.4,9.1,9.2,9.3,10.1,10.2,10.3,10.4,10.5",
+    "cache_key": "a770af79ea45406eb5a8b8a0449669d8fdb5e482acb69e12199afc4d8c7c9d91",
+    "cached": true,
+    "model": "gemini-3.5-flash",
+    "created_at": "2026-11-13T23:26:21+0400"
+   }
+  ],
+  "log": [
+   "context: hazard_forecastable inferred = True",
+   "context: relies_on_outside_help inferred = True (mutual aid/suppliers found: True)"
+  ]
+ }
+}

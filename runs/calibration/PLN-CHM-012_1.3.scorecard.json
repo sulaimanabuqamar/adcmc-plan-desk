@@ -1,0 +1,2387 @@
+{
+ "plan_id": "PLN-CHM-012",
+ "plan_version": "1.3",
+ "rubric_version": "1.0",
+ "run_id": "RA-PLN-CHM-012-1fdcd4a6ed",
+ "judges": [
+  {
+   "model": "claude-sonnet-5-5",
+   "family": "A",
+   "local": false,
+   "name": "claude"
+  },
+  {
+   "model": "gemini-3.5-flash",
+   "family": "B",
+   "local": false,
+   "name": "gemini"
+  }
+ ],
+ "criteria": [
+  {
+   "id": "1.1",
+   "score": 4,
+   "judge_scores": [
+    4,
+    4
+   ],
+   "quote": "Both were reviewed by the Emergency Management Office legal adviser on 12 October 2025.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Instruments cited by number and year, with articles and holders, plus a dated legal review.",
+    "gemini": "Cites legal instruments, articles, holding entities, and includes a dated legal review."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "Both were reviewed by the Emergency Management Office legal adviser on 12 October 2025.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      315,
+      401
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "Both were reviewed by the Emergency Management Office legal adviser on 12 October 2025.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      315,
+      401
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.3",
+    "8.1",
+    "4.1",
+    "1.1",
+    "1.2",
+    "4.2"
+   ]
+  },
+  {
+   "id": "1.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "the national major-hazard installations standard, 2021 edition, for the terminal operator",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Standards named with edition and the entities they bind, but no dated audit of compliance.",
+    "gemini": "Names binding standards, editions, and bound entities, but lacks dated compliance audits."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "the national major-hazard installations standard, 2021 edition, for the terminal operator",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      502,
+      591
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Binding standards: the national emergency management standard, 2024 edition, for all entities; and the national major-hazard installations standard, 2021 edition, for the terminal operator.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      403,
+      591
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.3",
+    "1.1",
+    "8.1",
+    "1.2",
+    "4.2",
+    "3.2"
+   ]
+  },
+  {
+   "id": "1.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "on a Level 2 declaration the Director General of the Emergency Management Office delegates the Article 19 power to order sheltering in place to the Civil Defence Incident Officer",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Power, recipient and activation level are stated, but no signed delegation instrument is referenced by number.",
+    "gemini": "Lists delegated power, receiving position, and activation level, but does not cite a signed delegation instrument number."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "on a Level 2 declaration the Director General of the Emergency Management Office delegates the Article 19 power to order sheltering in place to the Civil Defence Incident Officer",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      605,
+      783
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "on a Level 2 declaration the Director General of the Emergency Management Office delegates the Article 19 power to order sheltering in place to the Civil Defence Incident Officer.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      605,
+      783
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "1.3",
+    "1.1",
+    "4.2",
+    "3.1",
+    "8.3"
+   ]
+  },
+  {
+   "id": "1.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Population: about 21,000 residents and 1,800 workers in the zone.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "All four elements are stated, with the area (2 km zone) and population quantified, but the figures are not sourced to a dated census or map.",
+    "gemini": "Quantifies hazard, area, population, and time frame, but figures are not explicitly sourced to a dated census or register."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Population: about 21,000 residents and 1,800 workers in the zone.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      166,
+      230
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Hazard: release of gasoline or diesel and its vapour, and any resulting fire. Area: the terminal site and a 2 km zone around it, covering parts of Districts 1 and 2.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      164
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.2",
+    "1.1",
+    "1.3",
+    "8.1",
+    "7.2",
+    "3.3"
+   ]
+  },
+  {
+   "id": "1.5",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Booms can be laid across the terminal outfall within 45 minutes.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.4",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Assumptions are explicit with testable figures, but none is marked tested or untested. The vapour assumption (c) is less testable.",
+    "gemini": "States explicit, testable assumptions, but none are explicitly marked as tested or untested."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Booms can be laid across the terminal outfall within 45 minutes.",
+     "section_ref": "1.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      216,
+      279
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "(a) Tank overfill protection stops filling within 2 minutes of a high-level alarm. (b) The terminal foam stock covers the largest tank fire for 60 minutes.",
+     "section_ref": "1.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      1,
+      154
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.4",
+    "8.1",
+    "1.1",
+    "1.2",
+    "8.3",
+    "1.3"
+   ]
+  },
+  {
+   "id": "2.1",
+   "score": 4,
+   "judge_scores": [
+    4,
+    4
+   ],
+   "quote": "It answers risk register entry RSK-CHM-012, \"Release of more than 50 m³ of gasoline or diesel from a tank or pipeline at the Coastal Fuel Terminal, with vapour drift towards District 2\", rated High.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Cites the register ID and matches the scenario description with its specific conditions.",
+    "gemini": "Cites risk register entry RSK-CHM-012 and matches its scenario description."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "It answers risk register entry RSK-CHM-012, \"Release of more than 50 m³ of gasoline or diesel from a tank or pipeline at the Coastal Fuel Terminal, with vapour drift towards District 2\", rated High.",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      258,
+      455
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "It answers risk register entry RSK-CHM-012, \"Release of more than 50 m³ of gasoline or diesel from a tank or pipeline at the Coastal Fuel Terminal, with vapour drift towards District 2\", rated High.",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      258,
+      455
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.1",
+    "1.2",
+    "1.3",
+    "1.4",
+    "8.1",
+    "7.1"
+   ]
+  },
+  {
+   "id": "2.2",
+   "score": 3,
+   "judge_scores": [
+    2,
+    3
+   ],
+   "quote": "Phases: release and alarm (first 30 minutes); containment (up to 6 hours); clean-up (up to 72 hours).",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Phases have durations, but no transition markers are stated and no past exercise or event is cited for the timings.",
+    "gemini": "Describes phases with expected durations and transition points, but timings are not cited from a past exercise/event."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Phases: release and alarm (first 30 minutes); containment (up to 6 hours); clean-up (up to 72 hours).",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      318,
+      417
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Phases: release and alarm (first 30 minutes); containment (up to 6 hours); clean-up (up to 72 hours).",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      318,
+      417
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.2",
+    "1.1",
+    "8.1",
+    "5.1",
+    "7.1",
+    "1.4"
+   ]
+  },
+  {
+   "id": "2.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The tolerable impact is no public exposure above the vapour action level and no product reaching the sea.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "The High rating and the tolerable impact are stated and tie to the plan's actions, but no dated risk assessment is cited.",
+    "gemini": "States risk rating and tolerable impact driving plan targets, but does not cite a dated risk assessment."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The tolerable impact is no public exposure above the vapour action level and no product reaching the sea.",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      457,
+      561
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "rated High. The tolerable impact is no public exposure above the vapour action level and no product reaching the sea.",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      445,
+      561
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.1",
+    "8.1",
+    "1.4",
+    "1.3",
+    "5.2",
+    "7.1"
+   ]
+  },
+  {
+   "id": "2.4",
+   "score": 4,
+   "judge_scores": [
+    4,
+    4
+   ],
+   "quote": "Knock-on hazards, from the terminal safety case of 2025: vapour reaching the Coastal Road, handled by the Police Traffic Operations Commander through road closure",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Each knock-on hazard has an action and a named owner, and the dependency is cited to the 2025 terminal safety case.",
+    "gemini": "Identifies knock-on hazards with assigned actions and owners, citing the dependency from the 2025 terminal safety case."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "Knock-on hazards, from the terminal safety case of 2025: vapour reaching the Coastal Road, handled by the Police Traffic Operations Commander through road closure",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      420,
+      582
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "Knock-on hazards, from the terminal safety case of 2025: vapour reaching the Coastal Road, handled by the Police Traffic Operations Commander through road closure",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      420,
+      582
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "1.2",
+    "1.1",
+    "8.3",
+    "3.3",
+    "1.3"
+   ]
+  },
+  {
+   "id": "3.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Level 1 mobilises the terminal response team; Level 2 brings Civil Defence and Police to the site and opens the Emergency Operations Centre; Level 3 starts public sheltering or evacuation.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Each level is defined with what it activates, but no reference to the city's common activation scale.",
+    "gemini": "Defines activation levels operationally with activated teams, centers, and actions, but does not reference city activation scale guidance."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Level 1 mobilises the terminal response team; Level 2 brings Civil Defence and Police to the site and opens the Emergency Operations Centre; Level 3 starts public sheltering or evacuation.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      465,
+      652
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Level 1 mobilises the terminal response team; Level 2 brings Civil Defence and Police to the site and opens the Emergency Operations Centre; Level 3 starts public sheltering or evacuation.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      465,
+      652
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "8.1",
+    "3.3",
+    "3.5",
+    "3.2",
+    "1.1"
+   ]
+  },
+  {
+   "id": "3.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Level 2 (Site Emergency) is declared by the Terminal Manager on any release of more than 50 m³, any vapour reading above 10% of the lower explosive limit at the fence, or any fire.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Every level has a trigger and measurable conditions are quantified, but Level 3 'action level' is not given a figure and no past exercise validates the thresholds.",
+    "gemini": "Provides quantified triggers for every level, but thresholds are not cited as validated by a past exercise/event."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Level 2 (Site Emergency) is declared by the Terminal Manager on any release of more than 50 m³, any vapour reading above 10% of the lower explosive limit at the fence, or any fire.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      114,
+      293
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Level 1 (Site Alert) is declared by the Terminal Shift Supervisor on any release of more than 1 m³ inside a bund.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      112
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "3.2",
+    "8.1",
+    "1.1",
+    "5.1",
+    "8.3"
+   ]
+  },
+  {
+   "id": "3.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Level 3 (Off-site Emergency) is declared by the Civil Defence Incident Officer when vapour readings outside the fence exceed the action level or product reaches the sea.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "A declaring position is named for each of the three levels, but no alternates or organisation chart are shown.",
+    "gemini": "Names declaring positions for every activation level."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Level 3 (Off-site Emergency) is declared by the Civil Defence Incident Officer when vapour readings outside the fence exceed the action level or product reaches the sea.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      295,
+      463
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Level 1 (Site Alert) is declared by the Terminal Shift Supervisor on any release of more than 1 m³ inside a bund. Level 2 (Site Emergency) is declared by the Terminal Manager",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      174
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "8.3",
+    "8.1",
+    "3.3",
+    "3.2",
+    "1.3"
+   ]
+  },
+  {
+   "id": "3.4",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "At Level 3 the Emergency Management Office Duty Officer notifies Police, the Health Authority, the Water Utility and the Port within 15 minutes.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Level 2 and Level 3 have recipients and time limits, but Level 1 has no notification and Level 3 states no channel.",
+    "gemini": "Lists channels, recipients, and time limits for Level 2 and Level 3, but omits notification details for Level 1."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "At Level 3 the Emergency Management Office Duty Officer notifies Police, the Health Authority, the Water Utility and the Port within 15 minutes.",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      216,
+      359
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "The Terminal Shift Supervisor notifies Civil Defence control and the Emergency Management Office Duty Officer within 5 minutes of a Level 2 declaration by direct line",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      166
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.2",
+    "8.3",
+    "7.2",
+    "8.1",
+    "3.1",
+    "3.3"
+   ]
+  },
+  {
+   "id": "3.5",
+   "score": 4,
+   "judge_scores": [
+    4,
+    4
+   ],
+   "quote": "this threshold is set out in the written notification agreement NA-EMO-2024-02 with the national emergency authority.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Measurable threshold, escalating position, national desk and the written agreement are all stated and referenced.",
+    "gemini": "Sets measurable threshold, escalating position, national contact point, and references signed notification agreement NA-EMO-2024-02."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "this threshold is set out in the written notification agreement NA-EMO-2024-02 with the national emergency authority.",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      590,
+      706
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "this threshold is set out in the written notification agreement NA-EMO-2024-02 with the national emergency authority.",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      590,
+      706
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.2",
+    "1.3",
+    "5.2",
+    "1.1",
+    "5.1",
+    "8.1"
+   ]
+  },
+  {
+   "id": "4.1",
+   "score": 4,
+   "judge_scores": [
+    4,
+    4
+   ],
+   "quote": "Civil Defence then leads the response, as designated by Hazardous Installations Regulation No. 8 of 2019, Article 22.",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Lead is named with a stated hand-over, the Incident Officer is the position that exercises it, and the designation is sourced to a regulation.",
+    "gemini": "Names lead entity and position, and sources designation to Hazardous Installations Regulation No. 8 of 2019, Article 22."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "Civil Defence then leads the response, as designated by Hazardous Installations Regulation No. 8 of 2019, Article 22.",
+     "section_ref": "4.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      65,
+      181
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "Civil Defence then leads the response, as designated by Hazardous Installations Regulation No. 8 of 2019, Article 22. The Civil Defence Incident Officer exercises the lead at the scene.",
+     "section_ref": "4.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      65,
+      249
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4.1",
+    "4.2",
+    "8.1",
+    "1.1",
+    "1.2",
+    "5.1"
+   ]
+  },
+  {
+   "id": "4.2",
+   "score": 4,
+   "judge_scores": [
+    4,
+    4
+   ],
+   "quote": "Each entity confirmed these tasks in writing in the terminal emergency agreements signed in October 2025.",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Each support entity has a specific task, most with timings, and written confirmation is referenced as signed agreements dated October 2025.",
+    "gemini": "Specific tasks assigned to support entities, confirmed in writing in signed agreements from October 2025."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "Each entity confirmed these tasks in writing in the terminal emergency agreements signed in October 2025.",
+     "section_ref": "4.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      429,
+      533
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "Each entity confirmed these tasks in writing in the terminal emergency agreements signed in October 2025.",
+     "section_ref": "4.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      429,
+      533
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4.2",
+    "7.1",
+    "4.1",
+    "8.1",
+    "3.5",
+    "5.1"
+   ]
+  },
+  {
+   "id": "4.3",
+   "score": 3,
+   "judge_scores": [
+    2,
+    3
+   ],
+   "quote": "Terminal Shift Supervisor (deputy: Control Room Operator); Terminal Manager (deputy: Operations Superintendent); Civil Defence Incident Officer (deputy: Deputy Incident Officer);",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Most roles map to positions, but Al Sahil Port has a task and no position, and the Water Utility task maps to a desalination plant position. There is no org chart reference.",
+    "gemini": "Assigns roles to named positions, but does not reference an official organisation chart."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Police Traffic Operations Commander (deputy: Duty Traffic Officer)",
+     "section_ref": "4.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      333,
+      398
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Terminal Shift Supervisor (deputy: Control Room Operator); Terminal Manager (deputy: Operations Superintendent); Civil Defence Incident Officer (deputy: Deputy Incident Officer);",
+     "section_ref": "4.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      176
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "5.1",
+    "7.1",
+    "4.3",
+    "8.3",
+    "1.2"
+   ]
+  },
+  {
+   "id": "4.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Terminal Manager (deputy: Operations Superintendent)",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Every key position listed has a named deputy position, but no second alternate or on-call roster is referenced.",
+    "gemini": "Names a deputy position for every key role, but does not cite a second alternate or on-call roster."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Terminal Manager (deputy: Operations Superintendent)",
+     "section_ref": "4.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      59,
+      110
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Terminal Shift Supervisor (deputy: Control Room Operator); Terminal Manager (deputy: Operations Superintendent); Civil Defence Incident Officer (deputy: Deputy Incident Officer);",
+     "section_ref": "4.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      176
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.3",
+    "8.1",
+    "7.1",
+    "4.3",
+    "5.1",
+    "1.2"
+   ]
+  },
+  {
+   "id": "4.5",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Terminal Manager commits terminal foam, tenders and booms.",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.4",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Each resource type is tied to a committing position, but there is no signed delegation.",
+    "gemini": "States committing positions for each resource type, but does not cite a signed delegation or legal mandate for resource commitment."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The Terminal Manager commits terminal foam, tenders and booms.",
+     "section_ref": "4.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      61
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The Terminal Manager commits terminal foam, tenders and booms. The Civil Defence Incident Officer commits Civil Defence crews and requests mutual aid. The Emergency Operations Centre Manager commits shelters and buses.",
+     "section_ref": "4.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      217
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "4.4",
+    "8.3",
+    "4.2",
+    "3.1",
+    "1.1"
+   ]
+  },
+  {
+   "id": "5.1",
+   "score": 4,
+   "judge_scores": [
+    3,
+    4
+   ],
+   "quote": "Foam tenders: need 3, available 3 (RES-0482). Air-monitoring teams: need 2, available 2 (RES-0483). Oil booms: need 600 m, available 400 m (RES-0484)",
+   "auto_fail_not_applied": false,
+   "section_ref": "B",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "All four cited inventory IDs exist and cover the main resources. Civil Defence crews, the terminal response team and the contractor carry no inventory reference, so most but not all claims are linked.",
+    "gemini": "Every resource relied on in the text is linked to a valid inventory record ID."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Foam tenders: need 3, available 3 (RES-0482). Air-monitoring teams: need 2, available 2 (RES-0483).",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      97
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "Foam tenders: need 3, available 3 (RES-0482). Air-monitoring teams: need 2, available 2 (RES-0483). Oil booms: need 600 m, available 400 m (RES-0484)",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      148
+     ]
+    }
+   },
+   "mapped_sections": [
+    "5.2",
+    "C",
+    "B",
+    "1.1",
+    "1.3",
+    "5.1"
+   ]
+  },
+  {
+   "id": "5.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Oil booms: need 600 m, available 400 m (RES-0484), shortfall of 200 m in the containment phase",
+   "auto_fail_not_applied": false,
+   "section_ref": "B",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Need, available and missing quantities are stated per resource type and match the inventory. The plan gives no dated inventory verification within 6 months, so it does not reach 4.",
+    "gemini": "States needed, available, and missing quantities matching inventory, but lacks dated verification within 6 months in the text."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Oil booms: need 600 m, available 400 m (RES-0484), shortfall of 200 m in the containment phase",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      100,
+      194
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Oil booms: need 600 m, available 400 m (RES-0484), shortfall of 200 m in the containment phase;",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      100,
+      194
+     ]
+    }
+   },
+   "mapped_sections": [
+    "B",
+    "6.2",
+    "3.3",
+    "8.1",
+    "3.6",
+    "3.5"
+   ]
+  },
+  {
+   "id": "5.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "shortfall of 200 m in the containment phase",
+   "auto_fail_not_applied": false,
+   "section_ref": "B",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "The shortfall is computed by resource type (booms) and time window (containment phase). Annex B gives no place for it, so it does not reach 4.",
+    "gemini": "Computes shortfall by resource type and time window."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "shortfall of 200 m in the containment phase",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      151,
+      194
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Oil booms: need 600 m, available 400 m (RES-0484), shortfall of 200 m in the containment phase;",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      100,
+      194
+     ]
+    }
+   },
+   "mapped_sections": [
+    "B",
+    "1.2",
+    "5.1",
+    "1.1",
+    "3.4",
+    "1.3"
+   ]
+  },
+  {
+   "id": "5.4",
+   "score": 4,
+   "judge_scores": [
+    4,
+    4
+   ],
+   "quote": "the Terminal Manager will buy 200 m under SUP-TRM-2025-01 by 31 March 2027",
+   "auto_fail_not_applied": false,
+   "section_ref": "B",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "The shortfall has a named owner position, a closing action, a date and a referenced agreement (SUP-TRM-2025-01).",
+    "gemini": "Shortfall has an owner position, closing action, target date, and is backed by agreement SUP-TRM-2025-01."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "the Terminal Manager will buy 200 m under SUP-TRM-2025-01 by 31 March 2027",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      196,
+      270
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "the Terminal Manager will buy 200 m under SUP-TRM-2025-01 by 31 March 2027.",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      196,
+      270
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "1.1",
+    "7.1",
+    "8.3",
+    "3.3",
+    "1.2"
+   ]
+  },
+  {
+   "id": "6.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "A scene coordination point at the terminal gate is run by the Civil Defence Incident Officer, with the Terminal Manager, the Police Traffic Operations Commander and the Health Authority Air Monitoring Lead, meeting every hour.",
+   "auto_fail_not_applied": false,
+   "section_ref": "5.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Names two coordination points, attendees by position and meeting rhythm; no terms of reference or exercise finding cited.",
+    "gemini": "Names coordination points, attending positions, and meeting rhythm, but lacks terms of reference citation."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "A scene coordination point at the terminal gate is run by the Civil Defence Incident Officer, with the Terminal Manager, the Police Traffic Operations Commander and the Health Authority Air Monitoring Lead, meeting every hour.",
+     "section_ref": "5.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      225
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "A scene coordination point at the terminal gate is run by the Civil Defence Incident Officer, with the Terminal Manager, the Police Traffic Operations Commander and the Health Authority Air Monitoring Lead, meeting every hour.",
+     "section_ref": "5.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      225
+     ]
+    }
+   },
+   "mapped_sections": [
+    "5.1",
+    "7.1",
+    "8.1",
+    "8.3",
+    "1.1",
+    "3.1"
+   ]
+  },
+  {
+   "id": "6.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The scene coordination point reports to the Emergency Operations Centre every hour by emergency radio, with satellite phones as backup.",
+   "auto_fail_not_applied": false,
+   "section_ref": "7.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Reporting lines, frequency, primary and backup channels stated; backup not shown as tested in an exercise.",
+    "gemini": "Details reporting lines, report types, frequencies, and backup channels, but backup testing in an exercise is not cited."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The scene coordination point reports to the Emergency Operations Centre every hour by emergency radio, with satellite phones as backup.",
+     "section_ref": "7.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      134
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The scene coordination point reports to the Emergency Operations Centre every hour by emergency radio, with satellite phones as backup.",
+     "section_ref": "7.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      134
+     ]
+    }
+   },
+   "mapped_sections": [
+    "7.1",
+    "7.2",
+    "1.1",
+    "7.3",
+    "3.2",
+    "8.1"
+   ]
+  },
+  {
+   "id": "6.3",
+   "score": 4,
+   "judge_scores": [
+    4,
+    4
+   ],
+   "quote": "Both messages were tested in the terminal off-site exercise of 14 May 2025, when 92% of residents in the zone received the SMS within 5 minutes.",
+   "auto_fail_not_applied": false,
+   "section_ref": "7.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Triggers, channels, approver and pre-scripted lines are stated, and the messages were tested in a dated exercise.",
+    "gemini": "Warning triggers, channels, approving position, pre-scripted media lines are stated and cited as tested in an exercise."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "Both messages were tested in the terminal off-site exercise of 14 May 2025, when 92% of residents in the zone received the SMS within 5 minutes.",
+     "section_ref": "7.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      378,
+      521
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "Both messages were tested in the terminal off-site exercise of 14 May 2025, when 92% of residents in the zone received the SMS within 5 minutes.",
+     "section_ref": "7.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      378,
+      521
+     ]
+    }
+   },
+   "mapped_sections": [
+    "7.2",
+    "3.1",
+    "8.1",
+    "1.1",
+    "8.2",
+    "8.3"
+   ]
+  },
+  {
+   "id": "6.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Police door-to-door teams visit the 2 schools and the clinic in the zone at Level 3. Warnings are issued in Arabic, English, Urdu and Hindi by the Head of Emergency Communications.",
+   "auto_fail_not_applied": false,
+   "section_ref": "7.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Named groups, languages, how reached and responsible parties; no registers or translated messages referenced.",
+    "gemini": "Names vulnerable locations/groups, languages, channels, and responsible positions, but does not reference held registers or translated templates."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Police door-to-door teams visit the 2 schools and the clinic in the zone at Level 3. Warnings are issued in Arabic, English, Urdu and Hindi by the Head of Emergency Communications.",
+     "section_ref": "7.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      179
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Police door-to-door teams visit the 2 schools and the clinic in the zone at Level 3. Warnings are issued in Arabic, English, Urdu and Hindi by the Head of Emergency Communications.",
+     "section_ref": "7.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      179
+     ]
+    }
+   },
+   "mapped_sections": [
+    "7.3",
+    "8.1",
+    "7.2",
+    "7.1",
+    "1.1",
+    "8.3"
+   ]
+  },
+  {
+   "id": "6.5",
+   "score": 4,
+   "judge_scores": [
+    4,
+    4
+   ],
+   "quote": "this threshold is set out in the written notification agreement NA-EMO-2024-02 with the national emergency authority.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Liaison officer, duty desk and 3-hourly rhythm named; the arrangement is referenced as a written agreement with the national authority.",
+    "gemini": "States liaison position, national contact point, reporting rhythm, and references notification agreement NA-EMO-2024-02."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "this threshold is set out in the written notification agreement NA-EMO-2024-02 with the national emergency authority.",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      590,
+      706
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "The Emergency Management Office National Liaison Officer sends situation reports to the national emergency authority duty desk every 3 hours from Level 3.",
+     "section_ref": "5.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      153
+     ]
+    }
+   },
+   "mapped_sections": [
+    "5.2",
+    "7.1",
+    "5.1",
+    "3.2",
+    "4.2",
+    "7.3"
+   ]
+  },
+  {
+   "id": "7.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "On a high-level or gas alarm the Terminal Shift Supervisor stops all transfers within 2 minutes, closes the remote isolation valves and sends the terminal response team with foam tenders (RES-0482).",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "First actions after the alarm have a named owner and lead times tied to the alarm trigger; no exercise validation of these lead times is cited.",
+    "gemini": "First actions on alarm have assigned owners and strict lead times, but lead times are not explicitly cited as validated in an exercise."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "On a high-level or gas alarm the Terminal Shift Supervisor stops all transfers within 2 minutes, closes the remote isolation valves and sends the terminal response team with foam tenders (RES-0482).",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      196
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "On a high-level or gas alarm the Terminal Shift Supervisor stops all transfers within 2 minutes, closes the remote isolation valves and sends the terminal response team with foam tenders (RES-0482).",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      196
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.3",
+    "1.4",
+    "1.1",
+    "1.2",
+    "8.1",
+    "3.1"
+   ]
+  },
+  {
+   "id": "7.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "If the release is not contained within 6 hours, the Civil Defence Incident Officer requests foam and crews from neighbouring civil defence services under mutual-aid agreement MAA-CD-2023-05",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.5",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Every phase, including the prolonged phase, has actions with named owners; no exercise or past event testing of the protracted phase is cited.",
+    "gemini": "Actions with owners are provided for every phase including a protracted phase, but protracted actions are not cited as tested."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "If the release is not contained within 6 hours, the Civil Defence Incident Officer requests foam and crews from neighbouring civil defence services under mutual-aid agreement MAA-CD-2023-05",
+     "section_ref": "3.5",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      189
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "If the release is not contained within 6 hours, the Civil Defence Incident Officer requests foam and crews from neighbouring civil defence services under mutual-aid agreement MAA-CD-2023-05",
+     "section_ref": "3.5",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      189
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.3",
+    "3.6",
+    "8.1",
+    "8.3",
+    "1.1",
+    "7.1"
+   ]
+  },
+  {
+   "id": "7.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Civil Defence Incident Officer decides between sheltering in place and evacuation using the vapour readings from the Health Authority air-monitoring team (RES-0483): shelter below 2 times the action level, evacuate above it.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.4",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Decision points name the decider and criteria, and hand-offs name both parties; the only exercise cited covers SMS warning delivery, not these decisions.",
+    "gemini": "Decision points name decider and criteria, and hand-offs name both parties, but exercise rehearsal is not cited."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The Civil Defence Incident Officer decides between sheltering in place and evacuation using the vapour readings from the Health Authority air-monitoring team (RES-0483): shelter below 2 times the action level, evacuate above it.",
+     "section_ref": "3.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      138,
+      365
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The Civil Defence Incident Officer decides between sheltering in place and evacuation using the vapour readings from the Health Authority air-monitoring team (RES-0483): shelter below 2 times the action level, evacuate above it.",
+     "section_ref": "3.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      138,
+      365
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.3",
+    "5.1",
+    "7.2",
+    "8.1",
+    "7.1",
+    "8.2"
+   ]
+  },
+  {
+   "id": "7.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Civil Defence crews arrive within 15 minutes and take incident command at the scene from the Terminal Manager, recorded on the scene log.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.4",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Actions are sequenced with timings throughout; the only exercise result cited (SMS within 5 minutes) does not validate the action timings.",
+    "gemini": "Actions are sequenced with explicit timings throughout the response phases."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Civil Defence crews arrive within 15 minutes and take incident command at the scene from the Terminal Manager, recorded on the scene log.",
+     "section_ref": "3.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      136
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Police close the Coastal Road within 20 minutes of Level 3. The Terminal Manager lays booms (RES-0484) across the outfall within 45 minutes.",
+     "section_ref": "3.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      367,
+      506
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.3",
+    "3.6",
+    "3.2",
+    "3.4",
+    "3.5",
+    "1.2"
+   ]
+  },
+  {
+   "id": "8.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Recovery priorities: the Coastal Road reopened within 6 hours of stand-down, by Police; fuel deliveries to the Power Station restarted within 24 hours, by the Terminal Manager.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.6",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Recovery priorities have time targets and named owners, but the text does not link them to any facility continuity records.",
+    "gemini": "Prioritises services with recovery time targets and owners, but does not explicitly reference facility continuity records."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Recovery priorities: the Coastal Road reopened within 6 hours of stand-down, by Police; fuel deliveries to the Power Station restarted within 24 hours, by the Terminal Manager.",
+     "section_ref": "3.6",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      229,
+      404
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Recovery priorities: the Coastal Road reopened within 6 hours of stand-down, by Police; fuel deliveries to the Power Station restarted within 24 hours, by the Terminal Manager.",
+     "section_ref": "3.6",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      229,
+      404
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.6",
+    "C",
+    "8.1",
+    "1.2",
+    "7.3",
+    "6.2"
+   ]
+  },
+  {
+   "id": "8.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Civil Defence Incident Officer stands the response down when vapour readings stay below 1% of the lower explosive limit for 2 hours and the release is stopped.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.6",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Measurable criteria, a named deciding position and a demobilisation sequence (crews released in reverse order of arrival) are given. No post-event review with an owner and deadline is set.",
+    "gemini": "Measurable stand-down criteria, deciding position, and demobilisation sequence are stated."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The Civil Defence Incident Officer stands the response down when vapour readings stay below 1% of the lower explosive limit for 2 hours and the release is stopped.",
+     "section_ref": "3.6",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      162
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The Civil Defence Incident Officer stands the response down when vapour readings stay below 1% of the lower explosive limit for 2 hours and the release is stopped.",
+     "section_ref": "3.6",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      162
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.6",
+    "8.1",
+    "1.1",
+    "3.2",
+    "3.3",
+    "3.1"
+   ]
+  },
+  {
+   "id": "8.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "AST-0011 Al Sahil Power Station (fuel deliveries; facility plan PLN-PWR-005)",
+   "auto_fail_not_applied": false,
+   "section_ref": "C",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Facility plans are identified by ID (PLN-WTR-001, PLN-PWR-005), but the text does not say their versions or expiry dates were checked.",
+    "gemini": "Identifies referenced facility plans by ID, but does not check their version or expiry dates."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "AST-0011 Al Sahil Power Station (fuel deliveries; facility plan PLN-PWR-005)",
+     "section_ref": "C",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      138,
+      213
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "AST-0001 Al Sahil Desalination Plant (intake protection; facility plan PLN-WTR-001); AST-0011 Al Sahil Power Station (fuel deliveries; facility plan PLN-PWR-005).",
+     "section_ref": "C",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      53,
+      213
+     ]
+    }
+   },
+   "mapped_sections": [
+    "C",
+    "8.1",
+    "8.3",
+    "1.1",
+    "8.2",
+    "3.2"
+   ]
+  },
+  {
+   "id": "8.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Current scores checked against the facility score records on 10 November 2025.",
+   "auto_fail_not_applied": false,
+   "section_ref": "C",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Every relied-on facility is named and its score check is dated, but the plan does not say what it does if a score falls below its band threshold.",
+    "gemini": "Names relied-on facilities and includes a dated check of their current scores, but lacks fall-back actions if scores fall below threshold."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Current scores checked against the facility score records on 10 November 2025.",
+     "section_ref": "C",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      216,
+      293
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Current scores checked against the facility score records on 10 November 2025.",
+     "section_ref": "C",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      216,
+      293
+     ]
+    }
+   },
+   "mapped_sections": [
+    "C",
+    "8.1",
+    "3.5",
+    "1.2",
+    "7.1",
+    "8.3"
+   ]
+  },
+  {
+   "id": "9.1",
+   "score": 4,
+   "judge_scores": [
+    4,
+    4
+   ],
+   "quote": "The Terminal Manager may approve emergency spending up to AED 2 million under Financial Delegation FD-TRM-07 of the terminal operator",
+   "auto_fail_not_applied": false,
+   "section_ref": "6.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Names the authorising positions and limits (AED 2 million and AED 1 million) and cites the financial delegation and procurement regulation article.",
+    "gemini": "States authorising positions, spending limits, and cites Financial Delegation FD-TRM-07 and EMO procurement regulation Article 9."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "The Terminal Manager may approve emergency spending up to AED 2 million under Financial Delegation FD-TRM-07 of the terminal operator",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      133
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "The Terminal Manager may approve emergency spending up to AED 2 million under Financial Delegation FD-TRM-07 of the terminal operator;",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      133
+     ]
+    }
+   },
+   "mapped_sections": [
+    "6.1",
+    "8.1",
+    "1.3",
+    "8.2",
+    "3.2",
+    "4.1"
+   ]
+  },
+  {
+   "id": "9.2",
+   "score": 4,
+   "judge_scores": [
+    4,
+    4
+   ],
+   "quote": "mutual aid from neighbouring civil defence services under MAA-CD-2023-05, valid until 31 December 2027; clean-up contractor under SUP-TRM-2025-01, valid until 30 April 2027.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Both arrangements relied on are identified by agreement reference with expiry dates that are still in the future, so no automatic fail.",
+    "gemini": "Every relied-on agreement is identified by reference ID with current expiry dates stated."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "mutual aid from neighbouring civil defence services under MAA-CD-2023-05, valid until 31 December 2027; clean-up contractor under SUP-TRM-2025-01, valid until 30 April 2027.",
+     "section_ref": "6.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      51,
+      223
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "Agreements: mutual aid from neighbouring civil defence services under MAA-CD-2023-05, valid until 31 December 2027; clean-up contractor under SUP-TRM-2025-01, valid until 30 April 2027.",
+     "section_ref": "6.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      39,
+      223
+     ]
+    }
+   },
+   "mapped_sections": [
+    "6.2",
+    "3.5",
+    "8.1",
+    "7.1",
+    "1.1",
+    "C"
+   ]
+  },
+  {
+   "id": "9.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "keeps the decision log and the air-monitoring results in the city crisis information system for 10 years.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Lists the records, who keeps each, the system and a retention period; no templates or post-event audit of record-keeping are given.",
+    "gemini": "Lists records, responsible roles, system used, and 10-year retention period, but lacks template references or past audit details."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "keeps the decision log and the air-monitoring results in the city crisis information system for 10 years.",
+     "section_ref": "6.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      108,
+      212
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The Civil Defence Incident Officer keeps the scene log; the Emergency Operations Centre Information Manager keeps the decision log and the air-monitoring results in the city crisis information system for 10 years.",
+     "section_ref": "6.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      212
+     ]
+    }
+   },
+   "mapped_sections": [
+    "6.3",
+    "8.1",
+    "8.3",
+    "3.3",
+    "8.2",
+    "3.2"
+   ]
+  },
+  {
+   "id": "10.1",
+   "score": 4,
+   "judge_scores": [
+    4,
+    4
+   ],
+   "quote": "Plan owner: Terminal Manager, Coastal Fuel Terminal, who keeps the plan current and reports on it each year to the Emergency Management Office. The owner accepted ownership on 1 November 2025.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Position named, responsibility for keeping plan current stated, acceptance recorded with date.",
+    "gemini": "Names owner position with maintenance responsibilities, and records dated acceptance of ownership."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "Plan owner: Terminal Manager, Coastal Fuel Terminal, who keeps the plan current and reports on it each year to the Emergency Management Office. The owner accepted ownership on 1 November 2025.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      191
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "The owner accepted ownership on 1 November 2025.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      144,
+      191
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "8.3",
+    "8.2",
+    "1.2",
+    "1.3",
+    "1.1"
+   ]
+  },
+  {
+   "id": "10.2",
+   "score": 4,
+   "judge_scores": [
+    4,
+    4
+   ],
+   "quote": "This plan expires on 30 November 2027 and is reviewed after any Level 2 or Level 3 event, after each exercise, or after a change to the terminal layout.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Expiry date and triggers present, and the review log shows the last review on 3 November 2025, as scheduled.",
+    "gemini": "Sets expiry date and review triggers, and includes a review log showing the last scheduled review."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "This plan expires on 30 November 2027 and is reviewed after any Level 2 or Level 3 event, after each exercise, or after a change to the terminal layout.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      282,
+      433
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "The review log shows the last review on 3 November 2025, as scheduled.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      435,
+      504
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "8.3",
+    "6.2",
+    "1.1",
+    "1.3",
+    "3.1"
+   ]
+  },
+  {
+   "id": "10.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Versions: 1.0 (2021); 1.2 (2023); 1.3 (25 November 2025) updated after the off-site exercise of 14 May 2025.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Distribution by position in Annex D and a version history with dates and a change note for 1.3; no recipient acknowledgement recorded, and changes for earlier versions are not given.",
+    "gemini": "Distribution list by position and version table with dates/changes are present, but receipt acknowledgment is not recorded."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Versions: 1.0 (2021); 1.2 (2023); 1.3 (25 November 2025) updated after the off-site exercise of 14 May 2025.",
+     "section_ref": "8.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      40,
+      147
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Distribution by position is in Annex D. Versions: 1.0 (2021); 1.2 (2023); 1.3 (25 November 2025) updated after the off-site exercise of 14 May 2025.",
+     "section_ref": "8.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      147
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.2",
+    "8.1",
+    "D",
+    "3.2",
+    "7.1",
+    "5.1"
+   ]
+  },
+  {
+   "id": "10.4",
+   "score": 0,
+   "judge_scores": [
+    0,
+    0
+   ],
+   "quote": null,
+   "auto_fail_not_applied": false,
+   "section_ref": null,
+   "flags": [
+    "code check (bilingual): Only one language version exists"
+   ],
+   "source": "code",
+   "reasons": {
+    "claude": "Only the English text is supplied, so per the scoring note 10.4 scores 0.",
+    "gemini": "Only the English version is provided."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 0,
+     "quote": null,
+     "section_ref": null,
+     "status": "absent",
+     "repaired": false
+    },
+    "gemini": {
+     "score": 0,
+     "quote": null,
+     "section_ref": null,
+     "status": "absent",
+     "repaired": false
+    }
+   },
+   "mapped_sections": [
+    "8.2",
+    "7.3",
+    "8.1",
+    "5.1",
+    "7.1",
+    "7.2"
+   ]
+  },
+  {
+   "id": "10.5",
+   "score": 4,
+   "judge_scores": [
+    3,
+    4
+   ],
+   "quote": "An on-site drill each quarter for the terminal response team, and an off-site exercise each May with Civil Defence, Police, the Health Authority and the Emergency Operations Centre Manager.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Exercise types, frequency and participating positions are given; findings and actions from the last exercise are not set out in the training section.",
+    "gemini": "Gives exercise frequency and participating positions, and references findings and actions taken from the May 2025 exercise."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "An on-site drill each quarter for the terminal response team, and an off-site exercise each May with Civil Defence, Police, the Health Authority and the Emergency Operations Centre Manager.",
+     "section_ref": "8.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      188
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "An on-site drill each quarter for the terminal response team, and an off-site exercise each May with Civil Defence, Police, the Health Authority and the Emergency Operations Centre Manager.",
+     "section_ref": "8.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      188
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.3",
+    "8.1",
+    "1.1",
+    "3.3",
+    "3.2",
+    "1.2"
+   ]
+  }
+ ],
+ "domain_scores": {
+  "1": 80.0,
+  "2": 87.5,
+  "3": 75.0,
+  "4": 85.0,
+  "5": 87.5,
+  "6": 85.0,
+  "7": 75.0,
+  "8": 75.0,
+  "9": 91.67,
+  "10": 75.0
+ },
+ "total": 81.83,
+ "automatic_fails": [],
+ "facility_flags": [],
+ "verdict_proposed": "Pass",
+ "conditions": [
+  {
+   "criterion": "3.4",
+   "text": "State, for each level, the channel, the recipients and the time limit for notification",
+   "text_ar": "تحديد القناة والجهات المستلمة والمهلة الزمنية للإبلاغ لكل مستوى",
+   "owner": null,
+   "due": null
+  },
+  {
+   "criterion": "10.4",
+   "text": "Make the Arabic and English versions agree in every number, trigger and responsibility",
+   "text_ar": "توحيد النسختين العربية والإنجليزية في كل رقم ومحفز ومسؤولية",
+   "owner": null,
+   "due": null
+  }
+ ],
+ "untested_assumptions": [
+  "Tank overfill protection stops filling within 2 minutes of a high-level alarm",
+  "The terminal foam stock covers the largest tank fire for 60 minutes",
+  "Vapour drifts inland with the afternoon sea breeze",
+  "Booms can be laid across the terminal outfall within 45 minutes",
+  "The release occurs at the terminal"
+ ],
+ "review": {
+  "reviewer": null,
+  "verdict_final": null,
+  "overrides": []
+ },
+ "computed_at": "2026-11-14T05:08:42+04:00",
+ "plan_language_judged": "en",
+ "languages_supplied": [
+  "en"
+ ],
+ "drafted_by_model": null,
+ "weight_scored_4_pct": 32.73,
+ "domain_contributions": {
+  "1": 6.4,
+  "2": 8.75,
+  "3": 9.0,
+  "4": 11.9,
+  "5": 12.25,
+  "6": 10.2,
+  "7": 9.0,
+  "8": 6.0,
+  "9": 4.58,
+  "10": 3.75
+ },
+ "plan_flags": [
+  "total 81.83 is within 3 points of 80"
+ ],
+ "panel_notes": [],
+ "context": {
+  "registered_hazard": "fuel",
+  "hazard_forecastable": false,
+  "relies_on_outside_help": true
+ },
+ "relied_on_facilities": [
+  {
+   "asset_id": "AST-0010",
+   "name_en": "Coastal Fuel Terminal",
+   "name_ar": "محطة الوقود الساحلية",
+   "known": true,
+   "score": 60,
+   "band": "High",
+   "confidence": "B",
+   "computed_at": "2026-09-10T08:00:00+04:00",
+   "reliance": "high",
+   "named_in_plan": true
+  },
+  {
+   "asset_id": "AST-0011",
+   "name_en": "Al Sahil Power Station",
+   "name_ar": "محطة الساحل لتوليد الكهرباء",
+   "known": true,
+   "score": 78,
+   "band": "High",
+   "confidence": "B",
+   "computed_at": "2026-09-10T08:00:00+04:00",
+   "reliance": "low",
+   "named_in_plan": true
+  }
+ ],
+ "facility_flag_details": [],
+ "facility_notes": [],
+ "resource_flags": [],
+ "code_checks": [
+  {
+   "criterion": "10.4",
+   "check": "bilingual",
+   "message": "Only one language version exists",
+   "score": 0,
+   "max_score": null,
+   "min_score": null,
+   "auto_fail": false,
+   "section_ref": null,
+   "quote": null
+  }
+ ],
+ "trace": {
+  "prompt_version": "pda-judge-v1.3",
+  "config": "default.toml",
+  "plan_files": {
+   "en": "/Users/sulaimanabuqamar/Documents/Competitions & Clubs/ADCMC AI Challenge/plan-desk/data/starter_pack/gold/plans/PLN-CHM-012.en.json"
+  },
+  "calls": [
+   {
+    "judge": "claude",
+    "purpose": "score 4.1,4.2,4.3,4.4,4.5",
+    "cache_key": "a40884de2808cb14f77b0edbe49786e2aa932a5033dbd751a9b427fcf6cf191b",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-14T05:07:19+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 5.1,5.2,5.3,5.4",
+    "cache_key": "013fc8d6743f4e107dbfe3ea62f9e4ba25f4eaf1912847836dbb4db7abca4c30",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-14T05:07:17+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 2.1,2.2,2.3,2.4",
+    "cache_key": "d4fbb0b6ce738051b743de63217bbbd730f04312612aee9bab426a97288552d8",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-14T05:07:13+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 1.1,1.2,1.3,1.4,1.5",
+    "cache_key": "022ea757f3eec0c0af9b546488e98213f26c2dcf06ddf489b417edeaf6d25939",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-14T05:07:12+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 3.1,3.2,3.3,3.4,3.5",
+    "cache_key": "f4f6e49300a5f40faa484150779d9721fa92ed59330e65b2b5110fa71e3b4b44",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-14T05:07:14+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 6.1,6.2,6.3,6.4,6.5",
+    "cache_key": "8e6d2d578a5a5b173fd5a4c6bca7ec7a534f8c080db62a2fae1261e9b1cd1779",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-14T05:07:17+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 9.1,9.2,9.3",
+    "cache_key": "bec033192e1ddfe9f66864fa959adb3e25a079dcae5576c0c34c9d0232f253a9",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-14T05:07:24+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 10.1,10.2,10.3,10.4,10.5",
+    "cache_key": "14675afde11e6cb721d37d6d97a87a7ef483be4db09b2c630aaffe481f2d5d0d",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-14T05:07:21+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 8.1,8.2,8.3,8.4",
+    "cache_key": "0adc2e3412778e6e2db48404424851ca3488cb2f21f3f394d1ce290b705b53a1",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-14T05:07:23+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 7.1,7.2,7.3,7.4",
+    "cache_key": "76e43d8c565b997de961eb738aef6c3ee359c91f565f69070cae2c2d5092acee",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-14T05:07:17+0400"
+   },
+   {
+    "judge": "gemini",
+    "purpose": "score 1.1,1.2,1.3,1.4,1.5,2.1,2.2,2.3,2.4,3.1,3.2,3.3,3.4,3.5,4.1,4.2,4.3,4.4,4.5,5.1,5.2,5.3,5.4,6.1,6.2,6.3,6.4,6.5,7.1,7.2,7.3,7.4,8.1,8.2,8.3,8.4,9.1,9.2,9.3,10.1,10.2,10.3,10.4,10.5",
+    "cache_key": "0e7453f326d2fb954397d6c5cbb1120d483de82b3762cfff73248f7c3ef44015",
+    "cached": true,
+    "model": "gemini-3.5-flash",
+    "created_at": "2026-11-14T05:08:42+0400"
+   }
+  ],
+  "log": [
+   "context: hazard_forecastable inferred = False",
+   "context: relies_on_outside_help inferred = True (mutual aid/suppliers found: True)"
+  ]
+ }
+}

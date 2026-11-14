@@ -1,0 +1,2461 @@
+{
+ "plan_id": "PLN-EPI-016",
+ "plan_version": "1.0",
+ "rubric_version": "1.0",
+ "run_id": "RA-PLN-EPI-016-f78e2bc747",
+ "judges": [
+  {
+   "model": "gemini-3.5-flash",
+   "family": "B",
+   "local": false,
+   "name": "gemini"
+  },
+  {
+   "model": "qwen2.5:7b-instruct",
+   "family": "C",
+   "local": true,
+   "name": "local-qwen"
+  }
+ ],
+ "criteria": [
+  {
+   "id": "1.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "This plan is issued under Public Health Regulation No. 6 of 2020, Article 21 (public health warnings) and Article 25 (vector control on private property), held by the Health Authority.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Names governing regulation with number, year, articles, and holding authority, but lacks a dated legal review.",
+    "local-qwen": "cites specific articles and the holding entity"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "This plan is issued under Public Health Regulation No. 6 of 2020, Article 21 (public health warnings) and Article 25 (vector control on private property), held by the Health Authority.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      183
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "This plan is issued under Public Health Regulation No. 6 of 2020, Article 21 (public health warnings) and Article 25 (vector control on private property), held by the Health Authority.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      183
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.3",
+    "8.1",
+    "1.1",
+    "1.2",
+    "3.5",
+    "8.2"
+   ]
+  },
+  {
+   "id": "1.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Binding standards: the national emergency management standard, 2024 edition, for all entities; and the national vector control standard, 2021 edition, for the Municipality and the Health Authority.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Names each standard, its edition, and the bound entities, but lacks compliance audits.",
+    "local-qwen": "names each standard, its edition, and the entities it binds"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "Binding standards: the national emergency management standard, 2024 edition, for all entities; and the national vector control standard, 2021 edition, for the Municipality and the Health Authority.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      185,
+      381
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Binding standards: the national emergency management standard, 2024 edition, for all entities; and the national vector control standard, 2021 edition, for the Municipality and the Health Authority.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      185,
+      381
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.3",
+    "1.1",
+    "3.2",
+    "8.1",
+    "8.2",
+    "7.2"
+   ]
+  },
+  {
+   "id": "1.3",
+   "score": 3,
+   "judge_scores": [
+    2,
+    3
+   ],
+   "quote": "On activation, vector control powers are used by the outbreak team.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Names vector control powers and activation context, but assigns them to a team rather than a specific position and lacks a signed delegation instrument.",
+    "local-qwen": "lists the delegated power and the recipient"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 2,
+     "quote": "On activation, vector control powers are used by the outbreak team.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      383,
+      449
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "On activation, vector control powers are used by the outbreak team.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      383,
+      449
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.3",
+    "8.1",
+    "1.1",
+    "8.2",
+    "1.2",
+    "7.2"
+   ]
+  },
+  {
+   "id": "1.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Hazard: locally transmitted dengue. Area: the whole municipal area of 410 km², with priority on Districts 9 to 12. Population: about 1,000,000 residents. Time frame: from the first rain warning until 8 weeks after the last local case.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "States hazard, area, population, and time frame, with area and population quantified, but not sourced to a cited census or map.",
+    "local-qwen": "states all four elements with quantified area and population"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "Hazard: locally transmitted dengue. Area: the whole municipal area of 410 km², with priority on Districts 9 to 12. Population: about 1,000,000 residents. Time frame: from the first rain warning until 8 weeks after the last local case.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      233
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Hazard: locally transmitted dengue. Area: the whole municipal area of 410 km², with priority on Districts 9 to 12. Population: about 1,000,000 residents. Time frame: from the first rain warning until 8 weeks after the last local case.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      233
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.2",
+    "3.4",
+    "7.2",
+    "7.1",
+    "8.2",
+    "3.5"
+   ]
+  },
+  {
+   "id": "1.5",
+   "score": 3,
+   "judge_scores": [
+    3,
+    2
+   ],
+   "quote": "Cases begin to appear 2 to 3 weeks after heavy rain. The Municipality has enough spraying capacity for the priority districts. Laboratory capacity is sufficient.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.4",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Lists explicit planning assumptions with testable figures/conditions, but none are marked as tested or untested.",
+    "local-qwen": "states some assumptions in general terms"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "Cases begin to appear 2 to 3 weeks after heavy rain. The Municipality has enough spraying capacity for the priority districts. Laboratory capacity is sufficient.",
+     "section_ref": "1.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      160
+     ]
+    },
+    "local-qwen": {
+     "score": 2,
+     "quote": "Cases begin to appear 2 to 3 weeks after heavy rain. The Municipality has enough spraying capacity for the priority districts. Laboratory capacity is sufficient.",
+     "section_ref": "1.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      160
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.4",
+    "8.2",
+    "B",
+    "8.1",
+    "3.5",
+    "7.2"
+   ]
+  },
+  {
+   "id": "2.1",
+   "score": 4,
+   "judge_scores": [
+    4,
+    3
+   ],
+   "quote": "It answers the registered risk of a dengue outbreak with more than 50 confirmed cases in 2 weeks following rainfall, rated Medium.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Answers registered risk RSK-EPI-016 and matches its specific scenario conditions.",
+    "local-qwen": "Matches the registered risk and its conditions."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 4,
+     "quote": "It answers the registered risk of a dengue outbreak with more than 50 confirmed cases in 2 weeks following rainfall, rated Medium.",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      155,
+      284
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "It answers the registered risk of a dengue outbreak with more than 50 confirmed cases in 2 weeks following rainfall, rated Medium.",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      155,
+      284
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.1",
+    "1.2",
+    "1.3",
+    "8.1",
+    "8.2",
+    "1.4"
+   ]
+  },
+  {
+   "id": "2.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The outbreak develops through a breeding period after rain, a rise in cases and a decline.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Describes the progression through phases with durations and transition points defined across sections 3.3 to 3.5, but without past exercise/event timing citations.",
+    "local-qwen": "Describes phases with transitions."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "The outbreak develops through a breeding period after rain, a rise in cases and a decline.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      235,
+      324
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "The outbreak develops through a breeding period after rain, a rise in cases and a decline.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      235,
+      324
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.5",
+    "8.2",
+    "3.4",
+    "1.2",
+    "1.1",
+    "3.2"
+   ]
+  },
+  {
+   "id": "2.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The tolerable impact is fewer than 200 confirmed cases in any 4-week period, and the plan's targets are set from this limit.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "States the Medium risk rating and sets tolerable impact targets, but does not cite a dated risk assessment.",
+    "local-qwen": "States the tolerable impact and its link to targets."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "The tolerable impact is fewer than 200 confirmed cases in any 4-week period, and the plan's targets are set from this limit.",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      286,
+      409
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "The tolerable impact is fewer than 200 confirmed cases in any 4-week period, and the plan's targets are set from this limit.",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      286,
+      409
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.1",
+    "7.2",
+    "1.4",
+    "1.3",
+    "5.2",
+    "3.2"
+   ]
+  },
+  {
+   "id": "2.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Knock-on hazards: pressure on hospital emergency departments, handled by the Medical Directors of both hospitals through their surge measures; and shortage of blood platelets, handled by the Blood Bank Manager through donor appeals.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Identifies knock-on hazards and assigns clear actions and position owners to each, without citing a formal dependency analysis.",
+    "local-qwen": "describes actions and owner for a knock-on hazard"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "Knock-on hazards: pressure on hospital emergency departments, handled by the Medical Directors of both hospitals through their surge measures; and shortage of blood platelets, handled by the Blood Bank Manager through donor appeals.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      326,
+      557
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "handled by the Blood Bank Manager through donor appeals.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": true,
+     "span": [
+      502,
+      557
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.2",
+    "1.1",
+    "8.1",
+    "3.2",
+    "8.2",
+    "1.4"
+   ]
+  },
+  {
+   "id": "3.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Level 1 starts mosquito surveillance; Level 2 starts spraying and case finding; Level 3 opens the Emergency Operations Centre.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Defines activation levels and what actions/facilities each activates, but does not reference alignment with a city common scale.",
+    "local-qwen": "Defined with what each activates"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "Level 1 starts mosquito surveillance; Level 2 starts spraying and case finding; Level 3 opens the Emergency Operations Centre.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      422,
+      547
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Level 1 (Watch) is declared by the Communicable Disease Duty Officer when more than 30 mm of rain falls in 24 hours between October and April. Level 2 (Outbreak) is declared by the Director of Communicable Disease Control when 10 or more locally acquired cases are confirmed in 2 weeks. Level 3 (Major Outbreak) is declared by the Director General of the Health Authority when more than 50 cases are confirmed in 2 weeks.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      420
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.2",
+    "3.1",
+    "8.1",
+    "1.1",
+    "3.3",
+    "8.2"
+   ]
+  },
+  {
+   "id": "3.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Level 1 (Watch) is declared by the Communicable Disease Duty Officer when more than 30 mm of rain falls in 24 hours between October and April.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Defines quantified triggers for every activation level, but without citing validation from a past exercise or event.",
+    "local-qwen": "Every level has a trigger, quantified wherever the condition is measurable"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "Level 1 (Watch) is declared by the Communicable Disease Duty Officer when more than 30 mm of rain falls in 24 hours between October and April.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      141
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "The Communicable Disease Duty Officer sends each declaration within 3 hours through the disease notification system and by email: Level 1 to the Municipality; Level 2 also to both hospitals; Level 3 also to the Emergency Management Office.",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      238
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "3.5",
+    "3.4",
+    "8.1",
+    "8.2",
+    "7.2"
+   ]
+  },
+  {
+   "id": "3.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Level 1 (Watch) is declared by the Communicable Disease Duty Officer when more than 30 mm of rain falls in 24 hours between October and April. Level 2 (Outbreak) is declared by the Director of Communicable Disease Control when 10 or more locally acquired cases are confirmed in 2 weeks. Level 3 (Major Outbreak) is declared by the Director General of the Health Authority when more than 50 cases are confirmed in 2 weeks.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Names a declaring position for every level, but does not name alternates for all declaring positions.",
+    "local-qwen": "A declaring position is named for every level"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "Level 1 (Watch) is declared by the Communicable Disease Duty Officer when more than 30 mm of rain falls in 24 hours between October and April. Level 2 (Outbreak) is declared by the Director of Communicable Disease Control when 10 or more locally acquired cases are confirmed in 2 weeks. Level 3 (Major Outbreak) is declared by the Director General of the Health Authority when more than 50 cases are confirmed in 2 weeks.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      420
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Level 1 (Watch) is declared by the Communicable Disease Duty Officer when more than 30 mm of rain falls in 24 hours between October and April. Level 2 (Outbreak) is declared by the Director of Communicable Disease Control when 10 or more locally acquired cases are confirmed in 2 weeks. Level 3 (Major Outbreak) is declared by the Director General of the Health Authority when more than 50 cases are confirmed in 2 weeks.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      420
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "8.2",
+    "3.4",
+    "3.2",
+    "3.5",
+    "8.1"
+   ]
+  },
+  {
+   "id": "3.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Communicable Disease Duty Officer sends each declaration within 3 hours through the disease notification system and by email: Level 1 to the Municipality; Level 2 also to both hospitals; Level 3 also to the Emergency Management Office.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Defines channels, recipients, and time limits for notification per level, but does not cite an exercise test result.",
+    "local-qwen": "For each level, states the channel, the recipients and the time limit for notification"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "The Communicable Disease Duty Officer sends each declaration within 3 hours through the disease notification system and by email: Level 1 to the Municipality; Level 2 also to both hospitals; Level 3 also to the Emergency Management Office.",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      238
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "The Communicable Disease Duty Officer sends each declaration within 3 hours through the disease notification system and by email: Level 1 to the Municipality; Level 2 also to both hospitals; Level 3 also to the Emergency Management Office.",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      238
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.2",
+    "7.1",
+    "3.4",
+    "8.2",
+    "1.1",
+    "3.5"
+   ]
+  },
+  {
+   "id": "3.5",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "The national emergency authority is informed if the outbreak grows beyond the city's capacity.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Mentions national escalation and notified party, but the threshold ('grows beyond the city's capacity') is qualitative and not measurable.",
+    "local-qwen": "A threshold is described, but it is not measurable or the escalating position and notified party are not named"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 2,
+     "quote": "The national emergency authority is informed if the outbreak grows beyond the city's capacity.",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      240,
+      333
+     ]
+    },
+    "local-qwen": {
+     "score": 2,
+     "quote": "The national emergency authority is informed if the outbreak grows beyond the city's capacity.",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      240,
+      333
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.2",
+    "3.4",
+    "3.5",
+    "1.3",
+    "5.2",
+    "3.1"
+   ]
+  },
+  {
+   "id": "4.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Al Sahil Health Authority leads this plan; the Director of Communicable Disease Control exercises the lead from Level 2.",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Names the lead entity and the position that exercises lead responsibility, without citing a legal instrument or signed mandate.",
+    "local-qwen": "Names the lead entity and its role."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "Al Sahil Health Authority leads this plan; the Director of Communicable Disease Control exercises the lead from Level 2.",
+     "section_ref": "4.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      119
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Al Sahil Health Authority leads this plan; the Director of Communicable Disease Control exercises the lead from Level 2.",
+     "section_ref": "4.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      119
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4.1",
+    "8.2",
+    "7.2",
+    "8.1",
+    "1.1",
+    "7.1"
+   ]
+  },
+  {
+   "id": "4.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Al Sahil Municipality: standing-water treatment within 48 hours of Level 1 and spraying within 48 hours of each case notification. Both hospitals: daily reports of suspected cases and treatment of severe cases.",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Assigns specific tasks with timings/outputs to every support entity, without citing written confirmation from each.",
+    "local-qwen": "Names support entities and their tasks."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "Al Sahil Municipality: standing-water treatment within 48 hours of Level 1 and spraying within 48 hours of each case notification. Both hospitals: daily reports of suspected cases and treatment of severe cases.",
+     "section_ref": "4.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      209
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Al Sahil Municipality: standing-water treatment within 48 hours of Level 1 and spraying within 48 hours of each case notification. Both hospitals: daily reports of suspected cases and treatment of severe cases. Emergency Management Office: Emergency Operations Centre at Level 3. Blood Bank: donor appeals from Level 3.",
+     "section_ref": "4.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      318
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4.2",
+    "7.2",
+    "7.1",
+    "3.1",
+    "8.2",
+    "3.5"
+   ]
+  },
+  {
+   "id": "4.3",
+   "score": 3,
+   "judge_scores": [
+    2,
+    3
+   ],
+   "quote": "Communicable Disease Duty Officer (deputy: Senior Epidemiologist); Director of Communicable Disease Control (deputy: Deputy Director); Municipality Vector Control Manager (deputy: Vector Control Supervisor); District Health Officers (deputy: District Nursing Lead); Blood Bank Manager (deputy: Senior Blood Bank Scientist).",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Assigns several roles to specific positions, but assigns hospital tasks to organisations ('the hospitals') rather than specific positions.",
+    "local-qwen": "Assigns each role to a position."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 2,
+     "quote": "Hospital tasks are carried out by the hospitals.",
+     "section_ref": "4.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      324,
+      371
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Communicable Disease Duty Officer (deputy: Senior Epidemiologist); Director of Communicable Disease Control (deputy: Deputy Director); Municipality Vector Control Manager (deputy: Vector Control Supervisor); District Health Officers (deputy: District Nursing Lead); Blood Bank Manager (deputy: Senior Blood Bank Scientist).",
+     "section_ref": "4.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      321
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.2",
+    "4.3",
+    "7.1",
+    "3.4",
+    "7.2",
+    "3.5"
+   ]
+  },
+  {
+   "id": "4.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Communicable Disease Duty Officer (deputy: Senior Epidemiologist); Director of Communicable Disease Control (deputy: Deputy Director); Municipality Vector Control Manager (deputy: Vector Control Supervisor); District Health Officers (deputy: District Nursing Lead); Blood Bank Manager (deputy: Senior Blood Bank Scientist).",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Names a deputy position for every key position listed in the plan, but lacks secondary alternates or on-call rosters.",
+    "local-qwen": "Names a deputy for each key position."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "Communicable Disease Duty Officer (deputy: Senior Epidemiologist); Director of Communicable Disease Control (deputy: Deputy Director); Municipality Vector Control Manager (deputy: Vector Control Supervisor); District Health Officers (deputy: District Nursing Lead); Blood Bank Manager (deputy: Senior Blood Bank Scientist).",
+     "section_ref": "4.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      321
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "The Director of Communicable Disease Control commits Health Authority teams and laboratory capacity. The Vector Control Manager commits spraying teams and insecticide stock up to the limit in Section 6.1.",
+     "section_ref": "4.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      203
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.2",
+    "7.2",
+    "4.3",
+    "8.1",
+    "3.4",
+    "1.1"
+   ]
+  },
+  {
+   "id": "4.5",
+   "score": 3,
+   "judge_scores": [
+    3,
+    2
+   ],
+   "quote": "The Director of Communicable Disease Control commits Health Authority teams and laboratory capacity. The Vector Control Manager commits spraying teams and insecticide stock up to the limit in Section 6.1.",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.4",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Specifies resource commitment authority by position, resource type, and financial/capacity limits, without citing a signed delegation.",
+    "local-qwen": "States who may commit which resources, but not all resources are covered."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "The Director of Communicable Disease Control commits Health Authority teams and laboratory capacity. The Vector Control Manager commits spraying teams and insecticide stock up to the limit in Section 6.1.",
+     "section_ref": "4.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      203
+     ]
+    },
+    "local-qwen": {
+     "score": 2,
+     "quote": "The Vector Control Manager commits spraying teams and insecticide stock up to the limit in Section 6.1.",
+     "section_ref": "4.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      101,
+      203
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4.4",
+    "8.1",
+    "8.2",
+    "1.1",
+    "7.2",
+    "6.2"
+   ]
+  },
+  {
+   "id": "5.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Spraying teams: need 16, available 10 (RES-0498). Mosquito traps: 400 (RES-0497). Test kits: need 5,000, available 3,000 (RES-0499).",
+   "auto_fail_not_applied": false,
+   "section_ref": "B",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Links most resource claims to valid existing inventory records, though insecticide stock is cited without an ID.",
+    "local-qwen": "Links most resources to inventory records that exist."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "Spraying teams: need 16, available 10 (RES-0498). Mosquito traps: 400 (RES-0497). Test kits: need 5,000, available 3,000 (RES-0499).",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      130
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Insecticide is supplied under agreement SUP-MUN-2024-12. Additional laboratory testing is provided by Gulf Diagnostic Laboratories under agreement SUP-HLT-2025-07.",
+     "section_ref": "6.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      162
+     ]
+    }
+   },
+   "mapped_sections": [
+    "6.3",
+    "B",
+    "5.2",
+    "C",
+    "1.3",
+    "3.3"
+   ]
+  },
+  {
+   "id": "5.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Spraying teams: need 16, available 10 (RES-0498). Mosquito traps: 400 (RES-0497). Test kits: need 5,000, available 3,000 (RES-0499).",
+   "auto_fail_not_applied": false,
+   "section_ref": "B",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "States needed and available quantities matching inventory, but does not state a dated verification within the last 6 months in the plan text.",
+    "local-qwen": "Honest declaration of ideal, available and missing resources."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "Spraying teams: need 16, available 10 (RES-0498). Mosquito traps: 400 (RES-0497). Test kits: need 5,000, available 3,000 (RES-0499).",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      130
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Insecticide is supplied under agreement SUP-MUN-2024-12. Additional laboratory testing is provided by Gulf Diagnostic Laboratories under agreement SUP-HLT-2025-07.",
+     "section_ref": "6.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      162
+     ]
+    }
+   },
+   "mapped_sections": [
+    "B",
+    "6.2",
+    "6.1",
+    "4.4",
+    "2",
+    "4.2"
+   ]
+  },
+  {
+   "id": "5.3",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "Spraying teams: need 16, available 10 (RES-0498). Mosquito traps: 400 (RES-0497). Test kits: need 5,000, available 3,000 (RES-0499).",
+   "auto_fail_not_applied": false,
+   "section_ref": "B",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Computes shortfalls by resource type, but does not break them down by place or time window.",
+    "local-qwen": "Computes the shortfall by resource type and time window, but not by place."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 2,
+     "quote": "Spraying teams: need 16, available 10 (RES-0498). Mosquito traps: 400 (RES-0497). Test kits: need 5,000, available 3,000 (RES-0499).",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      130
+     ]
+    },
+    "local-qwen": {
+     "score": 2,
+     "quote": "If cases continue beyond 4 weeks, the Director of Communicable Disease Control extends spraying to all districts and the Blood Bank Manager runs donor appeals each week.",
+     "section_ref": "3.5",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      168
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.2",
+    "8.2",
+    "6.2",
+    "5.1",
+    "1.1",
+    "3.1"
+   ]
+  },
+  {
+   "id": "5.4",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "More test kits can be bought through the laboratory agreement, and extra spraying teams can be drawn from Municipality cleansing staff.",
+   "auto_fail_not_applied": false,
+   "section_ref": "B",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Describes methods to close shortfalls, but lacks designated owner positions and target dates for completion.",
+    "local-qwen": "Describes how shortfalls might be closed, without an owner or a date."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 2,
+     "quote": "More test kits can be bought through the laboratory agreement, and extra spraying teams can be drawn from Municipality cleansing staff.",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      133,
+      267
+     ]
+    },
+    "local-qwen": {
+     "score": 2,
+     "quote": "The Director of Communicable Disease Control stands the response down when no local case has been confirmed for 4 weeks.",
+     "section_ref": "3.5",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      170,
+      289
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "8.2",
+    "1.1",
+    "7.2",
+    "6.2",
+    "3.5"
+   ]
+  },
+  {
+   "id": "6.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "From Level 2 the Director of Communicable Disease Control chairs a weekly outbreak meeting with the Vector Control Manager, the hospital infection control leads and the District Health Officers.",
+   "auto_fail_not_applied": false,
+   "section_ref": "5.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Defines the coordination point, participating positions, chair, and meeting frequency, but does not reference terms of reference or exercise findings.",
+    "local-qwen": "Names each coordination point, who attends (by position) and the meeting rhythm."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "From Level 2 the Director of Communicable Disease Control chairs a weekly outbreak meeting with the Vector Control Manager, the hospital infection control leads and the District Health Officers.",
+     "section_ref": "5.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      193
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "From Level 2 the Director of Communicable Disease Control chairs a weekly outbreak meeting with the Vector Control Manager, the hospital infection control leads and the District Health Officers.",
+     "section_ref": "5.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      193
+     ]
+    }
+   },
+   "mapped_sections": [
+    "5.1",
+    "8.2",
+    "3.1",
+    "8.1",
+    "4.2",
+    "7.2"
+   ]
+  },
+  {
+   "id": "6.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Hospitals report suspected cases to the Communicable Disease Duty Officer by 10:00 each day through the disease notification system; the Director of Communicable Disease Control sends a weekly report to all entities. Backup is email.",
+   "auto_fail_not_applied": false,
+   "section_ref": "7.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Details reporting lines, report types, frequencies, and primary/backup channels, but backup channels are not cited as tested in an exercise.",
+    "local-qwen": "Reporting lines, report types, frequencies and primary and backup channels are stated."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "Hospitals report suspected cases to the Communicable Disease Duty Officer by 10:00 each day through the disease notification system; the Director of Communicable Disease Control sends a weekly report to all entities. Backup is email.",
+     "section_ref": "7.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      232
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Hospitals report suspected cases to the Communicable Disease Duty Officer by 10:00 each day through the disease notification system; the Director of Communicable Disease Control sends a weekly report to all entities. Backup is email.",
+     "section_ref": "7.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      232
+     ]
+    }
+   },
+   "mapped_sections": [
+    "7.1",
+    "1.1",
+    "7.2",
+    "5.2",
+    "8.2",
+    "3.3"
+   ]
+  },
+  {
+   "id": "6.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Health Authority Head of Communications drafts messages and the Director of Communicable Disease Control approves them. Messages go out at Level 1 and Level 2 by social media, radio and SMS:",
+   "auto_fail_not_applied": false,
+   "section_ref": "7.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Specifies triggers, channels, approving position, and pre-scripted lines, without citing public or exercise testing.",
+    "local-qwen": "describes warning channels, approving position, and pre-scripted media lines"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "The Health Authority Head of Communications drafts messages and the Director of Communicable Disease Control approves them. Messages go out at Level 1 and Level 2 by social media, radio and SMS:",
+     "section_ref": "7.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      193
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "The Health Authority Head of Communications drafts messages and the Director of Communicable Disease Control approves them.",
+     "section_ref": "7.2",
+     "status": "verified",
+     "repaired": true,
+     "span": [
+      0,
+      122
+     ]
+    }
+   },
+   "mapped_sections": [
+    "7.2",
+    "8.2",
+    "1.1",
+    "1.3",
+    "3.1",
+    "7.3"
+   ]
+  },
+  {
+   "id": "6.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "From Level 2 the District Health Officers visit workers' accommodation and the care homes in Districts 9 to 12 each week, and the Health Authority Head of Communications issues messages in Arabic, English, Urdu, Hindi and Bengali.",
+   "auto_fail_not_applied": false,
+   "section_ref": "7.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Names specific vulnerable groups, languages, delivery mechanisms, and responsible positions, but does not cite registers or message files.",
+    "local-qwen": "Named groups and languages, how each is reached, and who is responsible."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "From Level 2 the District Health Officers visit workers' accommodation and the care homes in Districts 9 to 12 each week, and the Health Authority Head of Communications issues messages in Arabic, English, Urdu, Hindi and Bengali.",
+     "section_ref": "7.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      229
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "From Level 2 the District Health Officers visit workers' accommodation and the care homes in Districts 9 to 12 each week, and the Health Authority Head of Communications issues messages in Arabic, English, Urdu, Hindi and Bengali.",
+     "section_ref": "7.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      229
+     ]
+    }
+   },
+   "mapped_sections": [
+    "7.3",
+    "8.2",
+    "7.2",
+    "8.1",
+    "1.1",
+    "3.4"
+   ]
+  },
+  {
+   "id": "6.5",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Health Authority liaison officer sends a weekly situation report to the national emergency authority duty desk from Level 2.",
+   "auto_fail_not_applied": false,
+   "section_ref": "5.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Defines liaison position, national contact point, and reporting rhythm, but does not reference a written agreement.",
+    "local-qwen": "Names the liaison position, the national contact point and the reporting rhythm."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "The Health Authority liaison officer sends a weekly situation report to the national emergency authority duty desk from Level 2.",
+     "section_ref": "5.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      127
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "The Health Authority liaison officer sends a weekly situation report to the national emergency authority duty desk from Level 2.",
+     "section_ref": "5.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      127
+     ]
+    }
+   },
+   "mapped_sections": [
+    "5.2",
+    "3.2",
+    "8.2",
+    "A",
+    "1.3",
+    "3.4"
+   ]
+  },
+  {
+   "id": "7.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Within 48 hours of Level 1 the Municipality Vector Control Manager inspects and treats standing water in Districts 9 to 12 and sets mosquito traps (RES-0497). Within 72 hours the Health Authority Head of Communications issues advice on removing standing water around homes.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Establishes pre-impact actions with assigned position owners and lead times tied to Level 1 declaration, but lead times are not validated by past exercise/event.",
+    "local-qwen": "pre-impact actions with owners and lead times"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "Within 48 hours of Level 1 the Municipality Vector Control Manager inspects and treats standing water in Districts 9 to 12 and sets mosquito traps (RES-0497). Within 72 hours the Health Authority Head of Communications issues advice on removing standing water around homes.",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      272
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Within 48 hours of Level 1 the Municipality Vector Control Manager inspects and treats standing water in Districts 9 to 12 and sets mosquito traps (RES-0497).",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      156
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.3",
+    "8.2",
+    "3.1",
+    "7.2",
+    "1.1",
+    "B"
+   ]
+  },
+  {
+   "id": "7.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "If cases continue beyond 4 weeks, the Director of Communicable Disease Control extends spraying to all districts and the Blood Bank Manager runs donor appeals each week.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.5",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Provides actions and owners for all phases including a protracted phase (>4 weeks), without citing exercise testing.",
+    "local-qwen": "actions for every phase with owners"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "If cases continue beyond 4 weeks, the Director of Communicable Disease Control extends spraying to all districts and the Blood Bank Manager runs donor appeals each week.",
+     "section_ref": "3.5",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      168
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "The Health Authority Head of Communications drafts messages and the Director of Communicable Disease Control approves them.",
+     "section_ref": "7.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      122
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.5",
+    "3.4",
+    "8.2",
+    "3.3",
+    "7.2",
+    "1.4"
+   ]
+  },
+  {
+   "id": "7.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Decision point: the Director of Communicable Disease Control recommends Level 3 to the Director General when weekly cases rise for 2 weeks in a row.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.4",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Defines decision points with deciders and criteria, and hand-offs naming both parties, without citing exercise rehearsal.",
+    "local-qwen": "marks decision points and hand-offs between entities"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "Decision point: the Director of Communicable Disease Control recommends Level 3 to the Director General when weekly cases rise for 2 weeks in a row.",
+     "section_ref": "3.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      155,
+      302
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "From Level 2 the Director of Communicable Disease Control chairs a weekly outbreak meeting with the Vector Control Manager, the hospital infection control leads and the District Health Officers.",
+     "section_ref": "5.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      193
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.4",
+    "8.2",
+    "4.2",
+    "3.1",
+    "3.2",
+    "5.1"
+   ]
+  },
+  {
+   "id": "7.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    2
+   ],
+   "quote": "Within 48 hours of Level 1 the Municipality Vector Control Manager inspects and treats standing water in Districts 9 to 12 and sets mosquito traps (RES-0497).",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Sequences actions with explicit timings throughout the response phases, without citing exercise validation.",
+    "local-qwen": "actions are ordered, but only some have timings"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "Within 48 hours of Level 1 the Municipality Vector Control Manager inspects and treats standing water in Districts 9 to 12 and sets mosquito traps (RES-0497).",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      156
+     ]
+    },
+    "local-qwen": {
+     "score": 2,
+     "quote": "At Level 2 the Vector Control Manager sprays within 200 m of every confirmed case within 48 hours of notification.",
+     "section_ref": "3.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      113
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.4",
+    "3.3",
+    "3.1",
+    "3.5",
+    "8.2",
+    "3.2"
+   ]
+  },
+  {
+   "id": "8.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    2
+   ],
+   "quote": "hospital emergency departments are kept open throughout by the Medical Directors of both hospitals; platelet stock is restored to 3 days of use within 7 days by the Blood Bank Manager; routine clinics restart within 14 days by the District Health Officers.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.5",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Prioritises critical services, sets recovery time targets, and assigns responsible positions, without citing facility continuity records.",
+    "local-qwen": "prioritises critical services with targets"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "hospital emergency departments are kept open throughout by the Medical Directors of both hospitals; platelet stock is restored to 3 days of use within 7 days by the Blood Bank Manager; routine clinics restart within 14 days by the District Health Officers.",
+     "section_ref": "3.5",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      331,
+      586
+     ]
+    },
+    "local-qwen": {
+     "score": 2,
+     "quote": "Service priorities in a major outbreak: hospital emergency departments are kept open throughout by the Medical Directors of both hospitals; platelet stock is restored to 3 days of use within 7 days by the Blood Bank Manager; routine clinics restart within 14 days by the District Health Officers.",
+     "section_ref": "3.5",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      291,
+      586
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.5",
+    "6.3",
+    "C",
+    "1.1",
+    "1.2",
+    "3.2"
+   ]
+  },
+  {
+   "id": "8.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    2
+   ],
+   "quote": "The Director of Communicable Disease Control stands the response down when no local case has been confirmed for 4 weeks.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.5",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "States measurable stand-down criteria, the deciding position, and a restart sequence for routine services.",
+    "local-qwen": "measurable criteria and deciding position"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "The Director of Communicable Disease Control stands the response down when no local case has been confirmed for 4 weeks.",
+     "section_ref": "3.5",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      170,
+      289
+     ]
+    },
+    "local-qwen": {
+     "score": 2,
+     "quote": "The Director of Communicable Disease Control stands the response down when no local case has been confirmed for 4 weeks.",
+     "section_ref": "3.5",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      170,
+      289
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.5",
+    "8.1",
+    "8.2",
+    "1.1",
+    "3.1",
+    "7.2"
+   ]
+  },
+  {
+   "id": "8.3",
+   "score": 2,
+   "judge_scores": [
+    1,
+    3
+   ],
+   "quote": "AST-0006 Al Sahil General Hospital and AST-0007 Al Sahil East Hospital (treatment of severe cases); the hospitals keep their own surge plans.",
+   "auto_fail_not_applied": false,
+   "section_ref": "C",
+   "flags": [
+    "judges disagree by 2 points"
+   ],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Mentions reliance on facility plans ('hospitals keep their own surge plans') without identifying them by title or ID.",
+    "local-qwen": "identifies each facility plan relied on by title"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 1,
+     "quote": "AST-0006 Al Sahil General Hospital and AST-0007 Al Sahil East Hospital (treatment of severe cases); the hospitals keep their own surge plans.",
+     "section_ref": "C",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      140
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "AST-0006 Al Sahil General Hospital and AST-0007 Al Sahil East Hospital (treatment of severe cases); the hospitals keep their own surge plans.",
+     "section_ref": "C",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      140
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "C",
+    "8.2",
+    "1.1",
+    "3.2",
+    "1.3"
+   ]
+  },
+  {
+   "id": "8.4",
+   "score": 2,
+   "judge_scores": [
+    2,
+    null
+   ],
+   "quote": "AST-0006 Al Sahil General Hospital and AST-0007 Al Sahil East Hospital (treatment of severe cases); the hospitals keep their own surge plans.",
+   "auto_fail_not_applied": false,
+   "section_ref": "C",
+   "flags": [
+    "fabricated quote from local-qwen discarded",
+    "only 1 of 2 judges gave a verified answer"
+   ],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Names every relied-on facility by ID and name, but does not report checking their current scores.",
+    "local-qwen": "Both facilities are named and their current scores are checked."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 2,
+     "quote": "AST-0006 Al Sahil General Hospital and AST-0007 Al Sahil East Hospital (treatment of severe cases); the hospitals keep their own surge plans.",
+     "section_ref": "C",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      140
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "AST-0006 Al Sahil General Hospital: current score 51 (Elevated, as of 2026-09-10), named in the plan; AST-0007 Al Sahil East Hospital: current score 43 (Elevated, as of 2026-09-10), named in the plan.",
+     "section_ref": "C",
+     "status": "fabricated",
+     "repaired": true
+    }
+   },
+   "mapped_sections": [
+    "C",
+    "8.1",
+    "3.2",
+    "8.2",
+    "1.1",
+    "3.5"
+   ]
+  },
+  {
+   "id": "9.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Director of Communicable Disease Control may approve emergency purchases of insecticide and test kits up to AED 400,000; larger sums need the Director General.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "States authorising position, spending limit (AED 400,000), and procurement route, without citing a financial regulation reference.",
+    "local-qwen": "States spending limits and authorising position"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "The Director of Communicable Disease Control may approve emergency purchases of insecticide and test kits up to AED 400,000; larger sums need the Director General.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      162
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "The Director of Communicable Disease Control may approve emergency purchases of insecticide and test kits up to AED 400,000; larger sums need the Director General.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      162
+     ]
+    }
+   },
+   "mapped_sections": [
+    "6.1",
+    "1.3",
+    "8.2",
+    "3.1",
+    "8.1",
+    "3.2"
+   ]
+  },
+  {
+   "id": "9.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    2
+   ],
+   "quote": "Insecticide is supplied under agreement SUP-MUN-2024-12. Additional laboratory testing is provided by Gulf Diagnostic Laboratories under agreement SUP-HLT-2025-07.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Identifies every supplier arrangement relied on by agreement reference, but does not state expiry dates.",
+    "local-qwen": "Names mutual-aid and supplier agreements by title"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "Insecticide is supplied under agreement SUP-MUN-2024-12. Additional laboratory testing is provided by Gulf Diagnostic Laboratories under agreement SUP-HLT-2025-07.",
+     "section_ref": "6.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      162
+     ]
+    },
+    "local-qwen": {
+     "score": 2,
+     "quote": "Insecticide is supplied under agreement SUP-MUN-2024-12. Additional laboratory testing is provided by Gulf Diagnostic Laboratories under agreement SUP-HLT-2025-07.",
+     "section_ref": "6.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      162
+     ]
+    }
+   },
+   "mapped_sections": [
+    "6.2",
+    "8.1",
+    "8.2",
+    "3.2",
+    "7.2",
+    "1.3"
+   ]
+  },
+  {
+   "id": "9.3",
+   "score": 2,
+   "judge_scores": [
+    2,
+    1
+   ],
+   "quote": "Case records and spraying records are kept during the response.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Describes types of records kept during response, but does not specify responsible positions, system used, or retention periods.",
+    "local-qwen": "Mentions record-keeping without details"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 2,
+     "quote": "Case records and spraying records are kept during the response.",
+     "section_ref": "6.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      62
+     ]
+    },
+    "local-qwen": {
+     "score": 1,
+     "quote": "Case records and spraying records are kept during the response.",
+     "section_ref": "6.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      62
+     ]
+    }
+   },
+   "mapped_sections": [
+    "6.3",
+    "8.1",
+    "3.5",
+    "1.1",
+    "1.2",
+    "8.2"
+   ]
+  },
+  {
+   "id": "10.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Plan owner: Director of Communicable Disease Control, Al Sahil Health Authority, who keeps the plan current and updates it after each rainy season.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Names an owner position with explicit responsibilities for maintaining the plan, but lacks recorded acceptance.",
+    "local-qwen": "Named position with responsibilities"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "Plan owner: Director of Communicable Disease Control, Al Sahil Health Authority, who keeps the plan current and updates it after each rainy season.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      146
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Plan owner: Director of Communicable Disease Control, Al Sahil Health Authority, who keeps the plan current and updates it after each rainy season.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      146
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "8.2",
+    "1.1",
+    "1.3",
+    "3.5",
+    "3.2"
+   ]
+  },
+  {
+   "id": "10.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "This plan expires on 31 May 2027 and is reviewed after any Level 2 or Level 3 activation.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Sets a clear expiry date and review triggers, but lacks a review log showing past reviews.",
+    "local-qwen": "Expiry date and review triggers stated"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "This plan expires on 31 May 2027 and is reviewed after any Level 2 or Level 3 activation.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      216,
+      304
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "This plan expires on 31 May 2027 and is reviewed after any Level 2 or Level 3 activation.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      216,
+      304
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "8.2",
+    "1.1",
+    "1.2",
+    "1.3",
+    "3.1"
+   ]
+  },
+  {
+   "id": "10.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Distribution by position is in Annex D. Version 1.0 (10 May 2025) is the first issue.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Includes distribution list by position in Annex D and a dated version table with change details, but lacks recipient receipts.",
+    "local-qwen": "Distribution by position and version history"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "Distribution by position is in Annex D. Version 1.0 (10 May 2025) is the first issue.",
+     "section_ref": "8.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      84
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Distribution by position is in Annex D. Version 1.0 (10 May 2025) is the first issue.",
+     "section_ref": "8.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      84
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.2",
+    "D",
+    "8.1",
+    "7.2",
+    "5.1",
+    "3.5"
+   ]
+  },
+  {
+   "id": "10.4",
+   "score": 0,
+   "judge_scores": [
+    0,
+    0
+   ],
+   "quote": null,
+   "auto_fail_not_applied": false,
+   "section_ref": null,
+   "flags": [
+    "code check (bilingual): Only one language version exists"
+   ],
+   "source": "code",
+   "reasons": {
+    "gemini": "Only one language version (English) is provided.",
+    "local-qwen": "No supporting text for both language versions"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 0,
+     "quote": null,
+     "section_ref": null,
+     "status": "absent",
+     "repaired": false
+    },
+    "local-qwen": {
+     "score": 0,
+     "quote": null,
+     "section_ref": null,
+     "status": "absent",
+     "repaired": false
+    }
+   },
+   "mapped_sections": [
+    "8.2",
+    "7.3",
+    "8.1",
+    "3.4",
+    "7.2",
+    "2"
+   ]
+  },
+  {
+   "id": "10.5",
+   "score": 3,
+   "judge_scores": [
+    3,
+    null
+   ],
+   "quote": "A tabletop exercise is held each September with the positions in Section 4.3.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8.2",
+   "flags": [
+    "fabricated quote from local-qwen discarded",
+    "only 1 of 2 judges gave a verified answer"
+   ],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Gives exercise frequency/month, exercise type, and participating positions, without citing past exercise findings.",
+    "local-qwen": "mentioned but no details"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "A tabletop exercise is held each September with the positions in Section 4.3.",
+     "section_ref": "8.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      86,
+      162
+     ]
+    },
+    "local-qwen": {
+     "score": 1,
+     "quote": "Training will be provided.",
+     "section_ref": "1.3",
+     "status": "fabricated",
+     "repaired": true
+    }
+   },
+   "mapped_sections": [
+    "8.2",
+    "1.1",
+    "1.2",
+    "3.3",
+    "7.2",
+    "5.1"
+   ]
+  }
+ ],
+ "domain_scores": {
+  "1": 75.0,
+  "2": 81.25,
+  "3": 70.0,
+  "4": 75.0,
+  "5": 62.5,
+  "6": 75.0,
+  "7": 75.0,
+  "8": 62.5,
+  "9": 66.67,
+  "10": 60.0
+ },
+ "total": 71.11,
+ "automatic_fails": [],
+ "facility_flags": [],
+ "verdict_proposed": "Conditional",
+ "conditions": [
+  {
+   "criterion": "3.5",
+   "text": "Set a measurable national escalation threshold, the escalating position and the national contact point",
+   "text_ar": "وضع عتبة قابلة للقياس للتصعيد الوطني وتحديد المنصب الذي يتولى التصعيد ونقطة الاتصال الوطنية",
+   "owner": null,
+   "due": null
+  },
+  {
+   "criterion": "5.3",
+   "text": "Compute the shortfall by resource type, place and time window from the inventory",
+   "text_ar": "حساب العجز حسب نوع المورد والمكان والإطار الزمني استناداً إلى السجل",
+   "owner": null,
+   "due": null
+  },
+  {
+   "criterion": "5.4",
+   "text": "Give each shortfall an owner position, a closing action and a date",
+   "text_ar": "تحديد منصب مسؤول وإجراء لسدّ العجز وموعد لذلك لكل عجز",
+   "owner": null,
+   "due": null
+  },
+  {
+   "criterion": "8.3",
+   "text": "Identify each facility plan this plan depends on by title or ID",
+   "text_ar": "تحديد كل خطة منشأة تعتمد عليها هذه الخطة بعنوانها أو رقمها",
+   "owner": null,
+   "due": null
+  },
+  {
+   "criterion": "8.4",
+   "text": "Name each relied-on facility and check its current score",
+   "text_ar": "تسمية كل منشأة يُعتمد عليها والتحقق من درجتها الحالية",
+   "owner": null,
+   "due": null
+  },
+  {
+   "criterion": "9.3",
+   "text": "List the response records, who keeps each, the system used and the retention period",
+   "text_ar": "سرد سجلات الاستجابة ومن يحفظ كلاً منها والنظام المستخدم ومدة الحفظ",
+   "owner": null,
+   "due": null
+  },
+  {
+   "criterion": "10.4",
+   "text": "Make the Arabic and English versions agree in every number, trigger and responsibility",
+   "text_ar": "توحيد النسختين العربية والإنجليزية في كل رقم ومحفز ومسؤولية",
+   "owner": null,
+   "due": null
+  }
+ ],
+ "untested_assumptions": [
+  "Cases begin to appear 2 to 3 weeks after heavy rain. The Municipality has enough spraying capacity for the priority districts. Laboratory capacity is sufficient"
+ ],
+ "review": {
+  "reviewer": null,
+  "verdict_final": null,
+  "overrides": []
+ },
+ "computed_at": "2026-11-14T12:23:18+04:00",
+ "plan_language_judged": "en",
+ "languages_supplied": [
+  "en"
+ ],
+ "drafted_by_model": "family-A",
+ "weight_scored_4_pct": 2.5,
+ "domain_contributions": {
+  "1": 6.0,
+  "2": 8.12,
+  "3": 8.4,
+  "4": 10.5,
+  "5": 8.75,
+  "6": 9.0,
+  "7": 9.0,
+  "8": 5.0,
+  "9": 3.33,
+  "10": 3.0
+ },
+ "plan_flags": [
+  "domain 5 score 62.5 is within 3 points of 60",
+  "domain 8 score 62.5 is within 3 points of 60",
+  "domain 10 score 60.0 is within 3 points of 60"
+ ],
+ "panel_notes": [
+  "claude (family A) barred: the plan was drafted by family A",
+  "reserve judge local-qwen (family C) joined so that two families judge"
+ ],
+ "context": {
+  "registered_hazard": "epidemic",
+  "hazard_forecastable": true,
+  "relies_on_outside_help": true
+ },
+ "relied_on_facilities": [
+  {
+   "asset_id": "AST-0006",
+   "name_en": "Al Sahil General Hospital",
+   "name_ar": "مستشفى الساحل العام",
+   "known": true,
+   "score": 51,
+   "band": "Elevated",
+   "confidence": "C",
+   "computed_at": "2026-09-10T08:00:00+04:00",
+   "reliance": "medium",
+   "named_in_plan": true
+  },
+  {
+   "asset_id": "AST-0007",
+   "name_en": "Al Sahil East Hospital",
+   "name_ar": "مستشفى الساحل الشرقي",
+   "known": true,
+   "score": 43,
+   "band": "Elevated",
+   "confidence": "C",
+   "computed_at": "2026-09-10T08:00:00+04:00",
+   "reliance": "medium",
+   "named_in_plan": true
+  }
+ ],
+ "facility_flag_details": [],
+ "facility_notes": [],
+ "resource_flags": [],
+ "code_checks": [
+  {
+   "criterion": "10.4",
+   "check": "bilingual",
+   "message": "Only one language version exists",
+   "score": 0,
+   "max_score": null,
+   "min_score": null,
+   "auto_fail": false,
+   "section_ref": null,
+   "quote": null
+  }
+ ],
+ "trace": {
+  "prompt_version": "pda-judge-v1.3",
+  "config": "default.toml",
+  "plan_files": {
+   "en": "/Users/sulaimanabuqamar/Documents/Competitions & Clubs/ADCMC AI Challenge/plan-desk/data/starter_pack/gold/plans/PLN-EPI-016.en.json"
+  },
+  "calls": [
+   {
+    "judge": "gemini",
+    "purpose": "score 1.1,1.2,1.3,1.4,1.5,2.1,2.2,2.3,2.4,3.1,3.2,3.3,3.4,3.5,4.1,4.2,4.3,4.4,4.5,5.1,5.2,5.3,5.4,6.1,6.2,6.3,6.4,6.5,7.1,7.2,7.3,7.4,8.1,8.2,8.3,8.4,9.1,9.2,9.3,10.1,10.2,10.3,10.4,10.5",
+    "cache_key": "d48ef211709c16095842e171c147621eb832544a52b65de43c2952d81088fbf2",
+    "cached": false,
+    "model": "gemini-3.5-flash",
+    "created_at": "2026-11-14T12:23:18+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "score 1.1,1.2,1.3,1.4,1.5",
+    "cache_key": "acd15ac5bb39c176f0340f26322a6014c153f80c89f14a79493648b7cea3fac3",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-14T05:17:15+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "score 2.1,2.2,2.3,2.4",
+    "cache_key": "6e0499f586aabe443fddbf1cd8ffc0162a9311bce57c05d0f861b0f7b78f7923",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-14T05:17:26+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "score 3.1,3.2,3.3,3.4,3.5",
+    "cache_key": "32528bcdf1aa8e45eb631a6ad4bcdfacaaef3b89d03d536e8d612bb697f62e4e",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-14T05:17:44+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "score 4.1,4.2,4.3,4.4,4.5",
+    "cache_key": "dfe37a03f59ea89a0df1d6e49e4ca9a15002a51eb1ced66f9c46c398e46a2fbd",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-14T05:17:59+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "score 5.1,5.2,5.3,5.4",
+    "cache_key": "f687eab0a47a7686b9ec1e81cffe8e65a4bd3fbf373b1755ac880bd6aaa85bfa",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-14T05:18:14+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "score 6.1,6.2,6.3,6.4,6.5",
+    "cache_key": "24e67176e4949514afe03115faf29e4d0092606bb3a50031a3bf83e3cd467a45",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-14T05:18:31+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "score 7.1,7.2,7.3,7.4",
+    "cache_key": "8b5f1a68761ba54fbb702d00d51a79876c2121bf80869fd2558474629dbed1c2",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-14T05:18:42+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "score 8.1,8.2,8.3,8.4",
+    "cache_key": "fb4c478f1a439f8207a77724a1d51056b079f17034facbfeeaa612c78bc2b669",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-14T05:18:56+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "score 9.1,9.2,9.3",
+    "cache_key": "dfd1cf1d61a80450dee89705b44999852797e9014d905e6c71ecde28d49764da",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-14T05:19:05+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "score 10.1,10.2,10.3,10.4,10.5",
+    "cache_key": "2a70f191dcc4a4df14a71596ce0d54d3e6105ce82cd305af600d38e36ba7a0d9",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-14T05:19:17+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "repair 2.4",
+    "cache_key": "5cc45b6140b5103ba4a4ff0786344bd8c139e70bc94c833b97261400885901f6",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-14T05:19:22+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "repair 6.3",
+    "cache_key": "500222a09f44dda8e94fb2ebe41795dd636692af27a7816b5330aeae300b8a4c",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-14T05:19:27+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "repair 8.4",
+    "cache_key": "3d5021c07a5ab6b71fbbb78befd300e3b5665415695dcf52cad7cd3c8f6baddd",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-14T05:19:34+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "repair 10.5",
+    "cache_key": "3563a3b7f9b7686cbfe80f031aed14b411499396c7df9dae1a5e4a497c882393",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-14T05:19:39+0400"
+   }
+  ],
+  "log": [
+   "context: hazard_forecastable inferred = True",
+   "context: relies_on_outside_help inferred = True (mutual aid/suppliers found: True)",
+   "fabricated quote discarded: judge local-qwen, criterion 2.4, section '1.2': 'The knock-on hazards: pressure on hospital emergency departments, handled by the Medical Directors of both hospitals through their surge measures; and shortage of blood platelets, handled by the Blood Bank Manager through donor appeals.'",
+   "fabricated quote discarded: judge local-qwen, criterion 6.3, section '7.2': \"Messages go out at Level 1 and Level 2 by social media, radio and SMS: 'Empty standing water around your home every week' and 'See a doctor if you have a high fever with severe headache or joint pain'.\"",
+   "fabricated quote discarded: judge local-qwen, criterion 8.4, section 'Code-verified fact': 'AST-0006 Al Sahil General Hospital: current score 51 (Elevated, as of 2026-09-10), named in the plan; AST-0007 Al Sahil East Hospital: current score 43 (Elevated, as of 2026-09-10), named in the plan.'",
+   "fabricated quote discarded (repair): judge local-qwen, criterion 8.4, section 'C': 'AST-0006 Al Sahil General Hospital: current score 51 (Elevated, as of 2026-09-10), named in the plan; AST-0007 Al Sahil East Hospital: current score 43 (Elevated, as of 2026-09-10), named in the plan.'",
+   "fabricated quote discarded: judge local-qwen, criterion 10.5, section '8.1': 'A tabletop exercise is held each September with the positions in Section 4.3.'",
+   "fabricated quote discarded (repair): judge local-qwen, criterion 10.5, section '1.3': 'Training will be provided.'"
+  ]
+ }
+}

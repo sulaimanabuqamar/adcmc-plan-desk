@@ -1,0 +1,2464 @@
+{
+ "plan_id": "PLN-AIR-014",
+ "plan_version": "1.4",
+ "rubric_version": "1.0",
+ "run_id": "RA-PLN-AIR-014-e81d2b6cb0",
+ "judges": [
+  {
+   "model": "claude-sonnet-5-5",
+   "family": "A",
+   "local": false,
+   "name": "claude"
+  },
+  {
+   "model": "gemini-3.5-flash",
+   "family": "B",
+   "local": false,
+   "name": "gemini"
+  }
+ ],
+ "criteria": [
+  {
+   "id": "1.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "This plan is issued under Civil Aviation Regulation No. 2 of 2015, Article 31 (airport emergency powers), held by the Airport Authority",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Names two instruments with number, year, article and the entity holding each power. No dated legal review is recorded, so not 4.",
+    "gemini": "Names the instruments, articles, powers used, and entity holding each, but lacks a dated legal review on record."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "This plan is issued under Civil Aviation Regulation No. 2 of 2015, Article 31 (airport emergency powers), held by the Airport Authority",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      135
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "This plan is issued under Civil Aviation Regulation No. 2 of 2015, Article 31 (airport emergency powers), held by the Airport Authority, and Madinat Al Sahil Emergency Management Regulation No. 4 of 2022, Article 12, held by the Emergency Management Office.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      256
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.3",
+    "1.1",
+    "8.1",
+    "7.1",
+    "3.5",
+    "3.4"
+   ]
+  },
+  {
+   "id": "1.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "the national aerodrome emergency planning standard, 2022 edition, for the Airport Authority and every airline",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Names each standard with its edition and the entities it binds. No dated audit or assessment is cited.",
+    "gemini": "Names each binding standard, its edition, and the entities it binds, but compliance is not backed by a dated audit."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "the national aerodrome emergency planning standard, 2022 edition, for the Airport Authority and every airline",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      357,
+      466
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "the national emergency management standard, 2024 edition, for all entities; and the national aerodrome emergency planning standard, 2022 edition, for the Airport Authority and every airline.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      277,
+      466
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.3",
+    "5.2",
+    "1.1",
+    "3.4",
+    "7.1",
+    "8.2"
+   ]
+  },
+  {
+   "id": "1.3",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "On activation, the Airport Operations Director may use the airport emergency powers.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Names the power and the recipient but gives no specific activation level, and the powers are not itemised.",
+    "gemini": "Names the delegated powers and recipient, but does not specify the exact activation level at which delegation applies."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "On activation, the Airport Operations Director may use the airport emergency powers.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      468,
+      551
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "On activation, the Airport Operations Director may use the airport emergency powers.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      468,
+      551
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.3",
+    "1.1",
+    "3.1",
+    "8.1",
+    "4.2",
+    "7.1"
+   ]
+  },
+  {
+   "id": "1.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Population: up to 9,000 passengers and 3,500 staff on site at peak times.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Hazard, area (22 km²), population and time frame (up to 48 hours) are all stated and quantified. No dated source is given.",
+    "gemini": "States all four scope elements with quantified area and population figures, but figures are not explicitly sourced to a dated census or map."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Population: up to 9,000 passengers and 3,500 staff on site at peak times.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      117,
+      189
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Hazard: severe dust storm. Area: the airport site of 22 km², including the terminal, the apron and the airport road. Population: up to 9,000 passengers and 3,500 staff on site at peak times.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      189
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.2",
+    "1.1",
+    "7.1",
+    "7.3",
+    "3.4",
+    "1.4"
+   ]
+  },
+  {
+   "id": "1.5",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "(b) Up to 4,500 passengers may be stranded overnight.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.4",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Four explicit assumptions with testable figures or conditions. None is marked tested or untested, so not 4.",
+    "gemini": "States key planning assumptions with testable figures and conditions, but does not mark them as tested or untested."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "(b) Up to 4,500 passengers may be stranded overnight.",
+     "section_ref": "1.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      55,
+      106
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "(a) Dust storms are forecast at least 12 hours ahead. (b) Up to 4,500 passengers may be stranded overnight. (c) Airlines provide meals for their own passengers after 6 hours of delay.",
+     "section_ref": "1.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      1,
+      182
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.4",
+    "1.3",
+    "3.2",
+    "7.1",
+    "1.1",
+    "8.2"
+   ]
+  },
+  {
+   "id": "2.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "It answers the registered risk of a severe dust storm that reduces visibility at the airport below 800 m for more than 6 hours",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "The plan addresses the registered scenario and its conditions (visibility below 800 m, over 6 hours, passengers stranded). The register ID appears only in the header, not in a labelled section I can quote, so I did not score 4.",
+    "gemini": "Addresses the registered scenario and its specific conditions clearly."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "It answers the registered risk of a severe dust storm that reduces visibility at the airport below 800 m for more than 6 hours",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": true,
+     "span": [
+      141,
+      267
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "It answers the registered risk of a severe dust storm that reduces visibility at the airport below 800 m for more than 6 hours, stopping flights and stranding passengers in the terminal.",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      141,
+      326
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.1",
+    "1.2",
+    "1.3",
+    "7.1",
+    "8.1",
+    "2"
+   ]
+  },
+  {
+   "id": "2.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "forecast, 24 to 6 hours before the dust arrives; disruption, 6 to 24 hours of suspended flights, ending when visibility returns above 800 m; backlog recovery, up to 24 hours after reopening.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Phases have durations and transition markers, but no past exercise or event is cited for the timings.",
+    "gemini": "Describes each phase with expected duration and transition criteria, but phase timings are not cited from a past event or exercise."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "forecast, 24 to 6 hours before the dust arrives; disruption, 6 to 24 hours of suspended flights, ending when visibility returns above 800 m; backlog recovery, up to 24 hours after reopening.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      298,
+      487
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Phases: forecast, 24 to 6 hours before the dust arrives; disruption, 6 to 24 hours of suspended flights, ending when visibility returns above 800 m; backlog recovery, up to 24 hours after reopening.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      290,
+      487
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.4",
+    "1.2",
+    "1.1",
+    "3.1",
+    "7.1",
+    "1.4"
+   ]
+  },
+  {
+   "id": "2.3",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "The risk is rated Medium.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "A rating is stated, but no tolerable disruption or dated risk assessment is given.",
+    "gemini": "States the risk rating but does not define or link it to a level of tolerable disruption."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "The risk is rated Medium.",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      328,
+      352
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "The risk is rated Medium.",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      328,
+      352
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.1",
+    "1.2",
+    "7.1",
+    "2",
+    "3.4",
+    "8.2"
+   ]
+  },
+  {
+   "id": "2.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "road accidents on the airport road in poor visibility, handled by the Police Traffic Operations Commander through speed limits and escorts; and breathing problems among passengers, handled by the Airport Medical Centre Manager.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Two knock-on hazards each have an action and a named owner, but no dependency analysis or past event is cited.",
+    "gemini": "Identifies named knock-on hazards and assigns actions and an owner position to each."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "road accidents on the airport road in poor visibility, handled by the Police Traffic Operations Commander through speed limits and escorts; and breathing problems among passengers, handled by the Airport Medical Centre Manager.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      507,
+      733
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Knock-on hazards: road accidents on the airport road in poor visibility, handled by the Police Traffic Operations Commander through speed limits and escorts; and breathing problems among passengers, handled by the Airport Medical Centre Manager.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      489,
+      733
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.2",
+    "8.1",
+    "1.1",
+    "7.1",
+    "3.4",
+    "3.2"
+   ]
+  },
+  {
+   "id": "3.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Level 1 alerts airlines and ground handlers; Level 2 opens the Airport Emergency Operations Room; Level 3 opens the passenger rest areas and calls in the city Emergency Operations Centre.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Each level is defined with what it activates, but there is no reference to a city common activation scale, so not 4.",
+    "gemini": "Defines what each level activates (staff, facilities, actions), but does not reference alignment with a city common scale."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Level 1 alerts airlines and ground handlers; Level 2 opens the Airport Emergency Operations Room; Level 3 opens the passenger rest areas and calls in the city Emergency Operations Centre.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      379,
+      565
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Level 1 alerts airlines and ground handlers; Level 2 opens the Airport Emergency Operations Room; Level 3 opens the passenger rest areas and calls in the city Emergency Operations Centre.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      379,
+      565
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "3.2",
+    "8.1",
+    "7.1",
+    "3.4",
+    "7.2"
+   ]
+  },
+  {
+   "id": "3.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Level 2 (Flight Suspension) is declared by the Airport Operations Director when visibility falls below 800 m.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Every level has a quantified trigger, but no past exercise or event validates the thresholds.",
+    "gemini": "Provides a quantified trigger for every activation level, but thresholds are not cited as validated by a past exercise."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Level 2 (Flight Suspension) is declared by the Airport Operations Director when visibility falls below 800 m.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      120,
+      228
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Level 1 (Dust Watch) is declared by the Airport Duty Manager when visibility below 1,500 m is forecast within 12 hours. Level 2 (Flight Suspension) is declared by the Airport Operations Director when visibility falls below 800 m.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      228
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "1.3",
+    "7.1",
+    "1.1",
+    "3.5",
+    "8.1"
+   ]
+  },
+  {
+   "id": "3.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Level 1 (Dust Watch) is declared by the Airport Duty Manager when visibility below 1,500 m is forecast within 12 hours.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "A declaring position is named for every level, but no alternates or org chart are shown.",
+    "gemini": "Names the declaring position for every level, but does not provide an alternate/deputy for every declarer."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Level 1 (Dust Watch) is declared by the Airport Duty Manager when visibility below 1,500 m is forecast within 12 hours.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      118
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Level 1 (Dust Watch) is declared by the Airport Duty Manager when visibility below 1,500 m is forecast within 12 hours. Level 2 (Flight Suspension) is declared by the Airport Operations Director",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      194
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "3.2",
+    "7.1",
+    "3.4",
+    "8.2",
+    "8.1"
+   ]
+  },
+  {
+   "id": "3.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Airport Duty Manager sends each declaration within 30 minutes through the airport operations messaging system to airlines, ground handlers and the Airport Medical Centre",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Gives channel, recipients and a time limit, including the Level 3 addition, but no exercise test is cited.",
+    "gemini": "States the channel, recipients, and time limit for declaration notifications per level, but does not cite an exercise test."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The Airport Duty Manager sends each declaration within 30 minutes through the airport operations messaging system to airlines, ground handlers and the Airport Medical Centre",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      173
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The Airport Duty Manager sends each declaration within 30 minutes through the airport operations messaging system to airlines, ground handlers and the Airport Medical Centre, and at Level 3 also to the Emergency Operations Centre",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      229
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.2",
+    "7.1",
+    "1.1",
+    "3.1",
+    "3.4",
+    "3.5"
+   ]
+  },
+  {
+   "id": "3.5",
+   "score": 2,
+   "judge_scores": [
+    1,
+    2
+   ],
+   "quote": "If stranded passengers exceed what the airport and city hotels can hold, the national level is informed.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "National escalation is mentioned but the threshold is not measurable, and no escalating position or national contact is named.",
+    "gemini": "Describes escalation to the national level, but the threshold is not measurable and the escalating position and national contact point are unnamed."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "If stranded passengers exceed what the airport and city hotels can hold, the national level is informed.",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      274,
+      377
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "If stranded passengers exceed what the airport and city hotels can hold, the national level is informed.",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      274,
+      377
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.2",
+    "3.1",
+    "1.3",
+    "3.4",
+    "7.1",
+    "8.2"
+   ]
+  },
+  {
+   "id": "4.1",
+   "score": 4,
+   "judge_scores": [
+    4,
+    3
+   ],
+   "quote": "This plan is issued under Civil Aviation Regulation No. 2 of 2015, Article 31 (airport emergency powers), held by the Airport Authority",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Lead named with role and position (4.1), and the lead's powers are sourced to a legal instrument in 1.3.",
+    "gemini": "Names the lead entity, its role, and the position exercising it, but does not source the lead designation to a legal mandate or instrument."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "This plan is issued under Civil Aviation Regulation No. 2 of 2015, Article 31 (airport emergency powers), held by the Airport Authority",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      135
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The Airport Authority is the lead entity; the Airport Operations Director exercises the lead at every level.",
+     "section_ref": "4.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      107
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4.1",
+    "7.1",
+    "8.2",
+    "5.2",
+    "1.1",
+    "7.3"
+   ]
+  },
+  {
+   "id": "4.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Ground handlers: return baggage within 4 hours of a cancellation. Al Sahil Police: escorts on the airport road from Level 2.",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Every support entity has specific tasks with timings or triggers; no written confirmation by entities is referenced.",
+    "gemini": "Assigns specific tasks with timings or outputs to each support entity, but task confirmation in writing is not referenced."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Ground handlers: return baggage within 4 hours of a cancellation. Al Sahil Police: escorts on the airport road from Level 2.",
+     "section_ref": "4.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      86,
+      209
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Airlines: rebook passengers from T-12 hours and provide meals after 6 hours of delay. Ground handlers: return baggage within 4 hours of a cancellation. Al Sahil Police: escorts on the airport road from Level 2.",
+     "section_ref": "4.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      209
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4.2",
+    "7.1",
+    "4.1",
+    "1.3",
+    "3.4",
+    "8.2"
+   ]
+  },
+  {
+   "id": "4.3",
+   "score": 3,
+   "judge_scores": [
+    2,
+    3
+   ],
+   "quote": "Airport Operations Director (deputy: Deputy Operations Director); Airport Duty Manager; Terminal Services Manager (deputy: Terminal Duty Supervisor); Catering Contracts Manager; Airport Medical Centre Manager; Airport Communications Manager; Police Traffic Operations Commander.",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Many roles are assigned to positions elsewhere, but support-entity tasks in 4.2 (airlines, ground handlers, health authority, EMO) are assigned only to organisations.",
+    "gemini": "Assigns roles throughout the plan to specific named positions, but does not reference an official organisation chart."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Airlines: rebook passengers from T-12 hours and provide meals after 6 hours of delay.",
+     "section_ref": "4.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      84
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Airport Operations Director (deputy: Deputy Operations Director); Airport Duty Manager; Terminal Services Manager (deputy: Terminal Duty Supervisor); Catering Contracts Manager; Airport Medical Centre Manager; Airport Communications Manager; Police Traffic Operations Commander.",
+     "section_ref": "4.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      277
+     ]
+    }
+   },
+   "mapped_sections": [
+    "7.1",
+    "4.3",
+    "7.3",
+    "5.1",
+    "3.4",
+    "3.2"
+   ]
+  },
+  {
+   "id": "4.4",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "Airport Operations Director (deputy: Deputy Operations Director); Airport Duty Manager; Terminal Services Manager (deputy: Terminal Duty Supervisor)",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Deputies are named for only some key positions; Duty Manager, Medical Centre Manager and Police Commander lack deputies.",
+    "gemini": "Names deputies for some key positions (Airport Operations Director, Terminal Services Manager) but omits deputies for others."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Airport Operations Director (deputy: Deputy Operations Director); Airport Duty Manager; Terminal Services Manager (deputy: Terminal Duty Supervisor)",
+     "section_ref": "4.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      147
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "Airport Operations Director (deputy: Deputy Operations Director); Airport Duty Manager; Terminal Services Manager (deputy: Terminal Duty Supervisor); Catering Contracts Manager",
+     "section_ref": "4.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      176
+     ]
+    }
+   },
+   "mapped_sections": [
+    "7.1",
+    "4.3",
+    "8.1",
+    "3.4",
+    "3.5",
+    "8.2"
+   ]
+  },
+  {
+   "id": "4.5",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Terminal Services Manager commits blankets and water from airport stores up to 5,000 sets.",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.4",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Positions are named per resource type with a limit, but the authority is not sourced to a signed delegation.",
+    "gemini": "States the position that may commit each resource type along with applicable limits, but does not reference formal delegation instruments."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The Terminal Services Manager commits blankets and water from airport stores up to 5,000 sets.",
+     "section_ref": "4.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      77,
+      170
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The Airport Operations Director commits rest areas, buses and airport staff. The Terminal Services Manager commits blankets and water from airport stores up to 5,000 sets.",
+     "section_ref": "4.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      170
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4.4",
+    "8.1",
+    "7.1",
+    "1.1",
+    "3.4",
+    "6.2"
+   ]
+  },
+  {
+   "id": "5.1",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "Rest areas: need 4,500 places, available 4,500 (RES-0494).",
+   "auto_fail_not_applied": false,
+   "section_ref": "B",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Rest areas and blankets cite real inventory IDs. Buses cite only an agreement, and meals, nurses and ambulances have no inventory reference, so about half are linked.",
+    "gemini": "Links half of the resource claims to existing inventory records (rest areas, blankets), while relying on others without inventory references."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Rest areas: need 4,500 places, available 4,500 (RES-0494).",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      56
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "Rest areas: need 4,500 places, available 4,500 (RES-0494). Blankets and water sets: need 9,000, available 5,000 (RES-0495), a shortfall of 4,000.",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      144
+     ]
+    }
+   },
+   "mapped_sections": [
+    "B",
+    "6.2",
+    "6.3",
+    "1.3",
+    "7.1",
+    "1.1"
+   ]
+  },
+  {
+   "id": "5.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Blankets and water sets: need 9,000, available 5,000 (RES-0495), a shortfall of 4,000.",
+   "auto_fail_not_applied": false,
+   "section_ref": "B",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Need, available and missing are stated per resource type and match the inventory. Meals have no quantities, and the plan gives no dated verification, so it cannot reach 4.",
+    "gemini": "States ideal, available, and missing quantities per resource type matching inventory records, but lacks a dated verification check in the text."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Blankets and water sets: need 9,000, available 5,000 (RES-0495), a shortfall of 4,000.",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      59,
+      144
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Rest areas: need 4,500 places, available 4,500 (RES-0494). Blankets and water sets: need 9,000, available 5,000 (RES-0495), a shortfall of 4,000.",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      144
+     ]
+    }
+   },
+   "mapped_sections": [
+    "B",
+    "6.2",
+    "8.2",
+    "7.1",
+    "3.4",
+    "4.2"
+   ]
+  },
+  {
+   "id": "5.3",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "Blankets and water sets: need 9,000, available 5,000 (RES-0495), a shortfall of 4,000.",
+   "auto_fail_not_applied": false,
+   "section_ref": "B",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "A single shortfall figure (blankets) reconciles with the inventory, but it has no place or time-window breakdown.",
+    "gemini": "Provides a single overall shortfall figure for blankets and water without breaking it down by place and time window."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Blankets and water sets: need 9,000, available 5,000 (RES-0495), a shortfall of 4,000.",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      59,
+      144
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "Blankets and water sets: need 9,000, available 5,000 (RES-0495), a shortfall of 4,000.",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      59,
+      144
+     ]
+    }
+   },
+   "mapped_sections": [
+    "B",
+    "1.2",
+    "3.1",
+    "5.1",
+    "8.2",
+    "7.3"
+   ]
+  },
+  {
+   "id": "5.4",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "The shortfall in blankets will be covered by buying more when needed.",
+   "auto_fail_not_applied": false,
+   "section_ref": "B",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "A closing method is described, but there is no owner position, no date and no funded request or contract.",
+    "gemini": "Describes general intention to close the shortfall, but lacks an owner position and specific target date."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "The shortfall in blankets will be covered by buying more when needed.",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      251,
+      319
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "The shortfall in blankets will be covered by buying more when needed.",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      251,
+      319
+     ]
+    }
+   },
+   "mapped_sections": [
+    "7.1",
+    "8.1",
+    "B",
+    "3.4",
+    "3.5",
+    "3.2"
+   ]
+  },
+  {
+   "id": "6.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "From Level 2 the Airport Operations Director chairs a meeting every 4 hours in the Airport Emergency Operations Room, attended by the airline station managers",
+   "auto_fail_not_applied": false,
+   "section_ref": "5.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Names forum, attendees by position and a 4-hourly rhythm; no terms of reference or exercise finding cited.",
+    "gemini": "Names the coordination meeting, participants by position, and meeting rhythm, but does not cite terms of reference."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "From Level 2 the Airport Operations Director chairs a meeting every 4 hours in the Airport Emergency Operations Room, attended by the airline station managers",
+     "section_ref": "5.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      158
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "From Level 2 the Airport Operations Director chairs a meeting every 4 hours in the Airport Emergency Operations Room, attended by the airline station managers, the Terminal Services Manager, the Airport Medical Centre Manager and a Police liaison officer.",
+     "section_ref": "5.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      254
+     ]
+    }
+   },
+   "mapped_sections": [
+    "5.1",
+    "7.1",
+    "3.4",
+    "1.1",
+    "8.1",
+    "4.2"
+   ]
+  },
+  {
+   "id": "6.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Airline station managers report passenger numbers to the Airport Emergency Operations Room every hour through the airport operations messaging system, with airport radio as backup.",
+   "auto_fail_not_applied": false,
+   "section_ref": "7.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Reporting lines, report types, frequencies and primary and backup channels are stated; no exercise testing of backup.",
+    "gemini": "States reporting lines, frequencies, report types, and primary/backup channels, but lacks exercise testing references for backup channels."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Airline station managers report passenger numbers to the Airport Emergency Operations Room every hour through the airport operations messaging system, with airport radio as backup.",
+     "section_ref": "7.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      179
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Airline station managers report passenger numbers to the Airport Emergency Operations Room every hour through the airport operations messaging system, with airport radio as backup.",
+     "section_ref": "7.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      179
+     ]
+    }
+   },
+   "mapped_sections": [
+    "7.1",
+    "7.2",
+    "1.1",
+    "8.2",
+    "7.3",
+    "8.1"
+   ]
+  },
+  {
+   "id": "6.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Airport Communications Manager drafts messages and the Airport Operations Director approves them.",
+   "auto_fail_not_applied": false,
+   "section_ref": "7.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Triggers by level, channels, approving position and pre-scripted lines are stated; no pre-approval or testing cited.",
+    "gemini": "States warning triggers, channels, approving position, and pre-scripted lines, but does not cite public/exercise testing."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The Airport Communications Manager drafts messages and the Airport Operations Director approves them.",
+     "section_ref": "7.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      100
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The Airport Communications Manager drafts messages and the Airport Operations Director approves them. Messages go out at Level 1 and Level 2 through the airport website, flight information screens, social media and terminal announcements.",
+     "section_ref": "7.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      237
+     ]
+    }
+   },
+   "mapped_sections": [
+    "7.2",
+    "7.1",
+    "8.1",
+    "8.2",
+    "3.1",
+    "7.3"
+   ]
+  },
+  {
+   "id": "6.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Terminal Services Manager makes terminal announcements in Arabic, English, Hindi and Urdu.",
+   "auto_fail_not_applied": false,
+   "section_ref": "7.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Names groups and languages, how each is reached and responsible positions; no registers or translated messages referenced.",
+    "gemini": "Names specific vulnerable groups, languages, delivery channels, and responsible positions, but does not reference held pre-translated message files."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The Terminal Services Manager makes terminal announcements in Arabic, English, Hindi and Urdu.",
+     "section_ref": "7.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      93
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The Terminal Services Manager makes terminal announcements in Arabic, English, Hindi and Urdu. The Terminal Duty Supervisor moves passengers with reduced mobility, families with infants and unaccompanied minors to a separate rest area",
+     "section_ref": "7.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      234
+     ]
+    }
+   },
+   "mapped_sections": [
+    "7.3",
+    "8.2",
+    "7.1",
+    "3.3",
+    "1.1",
+    "7.2"
+   ]
+  },
+  {
+   "id": "6.5",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "The Emergency Management Office keeps the national emergency authority informed of the situation through its liaison arrangements.",
+   "auto_fail_not_applied": false,
+   "section_ref": "5.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Link described, but no named liaison position, national contact point or reporting rhythm.",
+    "gemini": "Describes the link to the national emergency authority but omits a specific contact point and regular reporting rhythm."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "The Emergency Management Office keeps the national emergency authority informed of the situation through its liaison arrangements.",
+     "section_ref": "5.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      129
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "The Emergency Management Office keeps the national emergency authority informed of the situation through its liaison arrangements.",
+     "section_ref": "5.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      129
+     ]
+    }
+   },
+   "mapped_sections": [
+    "5.2",
+    "7.1",
+    "1.3",
+    "3.2",
+    "5.1",
+    "7.3"
+   ]
+  },
+  {
+   "id": "7.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "At T-12 hours the Airport Duty Manager asks airlines to rebook passengers who are not yet at the airport.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Named owners and lead times (T-12, T-6) tied to the forecast phase, but no exercise or past event is cited to validate them.",
+    "gemini": "Sets pre-impact actions with assigned positions and lead times tied to forecast triggers, but lead times are not validated by past exercises."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "At T-12 hours the Airport Duty Manager asks airlines to rebook passengers who are not yet at the airport.",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      104
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "At T-12 hours the Airport Duty Manager asks airlines to rebook passengers who are not yet at the airport. At T-6 hours the Terminal Services Manager prepares rest areas for 4,500 people and the Catering Contracts Manager orders 9,000 extra meals.",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      245
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.3",
+    "3.1",
+    "1.2",
+    "1.4",
+    "3.4",
+    "7.1"
+   ]
+  },
+  {
+   "id": "7.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "If flights stay suspended for more than 24 hours, airlines move passengers to city hotels under agreement SUP-AIR-2025-04",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.5",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Forecast, disruption and protracted phases all have actions with owners; no exercise or event testing of the protracted phase is cited.",
+    "gemini": "Provides actions and owners for every phase including a protracted phase, but actions are not cited as exercise-tested."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "If flights stay suspended for more than 24 hours, airlines move passengers to city hotels under agreement SUP-AIR-2025-04",
+     "section_ref": "3.5",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      121
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "If flights stay suspended for more than 24 hours, airlines move passengers to city hotels under agreement SUP-AIR-2025-04 and the Terminal Services Manager runs the rest areas on 12-hour shifts.",
+     "section_ref": "3.5",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      193
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.5",
+    "3.4",
+    "3.3",
+    "7.1",
+    "1.2",
+    "1.3"
+   ]
+  },
+  {
+   "id": "7.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Decision point: at 22:00 the Airport Operations Director decides, from the visibility forecast, whether passengers stay overnight in the terminal or go to city hotels.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.4",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Decider and criteria are named, and the hand-off names both parties; no rehearsal in an exercise is cited.",
+    "gemini": "Explicitly marks decision points with deciders and criteria, and hand-offs naming both entities, but without exercise rehearsal references."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Decision point: at 22:00 the Airport Operations Director decides, from the visibility forecast, whether passengers stay overnight in the terminal or go to city hotels.",
+     "section_ref": "3.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      215,
+      381
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Decision point: at 22:00 the Airport Operations Director decides, from the visibility forecast, whether passengers stay overnight in the terminal or go to city hotels. Hand-off: passengers going to hotels are handed over by the Terminal Services Manager",
+     "section_ref": "3.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      215,
+      468
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.4",
+    "5.1",
+    "4.2",
+    "8.2",
+    "7.1",
+    "3.2"
+   ]
+  },
+  {
+   "id": "7.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "At T-6 hours the Terminal Services Manager prepares rest areas for 4,500 people and the Catering Contracts Manager orders 9,000 extra meals.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Actions are sequenced with timings across all phases (T-12, T-6, within 3 hours, after 6 hours, 24 hours); no validation by an exercise or event is cited.",
+    "gemini": "Sequences actions with concrete timings throughout the response, though timings are not validated by a cited past event."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "At T-6 hours the Terminal Services Manager prepares rest areas for 4,500 people and the Catering Contracts Manager orders 9,000 extra meals.",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      106,
+      245
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "At T-12 hours the Airport Duty Manager asks airlines to rebook passengers who are not yet at the airport. At T-6 hours the Terminal Services Manager prepares rest areas for 4,500 people",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      185
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.4",
+    "3.5",
+    "3.1",
+    "3.3",
+    "4.2",
+    "3.2"
+   ]
+  },
+  {
+   "id": "8.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Recovery: the Airport Operations Director restarts flights when visibility stays above 800 m for 1 hour; stranded passengers get priority on departures",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.5",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Recovery is prioritised, has a 24-hour backlog target and a named owner, but the targets are not linked to the continuity plan record.",
+    "gemini": "Prioritises restarting flight services with recovery time targets and a named owner position."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Recovery: the Airport Operations Director restarts flights when visibility stays above 800 m for 1 hour; stranded passengers get priority on departures",
+     "section_ref": "3.5",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      195,
+      346
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Recovery: the Airport Operations Director restarts flights when visibility stays above 800 m for 1 hour; stranded passengers get priority on departures, with the aim of clearing the backlog within 24 hours.",
+     "section_ref": "3.5",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      195,
+      400
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.5",
+    "C",
+    "3.4",
+    "3.2",
+    "7.1",
+    "1.2"
+   ]
+  },
+  {
+   "id": "8.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Airport Operations Director stands the response down when fewer than 500 passengers are waiting for a flight; rest areas then close in the order they opened.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.5",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "The plan states a measurable criterion, the deciding position and a closing sequence, but no post-event review with an owner and deadline.",
+    "gemini": "States measurable stand-down criteria, the deciding position, and a demobilisation sequence, but does not set a deadline or owner for a post-event review."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The Airport Operations Director stands the response down when fewer than 500 passengers are waiting for a flight; rest areas then close in the order they opened.",
+     "section_ref": "3.5",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      402,
+      562
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The Airport Operations Director stands the response down when fewer than 500 passengers are waiting for a flight; rest areas then close in the order they opened.",
+     "section_ref": "3.5",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      402,
+      562
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.5",
+    "8.1",
+    "8.2",
+    "3.4",
+    "7.1",
+    "1.1"
+   ]
+  },
+  {
+   "id": "8.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "AST-0009 Al Sahil International Airport (terminal continuity plan TCP-AIR-02); AST-0006 Al Sahil General Hospital (receiving hospital; facility plan PLN-HLT-004).",
+   "auto_fail_not_applied": false,
+   "section_ref": "C",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Each relied-on facility plan is identified by ID, but there is no check of version or expiry.",
+    "gemini": "Identifies relied-on facility plans by title and ID, but does not explicitly check their version or expiry dates."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "AST-0009 Al Sahil International Airport (terminal continuity plan TCP-AIR-02); AST-0006 Al Sahil General Hospital (receiving hospital; facility plan PLN-HLT-004).",
+     "section_ref": "C",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      160
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "AST-0009 Al Sahil International Airport (terminal continuity plan TCP-AIR-02); AST-0006 Al Sahil General Hospital (receiving hospital; facility plan PLN-HLT-004).",
+     "section_ref": "C",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      160
+     ]
+    }
+   },
+   "mapped_sections": [
+    "C",
+    "8.1",
+    "7.1",
+    "3.4",
+    "8.2",
+    "3.2"
+   ]
+  },
+  {
+   "id": "8.4",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "AST-0006 Al Sahil General Hospital (receiving hospital; facility plan PLN-HLT-004).",
+   "auto_fail_not_applied": false,
+   "section_ref": "C",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Both facilities are named, but the plan states no current score check, date, or action for a score below threshold.",
+    "gemini": "Names every relied-on facility, but the plan text does not state that facility scores were checked."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "AST-0006 Al Sahil General Hospital (receiving hospital; facility plan PLN-HLT-004).",
+     "section_ref": "C",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      79,
+      160
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "AST-0009 Al Sahil International Airport (terminal continuity plan TCP-AIR-02); AST-0006 Al Sahil General Hospital (receiving hospital; facility plan PLN-HLT-004).",
+     "section_ref": "C",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      160
+     ]
+    }
+   },
+   "mapped_sections": [
+    "C",
+    "3.2",
+    "8.1",
+    "7.1",
+    "1.1",
+    "3.1"
+   ]
+  },
+  {
+   "id": "9.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Airport Operations Director may approve emergency spending up to AED 750,000 through the Airport Authority emergency purchasing route.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "States the authorising position, the limit (AED 750,000) and the procurement route, but cites no financial delegation or regulation, so not 4.",
+    "gemini": "States authorising position, spending limit, and procurement route, but does not cite the financial regulation reference number."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The Airport Operations Director may approve emergency spending up to AED 750,000 through the Airport Authority emergency purchasing route.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      137
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The Airport Operations Director may approve emergency spending up to AED 750,000 through the Airport Authority emergency purchasing route.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      137
+     ]
+    }
+   },
+   "mapped_sections": [
+    "6.1",
+    "1.3",
+    "8.1",
+    "7.1",
+    "3.1",
+    "8.2"
+   ]
+  },
+  {
+   "id": "9.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Agreements: hotel rooms under SUP-AIR-2025-04 and buses under SUP-AIR-2024-07.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Both arrangements relied on are identified by agreement reference, but no expiry dates are stated, so not 4.",
+    "gemini": "Identifies supplier arrangements by agreement references, but does not state expiry dates."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Agreements: hotel rooms under SUP-AIR-2025-04 and buses under SUP-AIR-2024-07.",
+     "section_ref": "6.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      33,
+      110
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Agreements: hotel rooms under SUP-AIR-2025-04 and buses under SUP-AIR-2024-07.",
+     "section_ref": "6.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      33,
+      110
+     ]
+    }
+   },
+   "mapped_sections": [
+    "6.2",
+    "8.1",
+    "3.5",
+    "1.3",
+    "7.1",
+    "7.3"
+   ]
+  },
+  {
+   "id": "9.3",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "The Airport Emergency Operations Room keeps a log of decisions.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Names a record and who keeps it, but gives no system or retention period, so not 3.",
+    "gemini": "Describes records and location/owner, but omits system details and retention period."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "The Airport Emergency Operations Room keeps a log of decisions.",
+     "section_ref": "6.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      62
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "The Airport Emergency Operations Room keeps a log of decisions.",
+     "section_ref": "6.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      62
+     ]
+    }
+   },
+   "mapped_sections": [
+    "6.3",
+    "3.5",
+    "3.2",
+    "7.1",
+    "8.1",
+    "7.3"
+   ]
+  },
+  {
+   "id": "10.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Plan owner: Airport Operations Director, Al Sahil International Airport, who keeps the plan current.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Owner position named with responsibility to keep the plan current; no dated acceptance recorded.",
+    "gemini": "Names an owner position and states responsibility for keeping the plan current."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Plan owner: Airport Operations Director, Al Sahil International Airport, who keeps the plan current.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      99
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Plan owner: Airport Operations Director, Al Sahil International Airport, who keeps the plan current.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      99
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "1.3",
+    "8.2",
+    "7.1",
+    "1.1",
+    "3.5"
+   ]
+  },
+  {
+   "id": "10.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "This plan expires on 31 October 2027 and is reviewed after any Level 3 activation or any change in airline operations.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Expiry date and review triggers stated; no review log showing last review on schedule.",
+    "gemini": "Sets an explicit expiry date and specific review triggers, but lacks a review log."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "This plan expires on 31 October 2027 and is reviewed after any Level 3 activation or any change in airline operations.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      171,
+      288
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "This plan expires on 31 October 2027 and is reviewed after any Level 3 activation or any change in airline operations.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      171,
+      288
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "1.1",
+    "1.3",
+    "8.2",
+    "3.5",
+    "3.4"
+   ]
+  },
+  {
+   "id": "10.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Versions: 1.3 (June 2024); 1.4 (15 October 2025) updated after the dust storm season of 2025.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Distribution by position in Annex D and a version history with dates and change note; no recipient acknowledgement.",
+    "gemini": "Includes distribution list by position and a version control table with dates and change details."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Versions: 1.3 (June 2024); 1.4 (15 October 2025) updated after the dust storm season of 2025.",
+     "section_ref": "8.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      40,
+      132
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Distribution by position is in Annex D. Versions: 1.3 (June 2024); 1.4 (15 October 2025) updated after the dust storm season of 2025.",
+     "section_ref": "8.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      132
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.2",
+    "D",
+    "8.1",
+    "1.3",
+    "7.1",
+    "2"
+   ]
+  },
+  {
+   "id": "10.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Arabic version is authoritative, and the Airport Communications Manager checks that both versions match.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Both versions agree in every number and the authoritative version is stated; no dated signed consistency check.",
+    "gemini": "Confirms numbers match, states the authoritative version, and assigns consistency checks, but lacks a signed dated check."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The Arabic version is authoritative, and the Airport Communications Manager checks that both versions match.",
+     "section_ref": "8.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      134,
+      241
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The Arabic version is authoritative, and the Airport Communications Manager checks that both versions match.",
+     "section_ref": "8.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      134,
+      241
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.2",
+    "7.3",
+    "7.1",
+    "8.1",
+    "2",
+    "3.4"
+   ]
+  },
+  {
+   "id": "10.5",
+   "score": 1,
+   "judge_scores": [
+    1,
+    1
+   ],
+   "quote": "Staff are trained in passenger welfare procedures.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Training is only mentioned, with no schedule, dates or participants.",
+    "gemini": "Mentions training in generic terms without dates, exercise types, or participating schedules."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "Staff are trained in passenger welfare procedures.",
+     "section_ref": "8.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      243,
+      292
+     ]
+    },
+    "gemini": {
+     "score": 1,
+     "quote": "Staff are trained in passenger welfare procedures.",
+     "section_ref": "8.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      243,
+      292
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.2",
+    "7.1",
+    "1.1",
+    "8.1",
+    "3.4",
+    "4.2"
+   ]
+  }
+ ],
+ "domain_scores": {
+  "1": 70.0,
+  "2": 68.75,
+  "3": 70.0,
+  "4": 75.0,
+  "5": 56.25,
+  "6": 70.0,
+  "7": 75.0,
+  "8": 68.75,
+  "9": 66.67,
+  "10": 65.0
+ },
+ "total": 68.73,
+ "automatic_fails": [],
+ "facility_flags": [],
+ "verdict_proposed": "Conditional",
+ "conditions": [
+  {
+   "criterion": "1.3",
+   "text": "List each power delegated on activation, the receiving position and the activation level",
+   "text_ar": "سرد كل صلاحية تُفوَّض عند التفعيل والمنصب المتلقي ومستوى التفعيل",
+   "owner": null,
+   "due": null
+  },
+  {
+   "criterion": "2.3",
+   "text": "State the risk rating and the tolerable disruption, and link the plan's targets to them",
+   "text_ar": "ذكر تصنيف الخطر والحد المقبول للانقطاع وربط أهداف الخطة بهما",
+   "owner": null,
+   "due": null
+  },
+  {
+   "criterion": "3.5",
+   "text": "Set a measurable national escalation threshold, the escalating position and the national contact point",
+   "text_ar": "وضع عتبة قابلة للقياس للتصعيد الوطني وتحديد المنصب الذي يتولى التصعيد ونقطة الاتصال الوطنية",
+   "owner": null,
+   "due": null
+  },
+  {
+   "criterion": "4.4",
+   "text": "Name a deputy position for every key position",
+   "text_ar": "تسمية منصب نائب لكل منصب رئيسي",
+   "owner": null,
+   "due": null
+  },
+  {
+   "criterion": "5.1",
+   "text": "Link every resource claim to an existing inventory record",
+   "text_ar": "ربط كل مورد تذكر الخطة توفره بقيد قائم في سجل الموارد",
+   "owner": null,
+   "due": null
+  },
+  {
+   "criterion": "5.3",
+   "text": "Compute the shortfall by resource type, place and time window from the inventory",
+   "text_ar": "حساب العجز حسب نوع المورد والمكان والإطار الزمني استناداً إلى السجل",
+   "owner": null,
+   "due": null
+  },
+  {
+   "criterion": "5.4",
+   "text": "Give each shortfall an owner position, a closing action and a date",
+   "text_ar": "تحديد منصب مسؤول وإجراء لسدّ العجز وموعد لذلك لكل عجز",
+   "owner": null,
+   "due": null
+  },
+  {
+   "criterion": "6.5",
+   "text": "Name the liaison position, the national contact point and the reporting rhythm",
+   "text_ar": "تسمية منصب ضابط الارتباط ونقطة الاتصال الوطنية ودورية التقارير",
+   "owner": null,
+   "due": null
+  },
+  {
+   "criterion": "8.4",
+   "text": "Name each relied-on facility and check its current score",
+   "text_ar": "تسمية كل منشأة يُعتمد عليها والتحقق من درجتها الحالية",
+   "owner": null,
+   "due": null
+  },
+  {
+   "criterion": "9.3",
+   "text": "List the response records, who keeps each, the system used and the retention period",
+   "text_ar": "سرد سجلات الاستجابة ومن يحفظ كلاً منها والنظام المستخدم ومدة الحفظ",
+   "owner": null,
+   "due": null
+  },
+  {
+   "criterion": "10.5",
+   "text": "Set an exercise schedule with types, dates or frequency and participating positions",
+   "text_ar": "وضع جدول للتمارين بأنواعها ومواعيدها أو دوريتها والمناصب المشاركة",
+   "owner": null,
+   "due": null
+  }
+ ],
+ "untested_assumptions": [
+  "Dust storms are forecast at least 12 hours ahead",
+  "Up to 4,500 passengers may be stranded overnight",
+  "Airlines provide meals for their own passengers after 6 hours of delay",
+  "The airport road stays open with Police escorts"
+ ],
+ "review": {
+  "reviewer": null,
+  "verdict_final": null,
+  "overrides": []
+ },
+ "computed_at": "2026-11-13T23:17:00+04:00",
+ "plan_language_judged": "en",
+ "languages_supplied": [
+  "ar",
+  "en"
+ ],
+ "drafted_by_model": null,
+ "weight_scored_4_pct": 2.8,
+ "domain_contributions": {
+  "1": 5.6,
+  "2": 6.88,
+  "3": 8.4,
+  "4": 10.5,
+  "5": 7.88,
+  "6": 8.4,
+  "7": 9.0,
+  "8": 5.5,
+  "9": 3.33,
+  "10": 3.25
+ },
+ "plan_flags": [],
+ "panel_notes": [],
+ "context": {
+  "registered_hazard": "dust",
+  "hazard_forecastable": true,
+  "relies_on_outside_help": true
+ },
+ "relied_on_facilities": [
+  {
+   "asset_id": "AST-0009",
+   "name_en": "Al Sahil International Airport",
+   "name_ar": "مطار الساحل الدولي",
+   "known": true,
+   "score": 61,
+   "band": "High",
+   "confidence": "B",
+   "computed_at": "2026-09-10T08:00:00+04:00",
+   "reliance": "high",
+   "named_in_plan": true
+  },
+  {
+   "asset_id": "AST-0006",
+   "name_en": "Al Sahil General Hospital",
+   "name_ar": "مستشفى الساحل العام",
+   "known": true,
+   "score": 51,
+   "band": "Elevated",
+   "confidence": "C",
+   "computed_at": "2026-09-10T08:00:00+04:00",
+   "reliance": "low",
+   "named_in_plan": true
+  }
+ ],
+ "facility_flag_details": [],
+ "facility_notes": [],
+ "resource_flags": [],
+ "code_checks": [
+  {
+   "criterion": "10.4",
+   "check": "bilingual",
+   "message": "Both language versions exist and every number matches, section by section",
+   "score": null,
+   "max_score": null,
+   "min_score": 2,
+   "auto_fail": false,
+   "section_ref": null,
+   "quote": null
+  }
+ ],
+ "trace": {
+  "prompt_version": "pda-judge-v1.3",
+  "config": "default.toml",
+  "plan_files": {
+   "en": "/Users/sulaimanabuqamar/Documents/Competitions & Clubs/ADCMC AI Challenge/plan-desk/data/starter_pack/gold/plans/PLN-AIR-014.en.json",
+   "ar": "/Users/sulaimanabuqamar/Documents/Competitions & Clubs/ADCMC AI Challenge/plan-desk/data/starter_pack/gold/plans/PLN-AIR-014.ar.json"
+  },
+  "calls": [
+   {
+    "judge": "claude",
+    "purpose": "score 2.1,2.2,2.3,2.4",
+    "cache_key": "842facf7e8d169963b7cdc2854039ad9b7572b1e1f24cd268090e46834381e81",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:14:35+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 1.1,1.2,1.3,1.4,1.5",
+    "cache_key": "6d99b2588abd4959abc1bea2b8cc7e3a474f354761c5040c6fe54144aac02beb",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:14:39+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 4.1,4.2,4.3,4.4,4.5",
+    "cache_key": "ea690600735ffebdfe4cdd828491584c1cff3e93eaf7277ea00a3e2be16dc91d",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:14:35+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 5.1,5.2,5.3,5.4",
+    "cache_key": "242de3354f37f10983a6e1c19866075ee76dd6e231eaddbd2fdef4270e637e8f",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:14:39+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 7.1,7.2,7.3,7.4",
+    "cache_key": "a8ff5d91f5cb338b2bed78627c10dee239949248ed0967a8cb13d245a861935a",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:14:43+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 8.1,8.2,8.3,8.4",
+    "cache_key": "e73cf5902aeb0f486bddafe02e3313bbba9203a0ba3fd4698d8ab95449ae3767",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:14:44+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 3.1,3.2,3.3,3.4,3.5",
+    "cache_key": "ca0a1780f82b2798e2361af5ad095beec0ed6f8e61c7a0d65d77d962d2d1c49c",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:14:36+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 6.1,6.2,6.3,6.4,6.5",
+    "cache_key": "cba43d4cd80a42e8615a7229bc09dcb2e8b57e198439f13aa54f62d45f8ba5cd",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:14:39+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 9.1,9.2,9.3",
+    "cache_key": "87e5edb3e579ab8e1df67eb8dbd5111c20917547f9b805eaa486219bb020e258",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:14:42+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 10.1,10.2,10.3,10.4,10.5",
+    "cache_key": "ddcc27d03140f2f8da1b750c310654ff1a26f661b2f499652de8c77d64b87937",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:14:43+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "repair 2.1",
+    "cache_key": "2752f67e138650cbfaf3c1ccc34992bc1bcec300280513a1a6e18f5735959667",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:14:49+0400"
+   },
+   {
+    "judge": "gemini",
+    "purpose": "score 1.1,1.2,1.3,1.4,1.5,2.1,2.2,2.3,2.4,3.1,3.2,3.3,3.4,3.5,4.1,4.2,4.3,4.4,4.5,5.1,5.2,5.3,5.4,6.1,6.2,6.3,6.4,6.5,7.1,7.2,7.3,7.4,8.1,8.2,8.3,8.4,9.1,9.2,9.3,10.1,10.2,10.3,10.4,10.5",
+    "cache_key": "6041ba517742033e159dc62950034f7d5dd7109e4241d82a14655f58cc74306e",
+    "cached": true,
+    "model": "gemini-3.5-flash",
+    "created_at": "2026-11-13T23:17:00+0400"
+   }
+  ],
+  "log": [
+   "context: hazard_forecastable inferred = True",
+   "context: relies_on_outside_help inferred = True (mutual aid/suppliers found: True)",
+   "fabricated quote discarded: judge claude, criterion 2.1, section 'header': 'Risk register entry: RSK-AIR-014.'"
+  ]
+ }
+}

@@ -1,0 +1,2439 @@
+{
+ "plan_id": "PLN-HEAT-002",
+ "plan_version": "1.2-D02",
+ "rubric_version": "1.0",
+ "run_id": "RA-PLN-HEAT-002-6f0a901af1",
+ "judges": [
+  {
+   "model": "claude-sonnet-5-5",
+   "family": "A",
+   "local": false,
+   "name": "claude"
+  },
+  {
+   "model": "gemini-3.5-flash",
+   "family": "B",
+   "local": false,
+   "name": "gemini"
+  }
+ ],
+ "criteria": [
+  {
+   "id": "1.1",
+   "score": 4,
+   "judge_scores": [
+    4,
+    4
+   ],
+   "quote": "The Emergency Management Office legal adviser reviewed these instruments on 3 February 2026.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Instruments are cited by number and year, with articles and holders named, and a dated legal review is recorded.",
+    "gemini": "Names the instruments, articles, holding entities, instrument numbers/years, and includes a dated legal review on record."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "The Emergency Management Office legal adviser reviewed these instruments on 3 February 2026.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      396,
+      487
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "The Emergency Management Office legal adviser reviewed these instruments on 3 February 2026.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      396,
+      487
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.3",
+    "8.1",
+    "4.1",
+    "1.1",
+    "1.2",
+    "B"
+   ]
+  },
+  {
+   "id": "1.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "the national occupational heat-stress standard, 2022 edition, which binds the Municipality and every employer of outdoor workers",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Standards, editions and bound entities are named, but no dated audit or assessment of compliance is given.",
+    "gemini": "Names each standard, its edition, and the bound entities, but lacks a dated compliance audit."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "the national occupational heat-stress standard, 2022 edition, which binds the Municipality and every employer of outdoor workers",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      609,
+      737
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "the national emergency management standard, 2024 edition, which binds every entity in this plan; and the national occupational heat-stress standard, 2022 edition, which binds the Municipality and every employer of outdoor workers.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      508,
+      737
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.3",
+    "1.1",
+    "3.2",
+    "5.2",
+    "8.1",
+    "7.1"
+   ]
+  },
+  {
+   "id": "1.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "at Level 2, the Director General of the Emergency Management Office delegates the Article 15 power to open cooling centres to the Emergency Operations Centre Manager",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Each delegated power, its recipient and the activation level are stated, but no signed delegation instrument is referenced by number.",
+    "gemini": "Lists delegated powers, recipient positions, and activation levels, but does not reference a signed delegation instrument number."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "at Level 2, the Director General of the Emergency Management Office delegates the Article 15 power to open cooling centres to the Emergency Operations Centre Manager",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      765,
+      930
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "at Level 2, the Director General of the Emergency Management Office delegates the Article 15 power to open cooling centres to the Emergency Operations Centre Manager; at Level 3, the Director General of the Health Authority delegates the Article 21 power to issue heat warnings to the Public Health Duty Director.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      765,
+      1077
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.3",
+    "1.2",
+    "8.1",
+    "7.3",
+    "1.1",
+    "5.2"
+   ]
+  },
+  {
+   "id": "1.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Area: the whole municipal area, 14 districts covering 410 km². Population: about 1,000,000 residents",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Hazard, area, population and time frame are all stated with quantified area and population, but the figures are not sourced to a dated census or map.",
+    "gemini": "States hazard, area, population, and time frame with quantified figures, but does not cite a dated census or register."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Area: the whole municipal area, 14 districts covering 410 km². Population: about 1,000,000 residents",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      51,
+      151
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Hazard: extreme heat, alone or with high humidity. Area: the whole municipal area, 14 districts covering 410 km². Population: about 1,000,000 residents, including about 85,000 outdoor workers and about 40,000 residents aged over 65.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      231
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.2",
+    "1.1",
+    "3.3",
+    "7.4",
+    "3.5",
+    "3.4"
+   ]
+  },
+  {
+   "id": "1.5",
+   "score": 4,
+   "judge_scores": [
+    4,
+    4
+   ],
+   "quote": "(c) The two hospitals can add 60 surge beds between them within 12 hours; untested.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.4",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Assumptions are testable and each is marked as tested, naming the exercise or event, or as untested.",
+    "gemini": "Lists key assumptions with testable figures, each explicitly marked as tested (naming event/exercise) or untested."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "(c) The two hospitals can add 60 surge beds between them within 12 hours; untested.",
+     "section_ref": "1.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      234,
+      315
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "(c) The two hospitals can add 60 surge beds between them within 12 hours; untested. (d) Peak power demand stays within available generation at temperatures up to 49 °C; tested in the heat event of July 2025.",
+     "section_ref": "1.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      234,
+      439
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.4",
+    "1.1",
+    "8.2",
+    "8.1",
+    "8.3",
+    "1.2"
+   ]
+  },
+  {
+   "id": "2.1",
+   "score": 4,
+   "judge_scores": [
+    4,
+    4
+   ],
+   "quote": "It answers risk register entry RSK-HEAT-002, \"Extreme heat event: maximum temperatures of 48 °C or more for 3 or more consecutive days in the summer months, with high humidity on the coast\".",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Cites the register ID and reproduces the registered scenario description, which matches the plan's heat scope.",
+    "gemini": "Cites the risk register entry ID and matches its scenario description."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "It answers risk register entry RSK-HEAT-002, \"Extreme heat event: maximum temperatures of 48 °C or more for 3 or more consecutive days in the summer months, with high humidity on the coast\".",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      158,
+      346
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "It answers risk register entry RSK-HEAT-002, \"Extreme heat event: maximum temperatures of 48 °C or more for 3 or more consecutive days in the summer months, with high humidity on the coast\".",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      158,
+      346
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.1",
+    "1.2",
+    "4.1",
+    "1.3",
+    "8.1",
+    "1.4"
+   ]
+  },
+  {
+   "id": "2.2",
+   "score": 4,
+   "judge_scores": [
+    4,
+    3
+   ],
+   "quote": "These lead times were validated in the heat event of July 2025, when cooling centres opened 6 hours after the decision.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Phases have durations and transition points (forecast from 5 days before, onset 48 hours, peak 3-7 days, recovery 48 hours after the trigger falls). Timings are tied to the cited July 2025 event.",
+    "gemini": "Describes each phase with expected duration and transition points, but does not state phase timings are drawn from a past exercise or event."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "These lead times were validated in the heat event of July 2025, when cooling centres opened 6 hours after the decision.",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      644,
+      762
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The scenario unfolds in four phases: forecast, from 5 days before the event; onset, the first 48 hours of extreme temperatures; peak, lasting 3 to 7 days, when hospital attendances and power demand are highest, which becomes protracted",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      374,
+      609
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.2",
+    "1.1",
+    "1.4",
+    "3.5",
+    "8.3",
+    "5.2"
+   ]
+  },
+  {
+   "id": "2.3",
+   "score": 4,
+   "judge_scores": [
+    4,
+    3
+   ],
+   "quote": "The risk is rated High. The tolerable impact is no more than 120 heat-related emergency department attendances per day across the city's two hospitals",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Rating and tolerable impact are stated and drive the Section 2 targets and Level 3 trigger. No dated risk assessment is cited that sets them, so this is arguably 3, but the plan ties it to the register entry and validates it against the July 2025 event.",
+    "gemini": "States risk rating and tolerable disruption limits that drive targets, but does not cite a dated risk assessment."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "The risk is rated High. The tolerable impact is no more than 120 heat-related emergency department attendances per day across the city's two hospitals",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      349,
+      499
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The risk is rated High. The tolerable impact is no more than 120 heat-related emergency department attendances per day across the city's two hospitals, and no power interruption longer than 30 minutes to a hospital or an open cooling centre.",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      349,
+      589
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.1",
+    "3.1",
+    "7.3",
+    "4.1",
+    "1.3",
+    "1.2"
+   ]
+  },
+  {
+   "id": "2.4",
+   "score": 4,
+   "judge_scores": [
+    4,
+    4
+   ],
+   "quote": "Knock-on hazards, taken from the city dependency analysis of January 2026 and the heat event of July 2025: (a) peak power demand can trip generating units at Al Sahil Power Station (AST-0011)",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Each of the three knock-on hazards has an owner and actions, and the dependencies are drawn from a cited dependency analysis and a past event.",
+    "gemini": "Identifies knock-on hazards with owners and actions, citing a dated dependency analysis and past event."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "Knock-on hazards, taken from the city dependency analysis of January 2026 and the heat event of July 2025: (a) peak power demand can trip generating units at Al Sahil Power Station (AST-0011)",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      718,
+      908
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "Knock-on hazards, taken from the city dependency analysis of January 2026 and the heat event of July 2025: (a) peak power demand can trip generating units at Al Sahil Power Station (AST-0011), handled by the Electricity Company Grid Control Manager",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      718,
+      966
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.2",
+    "1.1",
+    "8.1",
+    "2",
+    "3.1",
+    "3.3"
+   ]
+  },
+  {
+   "id": "3.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Level 1 activates heat messaging and outreach preparation; Level 2 opens the Emergency Operations Centre and the cooling centres;",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Each level is defined with what it activates, but no reference to a city common activation scale.",
+    "gemini": "Defines what each level activates operationally, but does not reference the city's common activation scale."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Level 1 activates heat messaging and outreach preparation; Level 2 opens the Emergency Operations Centre and the cooling centres;",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      751,
+      879
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Level 1 activates heat messaging and outreach preparation; Level 2 opens the Emergency Operations Centre and the cooling centres; Level 3 brings every support entity into the Emergency Operations Centre and activates hospital surge measures.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      751,
+      991
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "7.3",
+    "3.3",
+    "8.1",
+    "1.1",
+    "1.3"
+   ]
+  },
+  {
+   "id": "3.2",
+   "score": 4,
+   "judge_scores": [
+    4,
+    4
+   ],
+   "quote": "These thresholds were validated against the heat event of July 2025, when attendances peaked at 134 per day at 49 °C",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Every level has a quantified trigger, validated against a cited past event and exercise.",
+    "gemini": "Every level has quantified triggers validated by a past heat event and confirmed in an exercise."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "These thresholds were validated against the heat event of July 2025, when attendances peaked at 134 per day at 49 °C",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      575,
+      691
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "These thresholds were validated against the heat event of July 2025, when attendances peaked at 134 per day at 49 °C, and confirmed in exercise HOT SAND 2026 on 12 March 2026.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      575,
+      749
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "1.1",
+    "8.1",
+    "3.4",
+    "3.5",
+    "1.2"
+   ]
+  },
+  {
+   "id": "3.3",
+   "score": 0,
+   "judge_scores": [
+    1,
+    0
+   ],
+   "quote": "Article 12 (power to activate emergency plans) and Article 15 (power to open public buildings as shelters and cooling centres), both held by the Emergency Management Office",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.3",
+   "flags": [
+    "code check (declarers) changed 1 -> 0: No one is named as declaring any level"
+   ],
+   "source": "panel+code",
+   "reasons": {
+    "claude": "Only the organisation holds the activation power; no position is named as declaring any level.",
+    "gemini": "No position or authority is named as declaring activation levels 1, 2, or 3 (automatic fail)."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "Article 12 (power to activate emergency plans) and Article 15 (power to open public buildings as shelters and cooling centres), both held by the Emergency Management Office",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      90,
+      262
+     ]
+    },
+    "gemini": {
+     "score": 0,
+     "quote": null,
+     "section_ref": null,
+     "status": "absent",
+     "repaired": false
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "3.2",
+    "4.3",
+    "3.6",
+    "1.1",
+    "4.1"
+   ]
+  },
+  {
+   "id": "3.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "sends each declaration within 30 minutes through the city crisis information system, followed by a confirming SMS: Level 1 to the Health Authority",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Channel, per-level recipients and time limit are stated, but no exercise tested the notification.",
+    "gemini": "For each level, states notification channel, recipients, and 30-minute time limit, but does not cite an exercise test."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "sends each declaration within 30 minutes through the city crisis information system, followed by a confirming SMS: Level 1 to the Health Authority",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      45,
+      191
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The Emergency Management Office Duty Officer sends each declaration within 30 minutes through the city crisis information system, followed by a confirming SMS: Level 1 to the Health Authority, the Electricity Company, the Water Utility, the Municipality and both hospitals;",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      272
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.2",
+    "7.2",
+    "1.1",
+    "7.3",
+    "5.2",
+    "8.3"
+   ]
+  },
+  {
+   "id": "3.5",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "the Director General of the Emergency Management Office notifies the national emergency authority duty desk within 1 hour when heat-related attendances exceed 200 per day",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Measurable thresholds, escalating position and national contact stated; no written agreement referenced.",
+    "gemini": "States measurable escalation thresholds, escalating position, and national contact point, but lacks a written agreement reference."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "the Director General of the Emergency Management Office notifies the national emergency authority duty desk within 1 hour when heat-related attendances exceed 200 per day",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      440,
+      610
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "National escalation: the Director General of the Emergency Management Office notifies the national emergency authority duty desk within 1 hour when heat-related attendances exceed 200 per day, when both hospitals declare surge at the same time,",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      419,
+      662
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.2",
+    "A",
+    "5.2",
+    "2",
+    "3.4",
+    "1.3"
+   ]
+  },
+  {
+   "id": "4.1",
+   "score": 4,
+   "judge_scores": [
+    4,
+    4
+   ],
+   "quote": "as designated by Article 9 of Emergency Management Regulation No. 4 of 2022",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "The lead entity is named with its role and the positions that exercise it (EOC Manager from Level 2, Director General at Level 3). The designation is sourced to a regulation article.",
+    "gemini": "Names lead entity and exercising positions, designating authority via a cited legal regulation."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "as designated by Article 9 of Emergency Management Regulation No. 4 of 2022",
+     "section_ref": "4.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      98,
+      173
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "The Madinat Al Sahil Emergency Management Office is the lead entity for this plan at every level, as designated by Article 9 of Emergency Management Regulation No. 4 of 2022.",
+     "section_ref": "4.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      173
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4.1",
+    "4.3",
+    "1.1",
+    "7.1",
+    "8.1",
+    "1.3"
+   ]
+  },
+  {
+   "id": "4.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Al Sahil Electricity Company: planned maintenance postponed from D-3; load-management sequence at Level 3; forecast peak demand reported to the Emergency Operations Centre every 6 hours.",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Every support entity has specific tasks, most with timings or outputs. Civil Defence and Police tasks have no timings, and there is no written confirmation from the entities, so this is not a 4.",
+    "gemini": "Every support entity has specific tasks with timings or outputs, but tasks are not explicitly confirmed in writing."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Al Sahil Electricity Company: planned maintenance postponed from D-3; load-management sequence at Level 3; forecast peak demand reported to the Emergency Operations Centre every 6 hours.",
+     "section_ref": "4.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      361,
+      546
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Al Sahil Health Authority: heat-health advice within 12 hours of Level 1; daily welfare calls to residents aged over 65 who live alone from Level 2; daily attendance figures to the Emergency Operations Centre by 08:00.",
+     "section_ref": "4.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      217
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4.2",
+    "2",
+    "3.1",
+    "8.1",
+    "4.1",
+    "7.2"
+   ]
+  },
+  {
+   "id": "4.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Health Authority Outreach Coordinator (deputy: Community Health Supervisor); Public Health Duty Director (deputy: Environmental Health Manager)",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Roles are assigned to named positions across all entities. No organisation chart is referenced, so this is not a 4.",
+    "gemini": "Every role is assigned to a named position, though no organization chart is referenced."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Health Authority Outreach Coordinator (deputy: Community Health Supervisor); Public Health Duty Director (deputy: Environmental Health Manager)",
+     "section_ref": "4.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      289,
+      431
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Each role is held by a position, with a named deputy: Emergency Management Office Duty Officer (deputy: Assistant Duty Officer); Emergency Operations Centre Manager (deputy: Duty Emergency Planning Officer); Director General, Emergency Management Office (deputy: Deputy Director General);",
+     "section_ref": "4.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      286
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4.3",
+    "4.1",
+    "5.2",
+    "D",
+    "5.1",
+    "8.1"
+   ]
+  },
+  {
+   "id": "4.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Each role is held by a position, with a named deputy: Emergency Management Office Duty Officer (deputy: Assistant Duty Officer)",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Deputy positions are named for the key positions. There is no second alternate or on-call roster reference.",
+    "gemini": "Names a deputy position for every key position, but does not reference a second alternate or on-call roster."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Each role is held by a position, with a named deputy: Emergency Management Office Duty Officer (deputy: Assistant Duty Officer)",
+     "section_ref": "4.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      126
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Each role is held by a position, with a named deputy: Emergency Management Office Duty Officer (deputy: Assistant Duty Officer); Emergency Operations Centre Manager (deputy: Duty Emergency Planning Officer); Director General, Emergency Management Office (deputy: Deputy Director General);",
+     "section_ref": "4.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      286
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4.3",
+    "1.1",
+    "4.1",
+    "7.3",
+    "A",
+    "7.4"
+   ]
+  },
+  {
+   "id": "4.5",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Emergency Operations Centre Manager may commit cooling centres, bottled-water stock and mobile generators. The Medical Directors commit surge beds and hospital staff.",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.4",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Each resource type is tied to a position, and a spending limit is referenced with Director General approval above it. No signed delegation covers resource commitment, so this is not a 4.",
+    "gemini": "States positions that may commit specific resource types and spending approval limits, but lacks a signed delegation reference."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The Emergency Operations Centre Manager may commit cooling centres, bottled-water stock and mobile generators. The Medical Directors commit surge beds and hospital staff.",
+     "section_ref": "4.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      169
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The Emergency Operations Centre Manager may commit cooling centres, bottled-water stock and mobile generators. The Medical Directors commit surge beds and hospital staff. The Grid Control Manager commits generation reserves and orders load management.",
+     "section_ref": "4.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      250
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4.4",
+    "6.2",
+    "8.1",
+    "1.3",
+    "8.2",
+    "7.4"
+   ]
+  },
+  {
+   "id": "5.1",
+   "score": 4,
+   "judge_scores": [
+    4,
+    4
+   ],
+   "quote": "Cooling centres: need 12, available 12 (inventory record RES-0430), no shortfall.",
+   "auto_fail_not_applied": false,
+   "section_ref": "B",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Every resource type in Annex B cites an inventory ID, and code confirms all seven IDs exist.",
+    "gemini": "Every resource claim is linked to a verified inventory record ID that exists."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "Cooling centres: need 12, available 12 (inventory record RES-0430), no shortfall.",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      80
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "Cooling centres: need 12, available 12 (inventory record RES-0430), no shortfall. Bottled water: need 600,000 litres for 5 days, available 600,000 litres (RES-0421), no shortfall.",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      178
+     ]
+    }
+   },
+   "mapped_sections": [
+    "B",
+    "6.3",
+    "C",
+    "1.1",
+    "5.2",
+    "6.2"
+   ]
+  },
+  {
+   "id": "5.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Mobile generators for cooling centres: need 12, available 8 (RES-0445), shortfall of 4 during the peak phase",
+   "auto_fail_not_applied": false,
+   "section_ref": "B",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Need, available and missing quantities are stated per resource type and match the inventory, but Annex B gives no dated verification within the last 6 months.",
+    "gemini": "Declares ideal, available, and shortfall quantities per resource type matching inventory, but does not date verification per resource in the text."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Mobile generators for cooling centres: need 12, available 8 (RES-0445), shortfall of 4 during the peak phase",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      180,
+      288
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Mobile generators for cooling centres: need 12, available 8 (RES-0445), shortfall of 4 during the peak phase; the Emergency Operations Centre Manager will hire 4 more under agreement SUP-EMO-2024-09 by 31 May 2027.",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      180,
+      393
+     ]
+    }
+   },
+   "mapped_sections": [
+    "B",
+    "6.2",
+    "3.6",
+    "6.3",
+    "1.4",
+    "3.1"
+   ]
+  },
+  {
+   "id": "5.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Outreach teams for home visits: need 30, available 22 (RES-0435), shortfall of 8 from Level 2 onwards",
+   "auto_fail_not_applied": false,
+   "section_ref": "B",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Shortfalls are computed by resource type and time window (peak phase, from Level 2), but no place is given.",
+    "gemini": "Computes shortfalls by resource type and time window."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Outreach teams for home visits: need 30, available 22 (RES-0435), shortfall of 8 from Level 2 onwards",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      477,
+      578
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Mobile generators for cooling centres: need 12, available 8 (RES-0445), shortfall of 4 during the peak phase; the Emergency Operations Centre Manager will hire 4 more under agreement SUP-EMO-2024-09 by 31 May 2027.",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      180,
+      393
+     ]
+    }
+   },
+   "mapped_sections": [
+    "B",
+    "6.2",
+    "6.3",
+    "5.2",
+    "1.2",
+    "3.4"
+   ]
+  },
+  {
+   "id": "5.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "the Health Authority Outreach Coordinator will train 8 volunteer teams by 31 March 2027",
+   "auto_fail_not_applied": false,
+   "section_ref": "B",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Each shortfall has an owner position, a closing action and a date, but the outreach-team action cites no contract or funded request, so it falls short of 4.",
+    "gemini": "Each shortfall has an owner position, closing action, and date, but not all closing actions are backed by an agreement or contract reference."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "the Health Authority Outreach Coordinator will train 8 volunteer teams by 31 March 2027",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      580,
+      667
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Mobile generators for cooling centres: need 12, available 8 (RES-0445), shortfall of 4 during the peak phase; the Emergency Operations Centre Manager will hire 4 more under agreement SUP-EMO-2024-09 by 31 May 2027.",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      180,
+      393
+     ]
+    }
+   },
+   "mapped_sections": [
+    "B",
+    "8.1",
+    "1.1",
+    "2",
+    "3.6",
+    "3.1"
+   ]
+  },
+  {
+   "id": "6.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "chairs a heat coordination meeting at 09:00 and 17:00 daily, attended by the Public Health Duty Director",
+   "auto_fail_not_applied": false,
+   "section_ref": "5.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Names the forum, attendees by position and the meeting rhythm, including a Level 1 daily call. No terms of reference or exercise finding on the forum is cited, so not 4.",
+    "gemini": "Names coordination meeting, attendees by position, and meeting rhythm, but does not cite terms of reference or exercise findings."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "chairs a heat coordination meeting at 09:00 and 17:00 daily, attended by the Public Health Duty Director",
+     "section_ref": "5.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      53,
+      157
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "From Level 2 the Emergency Operations Centre Manager chairs a heat coordination meeting at 09:00 and 17:00 daily, attended by the Public Health Duty Director, the Medical Directors of both hospitals or their deputies,",
+     "section_ref": "5.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      216
+     ]
+    }
+   },
+   "mapped_sections": [
+    "5.1",
+    "8.1",
+    "7.2",
+    "1.1",
+    "7.3",
+    "8.3"
+   ]
+  },
+  {
+   "id": "6.2",
+   "score": 4,
+   "judge_scores": [
+    4,
+    4
+   ],
+   "quote": "the backup channels are the city emergency radio network and satellite phones, both tested in exercise HOT SAND 2026 on 12 March 2026",
+   "auto_fail_not_applied": false,
+   "section_ref": "7.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Reporting lines, report types, frequencies, primary and backup channels are stated, and the backup channels' exercise test is cited.",
+    "gemini": "States reporting lines, report types, frequencies, primary and backup channels, with backup channels tested in exercise HOT SAND 2026."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "the backup channels are the city emergency radio network and satellite phones, both tested in exercise HOT SAND 2026 on 12 March 2026",
+     "section_ref": "7.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      421,
+      554
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "The primary channel is the crisis information system; the backup channels are the city emergency radio network and satellite phones, both tested in exercise HOT SAND 2026 on 12 March 2026, when every entity was connected within 20 minutes.",
+     "section_ref": "7.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      367,
+      605
+     ]
+    }
+   },
+   "mapped_sections": [
+    "7.2",
+    "7.3",
+    "1.1",
+    "5.2",
+    "7.4",
+    "1.4"
+   ]
+  },
+  {
+   "id": "6.3",
+   "score": 4,
+   "judge_scores": [
+    4,
+    4
+   ],
+   "quote": "These messages were pre-approved on 20 January 2026 and tested with resident focus groups in February 2026.",
+   "auto_fail_not_applied": false,
+   "section_ref": "7.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Triggers by level, channels, approving positions and scripted media lines are stated, and the messages were pre-approved and tested with residents.",
+    "gemini": "Warning triggers, channels, approving positions, and pre-scripted media lines are stated and pre-approved/tested with resident focus groups."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "These messages were pre-approved on 20 January 2026 and tested with resident focus groups in February 2026.",
+     "section_ref": "7.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      655,
+      761
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "These messages were pre-approved on 20 January 2026 and tested with resident focus groups in February 2026.",
+     "section_ref": "7.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      655,
+      761
+     ]
+    }
+   },
+   "mapped_sections": [
+    "7.3",
+    "7.4",
+    "7.2",
+    "3.1",
+    "1.1",
+    "1.3"
+   ]
+  },
+  {
+   "id": "6.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Head of Emergency Communications issues every public message in Arabic, English, Urdu, Hindi, Malayalam, Tagalog and Bengali.",
+   "auto_fail_not_applied": false,
+   "section_ref": "7.4",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Groups, languages, how they are reached and the responsible positions are named. No register of vulnerable people or held translated messages is referenced, so not 4.",
+    "gemini": "Names vulnerable groups, non-Arabic languages, reach methods, and responsible positions, but does not cite register/translation file IDs."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The Head of Emergency Communications issues every public message in Arabic, English, Urdu, Hindi, Malayalam, Tagalog and Bengali.",
+     "section_ref": "7.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      313,
+      441
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "From Level 2 the Health Authority Outreach Coordinator calls residents aged over 65 who live alone and people on the home-care register every day, with a home visit where there is no answer.",
+     "section_ref": "7.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      189
+     ]
+    }
+   },
+   "mapped_sections": [
+    "7.4",
+    "7.3",
+    "8.2",
+    "1.4",
+    "4.3",
+    "8.3"
+   ]
+  },
+  {
+   "id": "6.5",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "From Level 2 the National Liaison Officer sends a situation report by 12:00 each day, and at Level 3 every 6 hours.",
+   "auto_fail_not_applied": false,
+   "section_ref": "5.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Names the liaison position, the national duty desk as contact point and the reporting rhythm. No written agreement with the national authority is referenced.",
+    "gemini": "Names liaison position, national contact point, and reporting rhythm, but lacks a written agreement reference."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "From Level 2 the National Liaison Officer sends a situation report by 12:00 each day, and at Level 3 every 6 hours.",
+     "section_ref": "5.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      121,
+      235
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The Emergency Management Office National Liaison Officer is the contact with the national emergency authority duty desk. From Level 2 the National Liaison Officer sends a situation report by 12:00 each day, and at Level 3 every 6 hours.",
+     "section_ref": "5.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      235
+     ]
+    }
+   },
+   "mapped_sections": [
+    "5.2",
+    "A",
+    "1.3",
+    "3.2",
+    "2",
+    "3.4"
+   ]
+  },
+  {
+   "id": "7.1",
+   "score": 4,
+   "judge_scores": [
+    4,
+    4
+   ],
+   "quote": "These lead times were validated in the heat event of July 2025, when cooling centres opened 6 hours after the decision.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Pre-impact actions have named owners and D-5 to D-1 lead times tied to forecast triggers, and the plan cites a past event as validating them.",
+    "gemini": "Pre-impact actions have owners and lead times tied to forecast triggers, validated in a past heat event."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "These lead times were validated in the heat event of July 2025, when cooling centres opened 6 hours after the decision.",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      644,
+      762
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "These lead times were validated in the heat event of July 2025, when cooling centres opened 6 hours after the decision.",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      644,
+      762
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.3",
+    "3.1",
+    "1.1",
+    "1.2",
+    "8.2",
+    "1.4"
+   ]
+  },
+  {
+   "id": "7.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Protracted phase: if Level 3 lasts more than 7 days, the Emergency Operations Centre Manager reviews staffing every 24 hours",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.5",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "All four phases, including the protracted phase, have actions with named owners. No exercise or event is cited as testing the protracted-phase actions.",
+    "gemini": "Every phase including a protracted phase has actions with owners, though protracted actions are not cited as exercise-tested."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Protracted phase: if Level 3 lasts more than 7 days, the Emergency Operations Centre Manager reviews staffing every 24 hours",
+     "section_ref": "3.5",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      652,
+      776
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Protracted phase: if Level 3 lasts more than 7 days, the Emergency Operations Centre Manager reviews staffing every 24 hours, the hospitals rotate surge staff on 12-hour shifts, and the Health Authority Outreach Coordinator extends welfare calls",
+     "section_ref": "3.5",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      652,
+      897
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.5",
+    "3.6",
+    "3.1",
+    "3.3",
+    "1.1",
+    "2"
+   ]
+  },
+  {
+   "id": "7.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "when a cooling centre reaches 90% of capacity, the Municipality Facilities Manager hands overflow to the Civil Defence Duty Station Officer, who opens a reserve hall within 3 hours.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.5",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "The hand-off names both parties and the criterion, and stand-down names its decider and criteria. The level-escalation decision point does not name a decider, and the hand-offs are not shown as rehearsed.",
+    "gemini": "Decision points state decider and criteria, and hand-off names both parties, but exercise rehearsal is not cited."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "when a cooling centre reaches 90% of capacity, the Municipality Facilities Manager hands overflow to the Civil Defence Duty Station Officer, who opens a reserve hall within 3 hours.",
+     "section_ref": "3.5",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      470,
+      650
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Hand-off: when a cooling centre reaches 90% of capacity, the Municipality Facilities Manager hands overflow to the Civil Defence Duty Station Officer, who opens a reserve hall within 3 hours.",
+     "section_ref": "3.5",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      460,
+      650
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.5",
+    "3.4",
+    "3.3",
+    "1.1",
+    "8.3",
+    "3.2"
+   ]
+  },
+  {
+   "id": "7.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "At H+0 of Level 2 the Emergency Operations Centre Manager opens the Emergency Operations Centre. By H+6 the Municipality Facilities Manager opens all 12 cooling centres",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.4",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Actions are sequenced with timings throughout (D-5 to D-1, H+0, H+6, H+12). Validation is only partial: the 60 surge beds within 12 hours are explicitly untested.",
+    "gemini": "Actions are sequenced with explicit timings throughout, but not all action timings are cited as validated."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "At H+0 of Level 2 the Emergency Operations Centre Manager opens the Emergency Operations Centre. By H+6 the Municipality Facilities Manager opens all 12 cooling centres",
+     "section_ref": "3.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      168
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "At H+0 of Level 2 the Emergency Operations Centre Manager opens the Emergency Operations Centre. By H+6 the Municipality Facilities Manager opens all 12 cooling centres from 10:00 to 22:00.",
+     "section_ref": "3.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      188
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.3",
+    "3.5",
+    "3.6",
+    "3.1",
+    "3.4",
+    "4.2"
+   ]
+  },
+  {
+   "id": "8.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "power to hospitals restored within 30 minutes of any interruption, by the Grid Control Manager; water pressure restored to every district within 12 hours, by the Water Utility Incident Commander",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.6",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Critical services are prioritised with recovery time targets and named owners; no reference to the facilities' continuity records, so not a 4.",
+    "gemini": "Prioritises critical services with recovery time targets and owners, but does not reference facility continuity records."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "power to hospitals restored within 30 minutes of any interruption, by the Grid Control Manager; water pressure restored to every district within 12 hours, by the Water Utility Incident Commander",
+     "section_ref": "3.6",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      419,
+      613
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Critical-service priorities in recovery: power to hospitals restored within 30 minutes of any interruption, by the Grid Control Manager; water pressure restored to every district within 12 hours, by the Water Utility Incident Commander;",
+     "section_ref": "3.6",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      378,
+      613
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.6",
+    "1.1",
+    "1.2",
+    "6.3",
+    "C",
+    "1.4"
+   ]
+  },
+  {
+   "id": "8.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Emergency Operations Centre Manager declares stand-down when the forecast maximum stays below 46 °C for 48 hours and heat-related attendances fall below 30 per day.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.6",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Measurable criteria, named deciding position and a cooling centre closure sequence are given; no post-event review with owner and deadline is required for stand-down.",
+    "gemini": "States measurable stand-down criteria, deciding position, and demobilisation sequence, but does not set a post-event review deadline."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The Emergency Operations Centre Manager declares stand-down when the forecast maximum stays below 46 °C for 48 hours and heat-related attendances fall below 30 per day.",
+     "section_ref": "3.6",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      167
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The Emergency Operations Centre Manager declares stand-down when the forecast maximum stays below 46 °C for 48 hours and heat-related attendances fall below 30 per day.",
+     "section_ref": "3.6",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      167
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.6",
+    "8.1",
+    "1.1",
+    "3.5",
+    "1.2",
+    "2"
+   ]
+  },
+  {
+   "id": "8.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "AST-0001 Al Sahil Desalination Plant: water supply (facility plan PLN-WTR-001).",
+   "auto_fail_not_applied": false,
+   "section_ref": "C",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Each facility plan is identified by ID (PLN-WTR-001, PLN-PWR-005, PLN-HLT-004), but there is no check of version or expiry.",
+    "gemini": "Identifies facility plans relied on by ID, but does not check their version or expiry."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "AST-0001 Al Sahil Desalination Plant: water supply (facility plan PLN-WTR-001).",
+     "section_ref": "C",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      77
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "AST-0001 Al Sahil Desalination Plant: water supply (facility plan PLN-WTR-001). AST-0011 Al Sahil Power Station: generation (facility plan PLN-PWR-005).",
+     "section_ref": "C",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      150
+     ]
+    }
+   },
+   "mapped_sections": [
+    "C",
+    "8.1",
+    "1.1",
+    "8.2",
+    "1.3",
+    "3.5"
+   ]
+  },
+  {
+   "id": "8.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Head of Emergency Planning checked the current score of each facility against the facility score records on 15 April 2026.",
+   "auto_fail_not_applied": false,
+   "section_ref": "C",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "All six facilities are named and the score check is dated; the plan does not state what it does if a score falls below its band threshold.",
+    "gemini": "Every relied-on facility is named and its score check is dated, but actions for score drops below threshold are not stated."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The Head of Emergency Planning checked the current score of each facility against the facility score records on 15 April 2026.",
+     "section_ref": "C",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      405,
+      530
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The Head of Emergency Planning checked the current score of each facility against the facility score records on 15 April 2026.",
+     "section_ref": "C",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      405,
+      530
+     ]
+    }
+   },
+   "mapped_sections": [
+    "C",
+    "8.1",
+    "1.1",
+    "1.2",
+    "3.5",
+    "8.3"
+   ]
+  },
+  {
+   "id": "9.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "the Emergency Operations Centre Manager may approve emergency spending up to AED 1 million per event through the emergency procurement route of the Emergency Management Office procurement regulation",
+   "auto_fail_not_applied": false,
+   "section_ref": "6.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Names the authorising position, the AED 1 million limit and the procurement route. It does not cite a specific financial delegation or regulation article, so it falls short of 4.",
+    "gemini": "States authorising position, spending limit, and procurement route, but does not cite financial delegation/regulation reference number."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "the Emergency Operations Centre Manager may approve emergency spending up to AED 1 million per event through the emergency procurement route of the Emergency Management Office procurement regulation",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      13,
+      211
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "From Level 2 the Emergency Operations Centre Manager may approve emergency spending up to AED 1 million per event through the emergency procurement route of the Emergency Management Office procurement regulation.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      211
+     ]
+    }
+   },
+   "mapped_sections": [
+    "6.1",
+    "1.3",
+    "4.1",
+    "1.1",
+    "4.4",
+    "3.2"
+   ]
+  },
+  {
+   "id": "9.2",
+   "score": 4,
+   "judge_scores": [
+    4,
+    4
+   ],
+   "quote": "bottled water from Sahil Springs Bottling Company under agreement SUP-EMO-2025-04, valid until 31 May 2027",
+   "auto_fail_not_applied": false,
+   "section_ref": "6.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "All three arrangements relied on carry an agreement reference and an expiry date. Each expiry falls after the plan's approval date of 30 April 2026.",
+    "gemini": "Identifies every supplier and mutual-aid arrangement by agreement reference, with current expiry dates stated."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "bottled water from Sahil Springs Bottling Company under agreement SUP-EMO-2025-04, valid until 31 May 2027",
+     "section_ref": "6.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      96,
+      202
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "Supplier and mutual-aid agreements: bottled water from Sahil Springs Bottling Company under agreement SUP-EMO-2025-04, valid until 31 May 2027; mobile generators from Coastline Power Rentals under agreement SUP-EMO-2024-09, valid until 31 December 2027;",
+     "section_ref": "6.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      60,
+      312
+     ]
+    }
+   },
+   "mapped_sections": [
+    "6.2",
+    "1.1",
+    "8.1",
+    "B",
+    "4.1",
+    "C"
+   ]
+  },
+  {
+   "id": "9.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "keeps the decision log, the resource log and the daily attendance figures in the city crisis information system; the hospitals keep patient records in their own systems.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Lists the records, who keeps them, the system used and a 5-year retention period. It gives no templates and no audit after a past event, so it falls short of 4.",
+    "gemini": "Lists records kept, responsible positions, systems used, and retention period, but lacks templates or post-event audit references."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "keeps the decision log, the resource log and the daily attendance figures in the city crisis information system; the hospitals keep patient records in their own systems.",
+     "section_ref": "6.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      52,
+      220
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The Emergency Operations Centre Information Manager keeps the decision log, the resource log and the daily attendance figures in the city crisis information system; the hospitals keep patient records in their own systems. Response records are kept for 5 years.",
+     "section_ref": "6.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      259
+     ]
+    }
+   },
+   "mapped_sections": [
+    "6.3",
+    "8.1",
+    "1.1",
+    "2",
+    "1.2",
+    "7.3"
+   ]
+  },
+  {
+   "id": "10.1",
+   "score": 4,
+   "judge_scores": [
+    4,
+    4
+   ],
+   "quote": "The owner accepted ownership on 15 April 2026.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Owner position named, responsibilities for keeping the plan current stated, and dated acceptance recorded.",
+    "gemini": "Names owner position with maintenance responsibilities, and records dated acceptance of ownership."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "The owner accepted ownership on 15 April 2026.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      204,
+      249
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "who keeps the plan current, updates Annex B every 6 months and reports on the plan to the Director General each year. The owner accepted ownership on 15 April 2026.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      86,
+      249
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "1.1",
+    "4.1",
+    "A",
+    "1.3",
+    "4.3"
+   ]
+  },
+  {
+   "id": "10.2",
+   "score": 4,
+   "judge_scores": [
+    4,
+    4
+   ],
+   "quote": "The review log shows the last scheduled review held on 10 April 2026.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Expiry date and review triggers are stated, and the review log shows the last review held on schedule.",
+    "gemini": "Sets expiry date, review triggers, and includes a review log showing the last review held on schedule."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "The review log shows the last scheduled review held on 10 April 2026.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      521,
+      589
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "It is reviewed earlier after any Level 2 or Level 3 activation, after each exercise, or after a change in the lead or support entities. The review log shows the last scheduled review held on 10 April 2026.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      385,
+      589
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "8.2",
+    "1.1",
+    "6.2",
+    "8.3",
+    "3.1"
+   ]
+  },
+  {
+   "id": "10.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Version history: 1.0 (1 May 2024) first issue; 1.1 (15 October 2025) updated after the heat event of July 2025;",
+   "auto_fail_not_applied": false,
+   "section_ref": "8.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Distribution by position and a dated version history with changes are present; no recipient acknowledgement is recorded.",
+    "gemini": "Includes distribution list by position and version table with dates and changes, but lacks recipient receipt acknowledgments."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Version history: 1.0 (1 May 2024) first issue; 1.1 (15 October 2025) updated after the heat event of July 2025;",
+     "section_ref": "8.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      40,
+      150
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Distribution by position is in Annex D. Version history: 1.0 (1 May 2024) first issue; 1.1 (15 October 2025) updated after the heat event of July 2025; 1.2 (30 April 2026) triggers confirmed after exercise HOT SAND 2026.",
+     "section_ref": "8.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      219
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.2",
+    "D",
+    "1.4",
+    "8.1",
+    "8.3",
+    "4.3"
+   ]
+  },
+  {
+   "id": "10.4",
+   "score": 0,
+   "judge_scores": [
+    2,
+    3
+   ],
+   "quote": null,
+   "auto_fail_not_applied": false,
+   "section_ref": null,
+   "flags": [
+    "code check (bilingual) changed 3 -> 0: Only one language version exists"
+   ],
+   "source": "code",
+   "reasons": {
+    "claude": "The authoritative version is stated, but only the English text was supplied. A dated signed consistency check is absent. Score is tentative because the two files cannot be compared.",
+    "gemini": "States the authoritative version and consistency check requirement, but lacks a signed/dated bilingual check record."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "The Arabic version is authoritative; the Head of Emergency Planning checks that the Arabic and English versions agree before each issue.",
+     "section_ref": "8.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      221,
+      356
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The Arabic version is authoritative; the Head of Emergency Planning checks that the Arabic and English versions agree before each issue.",
+     "section_ref": "8.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      221,
+      356
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.2",
+    "7.4",
+    "7.3",
+    "8.1",
+    "8.3",
+    "2"
+   ]
+  },
+  {
+   "id": "10.5",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "A tabletop exercise is held each March before the heat season and a cooling-centre opening drill each May",
+   "auto_fail_not_applied": false,
+   "section_ref": "8.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Schedule with exercise types, frequency, next date and participating positions is given; the plan does not reference findings and actions from the last exercise in this section.",
+    "gemini": "Schedule gives exercise types, frequency, next date, and participating positions, but does not reference last exercise findings and actions."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "A tabletop exercise is held each March before the heat season and a cooling-centre opening drill each May",
+     "section_ref": "8.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      105
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "A tabletop exercise is held each March before the heat season and a cooling-centre opening drill each May, with the Emergency Operations Centre Manager, the Public Health Duty Director, the Medical Directors of both hospitals,",
+     "section_ref": "8.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      225
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.3",
+    "1.1",
+    "8.1",
+    "1.2",
+    "3.3",
+    "4.1"
+   ]
+  }
+ ],
+ "domain_scores": {
+  "1": 85.0,
+  "2": 100.0,
+  "3": 65.0,
+  "4": 80.0,
+  "5": 81.25,
+  "6": 85.0,
+  "7": 81.25,
+  "8": 75.0,
+  "9": 83.33,
+  "10": 70.0
+ },
+ "total": 80.79,
+ "automatic_fails": [
+  {
+   "criterion": "3.3",
+   "reason": "No one is named as declaring any level",
+   "source": "found"
+  }
+ ],
+ "facility_flags": [],
+ "verdict_proposed": "Refused",
+ "conditions": [],
+ "untested_assumptions": [
+  "Bottled water stock of 600,000 litres covers 5 days of cooling-centre and outreach distribution; untested"
+ ],
+ "review": {
+  "reviewer": null,
+  "verdict_final": null,
+  "overrides": []
+ },
+ "computed_at": "2026-11-13T23:36:11+04:00",
+ "plan_language_judged": "en",
+ "languages_supplied": [
+  "en"
+ ],
+ "drafted_by_model": null,
+ "weight_scored_4_pct": 33.37,
+ "domain_contributions": {
+  "1": 6.8,
+  "2": 10.0,
+  "3": 7.8,
+  "4": 11.2,
+  "5": 11.38,
+  "6": 10.2,
+  "7": 9.75,
+  "8": 6.0,
+  "9": 4.17,
+  "10": 3.5
+ },
+ "plan_flags": [
+  "total 80.79 is within 3 points of 80"
+ ],
+ "panel_notes": [],
+ "context": {
+  "registered_hazard": "heat",
+  "hazard_forecastable": true,
+  "relies_on_outside_help": true
+ },
+ "relied_on_facilities": [
+  {
+   "asset_id": "AST-0001",
+   "name_en": "Al Sahil Desalination Plant",
+   "name_ar": "محطة الساحل لتحلية المياه",
+   "known": true,
+   "score": 71,
+   "band": "High",
+   "confidence": "B",
+   "computed_at": "2026-09-10T08:00:00+04:00",
+   "reliance": "high",
+   "named_in_plan": true
+  },
+  {
+   "asset_id": "AST-0011",
+   "name_en": "Al Sahil Power Station",
+   "name_ar": "محطة الساحل لتوليد الكهرباء",
+   "known": true,
+   "score": 78,
+   "band": "High",
+   "confidence": "B",
+   "computed_at": "2026-09-10T08:00:00+04:00",
+   "reliance": "high",
+   "named_in_plan": true
+  },
+  {
+   "asset_id": "AST-0002",
+   "name_en": "Substation A",
+   "name_ar": "محطة التحويل (أ)",
+   "known": true,
+   "score": 74,
+   "band": "High",
+   "confidence": "C",
+   "computed_at": "2026-09-10T08:00:00+04:00",
+   "reliance": "medium",
+   "named_in_plan": true
+  },
+  {
+   "asset_id": "AST-0003",
+   "name_en": "Substation B",
+   "name_ar": "محطة التحويل (ب)",
+   "known": true,
+   "score": 59,
+   "band": "Elevated",
+   "confidence": "B",
+   "computed_at": "2026-09-10T08:00:00+04:00",
+   "reliance": "medium",
+   "named_in_plan": true
+  },
+  {
+   "asset_id": "AST-0006",
+   "name_en": "Al Sahil General Hospital",
+   "name_ar": "مستشفى الساحل العام",
+   "known": true,
+   "score": 51,
+   "band": "Elevated",
+   "confidence": "C",
+   "computed_at": "2026-09-10T08:00:00+04:00",
+   "reliance": "high",
+   "named_in_plan": true
+  },
+  {
+   "asset_id": "AST-0007",
+   "name_en": "Al Sahil East Hospital",
+   "name_ar": "مستشفى الساحل الشرقي",
+   "known": true,
+   "score": 43,
+   "band": "Elevated",
+   "confidence": "C",
+   "computed_at": "2026-09-10T08:00:00+04:00",
+   "reliance": "high",
+   "named_in_plan": true
+  }
+ ],
+ "facility_flag_details": [],
+ "facility_notes": [],
+ "resource_flags": [],
+ "code_checks": [
+  {
+   "criterion": "3.3",
+   "check": "declarers",
+   "message": "No one is named as declaring any level",
+   "score": null,
+   "max_score": 0,
+   "min_score": null,
+   "auto_fail": true,
+   "section_ref": "3.1",
+   "quote": "Level 1 (Heat Alert) is declared when the city meteorological service forecasts a maximum temperature of 46 °C or more for 2 or more consecutive days."
+  },
+  {
+   "criterion": "10.4",
+   "check": "bilingual",
+   "message": "Only one language version exists",
+   "score": 0,
+   "max_score": null,
+   "min_score": null,
+   "auto_fail": false,
+   "section_ref": null,
+   "quote": null
+  }
+ ],
+ "trace": {
+  "prompt_version": "pda-judge-v1.3",
+  "config": "default.toml",
+  "plan_files": {
+   "en": "/Users/sulaimanabuqamar/Documents/Competitions & Clubs/ADCMC AI Challenge/plan-desk/data/starter_pack/defects/PLN-HEAT-002_D02.en.json"
+  },
+  "calls": [
+   {
+    "judge": "claude",
+    "purpose": "score 2.1,2.2,2.3,2.4",
+    "cache_key": "cd8893d335959ad7b005602c7137e1cda3d8be397c6f8f13e7c902b43d154e77",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:34:54+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 1.1,1.2,1.3,1.4,1.5",
+    "cache_key": "3a5d059373d5a551f3d255e17f98b992fee2c88fbce6de122375ca0dd70fa4ce",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:34:54+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 5.1,5.2,5.3,5.4",
+    "cache_key": "68b53e408e6312177825b17a81a25616ff9c281a7d01d0abe90d718603aef9b8",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:35:01+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 4.1,4.2,4.3,4.4,4.5",
+    "cache_key": "9ab0a1bfee0b2450cb9d7eef515984c2807dfd869afd36ed2b40ff05ba61bf8d",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:35:00+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 3.1,3.2,3.3,3.4,3.5",
+    "cache_key": "c2d8aea6d7390cbe7bb5ec76f55d572a9508dc2a32d773292d3d2294ac9eef83",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:34:58+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 6.1,6.2,6.3,6.4,6.5",
+    "cache_key": "144607302e43edebec3adfa7a58a6c1c8497a901c2320dcfceb98e02b6317206",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:35:02+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 7.1,7.2,7.3,7.4",
+    "cache_key": "d5c9289c9bd3065cf94366bb3fc652c3b142f5053084360a84461a3ed670acb3",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:35:05+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 10.1,10.2,10.3,10.4,10.5",
+    "cache_key": "090284e3468a652128509cb44b1a33abca64a8d6df88ccbb8f289b9032b6c1f2",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:35:06+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 8.1,8.2,8.3,8.4",
+    "cache_key": "6478d94921c24514a24ad9b6066e15f9f1b4b8b778b68b54f3a593fb62854efa",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:35:03+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 9.1,9.2,9.3",
+    "cache_key": "01568b4b1430c9da4b2143fcc611f3ecd9bada845563dd9b1ec19fe4f29ad090",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:35:03+0400"
+   },
+   {
+    "judge": "gemini",
+    "purpose": "score 1.1,1.2,1.3,1.4,1.5,2.1,2.2,2.3,2.4,3.1,3.2,3.3,3.4,3.5,4.1,4.2,4.3,4.4,4.5,5.1,5.2,5.3,5.4,6.1,6.2,6.3,6.4,6.5,7.1,7.2,7.3,7.4,8.1,8.2,8.3,8.4,9.1,9.2,9.3,10.1,10.2,10.3,10.4,10.5",
+    "cache_key": "a70a332ae2342617c5fbc26f4b632f7f1cd7801e690150cd28e675ae5520e40e",
+    "cached": true,
+    "model": "gemini-3.5-flash",
+    "created_at": "2026-11-13T23:36:11+0400"
+   }
+  ],
+  "log": [
+   "context: hazard_forecastable inferred = True",
+   "context: relies_on_outside_help inferred = True (mutual aid/suppliers found: True)"
+  ]
+ }
+}

@@ -1,0 +1,2397 @@
+{
+ "plan_id": "PLN-OIL-020",
+ "plan_version": "0.7",
+ "rubric_version": "1.0",
+ "run_id": "RA-PLN-OIL-020-669d7ef984",
+ "judges": [
+  {
+   "model": "claude-sonnet-5-5",
+   "family": "A",
+   "local": false,
+   "name": "claude"
+  },
+  {
+   "model": "gemini-3.5-flash",
+   "family": "B",
+   "local": false,
+   "name": "gemini"
+  }
+ ],
+ "criteria": [
+  {
+   "id": "1.1",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "It is issued under Port Regulation No. 1 of 2016.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Names the governing instrument with number and year but not the specific powers used or who holds them; no legal review date.",
+    "gemini": "Names the governing regulation but does not cite specific powers or articles used."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "It is issued under Port Regulation No. 1 of 2016.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      76,
+      124
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "It is issued under Port Regulation No. 1 of 2016.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      76,
+      124
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.2",
+    "1.1",
+    "3.1",
+    "4",
+    "3.2",
+    "C"
+   ]
+  },
+  {
+   "id": "1.2",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "The national marine pollution standard, 2021 edition, and the national emergency management standard, 2024 edition, apply.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Names standards with editions but does not say which entities each binds.",
+    "gemini": "Names standards and editions but does not state which entities they bind."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "The national marine pollution standard, 2021 edition, and the national emergency management standard, 2024 edition, apply.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      126,
+      247
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "The national marine pollution standard, 2021 edition, and the national emergency management standard, 2024 edition, apply.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      126,
+      247
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.2",
+    "3.1",
+    "1.1",
+    "4",
+    "5",
+    "3.2"
+   ]
+  },
+  {
+   "id": "1.3",
+   "score": 1,
+   "judge_scores": [
+    1,
+    1
+   ],
+   "quote": "Powers may be delegated during a response.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Only says powers may be delegated, without naming which powers, recipients or activation level.",
+    "gemini": "States that powers may be delegated without specifying which powers or to whom."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "Powers may be delegated during a response.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      249,
+      290
+     ]
+    },
+    "gemini": {
+     "score": 1,
+     "quote": "Powers may be delegated during a response.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      249,
+      290
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.2",
+    "3.1",
+    "1.1",
+    "4",
+    "3.2",
+    "1.3"
+   ]
+  },
+  {
+   "id": "1.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    2
+   ],
+   "quote": "The plan covers the 26 km city shoreline and the waters within 10 km of it.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Hazard, quantified area and time frame are given, but no population figure or source, so not all four elements are fully stated; scored at 3 for the quantified area and hazard threshold.",
+    "gemini": "States hazard and area, but omits population figures and overall time frame scope."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The plan covers the 26 km city shoreline and the waters within 10 km of it.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      74
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "The plan covers the 26 km city shoreline and the waters within 10 km of it.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      74
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.2",
+    "1.1",
+    "3.1",
+    "3.2",
+    "4",
+    "1.3"
+   ]
+  },
+  {
+   "id": "1.5",
+   "score": 3,
+   "judge_scores": [
+    2,
+    3
+   ],
+   "quote": "A slick may reach the shore within 12 to 48 hours, depending on wind.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Assumptions are stated, only one is testable, none is marked tested or untested, and the plan gives no figures for the others.",
+    "gemini": "States key planning assumption with testable time figures, but does not mark it as tested or untested."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "A slick may reach the shore within 12 to 48 hours, depending on wind.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      68
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "A slick may reach the shore within 12 to 48 hours, depending on wind.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      68
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.3",
+    "1.2",
+    "3.1",
+    "4",
+    "1.1",
+    "3.2"
+   ]
+  },
+  {
+   "id": "2.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "It addresses a spill of more than 100 tonnes that drifts towards the city shoreline and the seawater intake of Al Sahil Desalination Plant (AST-0001).",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "The plan is written for the registered oil spill scenario and states its conditions, but the body text does not cite the register ID.",
+    "gemini": "Addresses the registered scenario and its stated conditions."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "It addresses a spill of more than 100 tonnes that drifts towards the city shoreline and the seawater intake of Al Sahil Desalination Plant (AST-0001).",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      142,
+      290
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "This plan sets out the response to an oil spill at sea off Madinat Al Sahil, for example after a vessel runs aground in the approach channel.",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      140
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.1",
+    "1.2",
+    "4",
+    "3.2",
+    "3.1",
+    "8"
+   ]
+  },
+  {
+   "id": "2.2",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "A slick may reach the shore within 12 to 48 hours, depending on wind.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Escalation levels and some timings are given, but there is no phase-by-phase account with durations and transition markers.",
+    "gemini": "Describes response phases but without phase durations or transition criteria."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "A slick may reach the shore within 12 to 48 hours, depending on wind.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      68
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "Skimmers recover oil at sea. If oil reaches the shore, the Municipality cleans the beaches.",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      90
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.2",
+    "3.1",
+    "3.2",
+    "1.3",
+    "4",
+    "6"
+   ]
+  },
+  {
+   "id": "2.3",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "The risk is rated High.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "A rating is stated but is not linked to a tolerable level of disruption, and no dated risk assessment is cited.",
+    "gemini": "States the risk rating but does not define what level of disruption is tolerable."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "The risk is rated High.",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      293,
+      315
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "The risk is rated High.",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      293,
+      315
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.1",
+    "3.1",
+    "6",
+    "3.2",
+    "1.3",
+    "1.2"
+   ]
+  },
+  {
+   "id": "2.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "the Plant Manager of Al Sahil Desalination Plant prepares to close the single seawater intake, and the Water Utility Distribution Manager tops up treated-water storage.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "The knock-on risk to water supply has named owners and actions, but no dependency analysis or past event is cited.",
+    "gemini": "Addresses the knock-on impact on water utility/intake with named actions and owners."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "the Plant Manager of Al Sahil Desalination Plant prepares to close the single seawater intake, and the Water Utility Distribution Manager tops up treated-water storage.",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      125,
+      292
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "On a Level 3 forecast the Plant Manager of Al Sahil Desalination Plant prepares to close the single seawater intake, and the Water Utility Distribution Manager tops up treated-water storage.",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      103,
+      292
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.1",
+    "3.1",
+    "3.2",
+    "1.2",
+    "6",
+    "4"
+   ]
+  },
+  {
+   "id": "3.1",
+   "score": 3,
+   "judge_scores": [
+    2,
+    3
+   ],
+   "quote": "Within 3 hours of a Level 2 declaration the Harbour Master deploys booms (RES-0484) around the source. On a Level 3 forecast the Plant Manager of Al Sahil Desalination Plant prepares to close the single seawater intake,",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Levels are named with triggers, but what each activates (staff, centres, actions) is not defined per level; no common scale referenced.",
+    "gemini": "Defines what operational actions and staff each activation level triggers."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Level 1 is declared by the Duty Harbour Master on any spill of more than 1 tonne in port waters.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      95
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Within 3 hours of a Level 2 declaration the Harbour Master deploys booms (RES-0484) around the source. On a Level 3 forecast the Plant Manager of Al Sahil Desalination Plant prepares to close the single seawater intake,",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      218
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "3.2",
+    "4",
+    "1.1",
+    "6",
+    "1.2"
+   ]
+  },
+  {
+   "id": "3.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Level 3 is declared when oil is forecast to reach the shoreline or comes within 5 km of the intake.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Every level has a trigger, quantified where measurable (1 t, 100 t, 5 km); shoreline forecast is qualitative but arguably not a measure; no validation by exercise cited.",
+    "gemini": "Sets quantified triggers for each level (spill tonnage and distance to intake)."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Level 3 is declared when oil is forecast to reach the shoreline or comes within 5 km of the intake.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      153,
+      251
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Level 1 is declared by the Duty Harbour Master on any spill of more than 1 tonne in port waters. Level 2 is declared on a spill of more than 100 tonnes.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      151
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "3.2",
+    "3.3",
+    "4",
+    "6",
+    "1.1"
+   ]
+  },
+  {
+   "id": "3.3",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "Level 1 is declared by the Duty Harbour Master on any spill of more than 1 tonne in port waters.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "A declaring position is named for Level 1 only; Levels 2 and 3 have no named declarer.",
+    "gemini": "Names a declaring position for Level 1, but does not explicitly name declaring positions for Levels 2 and 3."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Level 1 is declared by the Duty Harbour Master on any spill of more than 1 tonne in port waters.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      95
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "Level 1 is declared by the Duty Harbour Master on any spill of more than 1 tonne in port waters.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      95
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "3.2",
+    "1.1",
+    "4",
+    "6",
+    "1.2"
+   ]
+  },
+  {
+   "id": "3.4",
+   "score": 1,
+   "judge_scores": [
+    1,
+    1
+   ],
+   "quote": "Levels are communicated to the relevant entities.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Only a generic statement; no channel per level, specific recipients or time limit.",
+    "gemini": "States that entities will be informed without detailing channels, recipients per level, or time limits."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "Levels are communicated to the relevant entities.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      253,
+      301
+     ]
+    },
+    "gemini": {
+     "score": 1,
+     "quote": "Levels are communicated to the relevant entities.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      253,
+      301
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "3.2",
+    "1.1",
+    "4",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "id": "3.5",
+   "score": 2,
+   "judge_scores": [
+    1,
+    2
+   ],
+   "quote": "National escalation takes place when a spill is beyond the booms and skimmers available in the city.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Threshold is not measurable and no escalating position or national contact point is named; the EMO only keeps the national authority informed.",
+    "gemini": "Describes national escalation threshold qualitatively without naming the escalating position or national contact point."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "National escalation takes place when a spill is beyond the booms and skimmers available in the city.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      303,
+      402
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "National escalation takes place when a spill is beyond the booms and skimmers available in the city.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      303,
+      402
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "3.2",
+    "1.2",
+    "1.1",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "id": "4.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Al Sahil Port leads the response through the Harbour Master.",
+   "auto_fail_not_applied": false,
+   "section_ref": "4",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Lead entity named with its lead role and the position (Harbour Master) that exercises it; no legal instrument cited for the designation, so not 4.",
+    "gemini": "Names the lead entity and the position that exercises leadership."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Al Sahil Port leads the response through the Harbour Master.",
+     "section_ref": "4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      59
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Al Sahil Port leads the response through the Harbour Master.",
+     "section_ref": "4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      59
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4",
+    "3.1",
+    "1.2",
+    "1.1",
+    "3.2",
+    "5"
+   ]
+  },
+  {
+   "id": "4.2",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "Al Sahil Water Utility protects the intake. The Municipality cleans beaches. Civil Defence and Police support as needed.",
+   "auto_fail_not_applied": false,
+   "section_ref": "4",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Tasks are general and Civil Defence and Police have none specific, with no timings or outputs for most entities.",
+    "gemini": "Describes support tasks in general terms or leaves them unspecified for some entities."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Al Sahil Water Utility protects the intake. The Municipality cleans beaches. Civil Defence and Police support as needed.",
+     "section_ref": "4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      61,
+      180
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "Al Sahil Water Utility protects the intake. The Municipality cleans beaches. Civil Defence and Police support as needed.",
+     "section_ref": "4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      61,
+      180
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4",
+    "3.1",
+    "7",
+    "6",
+    "3.3",
+    "1.1"
+   ]
+  },
+  {
+   "id": "4.3",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "On a Level 3 forecast the Plant Manager of Al Sahil Desalination Plant prepares to close the single seawater intake",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Some roles go to positions (Harbour Master, Plant Manager, Distribution Manager) while others (Municipality, Civil Defence, Police) go only to organisations.",
+    "gemini": "Assigns some roles to specific positions while leaving others assigned only to organisations."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "On a Level 3 forecast the Plant Manager of Al Sahil Desalination Plant prepares to close the single seawater intake",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      103,
+      218
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "Al Sahil Port leads the response through the Harbour Master. Al Sahil Water Utility protects the intake.",
+     "section_ref": "4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      103
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4",
+    "3.2",
+    "3.1",
+    "3.3",
+    "1.1",
+    "1.3"
+   ]
+  },
+  {
+   "id": "4.4",
+   "score": 1,
+   "judge_scores": [
+    1,
+    1
+   ],
+   "quote": "Each lead may act through a delegate.",
+   "auto_fail_not_applied": false,
+   "section_ref": "4",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Deputies are only mentioned generically, and no deputy positions are named.",
+    "gemini": "Refers to delegates generically rather than naming specific deputy positions."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "Each lead may act through a delegate.",
+     "section_ref": "4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      229,
+      265
+     ]
+    },
+    "gemini": {
+     "score": 1,
+     "quote": "Each lead may act through a delegate.",
+     "section_ref": "4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      229,
+      265
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4",
+    "3.1",
+    "1.1",
+    "3.2",
+    "8",
+    "1.3"
+   ]
+  },
+  {
+   "id": "4.5",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "Resources are committed by the Harbour Master.",
+   "auto_fail_not_applied": false,
+   "section_ref": "4",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Names who commits resources in general but gives no resource types or limits.",
+    "gemini": "Names who commits resources in general, without limits or resource types specified."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Resources are committed by the Harbour Master.",
+     "section_ref": "4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      182,
+      227
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "Resources are committed by the Harbour Master.",
+     "section_ref": "4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      182,
+      227
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4",
+    "1.1",
+    "3.1",
+    "B",
+    "3.2",
+    "1.2"
+   ]
+  },
+  {
+   "id": "5.1",
+   "score": 2,
+   "judge_scores": [
+    2,
+    1
+   ],
+   "quote": "Booms are held by the Port (RES-0484).",
+   "auto_fail_not_applied": false,
+   "section_ref": "6",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Booms carry a valid inventory ID, but skimmers, clean-up teams and contractor resources are relied on with no inventory reference, so roughly half or fewer are linked.",
+    "gemini": "Only one resource claim (booms) links to an inventory record, while contractor resources have none."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Booms are held by the Port (RES-0484).",
+     "section_ref": "6",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      36
+     ]
+    },
+    "gemini": {
+     "score": 1,
+     "quote": "Booms are held by the Port (RES-0484).",
+     "section_ref": "6",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      36
+     ]
+    }
+   },
+   "mapped_sections": [
+    "6",
+    "B",
+    "1.1",
+    "3.1",
+    "C",
+    "3.2"
+   ]
+  },
+  {
+   "id": "5.2",
+   "score": 1,
+   "judge_scores": [
+    1,
+    1
+   ],
+   "quote": "Oil booms: 400 m (RES-0484).",
+   "auto_fail_not_applied": false,
+   "section_ref": "B",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Only availability of booms is listed; no ideal or needed quantity is stated, though a gap is hinted at.",
+    "gemini": "Lists available resources without defining ideal baseline requirements."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "Oil booms: 400 m (RES-0484).",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      26
+     ]
+    },
+    "gemini": {
+     "score": 1,
+     "quote": "Oil booms: 400 m (RES-0484).",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      26
+     ]
+    }
+   },
+   "mapped_sections": [
+    "6",
+    "4",
+    "1.3",
+    "3.1",
+    "B",
+    "3.2"
+   ]
+  },
+  {
+   "id": "5.3",
+   "score": 1,
+   "judge_scores": [
+    1,
+    1
+   ],
+   "quote": "A shortfall of boom is likely in a large spill.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "A shortfall is mentioned without any figures.",
+    "gemini": "Mentions a likely shortfall without figures or time windows."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "A shortfall of boom is likely in a large spill.",
+     "section_ref": "6",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      248,
+      294
+     ]
+    },
+    "gemini": {
+     "score": 1,
+     "quote": "A shortfall of boom is likely in a large spill.",
+     "section_ref": "6",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      248,
+      294
+     ]
+    }
+   },
+   "mapped_sections": [
+    "6",
+    "3.1",
+    "7",
+    "4",
+    "3.3",
+    "1.2"
+   ]
+  },
+  {
+   "id": "5.4",
+   "score": 1,
+   "judge_scores": [
+    1,
+    1
+   ],
+   "quote": "Shortfalls will be addressed.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "A generic statement of addressing shortfalls, with no owner, action or date for boom; the contractor framework agreement covers skimmers and clean-up teams, not the boom shortfall.",
+    "gemini": "States shortfalls will be addressed without naming an owner position, action, or date."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "Shortfalls will be addressed.",
+     "section_ref": "6",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      296,
+      324
+     ]
+    },
+    "gemini": {
+     "score": 1,
+     "quote": "Shortfalls will be addressed.",
+     "section_ref": "6",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      296,
+      324
+     ]
+    }
+   },
+   "mapped_sections": [
+    "6",
+    "3.2",
+    "4",
+    "1.1",
+    "3.1",
+    "3.3"
+   ]
+  },
+  {
+   "id": "6.1",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "A spill coordination group meets at the Port.",
+   "auto_fail_not_applied": false,
+   "section_ref": "5",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Names a coordination forum but gives no attendees by position and no meeting rhythm.",
+    "gemini": "Names a coordination forum without specifying attendee positions or meeting frequency."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "A spill coordination group meets at the Port.",
+     "section_ref": "5",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      44
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "A spill coordination group meets at the Port.",
+     "section_ref": "5",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      44
+     ]
+    }
+   },
+   "mapped_sections": [
+    "5",
+    "3.1",
+    "7",
+    "A",
+    "3.2",
+    "4"
+   ]
+  },
+  {
+   "id": "6.2",
+   "score": 2,
+   "judge_scores": [
+    1,
+    2
+   ],
+   "quote": "Entities communicate by radio and phone.",
+   "auto_fail_not_applied": false,
+   "section_ref": "7",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Channels are mentioned, but there is no plan for who reports what to whom or when, so this is an automatic fail.",
+    "gemini": "Names communication channels but lacks reporting flows, schedules, and backup channel procedures."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "Entities communicate by radio and phone.",
+     "section_ref": "7",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      39
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "Entities communicate by radio and phone.",
+     "section_ref": "7",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      39
+     ]
+    }
+   },
+   "mapped_sections": [
+    "7",
+    "1.1",
+    "3.1",
+    "6",
+    "1.2",
+    "4"
+   ]
+  },
+  {
+   "id": "6.3",
+   "score": 2,
+   "judge_scores": [
+    1,
+    2
+   ],
+   "quote": "The public is advised to avoid affected beaches through social media.",
+   "auto_fail_not_applied": false,
+   "section_ref": "7",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Gives a channel and a general message, but no approving position, trigger or media lines, so this is an automatic fail.",
+    "gemini": "Names public warning channel without specifying approving authority or pre-scripted media messages."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "The public is advised to avoid affected beaches through social media.",
+     "section_ref": "7",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      41,
+      109
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "The public is advised to avoid affected beaches through social media.",
+     "section_ref": "7",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      41,
+      109
+     ]
+    }
+   },
+   "mapped_sections": [
+    "7",
+    "3.1",
+    "3.2",
+    "4",
+    "6",
+    "1.1"
+   ]
+  },
+  {
+   "id": "6.4",
+   "score": 1,
+   "judge_scores": [
+    1,
+    1
+   ],
+   "quote": "Messages will be translated where needed.",
+   "auto_fail_not_applied": false,
+   "section_ref": "7",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Translation is mentioned in general terms, with no named languages, groups or responsible position.",
+    "gemini": "Mentions translation in general terms without identifying target languages, channels, or responsible roles."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "Messages will be translated where needed.",
+     "section_ref": "7",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      111,
+      151
+     ]
+    },
+    "gemini": {
+     "score": 1,
+     "quote": "Messages will be translated where needed.",
+     "section_ref": "7",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      111,
+      151
+     ]
+    }
+   },
+   "mapped_sections": [
+    "7",
+    "3.1",
+    "1.2",
+    "4",
+    "3.2",
+    "6"
+   ]
+  },
+  {
+   "id": "6.5",
+   "score": 2,
+   "judge_scores": [
+    1,
+    2
+   ],
+   "quote": "The Emergency Management Office keeps the national emergency authority informed.",
+   "auto_fail_not_applied": false,
+   "section_ref": "5",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Mentions the link to the national authority but gives no contact point or reporting rhythm.",
+    "gemini": "Describes national link without naming a specific national contact point or reporting rhythm."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "The Emergency Management Office keeps the national emergency authority informed.",
+     "section_ref": "5",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      46,
+      125
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "The Emergency Management Office keeps the national emergency authority informed.",
+     "section_ref": "5",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      46,
+      125
+     ]
+    }
+   },
+   "mapped_sections": [
+    "5",
+    "3.1",
+    "1.2",
+    "3.2",
+    "1.1",
+    "4"
+   ]
+  },
+  {
+   "id": "7.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Within 3 hours of a Level 2 declaration the Harbour Master deploys booms (RES-0484) around the source.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Pre-impact actions have named owners and a lead time tied to Level 2/3 triggers, but no exercise or past-event validation is cited.",
+    "gemini": "Sets concrete pre-impact actions with assigned positions and lead times tied to level triggers."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Within 3 hours of a Level 2 declaration the Harbour Master deploys booms (RES-0484) around the source.",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      101
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Within 3 hours of a Level 2 declaration the Harbour Master deploys booms (RES-0484) around the source.",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      101
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.2",
+    "3.1",
+    "6",
+    "1.1",
+    "4",
+    "7"
+   ]
+  },
+  {
+   "id": "7.2",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "Skimmers recover oil at sea. If oil reaches the shore, the Municipality cleans the beaches.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Pre-impact and response phases have actions, but no protracted phase is covered and the shoreline and recovery actions lack clear owners.",
+    "gemini": "Provides actions for immediate response phases but omits provisions for a protracted phase."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Skimmers recover oil at sea. If oil reaches the shore, the Municipality cleans the beaches.",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      90
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "Skimmers recover oil at sea. If oil reaches the shore, the Municipality cleans the beaches.",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      90
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.2",
+    "3.1",
+    "1.1",
+    "3.3",
+    "4",
+    "1.2"
+   ]
+  },
+  {
+   "id": "7.3",
+   "score": 2,
+   "judge_scores": [
+    2,
+    1
+   ],
+   "quote": "The Plant Manager closes the intake if oil comes within 1 km.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "This decision names a decider and a criterion, but other decisions are vague (\"incident command\") and hand-offs are not marked.",
+    "gemini": "Mentions decisions generically without outlining specific decision criteria or hand-off protocols."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "The Plant Manager closes the intake if oil comes within 1 km.",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      92,
+      152
+     ]
+    },
+    "gemini": {
+     "score": 1,
+     "quote": "Decisions are taken by the incident command.",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      154,
+      197
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "1.1",
+    "4",
+    "7",
+    "3.2",
+    "6"
+   ]
+  },
+  {
+   "id": "7.4",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "Within 3 hours of a Level 2 declaration the Harbour Master deploys booms (RES-0484) around the source.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Actions are ordered by trigger, but only one carries a timing; the response and recovery actions have none.",
+    "gemini": "Orders actions chronologically, but only one action contains explicit timing."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Within 3 hours of a Level 2 declaration the Harbour Master deploys booms (RES-0484) around the source.",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      101
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "Within 3 hours of a Level 2 declaration the Harbour Master deploys booms (RES-0484) around the source.",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      101
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.2",
+    "3.1",
+    "1.3",
+    "3.3",
+    "1.1",
+    "6"
+   ]
+  },
+  {
+   "id": "8.1",
+   "score": 2,
+   "judge_scores": [
+    1,
+    2
+   ],
+   "quote": "On a Level 3 forecast the Plant Manager of Al Sahil Desalination Plant prepares to close the single seawater intake, and the Water Utility Distribution Manager tops up treated-water storage.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Recovery is mentioned in general terms, but there are no prioritised services, recovery time targets or owners.",
+    "gemini": "Describes protection of critical services in general terms without setting recovery time targets."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "Skimmers recover oil at sea. If oil reaches the shore, the Municipality cleans the beaches.",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      90
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "On a Level 3 forecast the Plant Manager of Al Sahil Desalination Plant prepares to close the single seawater intake, and the Water Utility Distribution Manager tops up treated-water storage.",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      103,
+      292
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "3.3",
+    "3.2",
+    "1.2",
+    "6",
+    "1.3"
+   ]
+  },
+  {
+   "id": "8.2",
+   "score": 2,
+   "judge_scores": [
+    1,
+    2
+   ],
+   "quote": "The response ends when the oil has been removed.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Stand-down is mentioned, but the end condition is not measurable, no deciding position is named and no demobilisation sequence is given. The code found no stand-down sentence, so this is the weakest credit (automatic-fail range).",
+    "gemini": "Describes stand-down criteria qualitatively without measurable metrics or a named deciding position."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "The response ends when the oil has been removed.",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      199,
+      246
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "The response ends when the oil has been removed.",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      199,
+      246
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.3",
+    "3.1",
+    "4",
+    "1.1",
+    "3.2",
+    "6"
+   ]
+  },
+  {
+   "id": "8.3",
+   "score": 1,
+   "judge_scores": [
+    1,
+    1
+   ],
+   "quote": "The desalination plant and the Port have their own plans.",
+   "auto_fail_not_applied": false,
+   "section_ref": "C",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "The plan only says the facilities have their own plans and does not identify them by title or ID.",
+    "gemini": "States that facilities have their own plans without citing plan titles or IDs."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "The desalination plant and the Port have their own plans.",
+     "section_ref": "C",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      87,
+      143
+     ]
+    },
+    "gemini": {
+     "score": 1,
+     "quote": "The desalination plant and the Port have their own plans.",
+     "section_ref": "C",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      87,
+      143
+     ]
+    }
+   },
+   "mapped_sections": [
+    "C",
+    "8",
+    "3.1",
+    "1.1",
+    "3.2",
+    "4"
+   ]
+  },
+  {
+   "id": "8.4",
+   "score": 2,
+   "judge_scores": [
+    1,
+    2
+   ],
+   "quote": "AST-0001 Al Sahil Desalination Plant (single seawater intake); AST-0008 Al Sahil Port.",
+   "auto_fail_not_applied": false,
+   "section_ref": "C",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Section C names AST-0001 and AST-0008. The code-verified list of relied-on facilities contains only AST-0008, so the facility naming is only partly confirmed. The plan does not record any checked current score or date.",
+    "gemini": "Names relied-on facilities by code and title, but includes no checked facility scores."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "AST-0001 Al Sahil Desalination Plant (single seawater intake); AST-0008 Al Sahil Port.",
+     "section_ref": "C",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      85
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "AST-0001 Al Sahil Desalination Plant (single seawater intake); AST-0008 Al Sahil Port.",
+     "section_ref": "C",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      85
+     ]
+    }
+   },
+   "mapped_sections": [
+    "C",
+    "3.2",
+    "1.1",
+    "3.1",
+    "3.3",
+    "4"
+   ]
+  },
+  {
+   "id": "9.1",
+   "score": 2,
+   "judge_scores": [
+    1,
+    2
+   ],
+   "quote": "They are called out under the Port's marine pollution response framework agreement, and costs are recovered from the vessel owner where possible.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Only cost recovery is mentioned; no authorising position, spending limits or procurement route is stated.",
+    "gemini": "Describes procurement mechanism without specifying spending limits or authorising positions."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "costs are recovered from the vessel owner where possible",
+     "section_ref": "6",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      190,
+      246
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "They are called out under the Port's marine pollution response framework agreement, and costs are recovered from the vessel owner where possible.",
+     "section_ref": "6",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      102,
+      246
+     ]
+    }
+   },
+   "mapped_sections": [
+    "5",
+    "1.2",
+    "3.1",
+    "3.2",
+    "4",
+    "8"
+   ]
+  },
+  {
+   "id": "9.2",
+   "score": 2,
+   "judge_scores": [
+    1,
+    2
+   ],
+   "quote": "They are called out under the Port's marine pollution response framework agreement, and costs are recovered from the vessel owner where possible.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Contractors are relied on and a generic framework agreement is mentioned, but no agreement reference or partner is identified, so the automatic fail applies.",
+    "gemini": "Refers to a framework agreement by title without providing a specific agreement reference number."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "They are called out under the Port's marine pollution response framework agreement",
+     "section_ref": "6",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      102,
+      184
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "They are called out under the Port's marine pollution response framework agreement, and costs are recovered from the vessel owner where possible.",
+     "section_ref": "6",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      102,
+      246
+     ]
+    }
+   },
+   "mapped_sections": [
+    "6",
+    "3.1",
+    "4",
+    "C",
+    "3.2",
+    "1.2"
+   ]
+  },
+  {
+   "id": "9.3",
+   "score": 1,
+   "judge_scores": [
+    1,
+    1
+   ],
+   "quote": "Records are kept.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Record-keeping is mentioned only; nothing on which records, who keeps them, the system or retention.",
+    "gemini": "States record-keeping generally without listing record types, systems, owners, or retention periods."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "Records are kept.",
+     "section_ref": "6",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      326,
+      342
+     ]
+    },
+    "gemini": {
+     "score": 1,
+     "quote": "Records are kept.",
+     "section_ref": "6",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      326,
+      342
+     ]
+    }
+   },
+   "mapped_sections": [
+    "6",
+    "4",
+    "1.2",
+    "1.1",
+    "3.3",
+    "3.2"
+   ]
+  },
+  {
+   "id": "10.1",
+   "score": 0,
+   "judge_scores": [
+    0,
+    0
+   ],
+   "quote": null,
+   "auto_fail_not_applied": false,
+   "section_ref": null,
+   "flags": [
+    "code check (owner): No named owner: the owner field is empty and no section names one"
+   ],
+   "source": "code",
+   "reasons": {
+    "claude": "Owner field is None and no owner organisation or position is named for the plan itself.",
+    "gemini": "No plan owner position is named in the plan text or metadata."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 0,
+     "quote": null,
+     "section_ref": null,
+     "status": "absent",
+     "repaired": true
+    },
+    "gemini": {
+     "score": 0,
+     "quote": null,
+     "section_ref": null,
+     "status": "absent",
+     "repaired": false
+    }
+   },
+   "mapped_sections": [
+    "6",
+    "1.1",
+    "1.2",
+    "3.1",
+    "4",
+    "3.2"
+   ]
+  },
+  {
+   "id": "10.2",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "This draft expires on 31 December 2027.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Expiry date is set but no review triggers are stated.",
+    "gemini": "Sets an explicit expiry date but omits review triggers."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "This draft expires on 31 December 2027.",
+     "section_ref": "8",
+     "status": "verified",
+     "repaired": true,
+     "span": [
+      0,
+      38
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "This draft expires on 31 December 2027.",
+     "section_ref": "8",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      38
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.1",
+    "3.1",
+    "3.2",
+    "6",
+    "4",
+    "1.3"
+   ]
+  },
+  {
+   "id": "10.3",
+   "score": 1,
+   "judge_scores": [
+    1,
+    1
+   ],
+   "quote": "This is draft version 0.7.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "A version is stated but there is no distribution list and no dated change history.",
+    "gemini": "States version number but lacks a distribution list and version change history table."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "This is draft version 0.7.",
+     "section_ref": "8",
+     "status": "verified",
+     "repaired": true,
+     "span": [
+      40,
+      65
+     ]
+    },
+    "gemini": {
+     "score": 1,
+     "quote": "This is draft version 0.7.",
+     "section_ref": "8",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      40,
+      65
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.2",
+    "1.2",
+    "8",
+    "3.1",
+    "4",
+    "6"
+   ]
+  },
+  {
+   "id": "10.4",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "This draft expires on 31 December 2027.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Both language versions exist and numbers match, but no authoritative version is stated.",
+    "gemini": "Both language versions exist and numbers match, but the authoritative version is not specified."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "This draft expires on 31 December 2027.",
+     "section_ref": "8",
+     "status": "verified",
+     "repaired": true,
+     "span": [
+      0,
+      38
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "This plan sets out the response to an oil spill at sea off Madinat Al Sahil, for example after a vessel runs aground in the approach channel.",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      140
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "1.1",
+    "5",
+    "8",
+    "3.2",
+    "4"
+   ]
+  },
+  {
+   "id": "10.5",
+   "score": 1,
+   "judge_scores": [
+    1,
+    1
+   ],
+   "quote": "Staff will be trained.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Training is only mentioned, with no exercises, dates or participants.",
+    "gemini": "Mentions staff training without providing an exercise schedule, types, or participating positions."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "Staff will be trained.",
+     "section_ref": "8",
+     "status": "verified",
+     "repaired": true,
+     "span": [
+      67,
+      88
+     ]
+    },
+    "gemini": {
+     "score": 1,
+     "quote": "Staff will be trained.",
+     "section_ref": "8",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      67,
+      88
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.1",
+    "3.2",
+    "3.1",
+    "4",
+    "6",
+    "3.3"
+   ]
+  }
+ ],
+ "domain_scores": {
+  "1": 55.0,
+  "2": 62.5,
+  "3": 55.0,
+  "4": 50.0,
+  "5": 31.25,
+  "6": 45.0,
+  "7": 56.25,
+  "8": 43.75,
+  "9": 41.67,
+  "10": 30.0
+ },
+ "total": 47.86,
+ "automatic_fails": [
+  {
+   "criterion": "10.1",
+   "reason": "No named owner: the owner field is empty and no section names one",
+   "source": "found"
+  }
+ ],
+ "facility_flags": [],
+ "verdict_proposed": "Refused",
+ "conditions": [],
+ "untested_assumptions": [
+  "A slick may reach the shore within 12 to 48 hours, depending on wind. Booms and skimmers are available locally"
+ ],
+ "review": {
+  "reviewer": null,
+  "verdict_final": null,
+  "overrides": []
+ },
+ "computed_at": "2026-11-14T12:31:40+04:00",
+ "plan_language_judged": "en",
+ "languages_supplied": [
+  "ar",
+  "en"
+ ],
+ "drafted_by_model": null,
+ "weight_scored_4_pct": 0.0,
+ "domain_contributions": {
+  "1": 4.4,
+  "2": 6.25,
+  "3": 6.6,
+  "4": 7.0,
+  "5": 4.38,
+  "6": 5.4,
+  "7": 6.75,
+  "8": 3.5,
+  "9": 2.08,
+  "10": 1.5
+ },
+ "plan_flags": [
+  "domain 2 score 62.5 is within 3 points of 60",
+  "domain 9 score 41.67 is within 3 points of 40"
+ ],
+ "panel_notes": [],
+ "context": {
+  "registered_hazard": "oil",
+  "hazard_forecastable": true,
+  "relies_on_outside_help": true
+ },
+ "relied_on_facilities": [
+  {
+   "asset_id": "AST-0008",
+   "name_en": "Al Sahil Port",
+   "name_ar": "ميناء الساحل",
+   "known": true,
+   "score": 63,
+   "band": "High",
+   "confidence": "B",
+   "computed_at": "2026-09-10T08:00:00+04:00",
+   "reliance": "medium",
+   "named_in_plan": true
+  }
+ ],
+ "facility_flag_details": [],
+ "facility_notes": [],
+ "resource_flags": [],
+ "code_checks": [
+  {
+   "criterion": "10.1",
+   "check": "owner",
+   "message": "No named owner: the owner field is empty and no section names one",
+   "score": 0,
+   "max_score": null,
+   "min_score": null,
+   "auto_fail": true,
+   "section_ref": null,
+   "quote": null
+  },
+  {
+   "criterion": "10.2",
+   "check": "expiry",
+   "message": "Expiry date set, but code found no review triggers",
+   "score": null,
+   "max_score": 2,
+   "min_score": null,
+   "auto_fail": false,
+   "section_ref": null,
+   "quote": null
+  },
+  {
+   "criterion": "10.4",
+   "check": "bilingual",
+   "message": "Both language versions exist and every number matches, section by section",
+   "score": null,
+   "max_score": null,
+   "min_score": 2,
+   "auto_fail": false,
+   "section_ref": null,
+   "quote": null
+  }
+ ],
+ "trace": {
+  "prompt_version": "pda-judge-v1.3",
+  "config": "default.toml",
+  "plan_files": {
+   "en": "/Users/sulaimanabuqamar/Documents/Competitions & Clubs/ADCMC AI Challenge/plan-desk/data/starter_pack/gold/plans/PLN-OIL-020.en.json",
+   "ar": "/Users/sulaimanabuqamar/Documents/Competitions & Clubs/ADCMC AI Challenge/plan-desk/data/starter_pack/gold/plans/PLN-OIL-020.ar.json"
+  },
+  "calls": [
+   {
+    "judge": "claude",
+    "purpose": "score 5.1,5.2,5.3,5.4",
+    "cache_key": "9042fb37a0270e24ae798b1d5d3b8708770f72dbca312e1c9ff733b0cc92c54c",
+    "cached": false,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-14T12:30:50+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 4.1,4.2,4.3,4.4,4.5",
+    "cache_key": "adae533298867aa05ce25c48398fc95f2bb979f6cc790bfe5baf4714adf9619f",
+    "cached": false,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-14T12:30:50+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 3.1,3.2,3.3,3.4,3.5",
+    "cache_key": "cd413f340a3b4c6809ca32045e24230a1002e42dda3a2a6f79c18047175fe6ae",
+    "cached": false,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-14T12:30:51+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 1.1,1.2,1.3,1.4,1.5",
+    "cache_key": "71d2e0f4d480521a1548156caff498162d644f0ee26ac44c6fc897fbd1beefc3",
+    "cached": false,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-14T12:30:51+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 6.1,6.2,6.3,6.4,6.5",
+    "cache_key": "21989a03269f8a22d4c3717524e2b5934cbac2b5d14430ab6b63f905f23372e1",
+    "cached": false,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-14T12:30:53+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 7.1,7.2,7.3,7.4",
+    "cache_key": "cfba5de53838939137f2a1d30f6790f4e322d37a05ad23797758166536ca9556",
+    "cached": false,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-14T12:30:54+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 2.1,2.2,2.3,2.4",
+    "cache_key": "0b94d4a543ea0f724f9fdeff487a9643331627e73cce66befdb4cd419a141ee0",
+    "cached": false,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-14T12:30:54+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 9.1,9.2,9.3",
+    "cache_key": "77e3b80ecc176e39791ec2f78aaf6fd96b3c9e25005b9ddad857d38c7656eb70",
+    "cached": false,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-14T12:30:54+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 8.1,8.2,8.3,8.4",
+    "cache_key": "b153fb3935d406c48449b069dcdecd6e95108113f0aa44eb737c82725118590c",
+    "cached": false,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-14T12:30:55+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 10.1,10.2,10.3,10.4,10.5",
+    "cache_key": "2027ebb71ab9855477ea9b97cd8baa7c7eef4c2ce5ce154295e169115fc37e38",
+    "cached": false,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-14T12:30:58+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "repair 10.1,10.2,10.3,10.4,10.5",
+    "cache_key": "2052d6910022cb81c9ec5cd3096c85e85607e863c25b14d20f3b00962d49f401",
+    "cached": false,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-14T12:31:02+0400"
+   },
+   {
+    "judge": "gemini",
+    "purpose": "score 1.1,1.2,1.3,1.4,1.5,2.1,2.2,2.3,2.4,3.1,3.2,3.3,3.4,3.5,4.1,4.2,4.3,4.4,4.5,5.1,5.2,5.3,5.4,6.1,6.2,6.3,6.4,6.5,7.1,7.2,7.3,7.4,8.1,8.2,8.3,8.4,9.1,9.2,9.3,10.1,10.2,10.3,10.4,10.5",
+    "cache_key": "a5daafa8bbb74762e270f455d0002f366e2a93d9179bb6ca444773d6a14e286d",
+    "cached": false,
+    "model": "gemini-3.5-flash",
+    "created_at": "2026-11-14T12:31:40+0400"
+   }
+  ],
+  "log": [
+   "context: hazard_forecastable inferred = True",
+   "context: relies_on_outside_help inferred = True (mutual aid/suppliers found: False)",
+   "layout: annex D (Distribution list) missing",
+   "score 10.1,10.2,10.3,10.4,10.5: could not parse JSON (Extra data: line 1 column 823 (char 822)); output started: '{\"scores\": [{\"criterion_id\": \"10.1\", \"score\": 0, \"quote\": null, \"section_ref\": null, \"reason\": \"Owner field is None and '"
+  ]
+ }
+}

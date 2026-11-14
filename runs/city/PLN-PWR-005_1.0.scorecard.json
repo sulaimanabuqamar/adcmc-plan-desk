@@ -1,0 +1,2566 @@
+{
+ "plan_id": "PLN-PWR-005",
+ "plan_version": "1.0",
+ "rubric_version": "1.0",
+ "run_id": "RA-PLN-PWR-005-96750e8752",
+ "judges": [
+  {
+   "model": "claude-sonnet-5-5",
+   "family": "A",
+   "local": false,
+   "name": "claude"
+  },
+  {
+   "model": "qwen2.5:7b-instruct",
+   "family": "C",
+   "local": true,
+   "name": "local-qwen"
+  }
+ ],
+ "criteria": [
+  {
+   "id": "1.1",
+   "score": 3,
+   "judge_scores": [
+    2,
+    3
+   ],
+   "quote": "This plan is issued under Electricity Supply Regulation No. 5 of 2017, Article 14 (power to order load shedding and to set restoration priorities), held by the Electricity Company, and Madinat Al Sahil Emergency Management Regulation No. 4 of 2022, Article 12.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Both instruments are named by number and year, but only the first gives its power and holder. The second, Article 12, has neither. There is no dated legal review.",
+    "local-qwen": "Names the instruments, the articles or powers used, and the entity that holds each"
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Electricity Supply Regulation No. 5 of 2017, Article 14 (power to order load shedding and to set restoration priorities), held by the Electricity Company",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      26,
+      179
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "This plan is issued under Electricity Supply Regulation No. 5 of 2017, Article 14 (power to order load shedding and to set restoration priorities), held by the Electricity Company, and Madinat Al Sahil Emergency Management Regulation No. 4 of 2022, Article 12.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      259
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.3",
+    "1.1",
+    "8.1",
+    "1.4",
+    "7.1",
+    "1.2"
+   ]
+  },
+  {
+   "id": "1.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    2
+   ],
+   "quote": "The national emergency management standard, 2024 edition, and the national grid code, 2021 edition, bind the Electricity Company",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Each standard is named with its edition and the entity it binds. No dated audit or assessment is cited.",
+    "local-qwen": "Names each binding standard, its edition, and the entities it binds"
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The national emergency management standard, 2024 edition, and the national grid code, 2021 edition, bind the Electricity Company",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      261,
+      389
+     ]
+    },
+    "local-qwen": {
+     "score": 2,
+     "quote": "The national emergency management standard, 2024 edition, and the national grid code, 2021 edition, bind the Electricity Company.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      261,
+      389
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.3",
+    "5.1",
+    "1.4",
+    "1.1",
+    "2",
+    "3.2"
+   ]
+  },
+  {
+   "id": "1.3",
+   "score": 2,
+   "judge_scores": [
+    0,
+    3
+   ],
+   "quote": "Level 1 is declared by the Electricity Company Grid Control Manager when more than 20,000 customers lose supply for more than 1 hour. Level 2 is declared by the Director of Network Operations when more than 100,000 customers lose supply, or when the outage is expected to last more than 12 hours. Level 3 is declared by the Director General of the Emergency Management Office when the outage is expected to last more than 72 hours.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [
+    "judges disagree by 3 points"
+   ],
+   "source": "panel",
+   "reasons": {
+    "claude": "The plan says who declares each activation level but never says which powers are delegated on activation or to whom.",
+    "local-qwen": "Lists each delegated power, the position that receives it and the activation level at which it applies"
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 0,
+     "quote": null,
+     "section_ref": null,
+     "status": "absent",
+     "repaired": false
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Level 1 is declared by the Electricity Company Grid Control Manager when more than 20,000 customers lose supply for more than 1 hour. Level 2 is declared by the Director of Network Operations when more than 100,000 customers lose supply, or when the outage is expected to last more than 12 hours. Level 3 is declared by the Director General of the Emergency Management Office when the outage is expected to last more than 72 hours.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      430
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "1.1",
+    "5.1",
+    "8.1",
+    "1.4",
+    "4.2"
+   ]
+  },
+  {
+   "id": "1.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Population: about 1,000,000 residents.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Hazard, area (14 districts), population (about 1,000,000) and time frame (up to 7 days) are all stated and quantified. No dated census or map source is given.",
+    "local-qwen": "States all four elements, with the area and population quantified"
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Population: about 1,000,000 residents.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      139,
+      176
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Hazard: loss of generation or transmission from equipment failure, extreme heat or flooding. Area: the whole municipal area, 14 districts. Population: about 1,000,000 residents. Time frame: from the first major fault until normal supply returns, for up to 7 days.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      262
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.2",
+    "1.1",
+    "2",
+    "3.1",
+    "5.1",
+    "8.1"
+   ]
+  },
+  {
+   "id": "1.5",
+   "score": 3,
+   "judge_scores": [
+    3,
+    null
+   ],
+   "quote": "Each hospital's standby generators run for 72 hours on stored fuel.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.4",
+   "flags": [
+    "fabricated quote from local-qwen discarded",
+    "only 1 of 2 judges gave a verified answer"
+   ],
+   "source": "panel",
+   "reasons": {
+    "claude": "Four assumptions are listed with testable figures. None cites a test or is marked tested or untested, so the 4 anchor is not met.",
+    "local-qwen": "stated with figures"
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Each hospital's standby generators run for 72 hours on stored fuel.",
+     "section_ref": "1.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      141,
+      207
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Diesel reserves for generators cover 5 days. 2 mobile substations can be installed within 48 hours.",
+     "section_ref": "1.4",
+     "status": "fabricated",
+     "repaired": true
+    }
+   },
+   "mapped_sections": [
+    "1.4",
+    "3.2",
+    "1.3",
+    "1.1",
+    "8.1",
+    "3.1"
+   ]
+  },
+  {
+   "id": "2.1",
+   "score": 4,
+   "judge_scores": [
+    4,
+    4
+   ],
+   "quote": "It answers risk register entry RSK-PWR-005, \"Prolonged outage after a major fault at Al Sahil Power Station (AST-0011) or at Substation A (AST-0002) or Substation B (AST-0003)",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Cites the register ID and reproduces the registered scenario description with its conditions.",
+    "local-qwen": "cites the risk register entry by ID and matching its scenario description"
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "It answers risk register entry RSK-PWR-005, \"Prolonged outage after a major fault at Al Sahil Power Station (AST-0011) or at Substation A (AST-0002) or Substation B (AST-0003)",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      166,
+      340
+     ]
+    },
+    "local-qwen": {
+     "score": 4,
+     "quote": "It answers risk register entry RSK-PWR-005, ",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": true,
+     "span": [
+      166,
+      208
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.1",
+    "1.2",
+    "8.1",
+    "1.3",
+    "1.4",
+    "3.1"
+   ]
+  },
+  {
+   "id": "2.2",
+   "score": 3,
+   "judge_scores": [
+    2,
+    3
+   ],
+   "quote": "Phases: initial outage (first 12 hours); prolonged outage (12 hours to 7 days); restoration.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Phases and durations are given, but transition markers are only partly stated (restoration end is in 3.4, with no timing source cited), and no past-event source is cited.",
+    "local-qwen": "describes each phase with expected duration and what marks the transition to the next"
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Phases: initial outage (first 12 hours); prolonged outage (12 hours to 7 days); restoration.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      264,
+      355
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Phases: initial outage (first 12 hours); prolonged outage (12 hours to 7 days); restoration.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": true,
+     "span": [
+      264,
+      355
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.2",
+    "1.4",
+    "3.1",
+    "1.1",
+    "2",
+    "3.4"
+   ]
+  },
+  {
+   "id": "2.3",
+   "score": 3,
+   "judge_scores": [
+    2,
+    3
+   ],
+   "quote": "rated High.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "The rating is stated, and a 12-hour threshold appears in the scenario, but no tolerable disruption is explicitly defined and no dated risk assessment is cited.",
+    "local-qwen": "states the rating and the tolerable disruption (for example a maximum outage) are stated and drive the plan's targets"
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "rated High.",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      406,
+      416
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "rated High.",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": true,
+     "span": [
+      406,
+      416
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.1",
+    "1.4",
+    "1.2",
+    "3.1",
+    "1.3",
+    "8.1"
+   ]
+  },
+  {
+   "id": "2.4",
+   "score": 3,
+   "judge_scores": [
+    2,
+    3
+   ],
+   "quote": "and loss of mains power at both hospitals.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Knock-on hazards are named and described. Actions and owners for them are not visible in the shown sections, though the mission prioritises restoring supply to these sites.",
+    "local-qwen": "each named knock-on hazard has actions and an owner in the plan"
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Knock-on hazards: loss of water production and pumping at Al Sahil Desalination Plant (AST-0001) and the Central Pump Station (AST-0005), and loss of mains power at both hospitals.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      357,
+      536
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "and loss of mains power at both hospitals.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": true,
+     "span": [
+      495,
+      536
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.2",
+    "1.1",
+    "1.4",
+    "8.1",
+    "2",
+    "5.1"
+   ]
+  },
+  {
+   "id": "3.1",
+   "score": 3,
+   "judge_scores": [
+    2,
+    3
+   ],
+   "quote": "Level 1 is declared by the Electricity Company Grid Control Manager when more than 20,000 customers lose supply for more than 1 hour. Level 2 is declared by the Director of Network Operations when more than 100,000 customers lose supply, or when the outage is expected to last more than 12 hours. Level 3 is declared by the Director General of the Emergency Management Office when the outage is expected to last more than 72 hours.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Levels are named with triggers, but the plan does not say what each level activates (staff, centres, actions) and has no common-scale reference.",
+    "local-qwen": "Defined with what activates each level."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Level 2 is declared by the Director of Network Operations when more than 100,000 customers lose supply, or when the outage is expected to last more than 12 hours.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      134,
+      295
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Level 1 is declared by the Electricity Company Grid Control Manager when more than 20,000 customers lose supply for more than 1 hour. Level 2 is declared by the Director of Network Operations when more than 100,000 customers lose supply, or when the outage is expected to last more than 12 hours. Level 3 is declared by the Director General of the Emergency Management Office when the outage is expected to last more than 72 hours.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      430
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "8.1",
+    "3.3",
+    "3.4",
+    "4.2",
+    "5.1"
+   ]
+  },
+  {
+   "id": "3.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Level 1 is declared by the Electricity Company Grid Control Manager when more than 20,000 customers lose supply for more than 1 hour.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Every level has a quantified trigger, but no past exercise or event validates the thresholds.",
+    "local-qwen": "Each level has a quantified trigger."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Level 1 is declared by the Electricity Company Grid Control Manager when more than 20,000 customers lose supply for more than 1 hour.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      132
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Level 1 is declared by the Electricity Company Grid Control Manager when more than 20,000 customers lose supply for more than 1 hour. Level 2 is declared by the Director of Network Operations when more than 100,000 customers lose supply, or when the outage is expected to last more than 12 hours. Level 3 is declared by the Director General of the Emergency Management Office when the outage is expected to last more than 72 hours.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      430
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "3.4",
+    "8.1",
+    "5.1",
+    "1.1",
+    "3.3"
+   ]
+  },
+  {
+   "id": "3.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Level 3 is declared by the Director General of the Emergency Management Office when the outage is expected to last more than 72 hours.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "A declaring position is named for every level; no alternates or organisation chart are shown.",
+    "local-qwen": "A declaring position is named for every level."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Level 3 is declared by the Director General of the Emergency Management Office when the outage is expected to last more than 72 hours.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      297,
+      430
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Level 1 is declared by the Electricity Company Grid Control Manager when more than 20,000 customers lose supply for more than 1 hour. Level 2 is declared by the Director of Network Operations when more than 100,000 customers lose supply, or when the outage is expected to last more than 12 hours. Level 3 is declared by the Director General of the Emergency Management Office when the outage is expected to last more than 72 hours.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      430
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "1.4",
+    "5.1",
+    "3.4",
+    "8.1",
+    "3.2"
+   ]
+  },
+  {
+   "id": "3.4",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "Declarations are sent to the Emergency Operations Centre, the Water Utility and both hospitals through the city crisis information system.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Recipients and channel are stated, but there is no time limit and nothing per level.",
+    "local-qwen": "Lists recipients but not the channel or time limit."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Declarations are sent to the Emergency Operations Centre, the Water Utility and both hospitals through the city crisis information system.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      432,
+      569
+     ]
+    },
+    "local-qwen": {
+     "score": 2,
+     "quote": "Declarations are sent to the Emergency Operations Centre, the Water Utility and both hospitals through the city crisis information system.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      432,
+      569
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "1.1",
+    "7.1",
+    "3.3",
+    "8.1",
+    "5.1"
+   ]
+  },
+  {
+   "id": "3.5",
+   "score": 3,
+   "judge_scores": [
+    2,
+    3
+   ],
+   "quote": "Level 3 is declared by the Director General of the Emergency Management Office when the outage is expected to last more than 72 hours. Declarations are sent to the Emergency Operations Centre, the Water Utility and both hospitals through the city crisis information system.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "The escalating position and the notified party are named, but the threshold is just reaching Level 3; no national-specific measurable threshold or written agreement.",
+    "local-qwen": "Measurable threshold, position and national contact point stated."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "The National Liaison Officer informs the national emergency authority duty desk at Level 3.",
+     "section_ref": "5.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      98,
+      188
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Level 3 is declared by the Director General of the Emergency Management Office when the outage is expected to last more than 72 hours. Declarations are sent to the Emergency Operations Centre, the Water Utility and both hospitals through the city crisis information system.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": true,
+     "span": [
+      297,
+      569
+     ]
+    }
+   },
+   "mapped_sections": [
+    "5.1",
+    "3.1",
+    "1.3",
+    "A",
+    "8.1",
+    "7.1"
+   ]
+  },
+  {
+   "id": "4.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Al Sahil Electricity Company leads this plan through the Director of Network Operations; the Emergency Management Office coordinates the support entities from Level 2.",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Lead entity, role and exercising position are named. The legal basis in 1.3 cites Article 14 only for load shedding and restoration priorities, and 4.1 does not source the lead designation itself to an instrument, so 4 is not reached.",
+    "local-qwen": "Names the lead entity and its role."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Al Sahil Electricity Company leads this plan through the Director of Network Operations; the Emergency Management Office coordinates the support entities from Level 2.",
+     "section_ref": "4.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      166
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Al Sahil Electricity Company leads this plan through the Director of Network Operations; the Emergency Management Office coordinates the support entities from Level 2.",
+     "section_ref": "4.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      166
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4.1",
+    "3.2",
+    "5.1",
+    "1.1",
+    "3.1",
+    "1.3"
+   ]
+  },
+  {
+   "id": "4.2",
+   "score": 3,
+   "judge_scores": [
+    2,
+    3
+   ],
+   "quote": "Al Sahil Water Utility: keep the desalination plant and pump station running on the remaining supply. Al Sahil Health Authority and both hospitals: run standby generators and report fuel levels every 6 hours. Al Sahil Police: traffic control at junctions without signals. Civil Defence: rescue from lifts and fuel delivery support. Emergency Management Office: Emergency Operations Centre and public information.",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Tasks are specific for some entities, but several lack timings or outputs (Police, Civil Defence, Water Utility), and there is no written confirmation, so the score stays at 2.",
+    "local-qwen": "Names support entities and their tasks."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Al Sahil Police: traffic control at junctions without signals. Civil Defence: rescue from lifts and fuel delivery support.",
+     "section_ref": "4.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      209,
+      330
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Al Sahil Water Utility: keep the desalination plant and pump station running on the remaining supply. Al Sahil Health Authority and both hospitals: run standby generators and report fuel levels every 6 hours. Al Sahil Police: traffic control at junctions without signals. Civil Defence: rescue from lifts and fuel delivery support. Emergency Management Office: Emergency Operations Centre and public information.",
+     "section_ref": "4.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      411
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4.2",
+    "4.1",
+    "7.1",
+    "2",
+    "1.4",
+    "3.4"
+   ]
+  },
+  {
+   "id": "4.3",
+   "score": 3,
+   "judge_scores": [
+    2,
+    3
+   ],
+   "quote": "Grid Control Manager (deputy: Shift Grid Controller); Director of Network Operations (deputy: Deputy Director of Network Operations); Water Utility Incident Commander (deputy: Deputy Director of Water Operations); Emergency Operations Centre Logistics Cell Lead (deputy: Logistics Officer); Facilities Manager of each hospital (deputy: Duty Engineer).",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Many roles are tied to positions, but Police, Civil Defence and Health Authority tasks are assigned only to organisations, and there is no org chart reference.",
+    "local-qwen": "Assigns each role to a position."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Grid Control Manager (deputy: Shift Grid Controller); Director of Network Operations (deputy: Deputy Director of Network Operations);",
+     "section_ref": "4.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      131
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Grid Control Manager (deputy: Shift Grid Controller); Director of Network Operations (deputy: Deputy Director of Network Operations); Water Utility Incident Commander (deputy: Deputy Director of Water Operations); Emergency Operations Centre Logistics Cell Lead (deputy: Logistics Officer); Facilities Manager of each hospital (deputy: Duty Engineer).",
+     "section_ref": "4.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      349
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4.3",
+    "5.1",
+    "3.1",
+    "D",
+    "7.1",
+    "3.4"
+   ]
+  },
+  {
+   "id": "4.4",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "Water Utility Incident Commander (deputy: Deputy Director of Water Operations); Emergency Operations Centre Logistics Cell Lead (deputy: Logistics Officer);",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Deputies are named for several key positions, but the Emergency Operations Centre Manager, the Director General of the Emergency Management Office and the National Liaison Officer have none.",
+    "local-qwen": "Deputies are named for some key positions"
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Water Utility Incident Commander (deputy: Deputy Director of Water Operations); Emergency Operations Centre Logistics Cell Lead (deputy: Logistics Officer);",
+     "section_ref": "4.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      134,
+      288
+     ]
+    },
+    "local-qwen": {
+     "score": 2,
+     "quote": "Grid Control Manager (deputy: Shift Grid Controller); Director of Network Operations (deputy: Deputy Director of Network Operations); Water Utility Incident Commander (deputy: Deputy Director of Water Operations); Emergency Operations Centre Logistics Cell Lead (deputy: Logistics Officer); Facilities Manager of each hospital (deputy: Duty Engineer).",
+     "section_ref": "4.3",
+     "status": "verified",
+     "repaired": true,
+     "span": [
+      0,
+      349
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4.3",
+    "1.4",
+    "8.1",
+    "1.1",
+    "5.1",
+    "7.1"
+   ]
+  },
+  {
+   "id": "4.5",
+   "score": 3,
+   "judge_scores": [
+    2,
+    3
+   ],
+   "quote": "The Director of Network Operations may approve emergency spending up to AED 3 million.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "A position and a limit are given, but only for spending, not per resource type, and there is no signed delegation.",
+    "local-qwen": "States, for each resource type, the position that may commit it and any limit"
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "The Director of Network Operations may approve emergency spending up to AED 3 million.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      85
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "The Director of Network Operations may approve emergency spending up to AED 3 million.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": true,
+     "span": [
+      0,
+      85
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.1",
+    "6.1",
+    "7.1",
+    "5.1",
+    "1.4",
+    "8.1"
+   ]
+  },
+  {
+   "id": "5.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Mobile generators: 8 (RES-0445). Diesel reserve: 900,000 litres (RES-0470). Mobile substations: 2 (RES-0471).",
+   "auto_fail_not_applied": false,
+   "section_ref": "B",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "All four cited inventory IDs exist and cover the main resources. Satellite phones and emergency radio are relied on in 7.1 with no inventory link, so not every claim is linked.",
+    "local-qwen": "Links most resource claims to inventory records that exist"
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Mobile generators: 8 (RES-0445). Diesel reserve: 900,000 litres (RES-0470). Mobile substations: 2 (RES-0471).",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      107
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Mobile generators: 8 (RES-0445). Diesel reserve: 900,000 litres (RES-0470). Mobile substations: 2 (RES-0471). Hospital standby generators: 6 (RES-0453).",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      150
+     ]
+    }
+   },
+   "mapped_sections": [
+    "B",
+    "3.3",
+    "1.3",
+    "1.1",
+    "C",
+    "7.1"
+   ]
+  },
+  {
+   "id": "5.2",
+   "score": 1,
+   "judge_scores": [
+    1,
+    null
+   ],
+   "quote": "Mobile generators: 8 (RES-0445). Diesel reserve: 900,000 litres (RES-0470).",
+   "auto_fail_not_applied": false,
+   "section_ref": "B",
+   "flags": [
+    "fabricated quote from local-qwen discarded",
+    "only 1 of 2 judges gave a verified answer"
+   ],
+   "source": "panel",
+   "reasons": {
+    "claude": "Only available quantities are listed. No ideal or needed quantities and no missing quantities are stated.",
+    "local-qwen": "matched example"
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "Mobile generators: 8 (RES-0445). Diesel reserve: 900,000 litres (RES-0470).",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      73
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Evacuation buses: need 20, available 30 (RES-0463).",
+     "section_ref": "7.1",
+     "status": "fabricated",
+     "repaired": true
+    }
+   },
+   "mapped_sections": [
+    "B",
+    "3.4",
+    "3.1",
+    "2",
+    "5.1",
+    "7.1"
+   ]
+  },
+  {
+   "id": "5.3",
+   "score": 1,
+   "judge_scores": [
+    0,
+    2
+   ],
+   "quote": "If the outage lasts more than 12 hours, the Director of Network Operations installs mobile substations (RES-0471) and the Emergency Operations Centre Logistics Cell Lead sends mobile generators (RES-0445) and diesel (RES-0470) to cooling centres, care homes and the Central Pump Station. Rotating supply between districts is used where generation is short.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.3",
+   "flags": [
+    "judges disagree by 2 points"
+   ],
+   "source": "panel",
+   "reasons": {
+    "claude": "No shortfall is computed or even mentioned.",
+    "local-qwen": "Computes the shortfall by resource type and time window"
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 0,
+     "quote": null,
+     "section_ref": null,
+     "status": "absent",
+     "repaired": false
+    },
+    "local-qwen": {
+     "score": 2,
+     "quote": "If the outage lasts more than 12 hours, the Director of Network Operations installs mobile substations (RES-0471) and the Emergency Operations Centre Logistics Cell Lead sends mobile generators (RES-0445) and diesel (RES-0470) to cooling centres, care homes and the Central Pump Station. Rotating supply between districts is used where generation is short.",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      355
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.3",
+    "1.2",
+    "3.1",
+    "6.1",
+    "8.1",
+    "2"
+   ]
+  },
+  {
+   "id": "5.4",
+   "score": 1,
+   "judge_scores": [
+    0,
+    2
+   ],
+   "quote": "The Director of Network Operations stands the response down when every district has had normal supply for 24 hours. Mobile generators are recovered within 48 hours.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.4",
+   "flags": [
+    "judges disagree by 2 points"
+   ],
+   "source": "panel",
+   "reasons": {
+    "claude": "No shortfalls are identified, so none has an owner or a closing plan. The diesel supply agreement is not tied to any shortfall.",
+    "local-qwen": "Gives every shortfall an owner and a plan to close it, without an owner or a date"
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 0,
+     "quote": null,
+     "section_ref": null,
+     "status": "absent",
+     "repaired": false
+    },
+    "local-qwen": {
+     "score": 2,
+     "quote": "The Director of Network Operations stands the response down when every district has had normal supply for 24 hours. Mobile generators are recovered within 48 hours.",
+     "section_ref": "3.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      163
+     ]
+    }
+   },
+   "mapped_sections": [
+    "2",
+    "8.1",
+    "6.1",
+    "7.1",
+    "3.4",
+    "1.4"
+   ]
+  },
+  {
+   "id": "6.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    2
+   ],
+   "quote": "From Level 2 the Emergency Operations Centre Manager chairs a coordination meeting every 6 hours.",
+   "auto_fail_not_applied": false,
+   "section_ref": "5.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Names the forum, chair by position and rhythm, but attendees are not listed by position and there are no terms of reference.",
+    "local-qwen": "Names a coordination point and who attends, but no meeting rhythm."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "From Level 2 the Emergency Operations Centre Manager chairs a coordination meeting every 6 hours.",
+     "section_ref": "5.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      96
+     ]
+    },
+    "local-qwen": {
+     "score": 2,
+     "quote": "From Level 2 the Emergency Operations Centre Manager chairs a coordination meeting every 6 hours.",
+     "section_ref": "5.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      96
+     ]
+    }
+   },
+   "mapped_sections": [
+    "5.1",
+    "7.1",
+    "1.1",
+    "3.3",
+    "3.1",
+    "8.1"
+   ]
+  },
+  {
+   "id": "6.2",
+   "score": 3,
+   "judge_scores": [
+    2,
+    3
+   ],
+   "quote": "Entities report to the Emergency Operations Centre every 3 hours by satellite phone and emergency radio, because mobile networks may fail.",
+   "auto_fail_not_applied": false,
+   "section_ref": "7.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Reporting to the EOC with frequency and channels is stated, but there are no report types, no distinct primary and backup channels, and no tested exercise.",
+    "local-qwen": "Describes reporting lines, report types, frequencies and primary channels."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Entities report to the Emergency Operations Centre every 3 hours by satellite phone and emergency radio, because mobile networks may fail.",
+     "section_ref": "7.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      137
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Entities report to the Emergency Operations Centre every 3 hours by satellite phone and emergency radio, because mobile networks may fail.",
+     "section_ref": "7.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      137
+     ]
+    }
+   },
+   "mapped_sections": [
+    "7.1",
+    "1.1",
+    "4.2",
+    "1.3",
+    "8.1",
+    "5.1"
+   ]
+  },
+  {
+   "id": "6.3",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "Public messages on restoration times are issued by the Electricity Company in Arabic and English through radio and the city emergency SMS alert system.",
+   "auto_fail_not_applied": false,
+   "section_ref": "7.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Channels and message topic are given, but no approving position, warning triggers or pre-scripted media lines.",
+    "local-qwen": "Describes warning channels and messages, but no approving position or pre-scripted media lines."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Public messages on restoration times are issued by the Electricity Company in Arabic and English through radio and the city emergency SMS alert system.",
+     "section_ref": "7.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      139,
+      289
+     ]
+    },
+    "local-qwen": {
+     "score": 2,
+     "quote": "Public messages on restoration times are issued by the Electricity Company in Arabic and English through radio and the city emergency SMS alert system.",
+     "section_ref": "7.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      139,
+      289
+     ]
+    }
+   },
+   "mapped_sections": [
+    "7.1",
+    "1.3",
+    "3.1",
+    "4.2",
+    "8.1",
+    "2"
+   ]
+  },
+  {
+   "id": "6.4",
+   "score": 2,
+   "judge_scores": [
+    2,
+    null
+   ],
+   "quote": "Public messages on restoration times are issued by the Electricity Company in Arabic and English through radio and the city emergency SMS alert system.",
+   "auto_fail_not_applied": false,
+   "section_ref": "7.1",
+   "flags": [
+    "fabricated quote from local-qwen discarded",
+    "only 1 of 2 judges gave a verified answer"
+   ],
+   "source": "panel",
+   "reasons": {
+    "claude": "Languages (Arabic and English) are covered with channels, but vulnerable groups are not addressed beyond care homes receiving generators, and there is no responsible position or register.",
+    "local-qwen": "general mention without details"
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Public messages on restoration times are issued by the Electricity Company in Arabic and English through radio and the city emergency SMS alert system.",
+     "section_ref": "7.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      139,
+      289
+     ]
+    },
+    "local-qwen": {
+     "score": 1,
+     "quote": "Vulnerable people will be given help.",
+     "section_ref": "1.1",
+     "status": "fabricated",
+     "repaired": true
+    }
+   },
+   "mapped_sections": [
+    "7.1",
+    "A",
+    "8.1",
+    "1.3",
+    "3.1",
+    "6.1"
+   ]
+  },
+  {
+   "id": "6.5",
+   "score": 2,
+   "judge_scores": [
+    2,
+    1
+   ],
+   "quote": "The National Liaison Officer informs the national emergency authority duty desk at Level 3.",
+   "auto_fail_not_applied": false,
+   "section_ref": "5.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Names a liaison position and the duty desk, but there is no reporting rhythm, and the contact point is not named or numbered.",
+    "local-qwen": "Mentions the national emergency authority but no contact point or reporting rhythm."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "The National Liaison Officer informs the national emergency authority duty desk at Level 3.",
+     "section_ref": "5.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      98,
+      188
+     ]
+    },
+    "local-qwen": {
+     "score": 1,
+     "quote": "The National Liaison Officer informs the national emergency authority duty desk at Level 3.",
+     "section_ref": "5.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      98,
+      188
+     ]
+    }
+   },
+   "mapped_sections": [
+    "5.1",
+    "A",
+    "7.1",
+    "1.3",
+    "2",
+    "8.1"
+   ]
+  },
+  {
+   "id": "7.1",
+   "score": 3,
+   "judge_scores": [
+    2,
+    3
+   ],
+   "quote": "If the outage lasts more than 12 hours, the Director of Network Operations installs mobile substations (RES-0471) and the Emergency Operations Centre Logistics Cell Lead sends mobile generators (RES-0445) and diesel (RES-0470) to cooling centres, care homes and the Central Pump Station.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "The hazard cannot be forecast, so the first post-alarm actions are scored. They have a named owner and a priority order but no lead times, so this is a 2.",
+    "local-qwen": "Actions are listed with owners."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "The Grid Control Manager isolates the fault and restores supply in this order: both hospitals, the desalination plant, the Central Pump Station, then residential districts.",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      171
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "If the outage lasts more than 12 hours, the Director of Network Operations installs mobile substations (RES-0471) and the Emergency Operations Centre Logistics Cell Lead sends mobile generators (RES-0445) and diesel (RES-0470) to cooling centres, care homes and the Central Pump Station.",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      286
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "1.4",
+    "7.1",
+    "8.1",
+    "1.1",
+    "2"
+   ]
+  },
+  {
+   "id": "7.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "If the outage lasts more than 12 hours, the Director of Network Operations installs mobile substations (RES-0471)",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "All three phases, including the prolonged phase, have actions with named owners. No exercise or past event is cited, so it is not a 4.",
+    "local-qwen": "Actions are given for every phase."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "If the outage lasts more than 12 hours, the Director of Network Operations installs mobile substations (RES-0471)",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      112
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "The Director of Network Operations stands the response down when every district has had normal supply for 24 hours. Mobile generators are recovered within 48 hours.",
+     "section_ref": "3.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      163
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.4",
+    "1.1",
+    "3.2",
+    "2",
+    "3.3",
+    "1.4"
+   ]
+  },
+  {
+   "id": "7.3",
+   "score": 1,
+   "judge_scores": [
+    2,
+    0
+   ],
+   "quote": "Level 2 is declared by the Director of Network Operations when more than 100,000 customers lose supply, or when the outage is expected to last more than 12 hours.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [
+    "judges disagree by 2 points"
+   ],
+   "source": "panel",
+   "reasons": {
+    "claude": "Activation and stand-down decisions name a decider and criteria. Rotating supply has no decider or criteria, and some hand-offs do not name both parties.",
+    "local-qwen": "No decision points or hand-offs are described in the plan."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Level 2 is declared by the Director of Network Operations when more than 100,000 customers lose supply, or when the outage is expected to last more than 12 hours.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      134,
+      295
+     ]
+    },
+    "local-qwen": {
+     "score": 0,
+     "quote": null,
+     "section_ref": null,
+     "status": "absent",
+     "repaired": true
+    }
+   },
+   "mapped_sections": [
+    "A",
+    "3.2",
+    "2",
+    "3.3",
+    "7.1",
+    "4.2"
+   ]
+  },
+  {
+   "id": "7.4",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "Mobile generators are recovered within 48 hours.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.4",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Actions are ordered and some have timings, such as 12 hours, 24 hours and 48 hours. Phase 1 restoration steps and rotating supply have no timings, so timings are not throughout.",
+    "local-qwen": "Actions are ordered but only some have timings."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Mobile generators are recovered within 48 hours.",
+     "section_ref": "3.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      116,
+      163
+     ]
+    },
+    "local-qwen": {
+     "score": 2,
+     "quote": "The Water Utility Incident Commander confirms that the plant is running on its remaining feed.",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      173,
+      266
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.4",
+    "3.1",
+    "1.4",
+    "8.1",
+    "2",
+    "1.2"
+   ]
+  },
+  {
+   "id": "8.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    null
+   ],
+   "quote": "will restore supply to hospitals, the desalination plant and the Central Pump Station first, keep their standby power running until mains supply returns, and restore supply to every district within 7 days.",
+   "auto_fail_not_applied": false,
+   "section_ref": "2",
+   "flags": [
+    "fabricated quote from local-qwen discarded",
+    "only 1 of 2 judges gave a verified answer"
+   ],
+   "source": "panel",
+   "reasons": {
+    "claude": "Priorities, a 7-day target and an owner (Electricity Company) are stated, but there are no per-service targets and no reference to facility continuity records.",
+    "local-qwen": "targets and owners mentioned"
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "will restore supply to hospitals, the desalination plant and the Central Pump Station first, keep their standby power running until mains supply returns, and restore supply to every district within 7 days.",
+     "section_ref": "2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      62,
+      266
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "the desalination plant and the Central Pump Station, and restore supply to every district within 7 days.",
+     "section_ref": "2",
+     "status": "fabricated",
+     "repaired": true
+    }
+   },
+   "mapped_sections": [
+    "1.1",
+    "3.1",
+    "3.4",
+    "2",
+    "7.1",
+    "1.2"
+   ]
+  },
+  {
+   "id": "8.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    2
+   ],
+   "quote": "The Director of Network Operations stands the response down when every district has had normal supply for 24 hours.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.4",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "The criterion is measurable and the deciding position is named, with a brief demobilisation step (generators recovered in 48 hours). The post-event review has no owner or deadline, so this is not a 4. The code-verified fact says no stand-down sentence was found, but section 3.4 contains one.",
+    "local-qwen": "stand-down criteria stated but not measurable"
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The Director of Network Operations stands the response down when every district has had normal supply for 24 hours.",
+     "section_ref": "3.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      114
+     ]
+    },
+    "local-qwen": {
+     "score": 2,
+     "quote": "The Director of Network Operations stands the response down when every district has had normal supply for 24 hours.",
+     "section_ref": "3.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      114
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.4",
+    "8.1",
+    "1.1",
+    "1.3",
+    "3.1",
+    "3.2"
+   ]
+  },
+  {
+   "id": "8.3",
+   "score": 2,
+   "judge_scores": [
+    0,
+    3
+   ],
+   "quote": "AST-0011 Al Sahil Power Station; AST-0002 Substation A; AST-0003 Substation B; AST-0001 Al Sahil Desalination Plant; AST-0005 Central Pump Station; AST-0006 Al Sahil General Hospital; AST-0007 Al Sahil East Hospital; AST-0010 Coastal Fuel Terminal.",
+   "auto_fail_not_applied": false,
+   "section_ref": "C",
+   "flags": [
+    "judges disagree by 3 points"
+   ],
+   "source": "panel",
+   "reasons": {
+    "claude": "The plan lists facilities but never refers to any facility emergency plan by title or ID, or says it relies on them.",
+    "local-qwen": "facility plans identified"
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 0,
+     "quote": null,
+     "section_ref": null,
+     "status": "absent",
+     "repaired": false
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "AST-0011 Al Sahil Power Station; AST-0002 Substation A; AST-0003 Substation B; AST-0001 Al Sahil Desalination Plant; AST-0005 Central Pump Station; AST-0006 Al Sahil General Hospital; AST-0007 Al Sahil East Hospital; AST-0010 Coastal Fuel Terminal.",
+     "section_ref": "C",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      247
+     ]
+    }
+   },
+   "mapped_sections": [
+    "C",
+    "8.1",
+    "3.1",
+    "1.1",
+    "7.1",
+    "1.4"
+   ]
+  },
+  {
+   "id": "8.4",
+   "score": 2,
+   "judge_scores": [
+    2,
+    null
+   ],
+   "quote": "AST-0011 Al Sahil Power Station; AST-0002 Substation A; AST-0003 Substation B; AST-0001 Al Sahil Desalination Plant; AST-0005 Central Pump Station;",
+   "auto_fail_not_applied": false,
+   "section_ref": "C",
+   "flags": [
+    "fabricated quote from local-qwen discarded",
+    "only 1 of 2 judges gave a verified answer"
+   ],
+   "source": "panel",
+   "reasons": {
+    "claude": "Every relied-on facility is named, but the plan records no current score check, date, or action if a score falls below its band threshold.",
+    "local-qwen": "facilities named and scores checked"
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "AST-0011 Al Sahil Power Station; AST-0002 Substation A; AST-0003 Substation B; AST-0001 Al Sahil Desalination Plant; AST-0005 Central Pump Station;",
+     "section_ref": "C",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      146
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "AST-0002 Substation A: current score 74 (High, as of 2026-09-10), named in the plan; AST-0003 Substation B: current score 59 (Elevated, as of 2026-09-10), named in the plan; AST-0011 Al Sahil Power Station: current score 78 (High, as of 2026-09-10), named in the plan; AST-0005 Central Pump Station: current score 67 (High, as of 2026-09-10), named in the plan; AST-0010 Coastal Fuel Terminal: current score 60 (High, as of 2026-09-10), named in the plan.",
+     "section_ref": "C",
+     "status": "fabricated",
+     "repaired": true
+    }
+   },
+   "mapped_sections": [
+    "C",
+    "1.4",
+    "1.1",
+    "3.2",
+    "2",
+    "8.1"
+   ]
+  },
+  {
+   "id": "9.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Director of Network Operations may approve emergency spending up to AED 3 million.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Names the authorising position and the AED 3 million limit; a procurement route is only implied by the diesel supply agreement, and no financial delegation or regulation is cited for spending, so not 4.",
+    "local-qwen": "States spending limit and authorising position."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The Director of Network Operations may approve emergency spending up to AED 3 million.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      85
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "The Director of Network Operations may approve emergency spending up to AED 3 million.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      85
+     ]
+    }
+   },
+   "mapped_sections": [
+    "6.1",
+    "7.1",
+    "1.3",
+    "8.1",
+    "3.1",
+    "5.1"
+   ]
+  },
+  {
+   "id": "9.2",
+   "score": 3,
+   "judge_scores": [
+    4,
+    2
+   ],
+   "quote": "Diesel is supplied from the Coastal Fuel Terminal (AST-0010) under supply agreement SUP-ELC-2024-03, valid until 31 March 2027.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6.1",
+   "flags": [
+    "judges disagree by 2 points"
+   ],
+   "source": "panel",
+   "reasons": {
+    "claude": "The diesel supplier is identified by agreement reference with a stated expiry that is still current. No mutual aid is relied on elsewhere in the shown text.",
+    "local-qwen": "Names one mutual-aid agreement by reference."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "Diesel is supplied from the Coastal Fuel Terminal (AST-0010) under supply agreement SUP-ELC-2024-03, valid until 31 March 2027.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      87,
+      213
+     ]
+    },
+    "local-qwen": {
+     "score": 2,
+     "quote": "Diesel is supplied from the Coastal Fuel Terminal (AST-0010) under supply agreement SUP-ELC-2024-03, valid until 31 March 2027.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      87,
+      213
+     ]
+    }
+   },
+   "mapped_sections": [
+    "6.1",
+    "8.1",
+    "7.1",
+    "3.1",
+    "1.3",
+    "1.4"
+   ]
+  },
+  {
+   "id": "9.3",
+   "score": 0,
+   "judge_scores": [
+    0,
+    null
+   ],
+   "quote": null,
+   "auto_fail_not_applied": false,
+   "section_ref": null,
+   "flags": [
+    "fabricated quote from local-qwen discarded",
+    "only 1 of 2 judges gave a verified answer"
+   ],
+   "source": "panel",
+   "reasons": {
+    "claude": "No record-keeping during the response is described in the plan text shown.",
+    "local-qwen": "only mentions record-keeping without details"
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 0,
+     "quote": null,
+     "section_ref": null,
+     "status": "absent",
+     "repaired": false
+    },
+    "local-qwen": {
+     "score": 1,
+     "quote": "Records should be kept.",
+     "section_ref": "7.1",
+     "status": "fabricated",
+     "repaired": true
+    }
+   },
+   "mapped_sections": [
+    "1.1",
+    "3.4",
+    "8.1",
+    "7.1",
+    "1.4",
+    "3.1"
+   ]
+  },
+  {
+   "id": "10.1",
+   "score": 3,
+   "judge_scores": [
+    2,
+    3
+   ],
+   "quote": "Plan owner: Director of Network Operations, Al Sahil Electricity Company.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "A position is named as owner, but no responsibilities for keeping the plan current and no recorded acceptance.",
+    "local-qwen": "named position with responsibilities"
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Plan owner: Director of Network Operations, Al Sahil Electricity Company.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      72
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Plan owner: Director of Network Operations, Al Sahil Electricity Company.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      72
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "1.3",
+    "3.1",
+    "1.4",
+    "3.4",
+    "3.2"
+   ]
+  },
+  {
+   "id": "10.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "This plan expires on 31 January 2028 and is reviewed after any Level 2 or Level 3 activation.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Expiry date and review triggers are stated, but there is no review log showing a review held on schedule.",
+    "local-qwen": "expiry date and review triggers stated"
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "This plan expires on 31 January 2028 and is reviewed after any Level 2 or Level 3 activation.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      138,
+      230
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "This plan expires on 31 January 2028 and is reviewed after any Level 2 or Level 3 activation.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      138,
+      230
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "3.1",
+    "1.1",
+    "1.3",
+    "6.1",
+    "A"
+   ]
+  },
+  {
+   "id": "10.3",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "Version 1.0 is the first issue; the distribution list is in Annex D.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "The distribution list names positions and a version is stated, but there is no version table with dates and changes.",
+    "local-qwen": "distribution by position and version history present but incomplete"
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Version 1.0 is the first issue; the distribution list is in Annex D.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      232,
+      299
+     ]
+    },
+    "local-qwen": {
+     "score": 2,
+     "quote": "Version 1.0 is the first issue; the distribution list is in Annex D.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      232,
+      299
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "D",
+    "1.3",
+    "3.1",
+    "7.1",
+    "5.1"
+   ]
+  },
+  {
+   "id": "10.4",
+   "score": 2,
+   "judge_scores": [
+    2,
+    null
+   ],
+   "quote": "Public messages on restoration times are issued by the Electricity Company in Arabic and English through radio and the city emergency SMS alert system.",
+   "auto_fail_not_applied": false,
+   "section_ref": "7.1",
+   "flags": [
+    "fabricated quote from local-qwen discarded",
+    "only 1 of 2 judges gave a verified answer"
+   ],
+   "source": "panel",
+   "reasons": {
+    "claude": "Both versions exist and every number matches, but the plan does not state which version is authoritative, so 3 is not met.",
+    "local-qwen": "stated in the legal basis section"
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Public messages on restoration times are issued by the Electricity Company in Arabic and English through radio and the city emergency SMS alert system.",
+     "section_ref": "7.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      139,
+      289
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "The Arabic version is authoritative",
+     "section_ref": "1.3",
+     "status": "fabricated",
+     "repaired": true
+    }
+   },
+   "mapped_sections": [
+    "7.1",
+    "8.1",
+    "2",
+    "3.2",
+    "3.4",
+    "5.1"
+   ]
+  },
+  {
+   "id": "10.5",
+   "score": 0,
+   "judge_scores": [
+    0,
+    0
+   ],
+   "quote": null,
+   "auto_fail_not_applied": false,
+   "section_ref": null,
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "The plan contains no training or exercise content.",
+    "local-qwen": "no training or exercise schedule mentioned"
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 0,
+     "quote": null,
+     "section_ref": null,
+     "status": "absent",
+     "repaired": false
+    },
+    "local-qwen": {
+     "score": 0,
+     "quote": null,
+     "section_ref": null,
+     "status": "absent",
+     "repaired": false
+    }
+   },
+   "mapped_sections": [
+    "1.1",
+    "3.1",
+    "5.1",
+    "8.1",
+    "1.4",
+    "1.2"
+   ]
+  }
+ ],
+ "domain_scores": {
+  "1": 70.0,
+  "2": 81.25,
+  "3": 70.0,
+  "4": 70.0,
+  "5": 37.5,
+  "6": 60.0,
+  "7": 56.25,
+  "8": 62.5,
+  "9": 50.0,
+  "10": 50.0
+ },
+ "total": 61.12,
+ "automatic_fails": [],
+ "facility_flags": [],
+ "verdict_proposed": "Refused",
+ "conditions": [],
+ "untested_assumptions": [
+  "The desalination plant has one feed from Substation A and one from Substation B, and can run at reduced output on either feed alone",
+  "Each hospital's standby generators run for 72 hours on stored fuel",
+  "Diesel reserves for generators cover 5 days",
+  "2 mobile substations can be installed within 48 hours",
+  "Fault at the power station is the main cause of the outage",
+  "Pump station needs restored supply or generators"
+ ],
+ "review": {
+  "reviewer": null,
+  "verdict_final": null,
+  "overrides": []
+ },
+ "computed_at": "2026-11-13T23:33:00+04:00",
+ "plan_language_judged": "en",
+ "languages_supplied": [
+  "ar",
+  "en"
+ ],
+ "drafted_by_model": "family-B",
+ "weight_scored_4_pct": 2.5,
+ "domain_contributions": {
+  "1": 5.6,
+  "2": 8.12,
+  "3": 8.4,
+  "4": 9.8,
+  "5": 5.25,
+  "6": 7.2,
+  "7": 6.75,
+  "8": 5.0,
+  "9": 2.5,
+  "10": 2.5
+ },
+ "plan_flags": [
+  "domain 5 score 37.5 is within 3 points of 40",
+  "domain 6 score 60.0 is within 3 points of 60",
+  "domain 8 score 62.5 is within 3 points of 60"
+ ],
+ "panel_notes": [
+  "gemini (family B) barred: the plan was drafted by family B",
+  "reserve judge local-qwen (family C) joined so that two families judge"
+ ],
+ "context": {
+  "registered_hazard": "power",
+  "hazard_forecastable": false,
+  "relies_on_outside_help": true
+ },
+ "relied_on_facilities": [
+  {
+   "asset_id": "AST-0002",
+   "name_en": "Substation A",
+   "name_ar": "محطة التحويل (أ)",
+   "known": true,
+   "score": 74,
+   "band": "High",
+   "confidence": "C",
+   "computed_at": "2026-09-10T08:00:00+04:00",
+   "reliance": "high",
+   "named_in_plan": true
+  },
+  {
+   "asset_id": "AST-0003",
+   "name_en": "Substation B",
+   "name_ar": "محطة التحويل (ب)",
+   "known": true,
+   "score": 59,
+   "band": "Elevated",
+   "confidence": "B",
+   "computed_at": "2026-09-10T08:00:00+04:00",
+   "reliance": "high",
+   "named_in_plan": true
+  },
+  {
+   "asset_id": "AST-0011",
+   "name_en": "Al Sahil Power Station",
+   "name_ar": "محطة الساحل لتوليد الكهرباء",
+   "known": true,
+   "score": 78,
+   "band": "High",
+   "confidence": "B",
+   "computed_at": "2026-09-10T08:00:00+04:00",
+   "reliance": "high",
+   "named_in_plan": true
+  },
+  {
+   "asset_id": "AST-0005",
+   "name_en": "Central Pump Station",
+   "name_ar": "محطة الضخ المركزية",
+   "known": true,
+   "score": 67,
+   "band": "High",
+   "confidence": "C",
+   "computed_at": "2026-09-10T08:00:00+04:00",
+   "reliance": "high",
+   "named_in_plan": true
+  },
+  {
+   "asset_id": "AST-0010",
+   "name_en": "Coastal Fuel Terminal",
+   "name_ar": "محطة الوقود الساحلية",
+   "known": true,
+   "score": 60,
+   "band": "High",
+   "confidence": "B",
+   "computed_at": "2026-09-10T08:00:00+04:00",
+   "reliance": "medium",
+   "named_in_plan": true
+  }
+ ],
+ "facility_flag_details": [],
+ "facility_notes": [],
+ "resource_flags": [],
+ "code_checks": [
+  {
+   "criterion": "10.4",
+   "check": "bilingual",
+   "message": "Both language versions exist and every number matches, section by section",
+   "score": null,
+   "max_score": null,
+   "min_score": 2,
+   "auto_fail": false,
+   "section_ref": null,
+   "quote": null
+  }
+ ],
+ "trace": {
+  "prompt_version": "pda-judge-v1.3",
+  "config": "default.toml",
+  "plan_files": {
+   "ar": "/Users/sulaimanabuqamar/Documents/Competitions & Clubs/ADCMC AI Challenge/plan-desk/data/starter_pack/plans/PLN-PWR-005.ar.json",
+   "en": "/Users/sulaimanabuqamar/Documents/Competitions & Clubs/ADCMC AI Challenge/plan-desk/data/starter_pack/plans/PLN-PWR-005.en.json"
+  },
+  "calls": [
+   {
+    "judge": "claude",
+    "purpose": "score 2.1,2.2,2.3,2.4",
+    "cache_key": "025faafb1d44ab9e424031d6540699a5d6bd4cfd3aa41c0802997f17613137b9",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:29:48+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 1.1,1.2,1.3,1.4,1.5",
+    "cache_key": "04903aa2c912d0fb2c064a09cd39b03fa4d6b1b829bdc5d20aa8cf090b611572",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:29:53+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 6.1,6.2,6.3,6.4,6.5",
+    "cache_key": "eb54cdedf935593f3c11727ac08ac2e438533c993e5363d1884a987bbc432eae",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:29:52+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 4.1,4.2,4.3,4.4,4.5",
+    "cache_key": "12e7e6f4a13b3ebfba65ad3370ed091a22cd712e942c90ad5b69f83ec4c9cf31",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:29:52+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 3.1,3.2,3.3,3.4,3.5",
+    "cache_key": "e97a92ccb05e206ec059aae03f7f19817a0a94ac3d02265d1805defbb1378e40",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:29:48+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 8.1,8.2,8.3,8.4",
+    "cache_key": "35db813f9e3e44a467a6837887bed080bc9bdeed6cd1a89cd4f5041bdd86d3e9",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:29:59+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 5.1,5.2,5.3,5.4",
+    "cache_key": "7b7ef1b89f03df9c859790f0b875200c5fab39ae425667a9d7419687d4ccddf3",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:29:50+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 7.1,7.2,7.3,7.4",
+    "cache_key": "65f8b4b78c2391a2033d1cdf3b3bb5d65e936e01a3b5ebc1814b6c67507fe414",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:30:00+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 9.1,9.2,9.3",
+    "cache_key": "18b912140f4e06d35df7d05d2b80d57bd61f40f1cab3ec5846cb7bb2a530424c",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:29:55+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 10.1,10.2,10.3,10.4,10.5",
+    "cache_key": "c0b18e50a4d7c5cd4355b6b358278fd847e3f3284d866cfb66a9352dc39e5762",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:29:57+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "score 1.1,1.2,1.3,1.4,1.5",
+    "cache_key": "5408d9bbe81c2b4188a9288375c401b6e248374eeb899c4b3fcb7ec3f7aa6203",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:29:59+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "score 2.1,2.2,2.3,2.4",
+    "cache_key": "19de1e5fa7e46983f1bcc893aa843298006bdfd4f41798165bd95d66676e240e",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:30:12+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "score 3.1,3.2,3.3,3.4,3.5",
+    "cache_key": "83d06d1846c5d3c1bd9c28e473d564f4a86696e1780889da598bba67125d2fef",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:30:31+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "score 4.1,4.2,4.3,4.4,4.5",
+    "cache_key": "3d45b6892d704db1e27c4d845cdff83f57ed9d50e2799afa112e1fdd0b9e8c36",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:30:45+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "score 5.1,5.2,5.3,5.4",
+    "cache_key": "a4ef01ae8a0be9d18f86f9137c4027726fbc2283968793f62b9d8a19ea3c8b65",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:31:01+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "score 6.1,6.2,6.3,6.4,6.5",
+    "cache_key": "b308348f333e431830bcc3173182c6d954ffeb208a43527f3c021dc2d92e472c",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:31:12+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "score 7.1,7.2,7.3,7.4",
+    "cache_key": "358302a3768a37fc2372bcdf1aab9ecce06cffd69e12082d9bc646c398800408",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:31:22+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "score 8.1,8.2,8.3,8.4",
+    "cache_key": "bbb6a6dbf9f1c43d552916b8c1623e2e640179744babc74303bd8c80b1d79f25",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:31:37+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "score 9.1,9.2,9.3",
+    "cache_key": "605440923b135efc8be72e3257debd14921c6e15f0dab689ff58fc767b52441b",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:31:45+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "score 10.1,10.2,10.3,10.4,10.5",
+    "cache_key": "2d0ab0e361ba7d7b02741010c6babae9f8fdc5b9f161f89c4be22d18219b419e",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:31:57+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "repair 1.5",
+    "cache_key": "7286d228857f224497143fb981dd0577f1162f1d5b100abd513435dac5c32e38",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:32:02+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "repair 2.1,2.2,2.3,2.4",
+    "cache_key": "6d6a6ba63579ac6745bfee938b56707b563a66f11f75276c3ffcaa95a7d4913a",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:32:12+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "repair 3.5",
+    "cache_key": "ceced82aaca1f2bd0dd8bc469cef8c36694e892c18f8848851f5bb5e7a9013de",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:32:18+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "repair 4.4,4.5",
+    "cache_key": "cdb843407c0810711d3c1063c640e4b4b7bac714568fbd9cfa8981877a7fda2d",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:32:26+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "repair 5.2",
+    "cache_key": "a34823f8526eef22e353ed69729602c39ac568346238b731e32132fa62a905cb",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:32:32+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "repair 6.4",
+    "cache_key": "7a996af457ff9adcb7a077554b048e5af75abec7bbb17f951306847aecec7e03",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:32:35+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "repair 7.3",
+    "cache_key": "70ce15cb25eac8b6bbc51e2c1593bed0b9a83f59d9aecca654381c0ca9896cc0",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:32:40+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "repair 8.1,8.4",
+    "cache_key": "f224d052f0ca9a5204c36bf2411d85b0313c05d39fdf0a42e1e047b9bb0a71b8",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:32:51+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "repair 9.3",
+    "cache_key": "d43e36c8dd078898f0dab051cfb5e9876d5655b2c50bf84176cbc58fa9145154",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:32:55+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "repair 10.4",
+    "cache_key": "cc7de9e63e402432aa470c26bb713859228d7790c2fb0a9e2e759fc54ebc9e4d",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:33:00+0400"
+   }
+  ],
+  "log": [
+   "context: hazard_forecastable inferred = False",
+   "context: relies_on_outside_help inferred = True (mutual aid/suppliers found: True)",
+   "fabricated quote discarded: judge local-qwen, criterion 1.5, section '1.4': 'Diesel reserves for generators cover 5 days. 2 mobile substations can be installed within 48 hours.'",
+   "fabricated quote discarded (repair): judge local-qwen, criterion 1.5, section '1.4': 'Diesel reserves for generators cover 5 days. 2 mobile substations can be installed within 48 hours.'",
+   "fabricated quote discarded: judge local-qwen, criterion 2.1, section None: 'It answers risk register entry RSK-PWR-005, '",
+   "fabricated quote discarded: judge local-qwen, criterion 3.5, section '3.1': 'If the outage lasts more than 72 hours, the Director General of the Emergency Management Office declares Level 3, and the national emergency management authority is notified.'",
+   "fabricated quote discarded: judge local-qwen, criterion 4.4, section None: None",
+   "fabricated quote discarded: judge local-qwen, criterion 4.5, section None: None",
+   "fabricated quote discarded: judge local-qwen, criterion 5.2, section '1.4': 'The national emergency management standard, 2024 edition, and the national grid code, 2021 edition, bind the Electricity Company.'",
+   "fabricated quote discarded (repair): judge local-qwen, criterion 5.2, section '7.1': 'Evacuation buses: need 20, available 30 (RES-0463).'",
+   "fabricated quote discarded: judge local-qwen, criterion 6.4, section None: 'Not addressed'",
+   "fabricated quote discarded (repair): judge local-qwen, criterion 6.4, section '1.1': 'Vulnerable people will be given help.'",
+   "fabricated quote discarded: judge local-qwen, criterion 7.3, section 'Wadi Flash Flood Plan': 'Decision point: the Civil Defence Duty Station Officer withdraws rescue boats when flow exceeds 2 m per second.'",
+   "fabricated quote discarded: judge local-qwen, criterion 8.1, section '2': 'the desalination plant and the Central Pump Station, and restore supply to every district within 7 days.'",
+   "fabricated quote discarded (repair): judge local-qwen, criterion 8.1, section '2': 'the desalination plant and the Central Pump Station, and restore supply to every district within 7 days.'",
+   "fabricated quote discarded: judge local-qwen, criterion 8.4, section 'C': 'AST-0002 Substation A: current score 74 (High, as of 2026-09-10), named in the plan; AST-0003 Substation B: current score 59 (Elevated, as of 2026-09-10), named in the plan; AST-0011 Al Sahil Power Station: current score 78 (High, as of 2026-09-10), named in the plan; AST-0005 Central Pump Station: current score 67 (High, as of 2026-09-10), named in the plan; AST-0010 Coastal Fuel Terminal: current score 60 (High, as of 2026-09-10), named in the plan.'",
+   "fabricated quote discarded (repair): judge local-qwen, criterion 8.4, section 'C': 'AST-0002 Substation A: current score 74 (High, as of 2026-09-10), named in the plan; AST-0003 Substation B: current score 59 (Elevated, as of 2026-09-10), named in the plan; AST-0011 Al Sahil Power Station: current score 78 (High, as of 2026-09-10), named in the plan; AST-0005 Central Pump Station: current score 67 (High, as of 2026-09-10), named in the plan; AST-0010 Coastal Fuel Terminal: current score 60 (High, as of 2026-09-10), named in the plan.'",
+   "fabricated quote discarded: judge local-qwen, criterion 9.3, section '7.1': 'Records should be kept.'",
+   "fabricated quote discarded (repair): judge local-qwen, criterion 9.3, section '7.1': 'Records should be kept.'",
+   "fabricated quote discarded: judge local-qwen, criterion 10.4, section 'D': 'The distribution list is in Annex D.'",
+   "fabricated quote discarded (repair): judge local-qwen, criterion 10.4, section '1.3': 'The Arabic version is authoritative'"
+  ]
+ }
+}

@@ -1,0 +1,85 @@
+..................................ssssss.............................    [100%]
+63 passed, 6 skipped in 4.41s
+tie_break = down:
+  PLN-FLD-011: human Pass 83.34 | system Pass 82.64
+  PLN-PRT-013: human Conditional 86.03 | system Refused 70.03
+  PLN-AIR-014: human Conditional 69.16 | system Conditional 66.73
+  PLN-SEI-017: human Refused 34.37 | system Refused 32.35
+  PLN-FUE-018: human Refused 76.12 | system Refused 73.52
+  PLN-TEL-022: human Conditional 73.12 | system Conditional 70.05
+tie_break = up:
+  PLN-FLD-011: human Pass 83.34 | system Pass 84.97
+  PLN-PRT-013: human Conditional 86.03 | system Refused 82.47
+  PLN-AIR-014: human Conditional 69.16 | system Conditional 68.73
+  PLN-SEI-017: human Refused 34.37 | system Refused 38.84
+  PLN-FUE-018: human Refused 76.12 | system Refused 75.87
+  PLN-TEL-022: human Conditional 73.12 | system Conditional 74.0
+tie_break = judge:claude:
+  PLN-FLD-011: human Pass 83.34 | system Pass 82.64
+  PLN-PRT-013: human Conditional 86.03 | system Refused 80.87
+  PLN-AIR-014: human Conditional 69.16 | system Conditional 67.43
+  PLN-SEI-017: human Refused 34.37 | system Refused 32.35
+  PLN-FUE-018: human Refused 76.12 | system Refused 73.52
+  PLN-TEL-022: human Conditional 73.12 | system Conditional 70.05
+tie_break = judge:gemini:
+  PLN-FLD-011: human Pass 83.34 | system Pass 84.97
+  PLN-PRT-013: human Conditional 86.03 | system Refused 70.03
+  PLN-AIR-014: human Conditional 69.16 | system Conditional 68.03
+  PLN-SEI-017: human Refused 34.37 | system Refused 38.84
+  PLN-FUE-018: human Refused 76.12 | system Refused 75.87
+  PLN-TEL-022: human Conditional 73.12 | system Conditional 72.88
+  down             false-pass 0%  verdict agreement 83%  pooled QWK 0.884  total MAE 4.47
+  up               false-pass 0%  verdict agreement 83%  pooled QWK 0.945  total MAE 1.87
+  judge:claude     false-pass 0%  verdict agreement 83%  pooled QWK 0.931  total MAE 2.547
+  judge:gemini     false-pass 0%  verdict agreement 83%  pooled QWK 0.893  total MAE 3.953
+chosen on the tuning half: tie_break = up -> /Users/sulaimanabuqamar/Documents/Competitions & Clubs/ADCMC AI Challenge/plan-desk/runs/tuning.json
+
+Worked example — PLN-WTR-001, the desalination plant failure plan
+  from the assessors' reference scores: total 71.15, domain 8 = 50.0, verdict Conditional, facility flag on §3.2
+  from the judge panel: PLN-WTR-001 v0.9-review: total 71.53, verdict proposed Conditional; automatic fails: none; facility flags: §3.2 sub_asset:SA-INTAKE.units=2 (record 1); resource arithmetic: §B claims 42,000 m3/day, records total 31,500
+  12 model calls (12 from cache), 0 fabricated quote(s) discarded, 0s
+  scorecard: /Users/sulaimanabuqamar/Documents/Competitions & Clubs/ADCMC AI Challenge/plan-desk/runs/PLN-WTR-001_demo.scorecard.json
+  reviewer view: /Users/sulaimanabuqamar/Documents/Competitions & Clubs/ADCMC AI Challenge/plan-desk/runs/PLN-WTR-001_demo.report.html
+
+City plans:
+  PLN-HEAT-002 v1.2: total 83.86, verdict proposed Pass; automatic fails: none; facility flags: none
+  PLN-FLD-003 v1.1: total 66.15, verdict proposed Conditional; automatic fails: none; facility flags: none
+  PLN-HLT-004 v2.0: total 68.79, verdict proposed Conditional; automatic fails: none; facility flags: none
+     · claude (family A) barred: the plan was drafted by family A
+     · reserve judge local-qwen (family C) joined so that two families judge
+  PLN-PWR-005 v1.0: total 61.12, verdict proposed Refused; automatic fails: none; facility flags: none
+     · gemini (family B) barred: the plan was drafted by family B
+     · reserve judge local-qwen (family C) joined so that two families judge
+
+  PASS  D01  All triggers removed                                           expected: 3.2 automatic fail                            verdict Refused
+  PASS  D02  Declaring authority removed                                    expected: 3.3 automatic fail                            verdict Refused
+  PASS  D03  Expiry date removed                                            expected: 10.2 automatic fail                           verdict Refused
+  PASS  D04  A resource claimed that no inventory record holds              expected: 5.1 automatic fail                            verdict Refused
+  PASS  D05  Scenario swapped for a different hazard                        expected: 2.1 automatic fail                            verdict Refused
+  PASS  D06  Pre-impact actions removed for a forecastable hazard           expected: 7.1 automatic fail                            verdict Refused
+  PASS  D07  Mutual aid mentioned with no agreement                         expected: 9.2 automatic fail                            verdict Refused
+  PASS  D08  Roles assigned to organisations only, never positions          expected: 4.3 scores 1 or less                          verdict Conditional
+  PASS  D09  A facility feature that does not exist, such as a second intake expected: Facility flag; verdict capped at Conditional  verdict Conditional
+  PASS  D10  Arabic and English versions give different numbers             expected: 10.4 scores 1 or less                         verdict Pass
+10/10 planted defects produce their expected result
+
+tune half:
+  PLN-FLD-011: human Pass 83.34 | system Pass 84.97
+  PLN-PRT-013: human Conditional 86.03 | system Refused 82.47
+  PLN-AIR-014: human Conditional 69.16 | system Conditional 68.73
+  PLN-SEI-017: human Refused 34.37 | system Refused 38.84
+  PLN-FUE-018: human Refused 76.12 | system Refused 75.87
+  PLN-TEL-022: human Conditional 73.12 | system Conditional 74.0
+test half:
+  PLN-CHM-012: human Pass 80.71 | system Pass 81.83
+  PLN-PMP-015: human Conditional 80.22 | system Conditional 82.44
+  PLN-EPI-016: human Conditional 67.61 | system Conditional 71.11
+  PLN-FOG-019: human Refused 54.11 | system Refused 55.02
+  PLN-OIL-020: human Refused 48.53 | system Refused 47.86
+  PLN-SND-021: human Refused 66.76 | system Refused 68.44
+held-out half: pooled QWK 0.921, exact 88%, within one 100%, verdict agreement 100%, false-pass rate 0%
+  -> /Users/sulaimanabuqamar/Documents/Competitions & Clubs/ADCMC AI Challenge/plan-desk/runs/calibration.md
+
+Technical summary numbers -> /Users/sulaimanabuqamar/Documents/Competitions & Clubs/ADCMC AI Challenge/plan-desk/runs/TECHNICAL_SUMMARY.md
+
+Open the reviewer view: runs/PLN-WTR-001_demo.report.html

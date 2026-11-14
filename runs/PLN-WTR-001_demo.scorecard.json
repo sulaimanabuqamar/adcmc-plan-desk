@@ -1,0 +1,2567 @@
+{
+ "plan_id": "PLN-WTR-001",
+ "plan_version": "0.9-review",
+ "rubric_version": "1.0",
+ "run_id": "RA-PLN-WTR-001-5c05e6cd90",
+ "judges": [
+  {
+   "model": "claude-sonnet-5-5",
+   "family": "A",
+   "local": false,
+   "name": "claude"
+  },
+  {
+   "model": "gemini-3.5-flash",
+   "family": "B",
+   "local": false,
+   "name": "gemini"
+  }
+ ],
+ "criteria": [
+  {
+   "id": "1.1",
+   "score": 4,
+   "judge_scores": [
+    4,
+    4
+   ],
+   "quote": "The Emergency Management Office legal adviser reviewed both instruments for this plan on 14 May 2026.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Instruments are cited by number and year, with articles, holding entities and a dated legal review.",
+    "gemini": "Cites instruments by number and year, articles, holding entities, and includes a dated legal review on record."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "The Emergency Management Office legal adviser reviewed both instruments for this plan on 14 May 2026.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": true,
+     "span": [
+      380,
+      480
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "Emergency Management Office legal adviser reviewed both instruments for this plan on 14 May 2026.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      384,
+      480
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.3",
+    "4.1",
+    "1.1",
+    "8.1",
+    "1.2",
+    "C"
+   ]
+  },
+  {
+   "id": "1.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "the national drinking-water quality standard, 2023 edition, which binds the Water Utility and every tanker operator",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Each standard is named with its edition and the entities it binds, but no dated audit evidences compliance.",
+    "gemini": "Names each binding standard, its edition, and the entities it binds, but lacks dated compliance audits."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "the national drinking-water quality standard, 2023 edition, which binds the Water Utility and every tanker operator",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": true,
+     "span": [
+      602,
+      717
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "national emergency management standard, 2024 edition, which binds every entity in this plan",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      505,
+      596
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.3",
+    "8.1",
+    "5.2",
+    "1.1",
+    "3.1",
+    "1.2"
+   ]
+  },
+  {
+   "id": "1.3",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "On activation, the powers to restrict non-essential water use and to requisition water transport are delegated to the incident command.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Powers are named and the recipient is the generic 'incident command', not a named position, and no activation level is given.",
+    "gemini": "Names delegated powers and recipient position generically upon activation, but does not state the specific activation level or citation number."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "On activation, the powers to restrict non-essential water use and to requisition water transport are delegated to the incident command.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": true,
+     "span": [
+      719,
+      853
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "On activation, the powers to restrict non-essential water use and to requisition water transport are delegated to the incident command.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      719,
+      853
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.3",
+    "1.1",
+    "1.2",
+    "C",
+    "3.1",
+    "8.1"
+   ]
+  },
+  {
+   "id": "1.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Area: the whole municipal area of Madinat Al Sahil, 14 districts covering 410 km².",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Hazard, area, population (about 1,000,000) and time frame (up to 30 days) are all stated and quantified, but none is sourced to a dated census or map.",
+    "gemini": "States hazard, area, population, and time frame with quantified area and population, but population/area figures are not sourced to a dated census or map."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Area: the whole municipal area of Madinat Al Sahil, 14 districts covering 410 km².",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": true,
+     "span": [
+      89,
+      170
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Area: the whole municipal area of Madinat Al Sahil, 14 districts covering 410 km². Population: about 1,000,000 residents, plus hospital patients and visitors. Time frame: from the first warning until supply returns to normal",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      89,
+      313
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.2",
+    "1.1",
+    "8.1",
+    "7.2",
+    "4.2",
+    "1.4"
+   ]
+  },
+  {
+   "id": "1.5",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Treated-water storage of 450,000 m³, equal to 24 hours of demand, is full when the event starts.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.4",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Six assumptions are stated with testable figures, but none is marked as tested or untested.",
+    "gemini": "Lists testable key assumptions with figures, but does not mark them as tested or untested."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Treated-water storage of 450,000 m³, equal to 24 hours of demand, is full when the event starts.",
+     "section_ref": "1.4",
+     "status": "verified",
+     "repaired": true,
+     "span": [
+      85,
+      180
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Demand is 450,000 m³ per day against a plant capacity of 500,000 m³ per day.",
+     "section_ref": "1.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      4,
+      79
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.4",
+    "8.1",
+    "1.1",
+    "8.2",
+    "7.2",
+    "8.3"
+   ]
+  },
+  {
+   "id": "2.1",
+   "score": 4,
+   "judge_scores": [
+    4,
+    4
+   ],
+   "quote": "It answers risk register entry RSK-WTR-001, \"Loss of production at Al Sahil Desalination Plant through algal bloom, seawater contamination, equipment failure or loss of power, with treated-water storage drawn down\".",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Cites the register ID and reproduces its scenario description; the plan is written for that scenario.",
+    "gemini": "Cites risk register entry by ID RSK-WTR-001 and matches its specific scenario description."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "It answers risk register entry RSK-WTR-001, \"Loss of production at Al Sahil Desalination Plant through algal bloom, seawater contamination, equipment failure or loss of power, with treated-water storage drawn down\".",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      188,
+      401
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "It answers risk register entry RSK-WTR-001, \"Loss of production at Al Sahil Desalination Plant through algal bloom, seawater contamination, equipment failure or loss of power, with treated-water storage drawn down\".",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      188,
+      401
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.1",
+    "1.2",
+    "8.1",
+    "4.1",
+    "C",
+    "B"
+   ]
+  },
+  {
+   "id": "2.2",
+   "score": 4,
+   "judge_scores": [
+    4,
+    4
+   ],
+   "quote": "These timings are taken from the algal bloom event of August 2024, when the bloom took 48 hours to drift to the intake and the plant took 48 hours to restart.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Phases have durations and transition triggers, and the timings are cited to a dated past event.",
+    "gemini": "Describes phase durations and transition points with phase timings drawn from and citing a past event (August 2024)."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "These timings are taken from the algal bloom event of August 2024, when the bloom took 48 hours to drift to the intake and the plant took 48 hours to restart.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      762,
+      919
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "These timings are taken from the algal bloom event of August 2024, when the bloom took 48 hours to drift to the intake and the plant took 48 hours to restart.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      762,
+      919
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.2",
+    "1.1",
+    "2",
+    "1.4",
+    "8.3",
+    "8.1"
+   ]
+  },
+  {
+   "id": "2.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The risk is rated High, and the tolerable interruption to household supply is no more than 72 hours; the targets in Section 2 are set from this tolerance.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Rating and tolerance are stated and drive the targets, but no dated risk assessment is cited.",
+    "gemini": "States the High rating and tolerable disruption limit (72 hours) which drive plan targets, but does not cite a dated risk assessment document."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The risk is rated High, and the tolerable interruption to household supply is no more than 72 hours; the targets in Section 2 are set from this tolerance.",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      404,
+      557
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The risk is rated High, and the tolerable interruption to household supply is no more than 72 hours; the targets in Section 2 are set from this tolerance.",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      404,
+      557
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.1",
+    "1.2",
+    "3.4",
+    "8.1",
+    "7.2",
+    "3.1"
+   ]
+  },
+  {
+   "id": "2.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "loss of one power feed, handled by the Electricity Company Grid Control Manager under Section 4.2",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Each knock-on hazard has an owner and an action reference, but there is no cited dependency analysis or past event for the dependencies.",
+    "gemini": "Identifies knock-on hazards and assigns actions and owner positions for each, but does not cite a dependency analysis."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "loss of one power feed, handled by the Electricity Company Grid Control Manager under Section 4.2",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      1104,
+      1201
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "extreme heat raising demand by up to 10%, handled by the Water Utility Incident Commander through the conservation messages in Section 7.3; loss of one power feed, handled by the Electricity Company Grid Control Manager",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      964,
+      1183
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.2",
+    "1.1",
+    "8.1",
+    "1.4",
+    "C",
+    "3.2"
+   ]
+  },
+  {
+   "id": "3.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Level 2 activates the Water Utility Incident Commander, opens the city Emergency Operations Centre and starts tanker deployment.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Each level is defined with what it activates (staff, centres, actions), but no reference to a city common activation scale.",
+    "gemini": "Defines three activation levels with operational actions, staff, and centres activated, but does not reference alignment with a common city scale."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Level 2 activates the Water Utility Incident Commander, opens the city Emergency Operations Centre and starts tanker deployment.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      375,
+      502
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Level 1 opens the Water Utility operations room and raises intake sampling to hourly. Level 2 activates the Water Utility Incident Commander, opens the city Emergency Operations Centre and starts tanker deployment.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      289,
+      502
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "8.1",
+    "7.3",
+    "3.5",
+    "3.2",
+    "8.3"
+   ]
+  },
+  {
+   "id": "3.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Level 2 is declared when treated-water storage falls below 12 hours of demand. Level 3 is declared when it falls below 4 hours.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Every level has a quantified trigger; no past exercise or event validates the thresholds.",
+    "gemini": "Sets quantified triggers for all activation levels, but does not cite thresholds validated by a past exercise or event."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Level 2 is declared when treated-water storage falls below 12 hours of demand. Level 3 is declared when it falls below 4 hours.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      161,
+      287
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Level 1 (Watch) is declared by the Water Utility duty manager when an algal bloom is detected within 20 km of the intake. Level 2 is declared when treated-water storage falls below 12 hours of demand.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      39,
+      238
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "3.5",
+    "1.1",
+    "3.2",
+    "8.1",
+    "7.4"
+   ]
+  },
+  {
+   "id": "3.3",
+   "score": 2,
+   "judge_scores": [
+    1,
+    2
+   ],
+   "quote": "Level 1 (Watch) is declared by the Water Utility duty manager when an algal bloom is detected within 20 km of the intake.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Only Level 1 names a declaring position; Levels 2 and 3 have none.",
+    "gemini": "Names a declaring position for Level 1, but leaves declarers unstated for Levels 2 and 3."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "Level 1 (Watch) is declared by the Water Utility duty manager when an algal bloom is detected within 20 km of the intake.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      39,
+      159
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "Level 1 (Watch) is declared by the Water Utility duty manager when an algal bloom is detected within 20 km of the intake.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      39,
+      159
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "3.2",
+    "8.1",
+    "3.5",
+    "4.3",
+    "8.2"
+   ]
+  },
+  {
+   "id": "3.4",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "Declarations are passed to partner entities by phone and email.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Channel and a general recipient group are given, but not per level, no named recipients and no time limit.",
+    "gemini": "Lists channels and generic recipients, but lacks per-level distinction and notification time limits."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Declarations are passed to partner entities by phone and email.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      599,
+      661
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "Declarations are passed to partner entities by phone and email.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      599,
+      661
+     ]
+    }
+   },
+   "mapped_sections": [
+    "7.2",
+    "3.1",
+    "3.2",
+    "1.1",
+    "8.3",
+    "7.3"
+   ]
+  },
+  {
+   "id": "3.5",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "The situation is escalated to national level if the loss of production is more than the city's storage and tanker supply can cover.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "A threshold is described but not measurable, and no escalating position is named; the National Liaison Officer is the link, but the escalation trigger is vague.",
+    "gemini": "Describes an escalation condition, but it is not specifically quantified as a measurable threshold and the escalating position is omitted from the declaration rule."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "The situation is escalated to national level if the loss of production is more than the city's storage and tanker supply can cover.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      663,
+      793
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "The situation is escalated to national level if the loss of production is more than the city's storage and tanker supply can cover.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      663,
+      793
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "5.2",
+    "3.2",
+    "1.3",
+    "3.4",
+    "1.1"
+   ]
+  },
+  {
+   "id": "4.1",
+   "score": 4,
+   "judge_scores": [
+    4,
+    4
+   ],
+   "quote": "Al Sahil Water Utility is the lead entity for this plan at every level, as designated by Article 9 of Water Utility Operating Regulation No. 2 of 2019.",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Lead named, role and position defined (Incident Commander held by Director of Water Operations), sourced to a regulation with article; hand-over from duty manager to Incident Commander stated.",
+    "gemini": "Names the lead entity and position that exercises it, citing designation by a legal instrument."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "Al Sahil Water Utility is the lead entity for this plan at every level, as designated by Article 9 of Water Utility Operating Regulation No. 2 of 2019.",
+     "section_ref": "4.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      150
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "Al Sahil Water Utility is the lead entity for this plan at every level, as designated by Article 9 of Water Utility Operating Regulation No. 2 of 2019.",
+     "section_ref": "4.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      150
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4.1",
+    "4.3",
+    "7.2",
+    "8.1",
+    "1.1",
+    "5.2"
+   ]
+  },
+  {
+   "id": "4.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Al Sahil Electricity Company: keeps both power feeds to the plant on priority restoration and reports any feeder fault to the Plant Manager within 15 minutes.",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Each support entity has specific tasks, mostly with timings or outputs; Civil Defence is less timed but specific; no written confirmations referenced.",
+    "gemini": "Assigns specific tasks with timings or outputs to every support entity, but lacks written confirmation references."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Al Sahil Electricity Company: keeps both power feeds to the plant on priority restoration and reports any feeder fault to the Plant Manager within 15 minutes.",
+     "section_ref": "4.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      309,
+      466
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Madinat Al Sahil Emergency Management Office: opens and runs the Emergency Operations Centre within 1 hour of Level 2 and coordinates all entities.",
+     "section_ref": "4.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      146
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4.2",
+    "7.1",
+    "3.1",
+    "4.1",
+    "8.1",
+    "2"
+   ]
+  },
+  {
+   "id": "4.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Every role in this plan is held by a position, with a named deputy: Plant Manager, AST-0001 (deputy: Shift Operations Superintendent);",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "All roles are assigned to named positions; no org chart reference, so not 4.",
+    "gemini": "Explicitly assigns every role in the plan to a position, but does not reference a current organisation chart."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Every role in this plan is held by a position, with a named deputy: Plant Manager, AST-0001 (deputy: Shift Operations Superintendent);",
+     "section_ref": "4.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      132
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Every role in this plan is held by a position, with a named deputy: Plant Manager, AST-0001 (deputy: Shift Operations Superintendent);",
+     "section_ref": "4.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      132
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4.3",
+    "4.1",
+    "7.2",
+    "8.1",
+    "D",
+    "5.1"
+   ]
+  },
+  {
+   "id": "4.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Water Utility Incident Commander (deputy: Deputy Director of Water Operations)",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "A deputy position is named for every key position; no second alternate or on-call roster referenced.",
+    "gemini": "Explicitly names a deputy position for every key position in the plan, but lacks a second alternate or on-call roster reference."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Water Utility Incident Commander (deputy: Deputy Director of Water Operations)",
+     "section_ref": "4.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      202,
+      279
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Every role in this plan is held by a position, with a named deputy: Plant Manager, AST-0001 (deputy: Shift Operations Superintendent)",
+     "section_ref": "4.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      132
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4.3",
+    "A",
+    "8.3",
+    "8.1",
+    "7.2",
+    "7.3"
+   ]
+  },
+  {
+   "id": "4.5",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Water Utility Incident Commander may commit Water Utility tankers, mobile pumps and bottled-water stock without limit, and contracted tankers up to the spending limit in Section 6.1.",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.4",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Positions and limits given per resource type; no signed delegation referenced.",
+    "gemini": "Specifies resource types, committing positions, and financial or operational limits, without citing signed delegation documents."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The Water Utility Incident Commander may commit Water Utility tankers, mobile pumps and bottled-water stock without limit, and contracted tankers up to the spending limit in Section 6.1.",
+     "section_ref": "4.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      185
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The Water Utility Incident Commander may commit Water Utility tankers, mobile pumps and bottled-water stock without limit, and contracted tankers up to the spending limit in Section 6.1.",
+     "section_ref": "4.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      185
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4.4",
+    "8.1",
+    "6.2",
+    "B",
+    "3.5",
+    "4.2"
+   ]
+  },
+  {
+   "id": "5.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Bottled water: 600,000 litres held in the Water Utility warehouse (inventory record RES-0421).",
+   "auto_fail_not_applied": false,
+   "section_ref": "B",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Every Annex B claim cites an inventory ID that exists. The planning assumption in 1.4(f) and the tanker sources in 6.2 carry no IDs, and the 42,000 m³ figure does not match the cited records.",
+    "gemini": "Links resource claims to valid existing inventory records."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Bottled water: 600,000 litres held in the Water Utility warehouse (inventory record RES-0421).",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      88,
+      180
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Tanker delivery: 42,000 m³ per day from day 2 (inventory records RES-0417 to RES-0420).",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      85
+     ]
+    }
+   },
+   "mapped_sections": [
+    "B",
+    "6.3",
+    "C",
+    "6.2",
+    "5.2",
+    "1.3"
+   ]
+  },
+  {
+   "id": "5.2",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "Need at Level 3: about 50,000 m³ per day by tanker, leaving a shortfall of about 8,000 m³ per day.",
+   "auto_fail_not_applied": false,
+   "section_ref": "B",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Need and availability are stated, but 42,000 m³/day of tanker availability is overstated against the 31,500 m³/day in the inventory (26,700 ready), so the gap is understated.",
+    "gemini": "States need and availability, but availability (42,000 m³/day) is overstated against inventory records which sum to 31,500 m³/day."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Need at Level 3: about 50,000 m³ per day by tanker, leaving a shortfall of about 8,000 m³ per day.",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      321,
+      418
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "Need at Level 3: about 50,000 m³ per day by tanker, leaving a shortfall of about 8,000 m³ per day.",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      321,
+      418
+     ]
+    }
+   },
+   "mapped_sections": [
+    "B",
+    "1.4",
+    "8.1",
+    "6.2",
+    "6.3",
+    "2"
+   ]
+  },
+  {
+   "id": "5.3",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "Need at Level 3: about 50,000 m³ per day by tanker, leaving a shortfall of about 8,000 m³ per day.",
+   "auto_fail_not_applied": false,
+   "section_ref": "B",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "One overall shortfall figure is given, with no breakdown by place or time window, and it does not reconcile with the inventory.",
+    "gemini": "Gives a single overall shortfall figure that fails to reconcile with the underlying inventory records."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Need at Level 3: about 50,000 m³ per day by tanker, leaving a shortfall of about 8,000 m³ per day.",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      321,
+      418
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "Need at Level 3: about 50,000 m³ per day by tanker, leaving a shortfall of about 8,000 m³ per day.",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      321,
+      418
+     ]
+    }
+   },
+   "mapped_sections": [
+    "B",
+    "6.2",
+    "1.2",
+    "6.3",
+    "1.1",
+    "5.1"
+   ]
+  },
+  {
+   "id": "5.4",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "If tanker capacity falls short, the Water Utility will look for more tankers on the market.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "A way to close the gap is described, but it names no owner position, no date and no contract or funded request.",
+    "gemini": "Describes general steps to close shortfalls, but lacks a specific owner position and target date."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "If tanker capacity falls short, the Water Utility will look for more tankers on the market.",
+     "section_ref": "6.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      429,
+      519
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "If tanker capacity falls short, the Water Utility will look for more tankers on the market.",
+     "section_ref": "6.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      429,
+      519
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "7.2",
+    "B",
+    "3.1",
+    "C",
+    "1.2"
+   ]
+  },
+  {
+   "id": "6.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "A coordination meeting chaired by the Emergency Operations Centre Manager meets every 6 hours, attended by the Water Utility Incident Commander, the Public Health Duty Director",
+   "auto_fail_not_applied": false,
+   "section_ref": "5.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Names the coordination point, attendees by position and a 6-hour rhythm; no terms of reference or exercise finding cited.",
+    "gemini": "Names the coordination point, attendees by position, and meeting rhythm, but omits terms of reference or exercise findings."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "A coordination meeting chaired by the Emergency Operations Centre Manager meets every 6 hours, attended by the Water Utility Incident Commander, the Public Health Duty Director",
+     "section_ref": "5.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      72,
+      248
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "A coordination meeting chaired by the Emergency Operations Centre Manager meets every 6 hours, attended by the Water Utility Incident Commander, the Public Health Duty Director, the Electricity Company Grid Control Manager",
+     "section_ref": "5.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      72,
+      294
+     ]
+    }
+   },
+   "mapped_sections": [
+    "5.1",
+    "7.2",
+    "4.2",
+    "8.1",
+    "7.1",
+    "1.1"
+   ]
+  },
+  {
+   "id": "6.2",
+   "score": 4,
+   "judge_scores": [
+    4,
+    4
+   ],
+   "quote": "In exercise SAHIL WATER 2025, held on 18 November 2025, the satellite phone backup was tested between the plant, the Water Utility operations room and the Emergency Operations Centre",
+   "auto_fail_not_applied": false,
+   "section_ref": "7.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Reporting lines, frequencies, primary and backup channels are stated, and the backup was tested in a dated exercise.",
+    "gemini": "Details reporting lines, report types, frequencies, primary/backup channels, and cites successful backup channel testing in a dated exercise."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "In exercise SAHIL WATER 2025, held on 18 November 2025, the satellite phone backup was tested between the plant, the Water Utility operations room and the Emergency Operations Centre",
+     "section_ref": "7.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      322,
+      504
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "In exercise SAHIL WATER 2025, held on 18 November 2025, the satellite phone backup was tested between the plant, the Water Utility operations room and the Emergency Operations Centre and worked on every link.",
+     "section_ref": "7.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      322,
+      529
+     ]
+    }
+   },
+   "mapped_sections": [
+    "7.2",
+    "7.3",
+    "1.1",
+    "5.2",
+    "8.1",
+    "8.3"
+   ]
+  },
+  {
+   "id": "6.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Water Utility Head of Communications drafts public messages and the Water Utility Incident Commander approves them.",
+   "auto_fail_not_applied": false,
+   "section_ref": "7.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Triggers (Level 2 and 3), channels, approving position and pre-scripted lines are stated; no testing of messages is cited.",
+    "gemini": "States warning triggers, channels, approving position, and pre-scripted media lines, but lacks evidence of pre-testing with the public."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The Water Utility Head of Communications drafts public messages and the Water Utility Incident Commander approves them.",
+     "section_ref": "7.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      118
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The Water Utility Head of Communications drafts public messages and the Water Utility Incident Commander approves them. Warnings are issued at Level 2 and Level 3 through the city emergency SMS alert system",
+     "section_ref": "7.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      206
+     ]
+    }
+   },
+   "mapped_sections": [
+    "7.3",
+    "1.2",
+    "7.2",
+    "1.1",
+    "4.3",
+    "8.1"
+   ]
+  },
+  {
+   "id": "6.4",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "Messages are issued in Arabic and English. The Health Authority will contact vulnerable people where possible.",
+   "auto_fail_not_applied": false,
+   "section_ref": "7.4",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Languages are covered and vulnerable people are mentioned, but no named groups, means of reach or responsible position beyond a general Health Authority statement.",
+    "gemini": "Covers languages and vulnerable people generally, but does not detail how non-English/Arabic groups or vulnerable groups are reached."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Messages are issued in Arabic and English. The Health Authority will contact vulnerable people where possible.",
+     "section_ref": "7.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      109
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "Messages are issued in Arabic and English. The Health Authority will contact vulnerable people where possible.",
+     "section_ref": "7.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      109
+     ]
+    }
+   },
+   "mapped_sections": [
+    "7.4",
+    "8.2",
+    "7.3",
+    "8.1",
+    "1.1",
+    "7.2"
+   ]
+  },
+  {
+   "id": "6.5",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Emergency Management Office National Liaison Officer is the link to the national emergency authority.",
+   "auto_fail_not_applied": false,
+   "section_ref": "5.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Names the liaison position, the national duty desk as contact point and a 12-hour reporting rhythm; no written agreement cited.",
+    "gemini": "Names liaison position, national contact point, and reporting rhythm, but does not cite a written agreement."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The Emergency Management Office National Liaison Officer is the link to the national emergency authority.",
+     "section_ref": "5.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      104
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The Emergency Management Office National Liaison Officer is the link to the national emergency authority. From Level 2, the National Liaison Officer sends a situation report to the national emergency authority duty desk every 12 hours",
+     "section_ref": "5.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      234
+     ]
+    }
+   },
+   "mapped_sections": [
+    "5.2",
+    "7.2",
+    "A",
+    "7.4",
+    "1.3",
+    "3.1"
+   ]
+  },
+  {
+   "id": "7.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Within 6 hours of Level 1, the Water Utility Distribution Manager tops up treated-water storage to 100% and places tanker operators on 12-hour notice.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Named owners and lead times are tied to the Level 1 trigger. The exercise cited elsewhere tested only satellite phones, and the August 2024 event is cited for scenario timings, not for these lead times, so 4 is not met.",
+    "gemini": "Pre-impact actions have named position owners and lead times tied to level declaration, but lead times are not cited as validated in an exercise."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Within 6 hours of Level 1, the Water Utility Distribution Manager tops up treated-water storage to 100% and places tanker operators on 12-hour notice.",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      427,
+      576
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Within 3 hours of the declaration, the Water Utility duty manager orders hourly intake sampling and asks the city meteorological service for a bloom drift forecast.",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      27,
+      190
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.2",
+    "1.2",
+    "3.1",
+    "1.1",
+    "3.5",
+    "8.1"
+   ]
+  },
+  {
+   "id": "7.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "If the outage lasts beyond 7 days, the protracted phase begins: the Incident Commander reviews the rationing schedule daily",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.4",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "All four phases have actions with named owners, including a protracted phase. None of the protracted-phase actions is cited as tested in an exercise or past event.",
+    "gemini": "Includes actions and position owners for all phases including a protracted phase, but lacks exercise citations for protracted actions."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "If the outage lasts beyond 7 days, the protracted phase begins: the Incident Commander reviews the rationing schedule daily",
+     "section_ref": "3.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      435,
+      558
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "If the outage lasts beyond 7 days, the protracted phase begins: the Incident Commander reviews the rationing schedule daily, the Public Health Duty Director reviews waterborne illness reports daily",
+     "section_ref": "3.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      435,
+      632
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.4",
+    "3.2",
+    "3.5",
+    "1.2",
+    "7.2",
+    "4.4"
+   ]
+  },
+  {
+   "id": "7.3",
+   "score": 3,
+   "judge_scores": [
+    2,
+    3
+   ],
+   "quote": "Decision point: the Incident Commander orders rationing when storage falls below 4 hours, after consulting the Emergency Operations Centre Manager.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "The rationing decision names the decider and the criterion, and the tanker hand-off names both parties. Escalation to national level and stand-down name no decider, and Level 2 and 3 declarations are passive, so not every decision point is covered.",
+    "gemini": "Explicitly marks decision points with decider and criteria, and hand-offs with both parties, but does not cite exercise rehearsals."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Decision point: the Incident Commander orders rationing when storage falls below 4 hours, after consulting the Emergency Operations Centre Manager.",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      559,
+      705
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Decision point: the Incident Commander orders rationing when storage falls below 4 hours, after consulting the Emergency Operations Centre Manager.",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      559,
+      705
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.4",
+    "3.3",
+    "4.2",
+    "7.2",
+    "5.1",
+    "3.1"
+   ]
+  },
+  {
+   "id": "7.4",
+   "score": 3,
+   "judge_scores": [
+    2,
+    3
+   ],
+   "quote": "At H+0 the Emergency Management Office opens the Emergency Operations Centre. At H+1 the Distribution Manager lowers network pressure in the districts furthest from the plant. By H+6 tankers start deliveries",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Phases 1 to 3 are ordered and mostly timed. Recovery actions and some Phase 2 actions have no timings, so timings are not present throughout, and none is validated in an exercise.",
+    "gemini": "Sequences response actions with relative timings (H+0, H+1, H+6) throughout, but lacks specific exercise validation for these operational action timings."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "At H+1 the Distribution Manager lowers network pressure in the districts furthest from the plant.",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      175,
+      271
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "At H+0 the Emergency Management Office opens the Emergency Operations Centre. At H+1 the Distribution Manager lowers network pressure in the districts furthest from the plant. By H+6 tankers start deliveries",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      97,
+      304
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.2",
+    "1.2",
+    "3.3",
+    "3.1",
+    "4.2",
+    "3.4"
+   ]
+  },
+  {
+   "id": "8.1",
+   "score": 3,
+   "judge_scores": [
+    2,
+    3
+   ],
+   "quote": "The Distribution Manager restores pressure district by district and flushes mains where needed, and the Public Health Duty Director samples the network before each district returns to normal supply.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.5",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Recovery is described in general terms; the plan refers to Section 2 targets, but those are not shown here. No recovery time targets or per-service owners appear in the visible text, and no continuity records are cited.",
+    "gemini": "Prioritises critical services with recovery time targets and assigned position owners, but does not reference facility continuity record checks."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Recovery starts when the plant restarts. The Distribution Manager restores pressure district by district and flushes mains where needed",
+     "section_ref": "3.5",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      135
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The Distribution Manager restores pressure district by district and flushes mains where needed, and the Public Health Duty Director samples the network before each district returns to normal supply.",
+     "section_ref": "3.5",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      41,
+      238
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.5",
+    "C",
+    "1.2",
+    "1.1",
+    "3.2",
+    "8.1"
+   ]
+  },
+  {
+   "id": "8.2",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "The response stands down when supply is back to normal and storage has recovered to a safe level.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.5",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Stand-down criteria are not measurable (\"normal\", \"safe level\"), no deciding position is named, and no post-event review is required. A reverse-order demobilisation is stated.",
+    "gemini": "Describes demobilisation sequence and criteria, but criteria ('safe level') are qualitative and the deciding position is omitted."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "The response stands down when supply is back to normal and storage has recovered to a safe level.",
+     "section_ref": "3.5",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      240,
+      336
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "The response stands down when supply is back to normal and storage has recovered to a safe level. Resources are released in the reverse order of deployment.",
+     "section_ref": "3.5",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      240,
+      395
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.5",
+    "8.1",
+    "1.1",
+    "4.2",
+    "1.2",
+    "8.2"
+   ]
+  },
+  {
+   "id": "8.3",
+   "score": 2,
+   "judge_scores": [
+    1,
+    2
+   ],
+   "quote": "Each facility keeps its own continuity plan, which this plan relies on for on-site actions.",
+   "auto_fail_not_applied": false,
+   "section_ref": "C",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "The plan says facilities have their own plans but does not identify any by title or ID.",
+    "gemini": "States reliance on facility continuity plans without identifying individual plan titles or IDs."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "Each facility keeps its own continuity plan, which this plan relies on for on-site actions.",
+     "section_ref": "C",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      295,
+      385
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "Each facility keeps its own continuity plan, which this plan relies on for on-site actions.",
+     "section_ref": "C",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      295,
+      385
+     ]
+    }
+   },
+   "mapped_sections": [
+    "C",
+    "8.1",
+    "3.1",
+    "1.2",
+    "1.3",
+    "7.2"
+   ]
+  },
+  {
+   "id": "8.4",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "AST-0001 Al Sahil Desalination Plant: production and treated-water storage. AST-0002 Substation A: power feed A to the plant. AST-0003 Substation B: power feed B to the plant.",
+   "auto_fail_not_applied": false,
+   "section_ref": "C",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "All five relied-on facilities are named, but no current score is checked or dated and no below-threshold action is stated.",
+    "gemini": "Names every relied-on facility by ID, but does not state or check their current facility resilience scores."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "AST-0001 Al Sahil Desalination Plant: production and treated-water storage. AST-0002 Substation A: power feed A to the plant. AST-0003 Substation B: power feed B to the plant.",
+     "section_ref": "C",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      174
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "AST-0001 Al Sahil Desalination Plant: production and treated-water storage. AST-0002 Substation A: power feed A to the plant.",
+     "section_ref": "C",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      124
+     ]
+    }
+   },
+   "mapped_sections": [
+    "C",
+    "8.1",
+    "3.3",
+    "3.1",
+    "8.3",
+    "3.2"
+   ]
+  },
+  {
+   "id": "9.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "the Water Utility Incident Commander may approve emergency spending up to AED 2 million without tender, using the emergency procurement route in the Water Utility procurement regulation.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Names the authorising position, the AED 2 million limit and the procurement route. The procurement regulation is mentioned but no article or reference number is cited, so it does not reach 4.",
+    "gemini": "States authorising position, spending limits, and procurement route, but mentions regulation without formal reference number."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "the Water Utility Incident Commander may approve emergency spending up to AED 2 million without tender, using the emergency procurement route in the Water Utility procurement regulation.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      22,
+      207
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "At Level 2 and above, the Water Utility Incident Commander may approve emergency spending up to AED 2 million without tender, using the emergency procurement route in the Water Utility procurement regulation.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      207
+     ]
+    }
+   },
+   "mapped_sections": [
+    "6.1",
+    "4.4",
+    "8.1",
+    "1.3",
+    "1.2",
+    "7.3"
+   ]
+  },
+  {
+   "id": "9.2",
+   "score": 4,
+   "judge_scores": [
+    3,
+    4
+   ],
+   "quote": "Al Sahil Haulage Company under supply agreement SUP-WU-2024-11, valid until 31 December 2027. Bottled water is supplied by Sahil Springs Bottling Company under agreement SUP-WU-2025-03, valid until 30 June 2027.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Tanker, bottled water and mutual-aid arrangements all carry agreement references and expiry dates. However, the plan also says it will look for more tankers on the market, an outside supplier with no agreement, so 4 is not justified.",
+    "gemini": "Identifies every supplier and mutual-aid arrangement by agreement reference, with current valid expiry dates stated."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Mutual aid from neighbouring water utilities is covered by mutual-aid agreement MAA-WU-2023-02, valid until 31 March 2028.",
+     "section_ref": "6.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      270,
+      391
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "Al Sahil Haulage Company under supply agreement SUP-WU-2024-11, valid until 31 December 2027. Bottled water is supplied by Sahil Springs Bottling Company under agreement SUP-WU-2025-03, valid until 30 June 2027.",
+     "section_ref": "6.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      58,
+      268
+     ]
+    }
+   },
+   "mapped_sections": [
+    "6.2",
+    "8.1",
+    "1.1",
+    "C",
+    "4.1",
+    "1.2"
+   ]
+  },
+  {
+   "id": "9.3",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "A decision log and a resource deployment log are kept during the response.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Lists two records but gives no keeper, system or retention period.",
+    "gemini": "Mentions logs kept during response, but lacks responsible positions, storage locations, systems, or retention periods."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "A decision log and a resource deployment log are kept during the response.",
+     "section_ref": "6.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      73
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "A decision log and a resource deployment log are kept during the response.",
+     "section_ref": "6.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      73
+     ]
+    }
+   },
+   "mapped_sections": [
+    "6.3",
+    "8.1",
+    "B",
+    "1.4",
+    "1.1",
+    "3.5"
+   ]
+  },
+  {
+   "id": "10.1",
+   "score": 4,
+   "judge_scores": [
+    4,
+    4
+   ],
+   "quote": "The owner accepted ownership of this plan on 2 June 2026.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Owner position named, with responsibilities for keeping the plan current and a dated acceptance recorded.",
+    "gemini": "Names plan owner position, maintenance responsibilities, and records dated acceptance of ownership."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "The owner accepted ownership of this plan on 2 June 2026.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      186,
+      242
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "Plan owner: Director of Water Operations, Al Sahil Water Utility, who keeps the plan current, issues amendments and reports its status to the Emergency Management Office every 6 months. The owner accepted ownership",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      214
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "4.1",
+    "1.1",
+    "4.3",
+    "3.1",
+    "1.3"
+   ]
+  },
+  {
+   "id": "10.2",
+   "score": 4,
+   "judge_scores": [
+    4,
+    4
+   ],
+   "quote": "The review log shows the last review held on 2 June 2026, as scheduled.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Expiry date and review triggers are stated, and a review log shows the last review held on schedule.",
+    "gemini": "States expiry date, review triggers, and includes a review log entry showing the last review held on schedule."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "The review log shows the last review held on 2 June 2026, as scheduled.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      555,
+      625
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "This plan expires on 30 September 2028. It must be reviewed earlier after any Level 2 or Level 3 activation, after each annual exercise, or after any change to the plant's intake",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      364,
+      542
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "8.2",
+    "1.1",
+    "6.2",
+    "8.3",
+    "1.2"
+   ]
+  },
+  {
+   "id": "10.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Version history: 0.1 (10 January 2026) first draft; 0.5 (2 June 2026) revised after review; 0.9-review (1 September 2026) submitted for approval.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Distribution by position in Annex D and a dated version table with changes; no recorded acknowledgement of receipt.",
+    "gemini": "Provides distribution list by position and detailed version history table with dates and changes, but omits receipt acknowledgments."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Version history: 0.1 (10 January 2026) first draft; 0.5 (2 June 2026) revised after review; 0.9-review (1 September 2026) submitted for approval.",
+     "section_ref": "8.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      40,
+      184
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Distribution by position is in Annex D. Version history: 0.1 (10 January 2026) first draft; 0.5 (2 June 2026) revised after review; 0.9-review (1 September 2026) submitted for approval.",
+     "section_ref": "8.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      184
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.2",
+    "D",
+    "8.1",
+    "4.3",
+    "8.3",
+    "4.1"
+   ]
+  },
+  {
+   "id": "10.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Arabic version is authoritative; the Planning Officer, Al Sahil Water Utility, checks that both language versions match before each issue.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Numbers verified to match and the authoritative version is stated; no dated signed consistency check.",
+    "gemini": "Confirms numbers agree across versions and states the authoritative language version, but lacks a dated signed consistency check."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The Arabic version is authoritative; the Planning Officer, Al Sahil Water Utility, checks that both language versions match before each issue.",
+     "section_ref": "8.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      186,
+      327
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The Arabic version is authoritative; the Planning Officer, Al Sahil Water Utility, checks that both language versions match before each issue.",
+     "section_ref": "8.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      186,
+      327
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.2",
+    "7.4",
+    "8.1",
+    "7.2",
+    "8.3",
+    "1.4"
+   ]
+  },
+  {
+   "id": "10.5",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Water Utility runs a tabletop exercise each November and a full-scale tanker deployment exercise every second year",
+   "auto_fail_not_applied": false,
+   "section_ref": "8.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Exercise types, frequency, next date and participating positions are given; findings from the last exercise are not referenced in this section.",
+    "gemini": "Provides exercise schedule with frequencies, exercise types, next date, and participating positions, but omits past exercise findings."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The Water Utility runs a tabletop exercise each November and a full-scale tanker deployment exercise every second year",
+     "section_ref": "8.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      118
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The Water Utility runs a tabletop exercise each November and a full-scale tanker deployment exercise every second year, with the Water Utility Incident Commander, the Emergency Operations Centre Manager, the Plant Manager",
+     "section_ref": "8.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      221
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.3",
+    "8.1",
+    "1.1",
+    "7.2",
+    "1.2",
+    "3.2"
+   ]
+  }
+ ],
+ "domain_scores": {
+  "1": 75.0,
+  "2": 87.5,
+  "3": 60.0,
+  "4": 80.0,
+  "5": 56.25,
+  "6": 75.0,
+  "7": 75.0,
+  "8": 56.25,
+  "9": 75.0,
+  "10": 85.0
+ },
+ "total": 71.53,
+ "automatic_fails": [],
+ "facility_flags": [
+  {
+   "section_ref": "3.2",
+   "asset_id": "AST-0001",
+   "claim": {
+    "field": "sub_asset:SA-INTAKE.units",
+    "value": 2
+   },
+   "record_value": 1
+  }
+ ],
+ "verdict_proposed": "Conditional",
+ "conditions": [
+  {
+   "criterion": null,
+   "text": "Correct the claim in Section 3.2: the plan states sub_asset:SA-INTAKE.units = 2, but the facility record for AST-0001 says 1",
+   "owner": null,
+   "due": null,
+   "facility_flag": {
+    "section_ref": "3.2",
+    "asset_id": "AST-0001"
+   }
+  },
+  {
+   "criterion": "8.4",
+   "text": "Name each relied-on facility and check its current score",
+   "text_ar": "تسمية كل منشأة يُعتمد عليها والتحقق من درجتها الحالية",
+   "owner": null,
+   "due": null
+  },
+  {
+   "criterion": "1.3",
+   "text": "List each power delegated on activation, the receiving position and the activation level",
+   "text_ar": "سرد كل صلاحية تُفوَّض عند التفعيل والمنصب المتلقي ومستوى التفعيل",
+   "owner": null,
+   "due": null
+  },
+  {
+   "criterion": "3.3",
+   "text": "Name the position that declares each activation level",
+   "text_ar": "تسمية المنصب الذي يعلن كل مستوى تفعيل",
+   "owner": null,
+   "due": null
+  },
+  {
+   "criterion": "3.4",
+   "text": "State, for each level, the channel, the recipients and the time limit for notification",
+   "text_ar": "تحديد القناة والجهات المستلمة والمهلة الزمنية للإبلاغ لكل مستوى",
+   "owner": null,
+   "due": null
+  },
+  {
+   "criterion": "3.5",
+   "text": "Set a measurable national escalation threshold, the escalating position and the national contact point",
+   "text_ar": "وضع عتبة قابلة للقياس للتصعيد الوطني وتحديد المنصب الذي يتولى التصعيد ونقطة الاتصال الوطنية",
+   "owner": null,
+   "due": null
+  },
+  {
+   "criterion": "5.2",
+   "text": "Declare ideal, available and missing quantities per resource type, matching the inventory",
+   "text_ar": "التصريح بالكميات المثلى والمتاحة والناقصة لكل نوع من الموارد بما يطابق السجل",
+   "owner": null,
+   "due": null
+  },
+  {
+   "criterion": "5.3",
+   "text": "Compute the shortfall by resource type, place and time window from the inventory",
+   "text_ar": "حساب العجز حسب نوع المورد والمكان والإطار الزمني استناداً إلى السجل",
+   "owner": null,
+   "due": null
+  },
+  {
+   "criterion": "5.4",
+   "text": "Give each shortfall an owner position, a closing action and a date",
+   "text_ar": "تحديد منصب مسؤول وإجراء لسدّ العجز وموعد لذلك لكل عجز",
+   "owner": null,
+   "due": null
+  },
+  {
+   "criterion": "6.4",
+   "text": "Name the vulnerable groups and languages, how each is reached and who is responsible",
+   "text_ar": "تسمية الفئات الأكثر عرضة للخطر واللغات وكيفية الوصول إلى كل منها والمسؤول عن ذلك",
+   "owner": null,
+   "due": null
+  },
+  {
+   "criterion": "8.2",
+   "text": "Set measurable stand-down criteria, the deciding position and a demobilisation sequence",
+   "text_ar": "تحديد معايير قابلة للقياس لإنهاء الاستجابة والمنصب صاحب القرار وتسلسل سحب الموارد",
+   "owner": null,
+   "due": null
+  },
+  {
+   "criterion": "8.3",
+   "text": "Identify each facility plan this plan depends on by title or ID",
+   "text_ar": "تحديد كل خطة منشأة تعتمد عليها هذه الخطة بعنوانها أو رقمها",
+   "owner": null,
+   "due": null
+  },
+  {
+   "criterion": "9.3",
+   "text": "List the response records, who keeps each, the system used and the retention period",
+   "text_ar": "سرد سجلات الاستجابة ومن يحفظ كلاً منها والنظام المستخدم ومدة الحفظ",
+   "owner": null,
+   "due": null
+  }
+ ],
+ "untested_assumptions": [
+  "Demand is 450,000 m³ per day against a plant capacity of 500,000 m³ per day",
+  "Treated-water storage of 450,000 m³, equal to 24 hours of demand, is full when the event starts",
+  "At least 3 of the 5 reverse-osmosis trains stay available during a partial failure",
+  "Both power feeds, from Substation A (AST-0002) and Substation B (AST-0003), stay available",
+  "The tanker fleet can deliver 42,000 m³ per day from day 2"
+ ],
+ "review": {
+  "reviewer": null,
+  "verdict_final": null,
+  "overrides": []
+ },
+ "computed_at": "2026-11-13T23:23:48+04:00",
+ "plan_language_judged": "en",
+ "languages_supplied": [
+  "ar",
+  "en"
+ ],
+ "drafted_by_model": null,
+ "weight_scored_4_pct": 15.47,
+ "domain_contributions": {
+  "1": 6.0,
+  "2": 8.75,
+  "3": 7.2,
+  "4": 11.2,
+  "5": 7.88,
+  "6": 9.0,
+  "7": 9.0,
+  "8": 4.5,
+  "9": 3.75,
+  "10": 4.25
+ },
+ "plan_flags": [
+  "domain 3 score 60.0 is within 3 points of 60"
+ ],
+ "panel_notes": [],
+ "context": {
+  "registered_hazard": "water",
+  "hazard_forecastable": true,
+  "relies_on_outside_help": true
+ },
+ "relied_on_facilities": [
+  {
+   "asset_id": "AST-0001",
+   "name_en": "Al Sahil Desalination Plant",
+   "name_ar": "محطة الساحل لتحلية المياه",
+   "known": true,
+   "score": 71,
+   "band": "High",
+   "confidence": "B",
+   "computed_at": "2026-09-10T08:00:00+04:00",
+   "reliance": "high",
+   "named_in_plan": true
+  },
+  {
+   "asset_id": "AST-0002",
+   "name_en": "Substation A",
+   "name_ar": "محطة التحويل (أ)",
+   "known": true,
+   "score": 74,
+   "band": "High",
+   "confidence": "C",
+   "computed_at": "2026-09-10T08:00:00+04:00",
+   "reliance": "high",
+   "named_in_plan": true
+  },
+  {
+   "asset_id": "AST-0003",
+   "name_en": "Substation B",
+   "name_ar": "محطة التحويل (ب)",
+   "known": true,
+   "score": 59,
+   "band": "Elevated",
+   "confidence": "B",
+   "computed_at": "2026-09-10T08:00:00+04:00",
+   "reliance": "high",
+   "named_in_plan": true
+  },
+  {
+   "asset_id": "AST-0006",
+   "name_en": "Al Sahil General Hospital",
+   "name_ar": "مستشفى الساحل العام",
+   "known": true,
+   "score": 51,
+   "band": "Elevated",
+   "confidence": "C",
+   "computed_at": "2026-09-10T08:00:00+04:00",
+   "reliance": "medium",
+   "named_in_plan": true
+  },
+  {
+   "asset_id": "AST-0007",
+   "name_en": "Al Sahil East Hospital",
+   "name_ar": "مستشفى الساحل الشرقي",
+   "known": true,
+   "score": 43,
+   "band": "Elevated",
+   "confidence": "C",
+   "computed_at": "2026-09-10T08:00:00+04:00",
+   "reliance": "medium",
+   "named_in_plan": true
+  }
+ ],
+ "facility_flag_details": [
+  {
+   "section_ref": "3.2",
+   "asset_id": "AST-0001",
+   "assumption": "During an intake closure, the second intake carries the full load",
+   "reliance": "high",
+   "sentence": "During an intake closure, the second intake will carry full load.",
+   "span": [
+    361,
+    425
+   ]
+  }
+ ],
+ "facility_notes": [],
+ "resource_flags": [
+  {
+   "section_ref": "B",
+   "claim": "42,000 m³ per day from day",
+   "claimed": 42000.0,
+   "unit": "m3/day",
+   "records": [
+    "RES-0417",
+    "RES-0418",
+    "RES-0419",
+    "RES-0420"
+   ],
+   "records_total": 31500.0,
+   "records_ready_total": 26700.0,
+   "not_ready": [
+    "RES-0420 (limited)"
+   ],
+   "sentence": "Tanker delivery: 42,000 m³ per day from day 2 (inventory records RES-0417 to RES-0420).",
+   "span": [
+    0,
+    85
+   ]
+  }
+ ],
+ "code_checks": [
+  {
+   "criterion": "10.4",
+   "check": "bilingual",
+   "message": "Both language versions exist and every number matches, section by section",
+   "score": null,
+   "max_score": null,
+   "min_score": 2,
+   "auto_fail": false,
+   "section_ref": null,
+   "quote": null
+  }
+ ],
+ "trace": {
+  "prompt_version": "pda-judge-v1.3",
+  "config": "default.toml",
+  "plan_files": {
+   "ar": "/Users/sulaimanabuqamar/Documents/Competitions & Clubs/ADCMC AI Challenge/plan-desk/data/starter_pack/plans/PLN-WTR-001.ar.json",
+   "en": "/Users/sulaimanabuqamar/Documents/Competitions & Clubs/ADCMC AI Challenge/plan-desk/data/starter_pack/plans/PLN-WTR-001.en.json"
+  },
+  "calls": [
+   {
+    "judge": "claude",
+    "purpose": "score 2.1,2.2,2.3,2.4",
+    "cache_key": "bfd380483744ee80cf4885434b7e94fe484dab317071c1cbee8abe2c3a513360",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:22:37+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 3.1,3.2,3.3,3.4,3.5",
+    "cache_key": "233db818bbc2c5424799d275af3a6c72cdd4d0f46782962cf568ccfc3c977f86",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:22:37+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 5.1,5.2,5.3,5.4",
+    "cache_key": "3566a8be3e58c4433577b7b2486cba1b0b60eb0908ce57d14c67661679b0e302",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:22:41+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 1.1,1.2,1.3,1.4,1.5",
+    "cache_key": "f5e59fe9ec1e730dd2230ab753de66f22eabda060c218b273d05fdcfc4f27d2a",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:22:40+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 4.1,4.2,4.3,4.4,4.5",
+    "cache_key": "80dca99003742faf1498705d406fe06e32098415e54793861c276e11bde6c018",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:22:37+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 7.1,7.2,7.3,7.4",
+    "cache_key": "bbd2ff771cced2a17dcfe2882f566a97650e3c9b229a3fcf663639d3e19024a0",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:22:48+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 9.1,9.2,9.3",
+    "cache_key": "d01999c63f8e347d8f185fd2072b1e8deae637d8a586e04530a5b5d76aa270d0",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:22:43+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 8.1,8.2,8.3,8.4",
+    "cache_key": "ad570978f0c28b8b7c79466617444857b21a9b884a49ceef463bfa6639946618",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:22:42+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 10.1,10.2,10.3,10.4,10.5",
+    "cache_key": "1ff53c0c9fe8f2ca36478db834bb936838924f09ab0af2d5be6f2929def31da6",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:22:44+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 6.1,6.2,6.3,6.4,6.5",
+    "cache_key": "8a71ae635268df4d23ed929d67f97bd23cb883cd3fc60098952b12c580018942",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:22:41+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "repair 1.1,1.2,1.3,1.4,1.5",
+    "cache_key": "c4d1455265b458c0be4f713ce6321243ceb1690f9211c88889ced81a1921ef40",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:23:00+0400"
+   },
+   {
+    "judge": "gemini",
+    "purpose": "score 1.1,1.2,1.3,1.4,1.5,2.1,2.2,2.3,2.4,3.1,3.2,3.3,3.4,3.5,4.1,4.2,4.3,4.4,4.5,5.1,5.2,5.3,5.4,6.1,6.2,6.3,6.4,6.5,7.1,7.2,7.3,7.4,8.1,8.2,8.3,8.4,9.1,9.2,9.3,10.1,10.2,10.3,10.4,10.5",
+    "cache_key": "7812c440e96a294de01f54bf2a80050b5ec9ce834a4bae3cd33f0b848417a3dd",
+    "cached": true,
+    "model": "gemini-3.5-flash",
+    "created_at": "2026-11-13T23:23:48+0400"
+   }
+  ],
+  "log": [
+   "context: hazard_forecastable inferred = True",
+   "context: relies_on_outside_help inferred = True (mutual aid/suppliers found: True)",
+   "resource flag: Section B claims 42,000 m3/day from RES-0417, RES-0418, RES-0419, RES-0420, but those inventory records add up to 31,500 m3/day (26,700 ready; not ready: RES-0420 (limited)).",
+   "facility flag: section 3.2 claims sub_asset:SA-INTAKE.units = 2, record says 1",
+   "score 1.1,1.2,1.3,1.4,1.5: could not parse JSON (Extra data: line 1 column 1577 (char 1576)); output started: '{\"scores\": [{\"criterion_id\": \"1.1\", \"score\": 4, \"quote\": \"The Emergency Management Office legal adviser reviewed both in'"
+  ]
+ }
+}

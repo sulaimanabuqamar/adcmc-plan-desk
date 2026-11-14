@@ -1,0 +1,2430 @@
+{
+ "plan_id": "PLN-SEI-017",
+ "plan_version": "1.0",
+ "rubric_version": "1.0",
+ "run_id": "RA-PLN-SEI-017-ae214713c3",
+ "judges": [
+  {
+   "model": "claude-sonnet-5-5",
+   "family": "A",
+   "local": false,
+   "name": "claude"
+  },
+  {
+   "model": "gemini-3.5-flash",
+   "family": "B",
+   "local": false,
+   "name": "gemini"
+  }
+ ],
+ "criteria": [
+  {
+   "id": "1.1",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "The plan is issued under Madinat Al Sahil Emergency Management Regulation No. 4 of 2022.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Names the governing regulation with number and year but no specific articles/powers, holders, or legal review date.",
+    "gemini": "Names the governing regulation but does not detail the specific legal powers used or their articles."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "The plan is issued under Madinat Al Sahil Emergency Management Regulation No. 4 of 2022.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      87
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "The plan is issued under Madinat Al Sahil Emergency Management Regulation No. 4 of 2022.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      87
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.2",
+    "1.3",
+    "3.3",
+    "4",
+    "3.1",
+    "1.1"
+   ]
+  },
+  {
+   "id": "1.2",
+   "score": 1,
+   "judge_scores": [
+    1,
+    1
+   ],
+   "quote": "Entities follow national standards.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Generic reference to national standards without naming any.",
+    "gemini": "States that entities follow national standards without citing any specific standard by name or edition."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "Entities follow national standards.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      89,
+      123
+     ]
+    },
+    "gemini": {
+     "score": 1,
+     "quote": "Entities follow national standards. Powers may be delegated during the response.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      89,
+      168
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.2",
+    "4",
+    "1.3",
+    "1.1",
+    "3.1",
+    "5"
+   ]
+  },
+  {
+   "id": "1.3",
+   "score": 1,
+   "judge_scores": [
+    1,
+    1
+   ],
+   "quote": "Powers may be delegated during the response.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Says powers may be delegated without specifying which, to whom, or at what level.",
+    "gemini": "States that powers may be delegated without naming which powers, the receiving position, or activation levels."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "Powers may be delegated during the response.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      125,
+      168
+     ]
+    },
+    "gemini": {
+     "score": 1,
+     "quote": "Powers may be delegated during the response.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      125,
+      168
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.2",
+    "3.1",
+    "3.3",
+    "1.3",
+    "1.1",
+    "4"
+   ]
+  },
+  {
+   "id": "1.4",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "It applies to the whole city area and its residents.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "States hazard, area and population in general terms; no quantification or time frame.",
+    "gemini": "States hazard, area, and population, but area and population are not quantified and timeframe is absent."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "It applies to the whole city area and its residents.",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      87,
+      138
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "This plan covers the response of Madinat Al Sahil to an earthquake affecting the city. It applies to the whole city area and its residents.",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      138
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.1",
+    "3.3",
+    "4",
+    "3.1",
+    "2",
+    "3.2"
+   ]
+  },
+  {
+   "id": "1.5",
+   "score": 2,
+   "judge_scores": [
+    1,
+    2
+   ],
+   "quote": "It is assumed that buildings in the older districts may be damaged and that roads may be blocked by debris.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Assumption is stated but vague and untestable, with no figures; one assumption only, not tested or marked untested.",
+    "gemini": "States planning assumptions in general qualitative terms rather than testable figures or conditions."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "It is assumed that buildings in the older districts may be damaged and that roads may be blocked by debris.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      106
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "It is assumed that buildings in the older districts may be damaged and that roads may be blocked by debris.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      106
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.3",
+    "4",
+    "3.3",
+    "3.1",
+    "1.2",
+    "1.1"
+   ]
+  },
+  {
+   "id": "2.1",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "This plan covers the response of Madinat Al Sahil to an earthquake affecting the city.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "The plan addresses the registered seismic hazard but gives no scenario-specific conditions such as magnitude or location. The risk ID appears only in the header, not in a section.",
+    "gemini": "Addresses the registered hazard (earthquake) but does not elaborate on specific scenario parameters or conditions."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "This plan covers the response of Madinat Al Sahil to an earthquake affecting the city.",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      85
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "This plan covers the response of Madinat Al Sahil to an earthquake affecting the city.",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      85
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.1",
+    "1.3",
+    "3.1",
+    "2",
+    "3.3",
+    "4"
+   ]
+  },
+  {
+   "id": "2.2",
+   "score": 2,
+   "judge_scores": [
+    1,
+    2
+   ],
+   "quote": "Level 1 is declared when an earthquake is felt in the city. Level 2 is declared when buildings are damaged. Level 3 is declared for a major disaster.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Only activation levels and a recovery end condition are given. There are no phases with durations or transition points.",
+    "gemini": "Describes response phases but lacks expected durations for any phase."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "Level 1 is declared when an earthquake is felt in the city. Level 2 is declared when buildings are damaged.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      106
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "Level 1 is declared when an earthquake is felt in the city. Level 2 is declared when buildings are damaged. Level 3 is declared for a major disaster.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      148
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.1",
+    "4",
+    "3.1",
+    "2",
+    "1.3",
+    "7"
+   ]
+  },
+  {
+   "id": "2.3",
+   "score": 1,
+   "judge_scores": [
+    1,
+    1
+   ],
+   "quote": "The risk is considered serious.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "The risk is called serious with no formal rating and no tolerable-disruption level.",
+    "gemini": "States that the risk is serious without providing a formal rating or linking it to tolerable disruption limits."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "The risk is considered serious.",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      140,
+      170
+     ]
+    },
+    "gemini": {
+     "score": 1,
+     "quote": "The risk is considered serious.",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      140,
+      170
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.1",
+    "3.1",
+    "3.3",
+    "1.3",
+    "2",
+    "1.2"
+   ]
+  },
+  {
+   "id": "2.4",
+   "score": 1,
+   "judge_scores": [
+    1,
+    1
+   ],
+   "quote": "It is assumed that buildings in the older districts may be damaged and that roads may be blocked by debris.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Knock-on effects appear only as passing assumptions. No named knock-on hazard has actions and an owner.",
+    "gemini": "Mentions knock-on hazards (aftershocks and fires) in passing without assigned owners or specific actions."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "It is assumed that buildings in the older districts may be damaged and that roads may be blocked by debris.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      106
+     ]
+    },
+    "gemini": {
+     "score": 1,
+     "quote": "Aftershocks and fires may follow.",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      301,
+      333
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.1",
+    "4",
+    "3.1",
+    "1.3",
+    "8",
+    "6"
+   ]
+  },
+  {
+   "id": "3.1",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "Level 1 is declared when an earthquake is felt in the city. Level 2 is declared when buildings are damaged. Level 3 is declared for a major disaster.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Levels are named with vague meanings, but nothing says what staff, centres or actions each activates, and no common scale is cited.",
+    "gemini": "Names activation levels and declaration conditions, but does not specify what staff, operational centres, or actions each level activates."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Level 1 is declared when an earthquake is felt in the city. Level 2 is declared when buildings are damaged. Level 3 is declared for a major disaster.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      148
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "Level 1 is declared when an earthquake is felt in the city. Level 2 is declared when buildings are damaged. Level 3 is declared for a major disaster.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      148
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "3.3",
+    "1.1",
+    "4",
+    "1.3",
+    "2"
+   ]
+  },
+  {
+   "id": "3.2",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "Level 1 is declared when an earthquake is felt in the city. Level 2 is declared when buildings are damaged.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Levels 1 and 2 have qualitative triggers even though a magnitude or damage measure exists. Level 3 has only 'a major disaster', and nothing is quantified.",
+    "gemini": "Triggers are qualitative ('felt in the city', 'buildings are damaged') where measurable seismic metrics exist."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Level 1 is declared when an earthquake is felt in the city. Level 2 is declared when buildings are damaged.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      106
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "Level 1 is declared when an earthquake is felt in the city. Level 2 is declared when buildings are damaged.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      106
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "3.3",
+    "1.3",
+    "4",
+    "1.1",
+    "6"
+   ]
+  },
+  {
+   "id": "3.3",
+   "score": 1,
+   "judge_scores": [
+    1,
+    1
+   ],
+   "quote": "The Emergency Management Office declares the level, and partner entities will be informed.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Only an organisation is named as declarer. No position is named and nothing is given per level.",
+    "gemini": "Names an organisation to declare levels generally, rather than specific declaring positions per level."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "The Emergency Management Office declares the level, and partner entities will be informed.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      150,
+      239
+     ]
+    },
+    "gemini": {
+     "score": 1,
+     "quote": "The Emergency Management Office declares the level, and partner entities will be informed.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      150,
+      239
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "3.3",
+    "4",
+    "3.2",
+    "1.3",
+    "6"
+   ]
+  },
+  {
+   "id": "3.4",
+   "score": 1,
+   "judge_scores": [
+    1,
+    1
+   ],
+   "quote": "The Emergency Management Office declares the level, and partner entities will be informed.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Only says partners will be informed. No channel, time limit or per-level detail is given.",
+    "gemini": "States vaguely that partner entities will be informed, without defining communication channels, timeframes, or level-specific recipients."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "The Emergency Management Office declares the level, and partner entities will be informed.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      150,
+      239
+     ]
+    },
+    "gemini": {
+     "score": 1,
+     "quote": "The Emergency Management Office declares the level, and partner entities will be informed.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      150,
+      239
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "3.2",
+    "3.3",
+    "7",
+    "1.1",
+    "2"
+   ]
+  },
+  {
+   "id": "3.5",
+   "score": 2,
+   "judge_scores": [
+    1,
+    2
+   ],
+   "quote": "Escalation to the national level takes place when the city cannot cope.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "National escalation is mentioned but has no measurable threshold, no named escalating position and no national contact point.",
+    "gemini": "Describes national escalation threshold qualitatively ('when the city cannot cope') without a measurable threshold or named escalating position."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "Escalation to the national level takes place when the city cannot cope.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      241,
+      311
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "Escalation to the national level takes place when the city cannot cope.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      241,
+      311
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "3.3",
+    "5",
+    "1.2",
+    "A",
+    "1.3"
+   ]
+  },
+  {
+   "id": "4.1",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "The Emergency Management Office leads the response.",
+   "auto_fail_not_applied": false,
+   "section_ref": "4",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Lead entity named, but no position that exercises the lead and no hand-over; not sourced to a legal instrument.",
+    "gemini": "Names the lead entity, but does not define its operational lead role or name the position exercising it."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "The Emergency Management Office leads the response.",
+     "section_ref": "4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      50
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "The Emergency Management Office leads the response.",
+     "section_ref": "4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      50
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4",
+    "1.3",
+    "3.1",
+    "1.1",
+    "3.3",
+    "7"
+   ]
+  },
+  {
+   "id": "4.2",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "Civil Defence: search and rescue. Police: road closures and security of damaged areas.",
+   "auto_fail_not_applied": false,
+   "section_ref": "4",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Support entities have general tasks, with no timings or outputs.",
+    "gemini": "Lists support entities and their assigned duties in general terms without operational timings or outputs."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Civil Defence: search and rescue. Police: road closures and security of damaged areas.",
+     "section_ref": "4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      52,
+      137
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "Civil Defence: search and rescue. Police: road closures and security of damaged areas. Health Authority: medical care. Municipality: building inspection and debris clearance.",
+     "section_ref": "4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      52,
+      225
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4",
+    "6",
+    "1.3",
+    "3.1",
+    "3.3",
+    "3.2"
+   ]
+  },
+  {
+   "id": "4.3",
+   "score": 1,
+   "judge_scores": [
+    1,
+    1
+   ],
+   "quote": "The head of each entity, or their delegate, directs its staff, and resources will be committed as required.",
+   "auto_fail_not_applied": false,
+   "section_ref": "4",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Roles are assigned to organisations; only a generic 'head of each entity' appears, with no named positions.",
+    "gemini": "Assigns emergency response roles to organisations rather than specific named positions."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "The head of each entity, or their delegate, directs its staff, and resources will be committed as required.",
+     "section_ref": "4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      227,
+      333
+     ]
+    },
+    "gemini": {
+     "score": 1,
+     "quote": "Civil Defence: search and rescue. Police: road closures and security of damaged areas. Health Authority: medical care. Municipality: building inspection and debris clearance.",
+     "section_ref": "4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      52,
+      225
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4",
+    "3.1",
+    "2",
+    "3.3",
+    "1.1",
+    "3.2"
+   ]
+  },
+  {
+   "id": "4.4",
+   "score": 1,
+   "judge_scores": [
+    1,
+    1
+   ],
+   "quote": "The head of each entity, or their delegate, directs its staff",
+   "auto_fail_not_applied": false,
+   "section_ref": "4",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Deputies are mentioned only generically as 'their delegate'.",
+    "gemini": "Refers to deputies generically using the phrase 'or their delegate'."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "The head of each entity, or their delegate, directs its staff",
+     "section_ref": "4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      227,
+      288
+     ]
+    },
+    "gemini": {
+     "score": 1,
+     "quote": "The head of each entity, or their delegate, directs its staff, and resources will be committed as required.",
+     "section_ref": "4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      227,
+      333
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "4",
+    "3.3",
+    "3.2",
+    "1.1",
+    "2"
+   ]
+  },
+  {
+   "id": "4.5",
+   "score": 1,
+   "judge_scores": [
+    1,
+    1
+   ],
+   "quote": "resources will be committed as required",
+   "auto_fail_not_applied": false,
+   "section_ref": "4",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Resource commitment is stated only as 'as required', with no position or limits.",
+    "gemini": "States that resources will be committed 'as required' without specifying authorising positions or financial/resource limits."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "resources will be committed as required",
+     "section_ref": "4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      294,
+      333
+     ]
+    },
+    "gemini": {
+     "score": 1,
+     "quote": "The head of each entity, or their delegate, directs its staff, and resources will be committed as required.",
+     "section_ref": "4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      227,
+      333
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4",
+    "1.3",
+    "B",
+    "3.1",
+    "3.3",
+    "6"
+   ]
+  },
+  {
+   "id": "5.1",
+   "score": 2,
+   "judge_scores": [
+    1,
+    2
+   ],
+   "quote": "Civil Defence has search and rescue teams (RES-0466), and the hospitals have ambulances.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Only the SAR teams carry an inventory reference (it exists); ambulances and heavy rescue support are relied on without one.",
+    "gemini": "Links search and rescue teams to inventory ID RES-0466, but leaves ambulance resources unlinked."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "Civil Defence has search and rescue teams (RES-0466), and the hospitals have ambulances.",
+     "section_ref": "6",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      87
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "Civil Defence has search and rescue teams (RES-0466), and the hospitals have ambulances.",
+     "section_ref": "6",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      87
+     ]
+    }
+   },
+   "mapped_sections": [
+    "B",
+    "3.3",
+    "C",
+    "6",
+    "3.1",
+    "1.1"
+   ]
+  },
+  {
+   "id": "5.2",
+   "score": 1,
+   "judge_scores": [
+    1,
+    1
+   ],
+   "quote": "Search and rescue teams: 4 (RES-0466).",
+   "auto_fail_not_applied": false,
+   "section_ref": "B",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Availability is listed for one resource type, with no stated need or missing quantity.",
+    "gemini": "Lists resources as available without specifying required quantities (ideal need) or calculating missing figures."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "Search and rescue teams: 4 (RES-0466).",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      36
+     ]
+    },
+    "gemini": {
+     "score": 1,
+     "quote": "Civil Defence has search and rescue teams (RES-0466), and the hospitals have ambulances. Any gaps will be addressed.",
+     "section_ref": "6",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      115
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "3.3",
+    "B",
+    "4",
+    "2",
+    "A"
+   ]
+  },
+  {
+   "id": "5.3",
+   "score": 1,
+   "judge_scores": [
+    0,
+    1
+   ],
+   "quote": "Civil Defence has search and rescue teams (RES-0466), and the hospitals have ambulances. Any gaps will be addressed.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "No shortfall is computed or mentioned with figures; the plan only says gaps will be addressed.",
+    "gemini": "Mentions gaps generally without computing specific numerical shortfalls by resource type or time window."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 0,
+     "quote": null,
+     "section_ref": null,
+     "status": "absent",
+     "repaired": false
+    },
+    "gemini": {
+     "score": 1,
+     "quote": "Civil Defence has search and rescue teams (RES-0466), and the hospitals have ambulances. Any gaps will be addressed.",
+     "section_ref": "6",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      115
+     ]
+    }
+   },
+   "mapped_sections": [
+    "6",
+    "3.1",
+    "7",
+    "1.3",
+    "4",
+    "A"
+   ]
+  },
+  {
+   "id": "5.4",
+   "score": 1,
+   "judge_scores": [
+    1,
+    1
+   ],
+   "quote": "Any gaps will be addressed.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Only says gaps will be addressed, with no owner, action or date.",
+    "gemini": "States that gaps 'will be addressed' without assigning an owner position, closing action, or target date."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "Any gaps will be addressed.",
+     "section_ref": "6",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      89,
+      115
+     ]
+    },
+    "gemini": {
+     "score": 1,
+     "quote": "Civil Defence has search and rescue teams (RES-0466), and the hospitals have ambulances. Any gaps will be addressed.",
+     "section_ref": "6",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      115
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "4",
+    "1.1",
+    "3.2",
+    "2",
+    "3.3"
+   ]
+  },
+  {
+   "id": "6.1",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "Entities coordinate through the Emergency Operations Centre.",
+   "auto_fail_not_applied": false,
+   "section_ref": "5",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Names a coordination forum (the EOC) but gives no attendees by position and no meeting rhythm.",
+    "gemini": "Names the Emergency Operations Centre as the coordination forum, but fails to detail attendee positions or meeting rhythm."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Entities coordinate through the Emergency Operations Centre.",
+     "section_ref": "5",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      59
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "Entities coordinate through the Emergency Operations Centre.",
+     "section_ref": "5",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      59
+     ]
+    }
+   },
+   "mapped_sections": [
+    "5",
+    "4",
+    "3.1",
+    "3.3",
+    "1.3",
+    "1.1"
+   ]
+  },
+  {
+   "id": "6.2",
+   "score": 2,
+   "judge_scores": [
+    1,
+    2
+   ],
+   "quote": "Communications use the emergency radio network and phones.",
+   "auto_fail_not_applied": false,
+   "section_ref": "7",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Channels are named but there is no plan for who reports what to whom or when, so it is a mention only (automatic fail).",
+    "gemini": "Lists communication channels (radio network and phones), but omits reporting lines, frequency, and report types."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "Communications use the emergency radio network and phones.",
+     "section_ref": "7",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      57
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "Communications use the emergency radio network and phones.",
+     "section_ref": "7",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      57
+     ]
+    }
+   },
+   "mapped_sections": [
+    "7",
+    "3.3",
+    "3.1",
+    "3.2",
+    "1.1",
+    "1.2"
+   ]
+  },
+  {
+   "id": "6.3",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "The public will be warned by SMS and radio and told to stay away from damaged buildings.",
+   "auto_fail_not_applied": false,
+   "section_ref": "7",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Channels and a message are given, but there is no approving position, no triggers and no media lines.",
+    "gemini": "Describes channels and message content, but does not state who approves or issues public warnings."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "The public will be warned by SMS and radio and told to stay away from damaged buildings.",
+     "section_ref": "7",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      59,
+      146
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "The public will be warned by SMS and radio and told to stay away from damaged buildings.",
+     "section_ref": "7",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      59,
+      146
+     ]
+    }
+   },
+   "mapped_sections": [
+    "7",
+    "3.1",
+    "3.3",
+    "4",
+    "3.2",
+    "2"
+   ]
+  },
+  {
+   "id": "6.4",
+   "score": 1,
+   "judge_scores": [
+    1,
+    1
+   ],
+   "quote": "Vulnerable people will be given help.",
+   "auto_fail_not_applied": false,
+   "section_ref": "7",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Vulnerable people are mentioned in general only. No groups, languages, means of reaching them or responsible position.",
+    "gemini": "Mentions vulnerable people in general terms without detailing specific groups, non-Arabic languages, or delivery mechanisms."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "Vulnerable people will be given help.",
+     "section_ref": "7",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      148,
+      184
+     ]
+    },
+    "gemini": {
+     "score": 1,
+     "quote": "Vulnerable people will be given help.",
+     "section_ref": "7",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      148,
+      184
+     ]
+    }
+   },
+   "mapped_sections": [
+    "7",
+    "1.1",
+    "4",
+    "3.1",
+    "A",
+    "2"
+   ]
+  },
+  {
+   "id": "6.5",
+   "score": 2,
+   "judge_scores": [
+    1,
+    2
+   ],
+   "quote": "The national emergency authority will be kept informed.",
+   "auto_fail_not_applied": false,
+   "section_ref": "5",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "The national authority is mentioned, but there is no liaison position, contact point or reporting rhythm.",
+    "gemini": "Mentions keeping the national emergency authority informed without specifying a liaison position, contact point, or reporting schedule."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "The national emergency authority will be kept informed.",
+     "section_ref": "5",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      61,
+      115
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "The national emergency authority will be kept informed.",
+     "section_ref": "5",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      61,
+      115
+     ]
+    }
+   },
+   "mapped_sections": [
+    "5",
+    "3.1",
+    "1.2",
+    "7",
+    "A",
+    "2"
+   ]
+  },
+  {
+   "id": "7.1",
+   "score": 2,
+   "judge_scores": [
+    1,
+    2
+   ],
+   "quote": "After an earthquake, Civil Defence carries out search and rescue in damaged buildings, ambulances take the injured to Al Sahil General Hospital and Al Sahil East Hospital, Police close damaged roads, and the Municipality inspects buildings.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Earthquake cannot be forecast; first actions after the alarm are only an activation level, with no actions, owners or lead times. Only general preparedness language.",
+    "gemini": "Lists initial post-report actions and entities, but lacks operational lead times or sequence timing triggers."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "Level 1 is declared when an earthquake is felt in the city.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      58
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "After an earthquake, Civil Defence carries out search and rescue in damaged buildings, ambulances take the injured to Al Sahil General Hospital and Al Sahil East Hospital, Police close damaged roads, and the Municipality inspects buildings.",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      60,
+      299
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "3.2",
+    "3.3",
+    "2",
+    "4",
+    "1.1"
+   ]
+  },
+  {
+   "id": "7.2",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "Essential services such as water, power and hospitals are restored as a priority. The Municipality clears debris",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Immediate response and recovery have actions, but no protracted phase is set out with owners and the actions are sparse.",
+    "gemini": "Covers initial response and basic recovery actions, but lacks actions for a protracted displacement or recovery phase."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Essential services such as water, power and hospitals are restored as a priority. The Municipality clears debris",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      112
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "Essential services such as water, power and hospitals are restored as a priority. The Municipality clears debris, and residents return when their buildings are declared safe.",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      173
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "3.3",
+    "3.2",
+    "4",
+    "2",
+    "1.2"
+   ]
+  },
+  {
+   "id": "7.3",
+   "score": 2,
+   "judge_scores": [
+    1,
+    2
+   ],
+   "quote": "The response ends when the situation returns to normal and the Emergency Management Office decides that emergency operations are no longer needed.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Decision points are implied; declaring levels has a decider but no criteria, and hand-offs do not name both parties.",
+    "gemini": "Identifies a decision point to terminate operations, but criteria are general and formal inter-entity hand-offs are absent."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "The Emergency Management Office declares the level, and partner entities will be informed.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      150,
+      239
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "The response ends when the situation returns to normal and the Emergency Management Office decides that emergency operations are no longer needed.",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      175,
+      320
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "3.2",
+    "4",
+    "1.1",
+    "3.3",
+    "2"
+   ]
+  },
+  {
+   "id": "7.4",
+   "score": 1,
+   "judge_scores": [
+    1,
+    1
+   ],
+   "quote": "After an earthquake, Civil Defence carries out search and rescue in damaged buildings, ambulances take the injured",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Actions are listed with no timings or order.",
+    "gemini": "Lists response actions in narrative format without precise relative timings (e.g. H+1, D+2)."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "After an earthquake, Civil Defence carries out search and rescue in damaged buildings, ambulances take the injured",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      60,
+      174
+     ]
+    },
+    "gemini": {
+     "score": 1,
+     "quote": "After an earthquake, Civil Defence carries out search and rescue in damaged buildings, ambulances take the injured to Al Sahil General Hospital",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      60,
+      203
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "3.2",
+    "3.3",
+    "4",
+    "A",
+    "1.3"
+   ]
+  },
+  {
+   "id": "8.1",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "Essential services such as water, power and hospitals are restored as a priority.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Continuity and recovery described in general terms; priority stated but no recovery time targets or owners for services.",
+    "gemini": "Describes service restoration and recovery in general terms without recovery time targets or position owners."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Essential services such as water, power and hospitals are restored as a priority.",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      80
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "Essential services such as water, power and hospitals are restored as a priority. The Municipality clears debris, and residents return when their buildings are declared safe.",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      173
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.3",
+    "3.1",
+    "1.1",
+    "2",
+    "C",
+    "6"
+   ]
+  },
+  {
+   "id": "8.2",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "The response ends when the situation returns to normal and the Emergency Management Office decides that emergency operations are no longer needed.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Stand-down criterion is vague and not measurable, though the deciding body is named; no demobilisation sequence. Code found no stand-down sentence, but the plan text does describe one.",
+    "gemini": "Describes demobilisation conditions, but criteria are qualitative ('returns to normal') and no specific decider position is named."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "The response ends when the situation returns to normal and the Emergency Management Office decides that emergency operations are no longer needed.",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      175,
+      320
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "The response ends when the situation returns to normal and the Emergency Management Office decides that emergency operations are no longer needed.",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      175,
+      320
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.3",
+    "4",
+    "3.1",
+    "1.2",
+    "8",
+    "2"
+   ]
+  },
+  {
+   "id": "8.3",
+   "score": 1,
+   "judge_scores": [
+    1,
+    1
+   ],
+   "quote": "Hospitals and utilities have their own emergency plans.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Only says facilities have their own plans; none identified by title or ID.",
+    "gemini": "Notes that facilities have their own plans without identifying any plan by title or ID."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "Hospitals and utilities have their own emergency plans.",
+     "section_ref": "8",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      160,
+      214
+     ]
+    },
+    "gemini": {
+     "score": 1,
+     "quote": "Hospitals and utilities have their own emergency plans.",
+     "section_ref": "8",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      160,
+      214
+     ]
+    }
+   },
+   "mapped_sections": [
+    "C",
+    "8",
+    "1.1",
+    "3.1",
+    "4",
+    "3.3"
+   ]
+  },
+  {
+   "id": "8.4",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "Al Sahil General Hospital; Al Sahil East Hospital.",
+   "auto_fail_not_applied": false,
+   "section_ref": "C",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Both relied-on facilities are named but no current score check or date is stated.",
+    "gemini": "Names relied-on hospital facilities, but does not provide or verify their current facility resilience scores."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Al Sahil General Hospital; Al Sahil East Hospital.",
+     "section_ref": "C",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      49
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "Al Sahil General Hospital; Al Sahil East Hospital.",
+     "section_ref": "C",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      49
+     ]
+    }
+   },
+   "mapped_sections": [
+    "C",
+    "3.1",
+    "4",
+    "1.1",
+    "3.3",
+    "8"
+   ]
+  },
+  {
+   "id": "9.1",
+   "score": 1,
+   "judge_scores": [
+    1,
+    1
+   ],
+   "quote": "Costs will be covered from the budgets of the entities.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Funding is mentioned only; no authorising position, limits or procurement route are stated.",
+    "gemini": "Mentions funding from entity budgets without defining emergency spending limits or authorising positions."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "Costs will be covered from the budgets of the entities.",
+     "section_ref": "6",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      233,
+      287
+     ]
+    },
+    "gemini": {
+     "score": 1,
+     "quote": "Costs will be covered from the budgets of the entities.",
+     "section_ref": "6",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      233,
+      287
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4",
+    "8",
+    "3.1",
+    "1.2",
+    "5",
+    "A"
+   ]
+  },
+  {
+   "id": "9.2",
+   "score": 2,
+   "judge_scores": [
+    1,
+    2
+   ],
+   "quote": "Heavy rescue support from neighbouring cities is provided under the regional civil defence cooperation arrangement.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Plan relies on mutual aid but only refers to a generic arrangement with no title or reference, so this is an automatic fail.",
+    "gemini": "Names a mutual-aid arrangement by title ('regional civil defence cooperation arrangement') without citing a formal agreement reference ID."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "Heavy rescue support from neighbouring cities is provided under the regional civil defence cooperation arrangement.",
+     "section_ref": "6",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      117,
+      231
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "Heavy rescue support from neighbouring cities is provided under the regional civil defence cooperation arrangement.",
+     "section_ref": "6",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      117,
+      231
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4",
+    "C",
+    "3.1",
+    "7",
+    "6",
+    "3.3"
+   ]
+  },
+  {
+   "id": "9.3",
+   "score": 1,
+   "judge_scores": [
+    1,
+    1
+   ],
+   "quote": "Records should be kept.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Record-keeping is mentioned only, with no records, keeper, system or retention period.",
+    "gemini": "Mentions that records should be kept without detailing system, responsible position, or retention period."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "Records should be kept.",
+     "section_ref": "6",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      289,
+      311
+     ]
+    },
+    "gemini": {
+     "score": 1,
+     "quote": "Costs will be covered from the budgets of the entities. Records should be kept.",
+     "section_ref": "6",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      233,
+      311
+     ]
+    }
+   },
+   "mapped_sections": [
+    "6",
+    "3.3",
+    "1.2",
+    "3.1",
+    "4",
+    "3.2"
+   ]
+  },
+  {
+   "id": "10.1",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "Owner: Head of Emergency Planning, Madinat Al Sahil Emergency Management Office.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "An owner position is named, but the plan gives no responsibilities for keeping it current.",
+    "gemini": "Names an owner position, but does not outline specific responsibilities for keeping the plan current."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Owner: Head of Emergency Planning, Madinat Al Sahil Emergency Management Office.",
+     "section_ref": "8",
+     "status": "verified",
+     "repaired": true,
+     "span": [
+      0,
+      79
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "Owner: Head of Emergency Planning, Madinat Al Sahil Emergency Management Office.",
+     "section_ref": "8",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      79
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8",
+    "1.1",
+    "3.1",
+    "1.2",
+    "4",
+    "3.3"
+   ]
+  },
+  {
+   "id": "10.2",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "This plan expires on 31 December 2026.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "An expiry date is set, but no review triggers are stated.",
+    "gemini": "Sets an explicit expiry date (31 December 2026), but specifies no interim review triggers."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "This plan expires on 31 December 2026.",
+     "section_ref": "8",
+     "status": "verified",
+     "repaired": true,
+     "span": [
+      94,
+      131
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "This plan expires on 31 December 2026.",
+     "section_ref": "8",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      94,
+      131
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "3.3",
+    "A",
+    "3.2",
+    "4",
+    "1.3"
+   ]
+  },
+  {
+   "id": "10.3",
+   "score": 1,
+   "judge_scores": [
+    1,
+    1
+   ],
+   "quote": "Version 1.0. This plan expires on 31 December 2026.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Only a version number is given. There is no distribution list and no change history.",
+    "gemini": "Includes a version number ('Version 1.0') but lacks a distribution list."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "Version 1.0. This plan expires on 31 December 2026.",
+     "section_ref": "8",
+     "status": "verified",
+     "repaired": true,
+     "span": [
+      81,
+      131
+     ]
+    },
+    "gemini": {
+     "score": 1,
+     "quote": "Owner: Head of Emergency Planning, Madinat Al Sahil Emergency Management Office. Version 1.0.",
+     "section_ref": "8",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      92
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8",
+    "3.1",
+    "3.3",
+    "4",
+    "2",
+    "A"
+   ]
+  },
+  {
+   "id": "10.4",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "This plan expires on 31 December 2026.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Code verified that both language versions exist and every number matches. The plan does not state which version is authoritative and records no signed consistency check.",
+    "gemini": "Both language versions exist and match in figures, but the authoritative language version is not stated."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "This plan expires on 31 December 2026.",
+     "section_ref": "8",
+     "status": "verified",
+     "repaired": true,
+     "span": [
+      94,
+      131
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "Owner: Head of Emergency Planning, Madinat Al Sahil Emergency Management Office. Version 1.0.",
+     "section_ref": "8",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      92
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "3.3",
+    "1.1",
+    "1.3",
+    "8",
+    "2"
+   ]
+  },
+  {
+   "id": "10.5",
+   "score": 1,
+   "judge_scores": [
+    1,
+    1
+   ],
+   "quote": "Training will be provided.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Training is only mentioned, with no schedule, dates or participants.",
+    "gemini": "States generically that training will be provided, without an exercise schedule, frequency, or participating roles."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "Training will be provided.",
+     "section_ref": "8",
+     "status": "verified",
+     "repaired": true,
+     "span": [
+      133,
+      158
+     ]
+    },
+    "gemini": {
+     "score": 1,
+     "quote": "This plan expires on 31 December 2026. Training will be provided.",
+     "section_ref": "8",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      94,
+      158
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "8",
+    "3.3",
+    "4",
+    "2",
+    "6"
+   ]
+  }
+ ],
+ "domain_scores": {
+  "1": 40.0,
+  "2": 37.5,
+  "3": 40.0,
+  "4": 35.0,
+  "5": 31.25,
+  "6": 45.0,
+  "7": 43.75,
+  "8": 43.75,
+  "9": 33.33,
+  "10": 40.0
+ },
+ "total": 38.84,
+ "automatic_fails": [],
+ "facility_flags": [],
+ "verdict_proposed": "Refused",
+ "conditions": [],
+ "untested_assumptions": [
+  "It is assumed that buildings in the older districts may be damaged and that roads may be blocked by debris",
+  "Receives earthquake casualties"
+ ],
+ "review": {
+  "reviewer": null,
+  "verdict_final": null,
+  "overrides": []
+ },
+ "computed_at": "2026-11-13T23:18:38+04:00",
+ "plan_language_judged": "en",
+ "languages_supplied": [
+  "ar",
+  "en"
+ ],
+ "drafted_by_model": null,
+ "weight_scored_4_pct": 0.0,
+ "domain_contributions": {
+  "1": 3.2,
+  "2": 3.75,
+  "3": 4.8,
+  "4": 4.9,
+  "5": 4.38,
+  "6": 5.4,
+  "7": 5.25,
+  "8": 3.5,
+  "9": 1.67,
+  "10": 2.0
+ },
+ "plan_flags": [
+  "domain 1 score 40.0 is within 3 points of 40",
+  "domain 2 score 37.5 is within 3 points of 40",
+  "domain 3 score 40.0 is within 3 points of 40",
+  "domain 10 score 40.0 is within 3 points of 40"
+ ],
+ "panel_notes": [],
+ "context": {
+  "registered_hazard": "seismic",
+  "hazard_forecastable": false,
+  "relies_on_outside_help": true
+ },
+ "relied_on_facilities": [
+  {
+   "asset_id": "AST-0006",
+   "name_en": "Al Sahil General Hospital",
+   "name_ar": "مستشفى الساحل العام",
+   "known": true,
+   "score": 51,
+   "band": "Elevated",
+   "confidence": "C",
+   "computed_at": "2026-09-10T08:00:00+04:00",
+   "reliance": "high",
+   "named_in_plan": true
+  },
+  {
+   "asset_id": "AST-0007",
+   "name_en": "Al Sahil East Hospital",
+   "name_ar": "مستشفى الساحل الشرقي",
+   "known": true,
+   "score": 43,
+   "band": "Elevated",
+   "confidence": "C",
+   "computed_at": "2026-09-10T08:00:00+04:00",
+   "reliance": "high",
+   "named_in_plan": true
+  }
+ ],
+ "facility_flag_details": [],
+ "facility_notes": [],
+ "resource_flags": [],
+ "code_checks": [
+  {
+   "criterion": "3.3",
+   "check": "declarers",
+   "message": "Only organisations are named as declaring; no position",
+   "score": null,
+   "max_score": 1,
+   "min_score": null,
+   "auto_fail": false,
+   "section_ref": "3.1",
+   "quote": "The Emergency Management Office declares the level, and partner entities will be informed."
+  },
+  {
+   "criterion": "10.2",
+   "check": "expiry",
+   "message": "Expiry date set, but code found no review triggers",
+   "score": null,
+   "max_score": 2,
+   "min_score": null,
+   "auto_fail": false,
+   "section_ref": null,
+   "quote": null
+  },
+  {
+   "criterion": "4.3",
+   "check": "positions",
+   "message": "Roles are assigned to organisations only: the plan names almost no positions",
+   "score": null,
+   "max_score": 1,
+   "min_score": null,
+   "auto_fail": false,
+   "section_ref": null,
+   "quote": null
+  },
+  {
+   "criterion": "4.4",
+   "check": "positions",
+   "message": "No positions, so no deputies for key positions can be named",
+   "score": null,
+   "max_score": 1,
+   "min_score": null,
+   "auto_fail": false,
+   "section_ref": null,
+   "quote": null
+  },
+  {
+   "criterion": "10.4",
+   "check": "bilingual",
+   "message": "Both language versions exist and every number matches, section by section",
+   "score": null,
+   "max_score": null,
+   "min_score": 2,
+   "auto_fail": false,
+   "section_ref": null,
+   "quote": null
+  }
+ ],
+ "trace": {
+  "prompt_version": "pda-judge-v1.3",
+  "config": "default.toml",
+  "plan_files": {
+   "en": "/Users/sulaimanabuqamar/Documents/Competitions & Clubs/ADCMC AI Challenge/plan-desk/data/starter_pack/gold/plans/PLN-SEI-017.en.json",
+   "ar": "/Users/sulaimanabuqamar/Documents/Competitions & Clubs/ADCMC AI Challenge/plan-desk/data/starter_pack/gold/plans/PLN-SEI-017.ar.json"
+  },
+  "calls": [
+   {
+    "judge": "claude",
+    "purpose": "score 2.1,2.2,2.3,2.4",
+    "cache_key": "7ed446f92b34973796b9075098e4a12e12a7123cc6126c558bea5cb49608f61a",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:17:07+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 3.1,3.2,3.3,3.4,3.5",
+    "cache_key": "645b675291f1805bb0264a528c22e02e6b8631b487cc4541b6493854be309ae8",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:17:04+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 1.1,1.2,1.3,1.4,1.5",
+    "cache_key": "15ee11ae61886d49edab93e08bb3b5e07822327c086dad506abe29c6b4e8a8aa",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:17:04+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 4.1,4.2,4.3,4.4,4.5",
+    "cache_key": "da7680b57d70ad03d3def429a33e5595143e8d69cea23460dac6300a118e9487",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:17:07+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 5.1,5.2,5.3,5.4",
+    "cache_key": "905240fb8ae73c5a43cccf98f0e2481fe0def1769feab1deed6200b7f3b9b93e",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:17:03+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 6.1,6.2,6.3,6.4,6.5",
+    "cache_key": "84a3772ee70d5c447e43046374dc1e1964021f8b9337ca3ec1b310c8d136f4d8",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:17:07+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 9.1,9.2,9.3",
+    "cache_key": "d45e6d45200e85a4922f624d5b0fa325a6cab6d8b9682996b8bee57c9f8e8478",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:17:10+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 8.1,8.2,8.3,8.4",
+    "cache_key": "3a1727cafad55fd73415c08e005e6851119e4fda09ae94dd58245b7e256062b4",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:17:07+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 10.1,10.2,10.3,10.4,10.5",
+    "cache_key": "39bc052b03268396009b505847da9feeb092b324b3d9f9c38dad338d9bab41c8",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:17:14+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 7.1,7.2,7.3,7.4",
+    "cache_key": "f1d752bdff6b9fc3d776ffef1cbd79052aacc90eda106c1ee31018de1a067824",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:17:09+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "repair 10.1,10.2,10.3,10.4,10.5",
+    "cache_key": "3a2d868f0e111091243d6f383285ab6f3ae6db3c81b139dc19c1f13ed272dece",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:17:21+0400"
+   },
+   {
+    "judge": "gemini",
+    "purpose": "score 1.1,1.2,1.3,1.4,1.5,2.1,2.2,2.3,2.4,3.1,3.2,3.3,3.4,3.5,4.1,4.2,4.3,4.4,4.5,5.1,5.2,5.3,5.4,6.1,6.2,6.3,6.4,6.5,7.1,7.2,7.3,7.4,8.1,8.2,8.3,8.4,9.1,9.2,9.3,10.1,10.2,10.3,10.4,10.5",
+    "cache_key": "b1af31fed2ad4ba83fd25a7fd9332ed75c8d9ea3bc6aed72e1cbef4b01f8f552",
+    "cached": true,
+    "model": "gemini-3.5-flash",
+    "created_at": "2026-11-13T23:18:38+0400"
+   }
+  ],
+  "log": [
+   "context: hazard_forecastable inferred = False",
+   "context: relies_on_outside_help inferred = True (mutual aid/suppliers found: True)",
+   "layout: annex D (Distribution list) missing",
+   "score 10.1,10.2,10.3,10.4,10.5: could not parse JSON (Extra data: line 7 column 2 (char 1136)); output started: '{\"scores\": [\\n{\"criterion_id\": \"10.1\", \"score\": 2, \"quote\": \"Owner: Head of Emergency Planning, Madinat Al Sahil Emergenc'"
+  ]
+ }
+}

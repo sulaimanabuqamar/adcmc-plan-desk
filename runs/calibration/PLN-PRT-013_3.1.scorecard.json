@@ -1,0 +1,2483 @@
+{
+ "plan_id": "PLN-PRT-013",
+ "plan_version": "3.1",
+ "rubric_version": "1.0",
+ "run_id": "RA-PLN-PRT-013-f3fc607f5b",
+ "judges": [
+  {
+   "model": "claude-sonnet-5-5",
+   "family": "A",
+   "local": false,
+   "name": "claude"
+  },
+  {
+   "model": "qwen2.5:7b-instruct",
+   "family": "C",
+   "local": true,
+   "name": "local-qwen"
+  }
+ ],
+ "criteria": [
+  {
+   "id": "1.1",
+   "score": 4,
+   "judge_scores": [
+    4,
+    3
+   ],
+   "quote": "The Port legal counsel reviewed both on 20 January 2026.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Instruments cited by number and year, articles and holders named, dated legal review recorded.",
+    "local-qwen": "Names the instruments, the articles or powers used, and the entity that holds each."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "The Port legal counsel reviewed both on 20 January 2026.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      263,
+      318
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "This plan is issued under Port Regulation No. 1 of 2016, Article 23 (power to close the port and direct vessels), held by the Harbour Master, and Madinat Al Sahil Emergency Management Regulation No. 4 of 2022, Article 12, held by the Emergency Management Office. The Port legal counsel reviewed both on 20 January 2026.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      318
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.3",
+    "4.1",
+    "1.1",
+    "8.1",
+    "1.4",
+    "1.2"
+   ]
+  },
+  {
+   "id": "1.2",
+   "score": 4,
+   "judge_scores": [
+    4,
+    3
+   ],
+   "quote": "the national port safety standard, 2022 edition, for the Port and every berth operator, whose compliance was audited on 9 December 2025",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Standards, editions and bound entities named; dated audit evidences compliance.",
+    "local-qwen": "Names each binding standard, its edition, and the entities it binds."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "the national port safety standard, 2022 edition, for the Port and every berth operator, whose compliance was audited on 9 December 2025",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      419,
+      554
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Binding standards: the national emergency management standard, 2024 edition, for all entities; and the national port safety standard, 2022 edition, for the Port and every berth operator, whose compliance was audited on 9 December 2025.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      320,
+      554
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.3",
+    "1.1",
+    "4.2",
+    "5.2",
+    "4.1",
+    "8.3"
+   ]
+  },
+  {
+   "id": "1.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "at Level 2 the Port Chief Executive delegates the Article 23 power to close the channel to the Duty Harbour Master.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Power, recipient and level given, but no signed delegation instrument number.",
+    "local-qwen": "Lists each delegated power, the position that receives it and the activation level at which it applies."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "at Level 2 the Port Chief Executive delegates the Article 23 power to close the channel to the Duty Harbour Master.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      568,
+      682
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Delegation: at Level 2 the Port Chief Executive delegates the Article 23 power to close the channel to the Duty Harbour Master.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      556,
+      682
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.3",
+    "7.2",
+    "1.1",
+    "3.1",
+    "5.2",
+    "3.2"
+   ]
+  },
+  {
+   "id": "1.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "about 2,400 port workers and the crews of up to 20 vessels, as recorded in the port access register for 2025",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "All four elements; population is quantified and sourced to a register, but the area (4 km channel, 9 berths) is not sourced to a dated map, so not a full 4.",
+    "local-qwen": "States all four elements, with the area and population quantified."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "about 2,400 port workers and the crews of up to 20 vessels, as recorded in the port access register for 2025",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      152,
+      260
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Hazard: shamal winds, high seas and reduced visibility from blowing sand. Area: the port basin, the 4 km approach channel and the 9 berths. Population: about 2,400 port workers and the crews of up to 20 vessels, as recorded in the port access register for 2025. Time frame: from the first storm forecast until normal operations resume, for up to 5 days.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      352
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.2",
+    "1.1",
+    "1.4",
+    "8.3",
+    "5.1",
+    "4.1"
+   ]
+  },
+  {
+   "id": "1.5",
+   "score": 4,
+   "judge_scores": [
+    4,
+    3
+   ],
+   "quote": "(a) A storm is forecast at least 48 hours ahead; tested in the shamal of March 2025.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.4",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Testable figures for each assumption, each marked tested (with exercise or event) or untested.",
+    "local-qwen": "Each key assumption is stated with a figure or condition that can be tested."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "(a) A storm is forecast at least 48 hours ahead; tested in the shamal of March 2025.",
+     "section_ref": "1.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      1,
+      83
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "(a) A storm is forecast at least 48 hours ahead; tested in the shamal of March 2025. (b) All vessels can leave or secure within 12 hours; tested in exercise SAFE BERTH 2025. (c) The city holds 7 days of food stock; untested. (d) The Coastal Fuel Terminal holds 6 days of fuel; untested.",
+     "section_ref": "1.4",
+     "status": "verified",
+     "repaired": true,
+     "span": [
+      1,
+      285
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.4",
+    "8.3",
+    "1.1",
+    "7.1",
+    "3.1",
+    "4.1"
+   ]
+  },
+  {
+   "id": "2.1",
+   "score": 4,
+   "judge_scores": [
+    4,
+    4
+   ],
+   "quote": "It answers risk register entry RSK-PRT-013",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "The plan cites the register entry by ID and restates the registered shamal storm scenario with its 35-knot, 24-hour and import-stoppage conditions.",
+    "local-qwen": "cites the risk register entry by ID"
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "It answers risk register entry RSK-PRT-013",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      114,
+      156
+     ]
+    },
+    "local-qwen": {
+     "score": 4,
+     "quote": "It answers risk register entry RSK-PRT-013",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      114,
+      156
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.1",
+    "1.2",
+    "1.3",
+    "5.1",
+    "8.1",
+    "8.3"
+   ]
+  },
+  {
+   "id": "2.2",
+   "score": 4,
+   "judge_scores": [
+    4,
+    4
+   ],
+   "quote": "The timings come from the shamal of 18 to 21 March 2025, when the port closed for 61 hours.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Four phases are given with durations and time or decision-based transitions, and the timings are tied to a cited past event.",
+    "local-qwen": "describes phases with expected durations and transition points, citing a past event"
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "The timings come from the shamal of 18 to 21 March 2025, when the port closed for 61 hours.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      510,
+      600
+     ]
+    },
+    "local-qwen": {
+     "score": 4,
+     "quote": "Phases: forecast (from 72 hours ahead); storm closure (24 to 72 hours); protracted closure (beyond 72 hours); reopening (12 to 24 hours of channel survey). The timings come from the shamal of 18 to 21 March 2025, when the port closed for 61 hours.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      354,
+      600
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.2",
+    "1.4",
+    "8.3",
+    "5.1",
+    "3.4",
+    "1.1"
+   ]
+  },
+  {
+   "id": "2.3",
+   "score": 4,
+   "judge_scores": [
+    4,
+    3
+   ],
+   "quote": "rated Medium-High in the port risk assessment of 2 February 2026",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "The rating and a 72-hour tolerable limit are stated and cite a dated assessment, and the 72-hour limit shapes the phase structure and stock assumptions.",
+    "local-qwen": "states the tolerable disruption and links it to the risk assessment"
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "rated Medium-High in the port risk assessment of 2 February 2026",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      306,
+      370
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "The tolerable impact, set in that assessment, is no more than 72 hours without food and fuel discharge.",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      372,
+      474
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.1",
+    "5.2",
+    "1.2",
+    "7.2",
+    "1.3",
+    "7.3"
+   ]
+  },
+  {
+   "id": "2.4",
+   "score": 4,
+   "judge_scores": [
+    4,
+    3
+   ],
+   "quote": "Knock-on hazards, from the port dependency review of 2025: fuel shortage at the Coastal Fuel Terminal (AST-0010), handled by the Terminal Manager through stock rationing",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Two knock-on hazards each have an action and a named owner, and they come from a cited dependency review.",
+    "local-qwen": "describes actions and owners for each named knock-on hazard, citing a past event review"
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "Knock-on hazards, from the port dependency review of 2025: fuel shortage at the Coastal Fuel Terminal (AST-0010), handled by the Terminal Manager through stock rationing",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      602,
+      771
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "knock-on hazards, from the port dependency review of 2025: fuel shortage at the Coastal Fuel Terminal (AST-0010), handled by the Terminal Manager through stock rationing; and food shortages in shops, handled by the Emergency Operations Centre Logistics Cell Lead through released stock.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      602,
+      887
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.2",
+    "8.1",
+    "1.1",
+    "8.3",
+    "3.3",
+    "5.1"
+   ]
+  },
+  {
+   "id": "3.1",
+   "score": 4,
+   "judge_scores": [
+    4,
+    3
+   ],
+   "quote": "The levels follow the city common activation scale in Emergency Management Office guidance EMO-G-01.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Each level defined with what it activates, and alignment to the city common scale is referenced (EMO-G-01).",
+    "local-qwen": "Defined with what each level activates and aligned with the city's common activation scale."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "The levels follow the city common activation scale in Emergency Management Office guidance EMO-G-01.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      99
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Level 1 (Storm Watch) is declared by the Duty Harbour Master when winds of 30 knots or more are forecast within 72 hours. Level 2 (Port Closure) is declared by the Harbour Master when winds of 35 knots or more are forecast within 24 hours or waves in the channel exceed 2.5 m. Level 3 (Extended Closure) is declared by the Port Chief Executive when closure is expected to exceed 72 hours. These thresholds were confirmed in the shamal of March 2025.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      101,
+      549
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "7.2",
+    "3.5",
+    "8.3",
+    "4.1",
+    "5.2"
+   ]
+  },
+  {
+   "id": "3.2",
+   "score": 4,
+   "judge_scores": [
+    4,
+    3
+   ],
+   "quote": "These thresholds were confirmed in the shamal of March 2025.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Every level has a quantified trigger, and the thresholds are validated by a cited past event (March 2025 shamal).",
+    "local-qwen": "Every level has a trigger, quantified wherever the condition is measurable."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "These thresholds were confirmed in the shamal of March 2025.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      490,
+      549
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "The Duty Harbour Master sends each declaration within 30 minutes by the port vessel traffic system to vessels and by the city crisis information system to the Emergency Management Office, the Coastal Fuel Terminal and the berth operators.",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      237
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "3.2",
+    "1.1",
+    "8.3",
+    "3.6",
+    "8.1"
+   ]
+  },
+  {
+   "id": "3.3",
+   "score": 4,
+   "judge_scores": [
+    4,
+    3
+   ],
+   "quote": "Harbour Master (deputy: Deputy Harbour Master); Duty Harbour Master (deputy: Assistant Duty Harbour Master);",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Declarers are named for all three levels, deputies are named for each, and the positions are in the organisation chart revision 12.",
+    "local-qwen": "A declaring position is named for every level."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "Harbour Master (deputy: Deputy Harbour Master); Duty Harbour Master (deputy: Assistant Duty Harbour Master);",
+     "section_ref": "4.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      98,
+      204
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "The Harbour Master exercises the lead at all levels.",
+     "section_ref": "4.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      94,
+      145
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "8.3",
+    "4.3",
+    "3.2",
+    "1.1",
+    "7.1"
+   ]
+  },
+  {
+   "id": "3.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Duty Harbour Master sends each declaration within 30 minutes by the port vessel traffic system to vessels",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Channel, recipients and time limit are stated for every declaration, but no exercise test result is cited for this notification (only a generic quarterly test).",
+    "local-qwen": "For each level, states the channel, the recipients and the time limit for notification."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The Duty Harbour Master sends each declaration within 30 minutes by the port vessel traffic system to vessels",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      109
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "The Duty Harbour Master sends each declaration within 30 minutes by the port vessel traffic system to vessels and by the city crisis information system to the Emergency Management Office, the Coastal Fuel Terminal and the berth operators.",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      237
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.2",
+    "8.3",
+    "7.1",
+    "3.1",
+    "1.4",
+    "1.2"
+   ]
+  },
+  {
+   "id": "3.5",
+   "score": 4,
+   "judge_scores": [
+    4,
+    3
+   ],
+   "quote": "when closure is expected to exceed 96 hours, a threshold agreed in writing with the national emergency authority in agreement NA-PRT-2025-01",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Measurable threshold, escalating position (Port Chief Executive) and national duty desk are named, and the written agreement is referenced.",
+    "local-qwen": "A measurable threshold, the position that escalates and the national contact point are stated."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "when closure is expected to exceed 96 hours, a threshold agreed in writing with the national emergency authority in agreement NA-PRT-2025-01",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      337,
+      477
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "The Port Chief Executive notifies the national emergency authority duty desk when closure is expected to exceed 96 hours, a threshold agreed in writing with the national emergency authority in agreement NA-PRT-2025-01.",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      260,
+      477
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.2",
+    "5.2",
+    "1.1",
+    "3.1",
+    "1.3",
+    "4.2"
+   ]
+  },
+  {
+   "id": "4.1",
+   "score": 4,
+   "judge_scores": [
+    4,
+    4
+   ],
+   "quote": "Al Sahil Port is the lead entity, as designated by Port Regulation No. 1 of 2016, Article 23. The Harbour Master exercises the lead at all levels.",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Lead entity named, with its lead role, the position that exercises it, and a legal instrument cited.",
+    "local-qwen": "sourced to a legal instrument"
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "Al Sahil Port is the lead entity, as designated by Port Regulation No. 1 of 2016, Article 23. The Harbour Master exercises the lead at all levels.",
+     "section_ref": "4.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      145
+     ]
+    },
+    "local-qwen": {
+     "score": 4,
+     "quote": "Al Sahil Port is the lead entity, as designated by Port Regulation No. 1 of 2016, Article 23.",
+     "section_ref": "4.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      92
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4.1",
+    "4.3",
+    "8.3",
+    "1.1",
+    "4.2",
+    "7.1"
+   ]
+  },
+  {
+   "id": "4.2",
+   "score": 4,
+   "judge_scores": [
+    4,
+    3
+   ],
+   "quote": "Each entity confirmed its tasks in writing in the port emergency memorandum of 1 December 2025.",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Every support entity has specific tasks with timings or levels, and written confirmation is referenced.",
+    "local-qwen": "specific tasks for each entity"
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "Each entity confirmed its tasks in writing in the port emergency memorandum of 1 December 2025.",
+     "section_ref": "4.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      252,
+      346
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Coastal Fuel Terminal: tops up tanks at T-48 hours and rations fuel at Level 3. Emergency Management Office: releases food reserve at Level 3. Civil Defence: rescue standby at the quay at Level 2. Al Sahil Police: road access control at the port gate.",
+     "section_ref": "4.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      250
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4.2",
+    "7.3",
+    "4.1",
+    "8.3",
+    "3.1",
+    "3.2"
+   ]
+  },
+  {
+   "id": "4.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Every role is assigned to a position in the Port organisation chart, revision 12 of January 2026: Harbour Master (deputy: Deputy Harbour Master);",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Positions are traceable to an org chart, but Civil Defence, Police and EMO tasks in 4.2 are assigned to organisations, not positions, so 4 is not fully met.",
+    "local-qwen": "every role assigned to a position"
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Every role is assigned to a position in the Port organisation chart, revision 12 of January 2026: Harbour Master (deputy: Deputy Harbour Master);",
+     "section_ref": "4.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      143
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Every role is assigned to a position in the Port organisation chart, revision 12 of January 2026:",
+     "section_ref": "4.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      96
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4.3",
+    "8.3",
+    "7.1",
+    "5.1",
+    "7.2",
+    "3.4"
+   ]
+  },
+  {
+   "id": "4.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Port Safety Officer (deputy: Safety Inspector); Port Chief Executive (deputy: Chief Operating Officer);",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "A deputy position is named for every listed key position, but no second alternate or on-call roster is referenced.",
+    "local-qwen": "specific roles and resources committed"
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Port Safety Officer (deputy: Safety Inspector); Port Chief Executive (deputy: Chief Operating Officer);",
+     "section_ref": "4.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      301,
+      402
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "The Harbour Master commits tugs, pilots and port crews; the Emergency Operations Centre Logistics Cell Lead commits the food reserve; the Terminal Manager commits terminal stock.",
+     "section_ref": "4.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      177
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4.3",
+    "8.3",
+    "7.1",
+    "8.1",
+    "7.2",
+    "8.2"
+   ]
+  },
+  {
+   "id": "4.5",
+   "score": 3,
+   "judge_scores": [
+    3,
+    2
+   ],
+   "quote": "The Harbour Master commits tugs, pilots and port crews; the Emergency Operations Centre Logistics Cell Lead commits the food reserve; the Terminal Manager commits terminal stock.",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.4",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Each resource type is tied to a committing position, but no limits are stated and no signed delegation is cited.",
+    "local-qwen": "deputies named for some key positions"
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The Harbour Master commits tugs, pilots and port crews; the Emergency Operations Centre Logistics Cell Lead commits the food reserve; the Terminal Manager commits terminal stock.",
+     "section_ref": "4.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      177
+     ]
+    },
+    "local-qwen": {
+     "score": 2,
+     "quote": "Port Safety Officer (deputy: Safety Inspector); Port Chief Executive (deputy: Chief Operating Officer);",
+     "section_ref": "4.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      301,
+      402
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4.4",
+    "1.1",
+    "8.1",
+    "5.2",
+    "3.2",
+    "8.2"
+   ]
+  },
+  {
+   "id": "5.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Tugs: need 4, available 4 (RES-0492).",
+   "auto_fail_not_applied": false,
+   "section_ref": "B",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "The tugs, food reserve and survey vessel claims cite inventory IDs that exist. The Coastal Fuel Terminal's 6 days of fuel in 1.4 has no inventory link, so not every claim is covered.",
+    "local-qwen": "Links most resources to inventory records."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Tugs: need 4, available 4 (RES-0492).",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      35
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Food reserve release is covered by the Emergency Management Office reserve protocol ERP-2024-03. Channel survey vessels are provided by Gulf Survey Services under agreement SUP-PRT-2025-02.",
+     "section_ref": "6.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      188
+     ]
+    }
+   },
+   "mapped_sections": [
+    "C",
+    "5.2",
+    "6.3",
+    "B",
+    "1.4",
+    "1.1"
+   ]
+  },
+  {
+   "id": "5.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Channel survey vessels: need 2, available 1 (RES-0491), shortfall of 1 for reopening",
+   "auto_fail_not_applied": false,
+   "section_ref": "B",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Need, available and missing are stated for tugs and survey vessels and match the inventory. The food reserve has no stated need, and resource availability is not dated as verified, so 4 is not reached.",
+    "local-qwen": "Honest declaration of ideal, available and missing resources."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Channel survey vessels: need 2, available 1 (RES-0491), shortfall of 1 for reopening",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      94,
+      178
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Food reserve release is covered by the Emergency Management Office reserve protocol ERP-2024-03. Channel survey vessels are provided by Gulf Survey Services under agreement SUP-PRT-2025-02.",
+     "section_ref": "6.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      188
+     ]
+    }
+   },
+   "mapped_sections": [
+    "B",
+    "6.2",
+    "7.2",
+    "5.1",
+    "3.1",
+    "8.3"
+   ]
+  },
+  {
+   "id": "5.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    2
+   ],
+   "quote": "shortfall of 1 for reopening",
+   "auto_fail_not_applied": false,
+   "section_ref": "B",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "The shortfall is given by resource type (survey vessel) and time window (reopening). No separate place breakdown is given.",
+    "local-qwen": "Computes the shortfall by resource type and time window."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "shortfall of 1 for reopening",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      150,
+      178
+     ]
+    },
+    "local-qwen": {
+     "score": 2,
+     "quote": "shortfall of 1 for reopening; the Harbour Master will charter 1 more under SUP-PRT-2025-02 by 31 January 2027.",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      150,
+      259
+     ]
+    }
+   },
+   "mapped_sections": [
+    "B",
+    "1.2",
+    "5.1",
+    "8.3",
+    "6.1",
+    "3.2"
+   ]
+  },
+  {
+   "id": "5.4",
+   "score": 3,
+   "judge_scores": [
+    4,
+    2
+   ],
+   "quote": "the Harbour Master will charter 1 more under SUP-PRT-2025-02 by 31 January 2027.",
+   "auto_fail_not_applied": false,
+   "section_ref": "B",
+   "flags": [
+    "judges disagree by 2 points"
+   ],
+   "source": "panel",
+   "reasons": {
+    "claude": "The shortfall has a named owner, a closing action and a date, and the action is backed by a referenced agreement.",
+    "local-qwen": "Each shortfall has an owner position and a closing action."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "the Harbour Master will charter 1 more under SUP-PRT-2025-02 by 31 January 2027.",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      180,
+      259
+     ]
+    },
+    "local-qwen": {
+     "score": 2,
+     "quote": "the Harbour Master will charter 1 more under SUP-PRT-2025-02 by 31 January 2027.",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      180,
+      259
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "1.1",
+    "7.1",
+    "8.3",
+    "5.2",
+    "1.3"
+   ]
+  },
+  {
+   "id": "6.1",
+   "score": 4,
+   "judge_scores": [
+    4,
+    3
+   ],
+   "quote": "Its terms of reference are in Port procedure PP-OPS-14.",
+   "auto_fail_not_applied": false,
+   "section_ref": "5.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Names forum, attendees by position, 6-hourly rhythm, and references terms of reference (PP-OPS-14).",
+    "local-qwen": "Names each coordination point, who attends (by position) and the meeting rhythm"
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "Its terms of reference are in Port procedure PP-OPS-14.",
+     "section_ref": "5.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      247,
+      301
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "The Port Operations Centre, chaired by the Harbour Master, meets every 6 hours from Level 2 with the Berth Operations Manager, the Pilotage Manager, the Port Safety Officer, the Terminal Manager and a liaison from the Emergency Operations Centre.",
+     "section_ref": "5.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      245
+     ]
+    }
+   },
+   "mapped_sections": [
+    "5.1",
+    "7.1",
+    "8.1",
+    "8.3",
+    "7.2",
+    "3.4"
+   ]
+  },
+  {
+   "id": "6.2",
+   "score": 4,
+   "judge_scores": [
+    4,
+    3
+   ],
+   "quote": "Backup is satellite phone, tested in exercise SAFE BERTH 2025.",
+   "auto_fail_not_applied": false,
+   "section_ref": "7.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Reporting lines, frequencies, primary and backup channels stated, and backup tested in a cited exercise.",
+    "local-qwen": "Reporting lines, report types, frequencies and primary and backup channels are stated"
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "Backup is satellite phone, tested in exercise SAFE BERTH 2025.",
+     "section_ref": "7.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      189,
+      250
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Vessels report position every hour by VHF radio; the Port Operations Centre sends a situation report to the Emergency Operations Centre every 6 hours through the crisis information system. Backup is satellite phone, tested in exercise SAFE BERTH 2025.",
+     "section_ref": "7.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      250
+     ]
+    }
+   },
+   "mapped_sections": [
+    "7.1",
+    "5.2",
+    "7.2",
+    "8.3",
+    "1.1",
+    "7.3"
+   ]
+  },
+  {
+   "id": "6.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    null
+   ],
+   "quote": "The Port Communications Manager drafts notices and the Harbour Master approves them.",
+   "auto_fail_not_applied": false,
+   "section_ref": "7.2",
+   "flags": [
+    "fabricated quote from local-qwen discarded",
+    "only 1 of 2 judges gave a verified answer"
+   ],
+   "source": "panel",
+   "reasons": {
+    "claude": "Triggers by level, channels, approver and pre-scripted lines are given, but no evidence that messages were pre-approved or tested with the public.",
+    "local-qwen": "Describes warning channels, approving position, and pre-scripted media lines."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The Port Communications Manager drafts notices and the Harbour Master approves them.",
+     "section_ref": "7.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      83
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Notices to mariners are issued at each level by VHF and the port website; public statements on supplies are issued by the Emergency Operations Centre. Pre-scripted lines: Level 2, 'The port is closed to all vessel movements until further notice'; Level 3, 'Food and fuel stocks are sufficient; please buy only what you need'.",
+     "section_ref": "7.2",
+     "status": "fabricated",
+     "repaired": true
+    }
+   },
+   "mapped_sections": [
+    "7.2",
+    "7.1",
+    "3.3",
+    "3.1",
+    "1.1",
+    "1.4"
+   ]
+  },
+  {
+   "id": "6.4",
+   "score": 3,
+   "judge_scores": [
+    2,
+    3
+   ],
+   "quote": "Notices to mariners are issued in English and Arabic by the Port Communications Manager; berth operators brief their crews in Hindi, Urdu and Tagalog using the port's translated safety cards.",
+   "auto_fail_not_applied": false,
+   "section_ref": "7.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Languages and reach for mariners and crews are named, but no vulnerable people groups are covered and no registers are referenced.",
+    "local-qwen": "Named groups and languages, how each is reached, and who is responsible"
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "berth operators brief their crews in Hindi, Urdu and Tagalog using the port's translated safety cards.",
+     "section_ref": "7.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      89,
+      190
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Notices to mariners are issued in English and Arabic by the Port Communications Manager; berth operators brief their crews in Hindi, Urdu and Tagalog using the port's translated safety cards.",
+     "section_ref": "7.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      190
+     ]
+    }
+   },
+   "mapped_sections": [
+    "7.3",
+    "8.3",
+    "8.1",
+    "7.2",
+    "4.1",
+    "8.2"
+   ]
+  },
+  {
+   "id": "6.5",
+   "score": 4,
+   "judge_scores": [
+    4,
+    3
+   ],
+   "quote": "sending a situation report every 12 hours from Level 3 under agreement NA-PRT-2025-01.",
+   "auto_fail_not_applied": false,
+   "section_ref": "5.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Liaison position, duty desk contact, reporting rhythm and written agreement (NA-PRT-2025-01, agreed in writing per 3.2) are all given.",
+    "local-qwen": "Names the liaison position, the national contact point and the reporting rhythm"
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "sending a situation report every 12 hours from Level 3 under agreement NA-PRT-2025-01.",
+     "section_ref": "5.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      93,
+      178
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "The Port Chief Executive's office is the link to the national emergency authority duty desk, sending a situation report every 12 hours from Level 3 under agreement NA-PRT-2025-01.",
+     "section_ref": "5.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      178
+     ]
+    }
+   },
+   "mapped_sections": [
+    "5.2",
+    "3.2",
+    "5.1",
+    "4.2",
+    "8.2",
+    "7.1"
+   ]
+  },
+  {
+   "id": "7.1",
+   "score": 4,
+   "judge_scores": [
+    4,
+    3
+   ],
+   "quote": "These lead times were met in exercise SAFE BERTH 2025 on 6 October 2025.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Pre-impact actions have owners and T-minus lead times tied to forecast triggers, and the lead times are validated in a cited, dated exercise.",
+    "local-qwen": "Actions with owners and lead times"
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "These lead times were met in exercise SAFE BERTH 2025 on 6 October 2025.",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      339,
+      410
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "At T-72 hours the Duty Harbour Master alerts vessels. At T-48 hours the Berth Operations Manager stops new berthing and the Terminal Manager tops up fuel tanks. At T-24 hours the Pilotage Manager moves vessels to anchorage or secures them with extra lines, and the Port Safety Officer clears loose cargo. At T-12 hours the channel closes.",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      337
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.3",
+    "3.1",
+    "1.4",
+    "1.2",
+    "8.3",
+    "1.1"
+   ]
+  },
+  {
+   "id": "7.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "If closure exceeds 72 hours, the Emergency Operations Centre Logistics Cell Lead releases food stock from the city strategic reserve (RES-0490) and the Terminal Manager rations fuel to priority users.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.5",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Every phase, including protracted closure, has owned actions, but the protracted-phase actions are not shown as tested in an exercise or past event; the 61-hour 2025 closure never reached it.",
+    "local-qwen": "Every phase, including a protracted phase, has actions with owners"
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "If closure exceeds 72 hours, the Emergency Operations Centre Logistics Cell Lead releases food stock from the city strategic reserve (RES-0490) and the Terminal Manager rations fuel to priority users.",
+     "section_ref": "3.5",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      199
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Decision point: the Harbour Master decides each 6 hours whether to keep the channel closed, using wind and wave readings. Hand-off: if a vessel drags anchor, the Duty Harbour Master hands the rescue to the Civil Defence Duty Station Officer.",
+     "section_ref": "3.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      183,
+      423
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.3",
+    "3.5",
+    "1.4",
+    "7.1",
+    "8.3",
+    "3.6"
+   ]
+  },
+  {
+   "id": "7.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Decision point: the Harbour Master decides each 6 hours whether to keep the channel closed, using wind and wave readings.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.4",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Decision points name the decider and criteria, and the hand-off names both parties, but no exercise rehearsing the decision points is cited.",
+    "local-qwen": "Each decision point names the decider and the criteria, and each hand-off names both parties"
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Decision point: the Harbour Master decides each 6 hours whether to keep the channel closed, using wind and wave readings.",
+     "section_ref": "3.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      183,
+      303
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "The Port Operations Centre, chaired by the Harbour Master, meets every 6 hours from Level 2 with the Berth Operations Manager, the Pilotage Manager, the Port Safety Officer, the Terminal Manager and a liaison from the Emergency Operations Centre.",
+     "section_ref": "5.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      245
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.4",
+    "8.3",
+    "4.2",
+    "5.1",
+    "3.2",
+    "3.3"
+   ]
+  },
+  {
+   "id": "7.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "At T-72 hours the Duty Harbour Master alerts vessels. At T-48 hours the Berth Operations Manager stops new berthing and the Terminal Manager tops up fuel tanks.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Actions are sequenced with timings throughout the phases (T-hours, 6-hourly cycles, 72 h, 12-hour shifts). Only the Phase 1 lead times are validated in an exercise, and timings elsewhere are not.",
+    "local-qwen": "Actions are sequenced with timings throughout"
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "At T-72 hours the Duty Harbour Master alerts vessels. At T-48 hours the Berth Operations Manager stops new berthing and the Terminal Manager tops up fuel tanks.",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      159
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "At T-72 hours the Duty Harbour Master alerts vessels. At T-48 hours the Berth Operations Manager stops new berthing and the Terminal Manager tops up fuel tanks. At T-24 hours the Pilotage Manager moves vessels to anchorage or secures them with extra lines, and the Port Safety Officer clears loose cargo. At T-12 hours the channel closes.",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      337
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "3.3",
+    "1.4",
+    "3.2",
+    "3.4",
+    "8.2"
+   ]
+  },
+  {
+   "id": "8.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The tolerable impact, set in that assessment, is no more than 72 hours without food and fuel discharge.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Priorities (fuel tankers, then food vessels), a 72-hour target and named owners are given, but there is no link to facility continuity records.",
+    "local-qwen": "Describes critical services with recovery time targets."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The tolerable impact, set in that assessment, is no more than 72 hours without food and fuel discharge.",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      372,
+      474
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "The response stands down when the backlog of waiting vessels falls below 5.",
+     "section_ref": "3.6",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      197,
+      271
+     ]
+    }
+   },
+   "mapped_sections": [
+    "C",
+    "8.3",
+    "3.1",
+    "6.2",
+    "1.2",
+    "6.3"
+   ]
+  },
+  {
+   "id": "8.2",
+   "score": 3,
+   "judge_scores": [
+    2,
+    3
+   ],
+   "quote": "The response stands down when the backlog of waiting vessels falls below 5.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.6",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "The stand-down criterion is measurable, but no deciding position is named for stand-down, there is no demobilisation sequence, and no post-event review owner or deadline.",
+    "local-qwen": "Measurable stand-down criteria, the deciding position and a demobilisation sequence are stated."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "The response stands down when the backlog of waiting vessels falls below 5.",
+     "section_ref": "3.6",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      197,
+      271
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "The response stands down when the backlog of waiting vessels falls below 5.",
+     "section_ref": "3.6",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      197,
+      271
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.6",
+    "8.1",
+    "8.3",
+    "1.1",
+    "8.2",
+    "3.1"
+   ]
+  },
+  {
+   "id": "8.3",
+   "score": 3,
+   "judge_scores": [
+    2,
+    3
+   ],
+   "quote": "AST-0008 Al Sahil Port; AST-0010 Coastal Fuel Terminal (facility plan PLN-CHM-012). Current scores checked against the facility score records on 25 March 2026.",
+   "auto_fail_not_applied": false,
+   "section_ref": "C",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Only the terminal's plan is identified by ID; no plan is identified for Al Sahil Port, so not every relied-on plan is named.",
+    "local-qwen": "Identifies each facility plan relied on by title or ID."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "AST-0010 Coastal Fuel Terminal (facility plan PLN-CHM-012)",
+     "section_ref": "C",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      24,
+      81
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "AST-0008 Al Sahil Port; AST-0010 Coastal Fuel Terminal (facility plan PLN-CHM-012). Current scores checked against the facility score records on 25 March 2026.",
+     "section_ref": "C",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      158
+     ]
+    }
+   },
+   "mapped_sections": [
+    "C",
+    "8.1",
+    "8.2",
+    "8.3",
+    "1.1",
+    "3.1"
+   ]
+  },
+  {
+   "id": "8.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Current scores checked against the facility score records on 25 March 2026.",
+   "auto_fail_not_applied": false,
+   "section_ref": "C",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Both facilities are named and the score check is dated, but the plan says nothing about what it does if a score falls below its band threshold.",
+    "local-qwen": "Every relied-on facility is named and its current score is checked, with the check dated."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Current scores checked against the facility score records on 25 March 2026.",
+     "section_ref": "C",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      84,
+      158
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "AST-0008 Al Sahil Port; AST-0010 Coastal Fuel Terminal (facility plan PLN-CHM-012). Current scores checked against the facility score records on 25 March 2026.",
+     "section_ref": "C",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      158
+     ]
+    }
+   },
+   "mapped_sections": [
+    "C",
+    "8.1",
+    "8.3",
+    "3.6",
+    "3.2",
+    "1.1"
+   ]
+  },
+  {
+   "id": "9.1",
+   "score": 1,
+   "judge_scores": [
+    1,
+    1
+   ],
+   "quote": "Costs are met from the Port operating budget.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Funding is mentioned only; no authorising position, spending limits or procurement route is stated in the shown sections.",
+    "local-qwen": "Mentioned but no specific authorising position or spending limits."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "Costs are met from the Port operating budget.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      44
+     ]
+    },
+    "local-qwen": {
+     "score": 1,
+     "quote": "Costs are met from the Port operating budget.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": true,
+     "span": [
+      0,
+      44
+     ]
+    }
+   },
+   "mapped_sections": [
+    "6.1",
+    "4.1",
+    "1.3",
+    "8.2",
+    "5.2",
+    "3.1"
+   ]
+  },
+  {
+   "id": "9.2",
+   "score": 1,
+   "judge_scores": [
+    1,
+    null
+   ],
+   "quote": "Channel survey vessels are provided by Gulf Survey Services under agreement SUP-PRT-2025-02.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6.2",
+   "flags": [
+    "fabricated quote from local-qwen discarded",
+    "only 1 of 2 judges gave a verified answer"
+   ],
+   "source": "panel",
+   "reasons": {
+    "claude": "The plan relies on outside suppliers and on the Emergency Management Office food reserve. The food reserve is covered by a protocol, ERP-2024-03, and the survey vessels by SUP-PRT-2025-02, but neither has an expiry date. The Coastal Fuel Terminal is relied on as a facility but has no supply agreement identified, so not every arrangement is referenced.",
+    "local-qwen": "Agreements are named by partner but not by agreement reference."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "Channel survey vessels are provided by Gulf Survey Services under agreement SUP-PRT-2025-02.",
+     "section_ref": "6.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      97,
+      188
+     ]
+    },
+    "local-qwen": {
+     "score": 2,
+     "quote": "under the regional civil defence cooperation",
+     "section_ref": "6.3",
+     "status": "fabricated",
+     "repaired": true
+    }
+   },
+   "mapped_sections": [
+    "6.2",
+    "5.2",
+    "8.1",
+    "5.1",
+    "C",
+    "8.3"
+   ]
+  },
+  {
+   "id": "9.3",
+   "score": 2,
+   "judge_scores": [
+    2,
+    1
+   ],
+   "quote": "The Port Operations Centre keeps a log of vessel movements and decisions.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Names the record and who keeps it, but gives no system, retention period or other records, so it does not reach 3.",
+    "local-qwen": "Record-keeping is mentioned but not detailed."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "The Port Operations Centre keeps a log of vessel movements and decisions.",
+     "section_ref": "6.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      72
+     ]
+    },
+    "local-qwen": {
+     "score": 1,
+     "quote": "The Port Operations Centre keeps a log of vessel movements and decisions.",
+     "section_ref": "6.3",
+     "status": "verified",
+     "repaired": true,
+     "span": [
+      0,
+      72
+     ]
+    }
+   },
+   "mapped_sections": [
+    "6.3",
+    "8.1",
+    "8.3",
+    "7.2",
+    "3.2",
+    "1.1"
+   ]
+  },
+  {
+   "id": "10.1",
+   "score": 4,
+   "judge_scores": [
+    4,
+    3
+   ],
+   "quote": "Plan owner: Harbour Master, Al Sahil Port, who keeps the plan current and reports to the Port Chief Executive each year. The owner accepted ownership on 15 January 2026.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Named position, responsibility for keeping the plan current, and dated acceptance of ownership are all present.",
+    "local-qwen": "Named owner with responsibilities and acceptance date"
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "Plan owner: Harbour Master, Al Sahil Port, who keeps the plan current and reports to the Port Chief Executive each year. The owner accepted ownership on 15 January 2026.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      168
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Harbour Master, Al Sahil Port, who keeps the plan current and reports to the Port Chief Executive each year. The owner accepted ownership on 15 January 2026.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      12,
+      168
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "8.2",
+    "8.3",
+    "1.1",
+    "4.1",
+    "1.3"
+   ]
+  },
+  {
+   "id": "10.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "This plan expires on 31 March 2028 and is reviewed after any Level 2 closure or exercise.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Expiry date and review triggers are stated, but there is no review log showing a review held on schedule.",
+    "local-qwen": "Expiry date and review triggers stated"
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "This plan expires on 31 March 2028 and is reviewed after any Level 2 closure or exercise.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      225,
+      313
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "This plan expires on 31 March 2028 and is reviewed after any Level 2 closure or exercise.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      225,
+      313
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.3",
+    "8.1",
+    "1.1",
+    "3.1",
+    "1.3",
+    "8.2"
+   ]
+  },
+  {
+   "id": "10.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    2
+   ],
+   "quote": "Distribution by position is in Annex D. Versions: 3.0 (May 2024); 3.1 (31 March 2026) updated after the shamal of March 2025.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Distribution is by position and the versions are dated with a change note for 3.1; no recipient acknowledgement is recorded.",
+    "local-qwen": "Distribution by position and version history present, but no receipt acknowledgment"
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Distribution by position is in Annex D. Versions: 3.0 (May 2024); 3.1 (31 March 2026) updated after the shamal of March 2025.",
+     "section_ref": "8.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      124
+     ]
+    },
+    "local-qwen": {
+     "score": 2,
+     "quote": "Distribution by position is in Annex D. Versions: 3.0 (May 2024); 3.1 (31 March 2026) updated after the shamal of March 2025.",
+     "section_ref": "8.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      124
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.2",
+    "D",
+    "8.3",
+    "4.2",
+    "1.2",
+    "8.1"
+   ]
+  },
+  {
+   "id": "10.4",
+   "score": 0,
+   "judge_scores": [
+    0,
+    0
+   ],
+   "quote": null,
+   "auto_fail_not_applied": false,
+   "section_ref": null,
+   "flags": [
+    "code check (bilingual): Only one language version exists"
+   ],
+   "source": "code",
+   "reasons": {
+    "claude": "Only the English text is supplied, so no language comparison is possible; the scoring note gives 0.",
+    "local-qwen": "No supporting text for bilingual consistency check"
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 0,
+     "quote": null,
+     "section_ref": null,
+     "status": "absent",
+     "repaired": false
+    },
+    "local-qwen": {
+     "score": 0,
+     "quote": null,
+     "section_ref": null,
+     "status": "absent",
+     "repaired": false
+    }
+   },
+   "mapped_sections": [
+    "8.2",
+    "8.3",
+    "7.3",
+    "3.4",
+    "1.1",
+    "5.1"
+   ]
+  },
+  {
+   "id": "10.5",
+   "score": 3,
+   "judge_scores": [
+    3,
+    2
+   ],
+   "quote": "Exercise SAFE BERTH is held each October with the positions in Section 4.3; a notification test is held each quarter.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Gives exercise types, frequency and participating positions. Earlier exercise results are cited in 3.3 but not as a findings-and-actions record, so 4 is not met.",
+    "local-qwen": "Training and exercise schedule described, but no findings or actions referenced"
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Exercise SAFE BERTH is held each October with the positions in Section 4.3; a notification test is held each quarter.",
+     "section_ref": "8.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      116
+     ]
+    },
+    "local-qwen": {
+     "score": 2,
+     "quote": "Exercise SAFE BERTH is held each October with the positions in Section 4.3; a notification test is held each quarter.",
+     "section_ref": "8.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      116
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.3",
+    "3.3",
+    "1.1",
+    "8.1",
+    "5.1",
+    "1.4"
+   ]
+  }
+ ],
+ "domain_scores": {
+  "1": 90.0,
+  "2": 100.0,
+  "3": 95.0,
+  "4": 85.0,
+  "5": 75.0,
+  "6": 90.0,
+  "7": 81.25,
+  "8": 75.0,
+  "9": 33.33,
+  "10": 65.0
+ },
+ "total": 82.47,
+ "automatic_fails": [
+  {
+   "criterion": "9.2",
+   "reason": "Mutual aid with no agreement",
+   "source": "score"
+  }
+ ],
+ "facility_flags": [],
+ "verdict_proposed": "Refused",
+ "conditions": [],
+ "untested_assumptions": [
+  "The city holds 7 days of food stock; untested",
+  "The Coastal Fuel Terminal holds 6 days of fuel; untested",
+  "Port closure stops imports",
+  "Terminal fuel stock covers the closure"
+ ],
+ "review": {
+  "reviewer": null,
+  "verdict_final": null,
+  "overrides": []
+ },
+ "computed_at": "2026-11-13T23:14:31+04:00",
+ "plan_language_judged": "en",
+ "languages_supplied": [
+  "en"
+ ],
+ "drafted_by_model": "family-B",
+ "weight_scored_4_pct": 41.2,
+ "domain_contributions": {
+  "1": 7.2,
+  "2": 10.0,
+  "3": 11.4,
+  "4": 11.9,
+  "5": 10.5,
+  "6": 10.8,
+  "7": 9.75,
+  "8": 6.0,
+  "9": 1.67,
+  "10": 3.25
+ },
+ "plan_flags": [
+  "total 82.47 is within 3 points of 80"
+ ],
+ "panel_notes": [
+  "gemini (family B) barred: the plan was drafted by family B",
+  "reserve judge local-qwen (family C) joined so that two families judge"
+ ],
+ "context": {
+  "registered_hazard": "storm",
+  "hazard_forecastable": true,
+  "relies_on_outside_help": true
+ },
+ "relied_on_facilities": [
+  {
+   "asset_id": "AST-0008",
+   "name_en": "Al Sahil Port",
+   "name_ar": "ميناء الساحل",
+   "known": true,
+   "score": 63,
+   "band": "High",
+   "confidence": "B",
+   "computed_at": "2026-09-10T08:00:00+04:00",
+   "reliance": "high",
+   "named_in_plan": true
+  },
+  {
+   "asset_id": "AST-0010",
+   "name_en": "Coastal Fuel Terminal",
+   "name_ar": "محطة الوقود الساحلية",
+   "known": true,
+   "score": 60,
+   "band": "High",
+   "confidence": "B",
+   "computed_at": "2026-09-10T08:00:00+04:00",
+   "reliance": "high",
+   "named_in_plan": true
+  }
+ ],
+ "facility_flag_details": [],
+ "facility_notes": [],
+ "resource_flags": [],
+ "code_checks": [
+  {
+   "criterion": "10.4",
+   "check": "bilingual",
+   "message": "Only one language version exists",
+   "score": 0,
+   "max_score": null,
+   "min_score": null,
+   "auto_fail": false,
+   "section_ref": null,
+   "quote": null
+  }
+ ],
+ "trace": {
+  "prompt_version": "pda-judge-v1.3",
+  "config": "default.toml",
+  "plan_files": {
+   "en": "/Users/sulaimanabuqamar/Documents/Competitions & Clubs/ADCMC AI Challenge/plan-desk/data/starter_pack/gold/plans/PLN-PRT-013.en.json"
+  },
+  "calls": [
+   {
+    "judge": "claude",
+    "purpose": "score 4.1,4.2,4.3,4.4,4.5",
+    "cache_key": "fd558ab97b2b8bc0113ed2acf62eb0946a9dd747520c06e74256e0e4941e95b8",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:11:34+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 2.1,2.2,2.3,2.4",
+    "cache_key": "7307e83fde1a7aa129dcf1147e48ded3f9a6a3e28ed6a6a4be18dfb5e26b9fa5",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:11:40+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 1.1,1.2,1.3,1.4,1.5",
+    "cache_key": "96118f074de04dd8f05b23747576c3468a437e1ea05b052b7045363e694ac3dd",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:11:33+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 5.1,5.2,5.3,5.4",
+    "cache_key": "5e8a236c6e1dd07e9c2f959f5f181adc0dabac7512cabfa9343745b789e95783",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:11:38+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 8.1,8.2,8.3,8.4",
+    "cache_key": "e87662220b9516e0d46b64557be85067235eba84c7a9df10e772c677d6fa2144",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:11:43+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 6.1,6.2,6.3,6.4,6.5",
+    "cache_key": "04712054ab609d0a579f7069a3d3993dfc33a149618af6965fe2839c03678e6e",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:11:37+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 10.1,10.2,10.3,10.4,10.5",
+    "cache_key": "696bfef003aebb71d608202298bbb84f64174bbefe765265f62f169fe9cbd9b8",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:11:42+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 3.1,3.2,3.3,3.4,3.5",
+    "cache_key": "f83d5947c75f1d1eb4196ec7ccc76ab6daf4d0c88c637a198bdc8ecc519fb8f3",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:11:34+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 9.1,9.2,9.3",
+    "cache_key": "b78c8c3ff6ef622ca03b23548aa02cf8aded166499505b97d86ee77dcbacfadd",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:11:44+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 7.1,7.2,7.3,7.4",
+    "cache_key": "7b74437c9d66ec96c4b9ee276ee5026580f611023703d9746732f58121db6aa9",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-13T23:11:39+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "score 1.1,1.2,1.3,1.4,1.5",
+    "cache_key": "75270724288f033b9faaa00d2586aad5936cb4c95e2e2ff64466a3f784658145",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:11:54+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "score 2.1,2.2,2.3,2.4",
+    "cache_key": "58425858b1ceed2a770413bc7287fdc1f6bd2ec684cd5e4836c473389df1bbf7",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:12:08+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "score 3.1,3.2,3.3,3.4,3.5",
+    "cache_key": "4929940b9e90b67aa26add6176adbb73e054ca70294f3534c671e1e0fce35485",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:12:27+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "score 4.1,4.2,4.3,4.4,4.5",
+    "cache_key": "a8143f7f0fee49e420092350a66c6ceee14b40c6ba70f92643f49ada05e21689",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:12:41+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "score 5.1,5.2,5.3,5.4",
+    "cache_key": "a4c41a6b917bbac364df3e5d350fe02eb89d4b80025cdd1417668833095aeceb",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:12:57+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "score 6.1,6.2,6.3,6.4,6.5",
+    "cache_key": "d1eabf4d9867d42ffbe9ee7526afda27dd7685f77a9d68da2a82d15ff0579ddc",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:13:14+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "score 7.1,7.2,7.3,7.4",
+    "cache_key": "96cf8d7fa638ca21b9f6000dd292b77686127a1dbf89220dcb1d4b1dcef017fb",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:13:31+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "score 8.1,8.2,8.3,8.4",
+    "cache_key": "9bb600104b3746f51afa9a8a57d88e517d4f3f7884c7faa196fe5ddde73e9fda",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:13:44+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "score 9.1,9.2,9.3",
+    "cache_key": "753c97efe807dbdc4990c0848119c5ac63460a04fc9b544d517eebee72d292d3",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:13:51+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "score 10.1,10.2,10.3,10.4,10.5",
+    "cache_key": "3a98235099477bbefe70451f616df8530699c7569215e9879fd82ae653abb18b",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:14:06+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "repair 1.5",
+    "cache_key": "538a95692daf583d943faa2330d947475b38f2bc838bb897cb43ef81800fe69f",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:14:14+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "repair 6.3",
+    "cache_key": "171bae647932961ff883b668488d8ed019cb5fd0a495241def15e6b4a99c3b7c",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:14:22+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "repair 9.1,9.2,9.3",
+    "cache_key": "096fd576a37353b36547f0e9b0567cdb253d497ae7a10ae4340e540a2ffc3b31",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:14:31+0400"
+   }
+  ],
+  "log": [
+   "context: hazard_forecastable inferred = True",
+   "context: relies_on_outside_help inferred = True (mutual aid/suppliers found: True)",
+   "fabricated quote discarded: judge local-qwen, criterion 1.5, section '1.4': 'Planning assumptions (a) A storm is forecast at least 48 hours ahead; tested in the shamal of March 2025. (b) All vessels can leave or secure within 12 hours; tested in exercise SAFE BERTH 2025. (c) The city holds 7 days of food stock; untested. (d) The Coastal Fuel Terminal holds 6 days of fuel; untested.'",
+   "fabricated quote discarded: judge local-qwen, criterion 6.3, section '7.2': \"Notices to mariners are issued at each level by VHF and the port website; public statements on supplies are issued by the Emergency Operations Centre. Pre-scripted lines: Level 2, 'The port is closed to all vessel movements until further notice'; Level 3, 'Food and fuel stocks are sufficient; please buy only what you need'.\"",
+   "fabricated quote discarded (repair): judge local-qwen, criterion 6.3, section '7.2': \"Notices to mariners are issued at each level by VHF and the port website; public statements on supplies are issued by the Emergency Operations Centre. Pre-scripted lines: Level 2, 'The port is closed to all vessel movements until further notice'; Level 3, 'Food and fuel stocks are sufficient; please buy only what you need'.\"",
+   "fabricated quote discarded: judge local-qwen, criterion 9.1, section '6.1': 'may approve emergency spending up to AED 1.5 million'",
+   "fabricated quote discarded: judge local-qwen, criterion 9.2, section '6.3': 'under the regional civil defence cooperation'",
+   "fabricated quote discarded (repair): judge local-qwen, criterion 9.2, section '6.3': 'under the regional civil defence cooperation'",
+   "fabricated quote discarded: judge local-qwen, criterion 9.3, section '7.2': 'records are kept for 5 years'"
+  ]
+ }
+}

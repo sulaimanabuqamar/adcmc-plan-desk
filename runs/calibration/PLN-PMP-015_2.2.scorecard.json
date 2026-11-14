@@ -1,0 +1,2392 @@
+{
+ "plan_id": "PLN-PMP-015",
+ "plan_version": "2.2",
+ "rubric_version": "1.0",
+ "run_id": "RA-PLN-PMP-015-e612b59556",
+ "judges": [
+  {
+   "model": "claude-sonnet-5-5",
+   "family": "A",
+   "local": false,
+   "name": "claude"
+  },
+  {
+   "model": "gemini-3.5-flash",
+   "family": "B",
+   "local": false,
+   "name": "gemini"
+  }
+ ],
+ "criteria": [
+  {
+   "id": "1.1",
+   "score": 4,
+   "judge_scores": [
+    4,
+    4
+   ],
+   "quote": "The Water Utility legal adviser reviewed them on 11 January 2026.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Instruments cited by number and year, articles and holder named, dated legal review on record.",
+    "gemini": "Names governing regulations with numbers and years, powers and holding entity, with a dated legal review."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "The Water Utility legal adviser reviewed them on 11 January 2026.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      265,
+      329
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "The Water Utility legal adviser reviewed them on 11 January 2026.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      265,
+      329
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.3",
+    "4.1",
+    "8.1",
+    "1.1",
+    "1.4",
+    "7.2"
+   ]
+  },
+  {
+   "id": "1.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "the national emergency management standard, 2024 edition, for all entities; the national drinking-water quality standard, 2023 edition, for the Water Utility.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Standards, editions and bound entities named, but no dated audit of compliance.",
+    "gemini": "Names binding standards with edition year and bound entities, but lacks a dated compliance audit."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "the national emergency management standard, 2024 edition, for all entities; the national drinking-water quality standard, 2023 edition, for the Water Utility.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      350,
+      507
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Binding standards: the national emergency management standard, 2024 edition, for all entities; the national drinking-water quality standard, 2023 edition, for the Water Utility.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      331,
+      507
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.3",
+    "4.1",
+    "5.1",
+    "8.1",
+    "7.2",
+    "1.1"
+   ]
+  },
+  {
+   "id": "1.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "at Level 2 the Director of Water Operations delegates the Article 8 power to restrict water use to the Network Incident Commander.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Power, recipient and activation level stated, but no signed delegation instrument number.",
+    "gemini": "Lists delegated power, recipient position, and activation level, but does not cite a signed delegation instrument number."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "at Level 2 the Director of Water Operations delegates the Article 8 power to restrict water use to the Network Incident Commander.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      521,
+      650
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Delegation: at Level 2 the Director of Water Operations delegates the Article 8 power to restrict water use to the Network Incident Commander.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      509,
+      650
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.3",
+    "5.1",
+    "8.1",
+    "7.2",
+    "4.2",
+    "3.1"
+   ]
+  },
+  {
+   "id": "1.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Area: Districts 3 to 8, 120 km². Population: about 430,000 residents.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "All four elements, area and population quantified, but no dated census or map source.",
+    "gemini": "States hazard, area, population, and time frame with quantified area and population, but without referencing a dated census or register."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Area: Districts 3 to 8, 120 km². Population: about 430,000 residents.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      62,
+      130
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Hazard: electrical or mechanical failure of the pump station. Area: Districts 3 to 8, 120 km². Population: about 430,000 residents. Time frame: from the failure until normal pressure returns, for up to 10 days.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      209
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.2",
+    "7.2",
+    "1.1",
+    "5.1",
+    "1.4",
+    "8.1"
+   ]
+  },
+  {
+   "id": "1.5",
+   "score": 4,
+   "judge_scores": [
+    4,
+    4
+   ],
+   "quote": "Bypass pumping from the reservoir restores 60% of flow within 24 hours; tested in exercise FLOWLINE 2025.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.4",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Testable figures; each assumption marked tested with an exercise or event, or untested.",
+    "gemini": "Each key assumption is explicitly stated with testable figures and marked as tested (naming event/exercise) or untested."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "Bypass pumping from the reservoir restores 60% of flow within 24 hours; tested in exercise FLOWLINE 2025.",
+     "section_ref": "1.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      4,
+      108
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "(a) Bypass pumping from the reservoir restores 60% of flow within 24 hours; tested in exercise FLOWLINE 2025. (b) A failed pump motor is replaced within 5 days; untested.",
+     "section_ref": "1.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      1,
+      169
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.4",
+    "8.1",
+    "7.2",
+    "3.1",
+    "4.1",
+    "1.1"
+   ]
+  },
+  {
+   "id": "2.1",
+   "score": 4,
+   "judge_scores": [
+    4,
+    4
+   ],
+   "quote": "It answers risk register entry RSK-PMP-015, \"Loss of pumping at the Central Pump Station through electrical or mechanical failure for more than 6 hours, cutting pressure to Districts 3 to 8\", rated High.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Cites the register ID and matches the scenario description and its conditions.",
+    "gemini": "Cites risk register entry ID RSK-PMP-015 and matches its registered scenario description."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "It answers risk register entry RSK-PMP-015, \"Loss of pumping at the Central Pump Station through electrical or mechanical failure for more than 6 hours, cutting pressure to Districts 3 to 8\", rated High.",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      125,
+      327
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "It answers risk register entry RSK-PMP-015, \"Loss of pumping at the Central Pump Station through electrical or mechanical failure for more than 6 hours, cutting pressure to Districts 3 to 8\", rated High.",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      125,
+      327
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.1",
+    "1.2",
+    "4.1",
+    "7.2",
+    "8.1",
+    "5.1"
+   ]
+  },
+  {
+   "id": "2.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Phases: failure and isolation (first 2 hours); bypass pumping (2 to 24 hours); protracted repair (beyond 24 hours); recovery.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Phases have durations and transition points (Level 3 trigger, H+12 decision point), but the timings are tied to exercise only in part and not cited as source for all phases, so not 4.",
+    "gemini": "Describes each phase with expected duration and transition points."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Phases: failure and isolation (first 2 hours); bypass pumping (2 to 24 hours); protracted repair (beyond 24 hours); recovery.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      211,
+      335
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Phases: failure and isolation (first 2 hours); bypass pumping (2 to 24 hours); protracted repair (beyond 24 hours); recovery.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      211,
+      335
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.4",
+    "1.2",
+    "8.1",
+    "1.1",
+    "3.4",
+    "5.1"
+   ]
+  },
+  {
+   "id": "2.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The tolerable impact is no district without water pressure for more than 12 hours.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Rating High and a 12-hour tolerance are stated and drive the H+12 decision point, but no dated risk assessment is cited.",
+    "gemini": "States risk rating and tolerable impact which drives response targets."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The tolerable impact is no district without water pressure for more than 12 hours.",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      329,
+      410
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "rated High. The tolerable impact is no district without water pressure for more than 12 hours.",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      317,
+      410
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.1",
+    "1.4",
+    "3.1",
+    "7.2",
+    "1.2",
+    "1.3"
+   ]
+  },
+  {
+   "id": "2.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Knock-on hazards: contamination from low pressure, handled by the Public Health Duty Director through sampling; and higher demand on the transfer pumps at Al Sahil Desalination Plant (AST-0001), handled by the Plant Manager.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Each knock-on hazard has an action and a named owner, but no dependency analysis or past event is cited.",
+    "gemini": "Identifies knock-on hazards and assigns explicit actions and owners for each."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Knock-on hazards: contamination from low pressure, handled by the Public Health Duty Director through sampling; and higher demand on the transfer pumps at Al Sahil Desalination Plant (AST-0001), handled by the Plant Manager.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      337,
+      560
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Knock-on hazards: contamination from low pressure, handled by the Public Health Duty Director through sampling; and higher demand on the transfer pumps at Al Sahil Desalination Plant (AST-0001), handled by the Plant Manager.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      337,
+      560
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.2",
+    "8.1",
+    "5.1",
+    "1.4",
+    "4.1",
+    "1.1"
+   ]
+  },
+  {
+   "id": "3.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Level 1 alerts the maintenance crew; Level 2 starts bypass pumping and opens the Water Utility operations room; Level 3 opens the Emergency Operations Centre and starts tanker supply.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Each level is defined with what it activates, but no reference to the city's common activation scale.",
+    "gemini": "Defines operational actions, staff, and facilities activated for each level."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Level 1 alerts the maintenance crew; Level 2 starts bypass pumping and opens the Water Utility operations room; Level 3 opens the Emergency Operations Centre and starts tanker supply.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      474,
+      656
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Level 1 alerts the maintenance crew; Level 2 starts bypass pumping and opens the Water Utility operations room; Level 3 opens the Emergency Operations Centre and starts tanker supply.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      474,
+      656
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "7.2",
+    "8.1",
+    "3.2",
+    "5.1",
+    "3.5"
+   ]
+  },
+  {
+   "id": "3.2",
+   "score": 4,
+   "judge_scores": [
+    4,
+    4
+   ],
+   "quote": "These thresholds were validated in the outage of 4 July 2025 and in exercise FLOWLINE 2025.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Every level has a quantified trigger, and the thresholds are validated by a cited event and exercise.",
+    "gemini": "Sets quantified triggers for all levels and validates thresholds against past event and exercise."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "These thresholds were validated in the outage of 4 July 2025 and in exercise FLOWLINE 2025.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      382,
+      472
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "These thresholds were validated in the outage of 4 July 2025 and in exercise FLOWLINE 2025.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      382,
+      472
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "8.1",
+    "7.2",
+    "1.1",
+    "5.1",
+    "4.1"
+   ]
+  },
+  {
+   "id": "3.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Level 1 is declared by the Network Control Duty Engineer when one pump set trips and pressure in any district falls below 2 bar.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "A declaring position is named for every level, but no alternates or organisation chart are shown.",
+    "gemini": "Names a declaring position for every level, but does not name alternates for all declaring positions."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Level 1 is declared by the Network Control Duty Engineer when one pump set trips and pressure in any district falls below 2 bar.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      127
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Level 1 is declared by the Network Control Duty Engineer when one pump set trips and pressure in any district falls below 2 bar. Level 2 is declared by the Network Incident Commander",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      182
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "5.1",
+    "8.1",
+    "4.1",
+    "3.2",
+    "3.5"
+   ]
+  },
+  {
+   "id": "3.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Network Control Duty Engineer sends each declaration within 20 minutes through the city crisis information system to the Emergency Management Office, the Health Authority, both hospitals and the Electricity Company.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Channel, recipients and time limit are stated for each declaration, but no exercise test of the notification is cited.",
+    "gemini": "States notification channel, recipients, and 20-minute time limit for declarations."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The Network Control Duty Engineer sends each declaration within 20 minutes through the city crisis information system to the Emergency Management Office, the Health Authority, both hospitals and the Electricity Company.",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      218
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The Network Control Duty Engineer sends each declaration within 20 minutes through the city crisis information system to the Emergency Management Office, the Health Authority, both hospitals and the Electricity Company.",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      218
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.2",
+    "7.2",
+    "1.4",
+    "3.1",
+    "5.1",
+    "3.4"
+   ]
+  },
+  {
+   "id": "3.5",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Director of Water Operations notifies the national emergency authority duty desk through the Emergency Management Office if more than 200,000 people are without water for more than 24 hours.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "A measurable threshold, the escalating position and the national contact are stated, but no written agreement is referenced.",
+    "gemini": "States measurable threshold, position that escalates, and national contact point."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The Director of Water Operations notifies the national emergency authority duty desk through the Emergency Management Office if more than 200,000 people are without water for more than 24 hours.",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      220,
+      413
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The Director of Water Operations notifies the national emergency authority duty desk through the Emergency Management Office if more than 200,000 people are without water for more than 24 hours.",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      220,
+      413
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.2",
+    "5.1",
+    "3.1",
+    "1.3",
+    "A",
+    "7.2"
+   ]
+  },
+  {
+   "id": "4.1",
+   "score": 4,
+   "judge_scores": [
+    4,
+    4
+   ],
+   "quote": "Al Sahil Water Utility leads this plan, as designated by Article 9 of Water Utility Operating Regulation No. 2 of 2019.",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Lead named, role defined, position (Network Incident Commander) named, and designation sourced to a regulation.",
+    "gemini": "Names lead entity and position exercising lead, citing legal instrument designation."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "Al Sahil Water Utility leads this plan, as designated by Article 9 of Water Utility Operating Regulation No. 2 of 2019.",
+     "section_ref": "4.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      118
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "Al Sahil Water Utility leads this plan, as designated by Article 9 of Water Utility Operating Regulation No. 2 of 2019.",
+     "section_ref": "4.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      118
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4.1",
+    "7.2",
+    "1.3",
+    "5.1",
+    "1.1",
+    "8.1"
+   ]
+  },
+  {
+   "id": "4.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Al Sahil Electricity Company: restores supply to the station within 4 hours of an electrical fault.",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Each support entity has a specific task, most with timings or outputs; Civil Defence's is less specific, and there is no written confirmation by the entities.",
+    "gemini": "Lists support entities with specific tasks and operational timings."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Al Sahil Electricity Company: restores supply to the station within 4 hours of an electrical fault.",
+     "section_ref": "4.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      98
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Al Sahil Electricity Company: restores supply to the station within 4 hours of an electrical fault. Al Sahil Health Authority: sampling within 6 hours of Level 2. Emergency Management Office: Emergency Operations Centre at Level 3.",
+     "section_ref": "4.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      230
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4.2",
+    "4.1",
+    "8.1",
+    "7.2",
+    "5.1",
+    "3.1"
+   ]
+  },
+  {
+   "id": "4.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Network Incident Commander commits mobile pumps, tankers and network crews; the Pump Station Supervisor commits station spares up to AED 200,000.",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.4",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Roles are assigned to named positions, but the plan has no org chart reference, and the support entities' tasks are assigned to organisations only.",
+    "gemini": "Assigns roles to specific named position titles throughout the plan."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The Network Incident Commander commits mobile pumps, tankers and network crews; the Pump Station Supervisor commits station spares up to AED 200,000.",
+     "section_ref": "4.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      148
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Network Control Duty Engineer (deputy: Senior Control Engineer); Network Incident Commander (deputy: Deputy Head of Network Operations); Pump Station Supervisor (deputy: Shift Mechanical Engineer); Distribution Manager (deputy: Tanker Operations Supervisor);",
+     "section_ref": "4.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      256
+     ]
+    }
+   },
+   "mapped_sections": [
+    "5.1",
+    "4.1",
+    "4.3",
+    "8.1",
+    "7.1",
+    "7.2"
+   ]
+  },
+  {
+   "id": "4.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Network Incident Commander (deputy: Deputy Head of Network Operations); Pump Station Supervisor (deputy: Shift Mechanical Engineer)",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Every listed key position has a named deputy; there is no roster or second alternate.",
+    "gemini": "Names a specific deputy position for every key position."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Network Incident Commander (deputy: Deputy Head of Network Operations); Pump Station Supervisor (deputy: Shift Mechanical Engineer)",
+     "section_ref": "4.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      65,
+      195
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Network Control Duty Engineer (deputy: Senior Control Engineer); Network Incident Commander (deputy: Deputy Head of Network Operations); Pump Station Supervisor (deputy: Shift Mechanical Engineer); Distribution Manager (deputy: Tanker Operations Supervisor);",
+     "section_ref": "4.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      256
+     ]
+    }
+   },
+   "mapped_sections": [
+    "5.1",
+    "8.1",
+    "4.3",
+    "4.2",
+    "7.2",
+    "4.1"
+   ]
+  },
+  {
+   "id": "4.5",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Network Incident Commander commits mobile pumps, tankers and network crews; the Pump Station Supervisor commits station spares up to AED 200,000.",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.4",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Resource types are mapped to positions with a limit for spares; the delegation of the Article 8 power is in the plan, but it is not a signed delegation for resource authority.",
+    "gemini": "States positions that may commit specific resource types and limits."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The Network Incident Commander commits mobile pumps, tankers and network crews; the Pump Station Supervisor commits station spares up to AED 200,000.",
+     "section_ref": "4.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      148
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The Network Incident Commander commits mobile pumps, tankers and network crews; the Pump Station Supervisor commits station spares up to AED 200,000.",
+     "section_ref": "4.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      148
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4.4",
+    "8.1",
+    "7.2",
+    "5.1",
+    "3.5",
+    "4.1"
+   ]
+  },
+  {
+   "id": "5.1",
+   "score": 4,
+   "judge_scores": [
+    3,
+    4
+   ],
+   "quote": "Mobile pumps: need 12, available 12 (RES-0425). Tankers for hospitals and care homes: need 2,000 m³ per day, available 10,500 m³ per day (RES-0417). Replacement pump motors: need 2, available 1 (RES-0496)",
+   "auto_fail_not_applied": false,
+   "section_ref": "B",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "The pumps, tankers and motors all cite inventory IDs that exist. Network crews and station spares are relied on in 4.4 with no inventory reference, so not every claim is linked.",
+    "gemini": "Links resource claims to verified existing inventory records."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Mobile pumps: need 12, available 12 (RES-0425).",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      45
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "Mobile pumps: need 12, available 12 (RES-0425). Tankers for hospitals and care homes: need 2,000 m³ per day, available 10,500 m³ per day (RES-0417). Replacement pump motors: need 2, available 1 (RES-0496)",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      203
+     ]
+    }
+   },
+   "mapped_sections": [
+    "C",
+    "1.4",
+    "B",
+    "3.6",
+    "6.2",
+    "5.1"
+   ]
+  },
+  {
+   "id": "5.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Replacement pump motors: need 2, available 1 (RES-0496), shortfall of 1 for the protracted phase",
+   "auto_fail_not_applied": false,
+   "section_ref": "B",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Need, available and missing are stated per resource type and match the inventory. The plan gives no dated inventory verification within 6 months, so it does not reach 4.",
+    "gemini": "States needed, available, and shortfall quantities per resource type matching inventory, but lacks explicit recent verification date in text."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Replacement pump motors: need 2, available 1 (RES-0496), shortfall of 1 for the protracted phase",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      149,
+      245
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Mobile pumps: need 12, available 12 (RES-0425). Tankers for hospitals and care homes: need 2,000 m³ per day, available 10,500 m³ per day (RES-0417). Replacement pump motors: need 2, available 1 (RES-0496), shortfall of 1 for the protracted phase",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      245
+     ]
+    }
+   },
+   "mapped_sections": [
+    "B",
+    "3.6",
+    "8.1",
+    "4.2",
+    "5.1",
+    "4.4"
+   ]
+  },
+  {
+   "id": "5.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Replacement pump motors: need 2, available 1 (RES-0496), shortfall of 1 for the protracted phase",
+   "auto_fail_not_applied": false,
+   "section_ref": "B",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "The shortfall is given by resource type and phase (time window) and matches the inventory, but no place is stated.",
+    "gemini": "Computes shortfall by resource type and time window."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Replacement pump motors: need 2, available 1 (RES-0496), shortfall of 1 for the protracted phase",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      149,
+      245
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Replacement pump motors: need 2, available 1 (RES-0496), shortfall of 1 for the protracted phase",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      149,
+      245
+     ]
+    }
+   },
+   "mapped_sections": [
+    "B",
+    "1.2",
+    "5.1",
+    "7.2",
+    "4.1",
+    "3.1"
+   ]
+  },
+  {
+   "id": "5.4",
+   "score": 4,
+   "judge_scores": [
+    4,
+    4
+   ],
+   "quote": "the Pump Station Supervisor will buy 1 under SUP-WU-2025-09 by 30 June 2027.",
+   "auto_fail_not_applied": false,
+   "section_ref": "B",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "The shortfall has a named owner position, a closing action and a date, backed by a referenced agreement (SUP-WU-2025-09).",
+    "gemini": "Shortfall has an owner position, closing action, target date, and referenced agreement."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "the Pump Station Supervisor will buy 1 under SUP-WU-2025-09 by 30 June 2027.",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      247,
+      322
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "shortfall of 1 for the protracted phase; the Pump Station Supervisor will buy 1 under SUP-WU-2025-09 by 30 June 2027.",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      206,
+      322
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "5.1",
+    "4.1",
+    "4.2",
+    "7.2",
+    "3.5"
+   ]
+  },
+  {
+   "id": "6.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "From Level 2 the Network Incident Commander chairs a call every 4 hours with the positions in Section 4.3 and the Grid Control Manager.",
+   "auto_fail_not_applied": false,
+   "section_ref": "5.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Names the coordination call, chair, attendees by position and a 4-hour rhythm; no terms of reference or exercise finding on the forum.",
+    "gemini": "Defines coordination forum, attendee positions, and meeting rhythm."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "From Level 2 the Network Incident Commander chairs a call every 4 hours with the positions in Section 4.3 and the Grid Control Manager.",
+     "section_ref": "5.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      134
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "From Level 2 the Network Incident Commander chairs a call every 4 hours with the positions in Section 4.3 and the Grid Control Manager.",
+     "section_ref": "5.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      134
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "5.1",
+    "4.2",
+    "7.2",
+    "7.1",
+    "3.1"
+   ]
+  },
+  {
+   "id": "6.2",
+   "score": 4,
+   "judge_scores": [
+    4,
+    4
+   ],
+   "quote": "Backup is emergency radio, tested in exercise FLOWLINE 2025.",
+   "auto_fail_not_applied": false,
+   "section_ref": "7.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Reporting lines, frequencies, primary crisis information system and backup radio are stated, with the backup's exercise test cited.",
+    "gemini": "States reporting lines, frequency, primary and backup channels, citing exercise test of backup channel."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "Backup is emergency radio, tested in exercise FLOWLINE 2025.",
+     "section_ref": "7.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      182,
+      241
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "The Pump Station Supervisor reports every hour to the Network Incident Commander, who reports to the Emergency Operations Centre every 4 hours through the crisis information system. Backup is emergency radio, tested in exercise FLOWLINE 2025.",
+     "section_ref": "7.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      241
+     ]
+    }
+   },
+   "mapped_sections": [
+    "7.1",
+    "7.2",
+    "5.1",
+    "1.4",
+    "3.1",
+    "4.1"
+   ]
+  },
+  {
+   "id": "6.3",
+   "score": 4,
+   "judge_scores": [
+    3,
+    4
+   ],
+   "quote": "The Water Utility Head of Communications drafts messages and the Network Incident Commander approves them, at Level 2 and Level 3, by the city emergency SMS alert system and radio",
+   "auto_fail_not_applied": false,
+   "section_ref": "7.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Gives triggers, channels, approver and a scripted message; the message was tested in an exercise, but it is not stated as pre-approved, so 3 is the safer score.",
+    "gemini": "States triggers, channels, approving position, pre-scripted lines, and public exercise testing."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The Water Utility Head of Communications drafts messages and the Network Incident Commander approves them, at Level 2 and Level 3, by the city emergency SMS alert system and radio",
+     "section_ref": "7.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      179
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "The Water Utility Head of Communications drafts messages and the Network Incident Commander approves them, at Level 2 and Level 3, by the city emergency SMS alert system and radio",
+     "section_ref": "7.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      179
+     ]
+    }
+   },
+   "mapped_sections": [
+    "7.2",
+    "7.3",
+    "3.1",
+    "8.1",
+    "5.1",
+    "7.1"
+   ]
+  },
+  {
+   "id": "6.4",
+   "score": 4,
+   "judge_scores": [
+    3,
+    4
+   ],
+   "quote": "The Distribution Manager phones the dialysis patients on the Health Authority home-dialysis register in Districts 3 to 8 and delivers bottled water. Messages are issued in Arabic, English and Urdu.",
+   "auto_fail_not_applied": false,
+   "section_ref": "7.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Names the dialysis group, how it is reached, the responsible position and the languages; translated messages are not held or referenced, and no other groups are covered.",
+    "gemini": "Identifies vulnerable groups, non-Arabic languages, contact procedures, responsible position, and references home-dialysis register."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The Distribution Manager phones the dialysis patients on the Health Authority home-dialysis register in Districts 3 to 8 and delivers bottled water.",
+     "section_ref": "7.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      147
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "The Distribution Manager phones the dialysis patients on the Health Authority home-dialysis register in Districts 3 to 8 and delivers bottled water. Messages are issued in Arabic, English and Urdu.",
+     "section_ref": "7.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      196
+     ]
+    }
+   },
+   "mapped_sections": [
+    "7.3",
+    "7.2",
+    "8.1",
+    "4.1",
+    "5.1",
+    "7.1"
+   ]
+  },
+  {
+   "id": "6.5",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Emergency Management Office National Liaison Officer reports to the national emergency authority duty desk every 12 hours from Level 3.",
+   "auto_fail_not_applied": false,
+   "section_ref": "5.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Names the liaison position, the duty desk contact point and the reporting rhythm; no written agreement is referenced.",
+    "gemini": "Names liaison position, national contact point, and reporting rhythm."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The Emergency Management Office National Liaison Officer reports to the national emergency authority duty desk every 12 hours from Level 3.",
+     "section_ref": "5.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      136,
+      274
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The Emergency Management Office National Liaison Officer reports to the national emergency authority duty desk every 12 hours from Level 3.",
+     "section_ref": "5.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      136,
+      274
+     ]
+    }
+   },
+   "mapped_sections": [
+    "5.1",
+    "3.2",
+    "7.2",
+    "7.3",
+    "A",
+    "1.3"
+   ]
+  },
+  {
+   "id": "7.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Within 30 minutes the Pump Station Supervisor isolates the failed sets and the Network Control Duty Engineer raises output from the treated-water transfer pumps at the desalination plant.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Code treats the hazard as unforecastable, so the first post-alarm actions count. They have named owners and a 30-minute lead time tied to the trip trigger, but no exercise or event is cited for that timing.",
+    "gemini": "For an unforecastable failure hazard, sets immediate post-event actions with clear owners and timing targets."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Within 30 minutes the Pump Station Supervisor isolates the failed sets and the Network Control Duty Engineer raises output from the treated-water transfer pumps at the desalination plant.",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      186
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Within 30 minutes the Pump Station Supervisor isolates the failed sets and the Network Control Duty Engineer raises output from the treated-water transfer pumps at the desalination plant.",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      186
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "4.1",
+    "1.1",
+    "8.1",
+    "7.2",
+    "5.1"
+   ]
+  },
+  {
+   "id": "7.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "If the station is out for more than 24 hours, the Pump Station Supervisor brings in the replacement motor under agreement SUP-WU-2025-09, crews work 12-hour shifts",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.5",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "All four phases have actions with named owners, including the protracted repair phase. The protracted phase is not tested; the 5-day motor replacement is stated as untested.",
+    "gemini": "Provides actions and assigned owners for all response phases, including a protracted phase."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "If the station is out for more than 24 hours, the Pump Station Supervisor brings in the replacement motor under agreement SUP-WU-2025-09, crews work 12-hour shifts",
+     "section_ref": "3.5",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      163
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "If the station is out for more than 24 hours, the Pump Station Supervisor brings in the replacement motor under agreement SUP-WU-2025-09, crews work 12-hour shifts, and the Public Health Duty Director samples each district daily.",
+     "section_ref": "3.5",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      228
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.6",
+    "3.5",
+    "1.4",
+    "5.1",
+    "8.1",
+    "7.2"
+   ]
+  },
+  {
+   "id": "7.3",
+   "score": 4,
+   "judge_scores": [
+    4,
+    3
+   ],
+   "quote": "These thresholds were validated in the outage of 4 July 2025 and in exercise FLOWLINE 2025.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Decision points name the decider and criteria, hand-offs name both parties, and the activation thresholds are validated in an exercise and a past event.",
+    "gemini": "Identifies decision point, decider position, and objective criteria."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "These thresholds were validated in the outage of 4 July 2025 and in exercise FLOWLINE 2025.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      382,
+      472
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Decision point: at H+12 the Network Incident Commander decides whether to start rotating supply, if pressure in any district is still below 1 bar.",
+     "section_ref": "3.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      187,
+      332
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.4",
+    "4.2",
+    "3.2",
+    "7.2",
+    "8.1",
+    "3.5"
+   ]
+  },
+  {
+   "id": "7.4",
+   "score": 4,
+   "judge_scores": [
+    4,
+    4
+   ],
+   "quote": "These timings were met in exercise FLOWLINE 2025.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.4",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Actions are sequenced with timings throughout (30 minutes, H+2, H+6, H+12, 24 hours, 48 hours), and an exercise is cited for the Phase 2 timings.",
+    "gemini": "Sequences actions with specific timings and cites exercise validation."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "These timings were met in exercise FLOWLINE 2025.",
+     "section_ref": "3.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      334,
+      382
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "Decision point: at H+12 the Network Incident Commander decides whether to start rotating supply, if pressure in any district is still below 1 bar. These timings were met in exercise FLOWLINE 2025.",
+     "section_ref": "3.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      187,
+      382
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.4",
+    "3.1",
+    "3.6",
+    "3.3",
+    "8.1",
+    "4.2"
+   ]
+  },
+  {
+   "id": "8.1",
+   "score": 4,
+   "judge_scores": [
+    3,
+    4
+   ],
+   "quote": "Priorities: hospitals within 6 hours of any loss; all districts within 12 hours; full station capacity within 48 hours, matching the 48-hour recovery time objective in the continuity record of AST-0005.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.6",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Priorities with time targets are set and the AST-0005 target is tied to its continuity record. Owners are not named per target, and AST-0004 is not covered, so this stops at 3.",
+    "gemini": "Prioritises services with recovery time targets consistent with referenced facility continuity records."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "full station capacity within 48 hours, matching the 48-hour recovery time objective in the continuity record of AST-0005",
+     "section_ref": "3.6",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      200,
+      320
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "Priorities: hospitals within 6 hours of any loss; all districts within 12 hours; full station capacity within 48 hours, matching the 48-hour recovery time objective in the continuity record of AST-0005.",
+     "section_ref": "3.6",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      119,
+      320
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.6",
+    "C",
+    "1.2",
+    "8.1",
+    "5.1",
+    "3.1"
+   ]
+  },
+  {
+   "id": "8.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Network Incident Commander stands the response down when every district has had pressure above 2 bar for 12 hours.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.6",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "The plan text gives a measurable criterion, a named decider and a release sequence (tankers, then bypass pumps). The code fact says no stand-down sentence was found, which conflicts with the text, so I scored the text. The post-event review has no specific owner or deadline, so not 4.",
+    "gemini": "States measurable stand-down criteria, deciding position, and demobilisation order."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The Network Incident Commander stands the response down when every district has had pressure above 2 bar for 12 hours.",
+     "section_ref": "3.6",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      117
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The Network Incident Commander stands the response down when every district has had pressure above 2 bar for 12 hours.",
+     "section_ref": "3.6",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      117
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "3.6",
+    "3.1",
+    "4.1",
+    "5.1",
+    "1.1"
+   ]
+  },
+  {
+   "id": "8.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "AST-0005 Central Pump Station (facility plan FCP-PMP-01); AST-0001 Al Sahil Desalination Plant (facility plan PLN-WTR-001)",
+   "auto_fail_not_applied": false,
+   "section_ref": "C",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Each facility plan is identified by ID, but no version or expiry check is stated.",
+    "gemini": "Identifies each facility plan relied on by title and ID."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "AST-0005 Central Pump Station (facility plan FCP-PMP-01); AST-0001 Al Sahil Desalination Plant (facility plan PLN-WTR-001)",
+     "section_ref": "C",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      121
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "AST-0005 Central Pump Station (facility plan FCP-PMP-01); AST-0001 Al Sahil Desalination Plant (facility plan PLN-WTR-001); AST-0004 Al Sahil Main Reservoir (facility plan FCP-RES-01).",
+     "section_ref": "C",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      182
+     ]
+    }
+   },
+   "mapped_sections": [
+    "C",
+    "8.1",
+    "8.2",
+    "4.1",
+    "7.2",
+    "1.1"
+   ]
+  },
+  {
+   "id": "8.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Current scores checked against the facility score records on 15 February 2026.",
+   "auto_fail_not_applied": false,
+   "section_ref": "C",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Every relied-on facility is named and the score check is dated. The plan states no action if a score falls below its band threshold.",
+    "gemini": "Names relied-on facilities and dates the score check, but does not state actions if score falls below threshold."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Current scores checked against the facility score records on 15 February 2026.",
+     "section_ref": "C",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      185,
+      262
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Current scores checked against the facility score records on 15 February 2026.",
+     "section_ref": "C",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      185,
+      262
+     ]
+    }
+   },
+   "mapped_sections": [
+    "C",
+    "8.1",
+    "3.1",
+    "3.5",
+    "5.1",
+    "3.4"
+   ]
+  },
+  {
+   "id": "9.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Network Incident Commander may approve emergency spending up to AED 1 million through the Water Utility emergency procurement route.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Names the authorising position, the limit and the procurement route, but does not cite a financial delegation or regulation by reference, so 4 is not met.",
+    "gemini": "States authorising positions, financial limits, and procurement route."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The Network Incident Commander may approve emergency spending up to AED 1 million through the Water Utility emergency procurement route.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      135
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The Network Incident Commander may approve emergency spending up to AED 1 million through the Water Utility emergency procurement route.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      135
+     ]
+    }
+   },
+   "mapped_sections": [
+    "6.1",
+    "4.1",
+    "1.3",
+    "8.1",
+    "4.4",
+    "3.1"
+   ]
+  },
+  {
+   "id": "9.2",
+   "score": 4,
+   "judge_scores": [
+    4,
+    4
+   ],
+   "quote": "replacement motors under SUP-WU-2025-09, valid until 31 December 2027; tankers under SUP-WU-2024-11, valid until 31 December 2027.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Both supplier arrangements relied on carry an agreement reference and a stated expiry date that is current. Section 3.5 uses the same SUP-WU-2025-09 reference.",
+    "gemini": "Identifies supplier agreements by reference code and states current expiry dates."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "replacement motors under SUP-WU-2025-09, valid until 31 December 2027; tankers under SUP-WU-2024-11, valid until 31 December 2027.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      149,
+      278
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "Agreements: replacement motors under SUP-WU-2025-09, valid until 31 December 2027; tankers under SUP-WU-2024-11, valid until 31 December 2027.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      137,
+      278
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "6.1",
+    "3.5",
+    "C",
+    "5.1",
+    "4.1"
+   ]
+  },
+  {
+   "id": "9.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Network Control Duty Engineer keeps the incident log and pressure records in the network control system for 5 years.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Lists the records, the keeper, the system and the retention period. No templates are referenced and no audit after a past event is cited, so 4 is not met.",
+    "gemini": "Lists records, responsible position, system used, and retention period."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The Network Control Duty Engineer keeps the incident log and pressure records in the network control system for 5 years.",
+     "section_ref": "6.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      119
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The Network Control Duty Engineer keeps the incident log and pressure records in the network control system for 5 years.",
+     "section_ref": "6.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      119
+     ]
+    }
+   },
+   "mapped_sections": [
+    "6.2",
+    "8.1",
+    "3.6",
+    "5.1",
+    "7.2",
+    "3.2"
+   ]
+  },
+  {
+   "id": "10.1",
+   "score": 4,
+   "judge_scores": [
+    4,
+    4
+   ],
+   "quote": "Plan owner: Head of Network Operations, Al Sahil Water Utility, who keeps the plan current. The owner accepted ownership on 5 February 2026.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Owner position named, with responsibility for keeping the plan current and a dated acceptance.",
+    "gemini": "Names owner position with maintenance responsibilities and records dated acceptance of ownership."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "Plan owner: Head of Network Operations, Al Sahil Water Utility, who keeps the plan current. The owner accepted ownership on 5 February 2026.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      139
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "Plan owner: Head of Network Operations, Al Sahil Water Utility, who keeps the plan current. The owner accepted ownership on 5 February 2026.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      139
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "4.1",
+    "1.1",
+    "7.2",
+    "1.3",
+    "4.2"
+   ]
+  },
+  {
+   "id": "10.2",
+   "score": 4,
+   "judge_scores": [
+    4,
+    4
+   ],
+   "quote": "The review log shows the last review on 12 February 2026, as scheduled.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Expiry date and review triggers are stated, and the review log shows the last review held on schedule.",
+    "gemini": "Sets expiry date, review triggers, and includes a review log showing the last scheduled review."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "The review log shows the last review on 12 February 2026, as scheduled.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      351,
+      421
+     ]
+    },
+    "gemini": {
+     "score": 4,
+     "quote": "This plan expires on 29 February 2028 and is reviewed after any Level 2 or Level 3 event, after each exercise, or after changes at the station. The review log shows the last review on 12 February 2026, as scheduled.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      207,
+      421
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "3.1",
+    "4.1",
+    "6.1",
+    "8.2",
+    "1.1"
+   ]
+  },
+  {
+   "id": "10.3",
+   "score": 1,
+   "judge_scores": [
+    1,
+    1
+   ],
+   "quote": "Version 2.2 (20 February 2026) replaces the earlier version.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Only version control is present, with one dated version and no change history. No distribution list was found.",
+    "gemini": "Includes version history but lacks a distribution list annex."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "Version 2.2 (20 February 2026) replaces the earlier version.",
+     "section_ref": "8.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      59
+     ]
+    },
+    "gemini": {
+     "score": 1,
+     "quote": "Version 2.2 (20 February 2026) replaces the earlier version.",
+     "section_ref": "8.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      59
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "8.2",
+    "4.1",
+    "5.1",
+    "7.2",
+    "4.3"
+   ]
+  },
+  {
+   "id": "10.4",
+   "score": 0,
+   "judge_scores": [
+    0,
+    0
+   ],
+   "quote": null,
+   "auto_fail_not_applied": false,
+   "section_ref": null,
+   "flags": [
+    "code check (bilingual): Only one language version exists"
+   ],
+   "source": "code",
+   "reasons": {
+    "claude": "Only the English text is supplied and no Arabic version is available to compare, so the scoring note gives 0.",
+    "gemini": "Only English text is provided."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 0,
+     "quote": null,
+     "section_ref": null,
+     "status": "absent",
+     "repaired": false
+    },
+    "gemini": {
+     "score": 0,
+     "quote": null,
+     "section_ref": null,
+     "status": "absent",
+     "repaired": false
+    }
+   },
+   "mapped_sections": [
+    "8.2",
+    "7.3",
+    "5.1",
+    "8.1",
+    "1.4",
+    "7.2"
+   ]
+  },
+  {
+   "id": "10.5",
+   "score": 1,
+   "judge_scores": [
+    1,
+    1
+   ],
+   "quote": "Staff receive training on the plan.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Training is only mentioned, with no schedule, dates or participants. Past exercises are referenced elsewhere but no forward schedule is given.",
+    "gemini": "Mentions staff training in general terms without dates or schedule."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "Staff receive training on the plan.",
+     "section_ref": "8.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      61,
+      95
+     ]
+    },
+    "gemini": {
+     "score": 1,
+     "quote": "Staff receive training on the plan.",
+     "section_ref": "8.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      61,
+      95
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "5.1",
+    "8.2",
+    "3.1",
+    "1.4",
+    "4.1"
+   ]
+  }
+ ],
+ "domain_scores": {
+  "1": 85.0,
+  "2": 81.25,
+  "3": 80.0,
+  "4": 80.0,
+  "5": 87.5,
+  "6": 90.0,
+  "7": 87.5,
+  "8": 81.25,
+  "9": 83.33,
+  "10": 50.0
+ },
+ "total": 82.44,
+ "automatic_fails": [],
+ "facility_flags": [],
+ "verdict_proposed": "Conditional",
+ "conditions": [
+  {
+   "criterion": "10.3",
+   "text": "Add a distribution list by position and a dated version history",
+   "text_ar": "إضافة قائمة توزيع بالمناصب وسجل إصدارات مؤرخ",
+   "owner": null,
+   "due": null
+  },
+  {
+   "criterion": "10.4",
+   "text": "Make the Arabic and English versions agree in every number, trigger and responsibility",
+   "text_ar": "توحيد النسختين العربية والإنجليزية في كل رقم ومحفز ومسؤولية",
+   "owner": null,
+   "due": null
+  },
+  {
+   "criterion": "10.5",
+   "text": "Set an exercise schedule with types, dates or frequency and participating positions",
+   "text_ar": "وضع جدول للتمارين بأنواعها ومواعيدها أو دوريتها والمناصب المشاركة",
+   "owner": null,
+   "due": null
+  }
+ ],
+ "untested_assumptions": [
+  "A failed pump motor is replaced within 5 days; untested",
+  "The station is the site of the failure"
+ ],
+ "review": {
+  "reviewer": null,
+  "verdict_final": null,
+  "overrides": []
+ },
+ "computed_at": "2026-11-14T05:16:56+04:00",
+ "plan_language_judged": "en",
+ "languages_supplied": [
+  "en"
+ ],
+ "drafted_by_model": null,
+ "weight_scored_4_pct": 36.77,
+ "domain_contributions": {
+  "1": 6.8,
+  "2": 8.12,
+  "3": 9.6,
+  "4": 11.2,
+  "5": 12.25,
+  "6": 10.8,
+  "7": 10.5,
+  "8": 6.5,
+  "9": 4.17,
+  "10": 2.5
+ },
+ "plan_flags": [
+  "total 82.44 is within 3 points of 80"
+ ],
+ "panel_notes": [],
+ "context": {
+  "registered_hazard": "pump",
+  "hazard_forecastable": false,
+  "relies_on_outside_help": true
+ },
+ "relied_on_facilities": [
+  {
+   "asset_id": "AST-0005",
+   "name_en": "Central Pump Station",
+   "name_ar": "محطة الضخ المركزية",
+   "known": true,
+   "score": 67,
+   "band": "High",
+   "confidence": "C",
+   "computed_at": "2026-09-10T08:00:00+04:00",
+   "reliance": "high",
+   "named_in_plan": true
+  },
+  {
+   "asset_id": "AST-0004",
+   "name_en": "Al Sahil Main Reservoir",
+   "name_ar": "خزان الساحل الرئيسي",
+   "known": true,
+   "score": 66,
+   "band": "High",
+   "confidence": "B",
+   "computed_at": "2026-09-10T08:00:00+04:00",
+   "reliance": "medium",
+   "named_in_plan": true
+  }
+ ],
+ "facility_flag_details": [],
+ "facility_notes": [],
+ "resource_flags": [],
+ "code_checks": [
+  {
+   "criterion": "10.4",
+   "check": "bilingual",
+   "message": "Only one language version exists",
+   "score": 0,
+   "max_score": null,
+   "min_score": null,
+   "auto_fail": false,
+   "section_ref": null,
+   "quote": null
+  }
+ ],
+ "trace": {
+  "prompt_version": "pda-judge-v1.3",
+  "config": "default.toml",
+  "plan_files": {
+   "en": "/Users/sulaimanabuqamar/Documents/Competitions & Clubs/ADCMC AI Challenge/plan-desk/data/starter_pack/gold/plans/PLN-PMP-015.en.json"
+  },
+  "calls": [
+   {
+    "judge": "claude",
+    "purpose": "score 3.1,3.2,3.3,3.4,3.5",
+    "cache_key": "5bbec06ef4c3cf113c16777956dced9ab940e6c24e1df7e9bedb287727a2b964",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-14T05:08:46+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 5.1,5.2,5.3,5.4",
+    "cache_key": "a1ebe88ee61a66a8cf7df304609ecb54da8847c435298f2f138e29bebed4ea6e",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-14T05:08:52+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 4.1,4.2,4.3,4.4,4.5",
+    "cache_key": "936b18f6db1169489ca2ec5a7a8d1fdfa563bd39ae083ef4c6f4a89cfec5f4f6",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-14T05:08:47+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 1.1,1.2,1.3,1.4,1.5",
+    "cache_key": "6865057bf5e55c3d6a2fb27da1d469030b9344155a122a7b01295b184fe87daf",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-14T05:08:48+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 2.1,2.2,2.3,2.4",
+    "cache_key": "80e427da7f9d58873d89b0621abae0c48ed758b48ff7a0b6687e427952bb2d9b",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-14T05:08:47+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 6.1,6.2,6.3,6.4,6.5",
+    "cache_key": "86d1bad783b52064d3c899c7ae66fd083d15903a18a967e79d77e2d0bafeacbb",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-14T05:08:50+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 7.1,7.2,7.3,7.4",
+    "cache_key": "d3ce2c43ddc8e2d9a3b7181af11ef415ed3308e377a77c0a11c1fc5d86adf016",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-14T05:08:56+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 8.1,8.2,8.3,8.4",
+    "cache_key": "7ff1ab4006ce9d99aa2359a8b2e92f1653dac695780f8c1573907dd17e210e88",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-14T05:08:58+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 9.1,9.2,9.3",
+    "cache_key": "122751cea949c77f9207e1bc90439ec9495cea4b041b4e552c8e1ee36354bd23",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-14T05:08:51+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 10.1,10.2,10.3,10.4,10.5",
+    "cache_key": "03891269ee44e19c5aa05063eff33554f441d647964125784cf5e511e716fb92",
+    "cached": true,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-14T05:08:54+0400"
+   },
+   {
+    "judge": "gemini",
+    "purpose": "score 1.1,1.2,1.3,1.4,1.5,2.1,2.2,2.3,2.4,3.1,3.2,3.3,3.4,3.5,4.1,4.2,4.3,4.4,4.5,5.1,5.2,5.3,5.4,6.1,6.2,6.3,6.4,6.5,7.1,7.2,7.3,7.4,8.1,8.2,8.3,8.4,9.1,9.2,9.3,10.1,10.2,10.3,10.4,10.5",
+    "cache_key": "d809e7053ad5dd7d15ae21dc1bd1a4d94c3165d9ae1c1be976cf5bfbbd00104e",
+    "cached": true,
+    "model": "gemini-3.5-flash",
+    "created_at": "2026-11-14T05:16:56+0400"
+   }
+  ],
+  "log": [
+   "context: hazard_forecastable inferred = False",
+   "context: relies_on_outside_help inferred = True (mutual aid/suppliers found: True)",
+   "layout: annex D (Distribution list) missing"
+  ]
+ }
+}

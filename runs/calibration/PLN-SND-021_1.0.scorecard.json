@@ -1,0 +1,2363 @@
+{
+ "plan_id": "PLN-SND-021",
+ "plan_version": "1.0",
+ "rubric_version": "1.0",
+ "run_id": "RA-PLN-SND-021-608cd9a5e2",
+ "judges": [
+  {
+   "model": "claude-sonnet-5-5",
+   "family": "A",
+   "local": false,
+   "name": "claude"
+  },
+  {
+   "model": "gemini-3.5-flash",
+   "family": "B",
+   "local": false,
+   "name": "gemini"
+  }
+ ],
+ "criteria": [
+  {
+   "id": "1.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "This plan is issued under Road Traffic Regulation No. 7 of 2017, Article 40 (temporary speed limits and road closures), held by Al Sahil Police",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Names instruments by number and year, the article used, and the holder, but no dated legal review is recorded.",
+    "gemini": "Names the instruments, specific articles/powers, and holding entity, but lacks a dated legal review on record."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "This plan is issued under Road Traffic Regulation No. 7 of 2017, Article 40 (temporary speed limits and road closures), held by Al Sahil Police",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      143
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "This plan is issued under Road Traffic Regulation No. 7 of 2017, Article 40 (temporary speed limits and road closures), held by Al Sahil Police",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      143
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.3",
+    "8.1",
+    "1.1",
+    "C",
+    "1.4",
+    "3.1"
+   ]
+  },
+  {
+   "id": "1.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "the national road drainage standard, 2019 edition, for the Municipality",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Names each standard with its edition and the entities it binds, but there is no dated audit of compliance.",
+    "gemini": "Names each standard, edition, and bound entities, but lacks dated compliance audit records."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "the national road drainage standard, 2019 edition, for the Municipality",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      320,
+      391
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "the national emergency management standard, 2024 edition, for all entities; the national road drainage standard, 2019 edition, for the Municipality.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      244,
+      391
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.3",
+    "1.1",
+    "1.4",
+    "8.1",
+    "5.1",
+    "3.1"
+   ]
+  },
+  {
+   "id": "1.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "At Level 2 the Director of Traffic delegates the Article 40 closure power to the Traffic Operations Commander.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "States the power, the receiving position and the activation level, but cites no signed delegation instrument.",
+    "gemini": "States the delegated power, receiving position, and activation level, but does not cite a signed delegation instrument number."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "At Level 2 the Director of Traffic delegates the Article 40 closure power to the Traffic Operations Commander.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      393,
+      502
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "At Level 2 the Director of Traffic delegates the Article 40 closure power to the Traffic Operations Commander.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      393,
+      502
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "5.1",
+    "3.1",
+    "1.4",
+    "1.3",
+    "1.2"
+   ]
+  },
+  {
+   "id": "1.4",
+   "score": 3,
+   "judge_scores": [
+    2,
+    3
+   ],
+   "quote": "Hazard: rainwater flooding of the Coastal Highway. Area: the 34 km Coastal Highway and its 5 underpasses. Population: up to 4,000 vehicles on the highway at any time. Time frame: from a heavy-rain forecast",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Hazard, area, time frame and a vehicle count are stated, but the hazard is inconsistent with the sandstorm purpose and the figures are unsourced, so it falls short of 3.",
+    "gemini": "States hazard, area, population, and time frame with quantified area and population, but lacks citations to dated census or map sources."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Population: up to 4,000 vehicles on the highway at any time.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      106,
+      165
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Hazard: rainwater flooding of the Coastal Highway. Area: the 34 km Coastal Highway and its 5 underpasses. Population: up to 4,000 vehicles on the highway at any time. Time frame: from a heavy-rain forecast",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      205
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.2",
+    "1.4",
+    "8.1",
+    "5.1",
+    "3.1",
+    "1.1"
+   ]
+  },
+  {
+   "id": "1.5",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "30 mm of rain in 3 hours floods the 5 underpasses.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.4",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Each assumption is stated with a testable figure, but none is marked as tested or untested.",
+    "gemini": "Lists key testable assumptions with figures, but does not mark them as tested or untested."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "30 mm of rain in 3 hours floods the 5 underpasses.",
+     "section_ref": "1.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      4,
+      53
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "(a) 30 mm of rain in 3 hours floods the 5 underpasses. (b) Each underpass takes 4 hours to pump dry with 2 pumps. (c) Up to 400 vehicles may be trapped between closed sections.",
+     "section_ref": "1.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      1,
+      175
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.4",
+    "8.1",
+    "1.1",
+    "B",
+    "3.1",
+    "1.3"
+   ]
+  },
+  {
+   "id": "2.1",
+   "score": 1,
+   "judge_scores": [
+    1,
+    1
+   ],
+   "quote": "This plan answers the registered risk of a severe sandstorm closing the Coastal Highway and stranding motorists.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.1",
+   "flags": [
+    "code check (scenario): It covers a different scenario: risk RSK-SND-021 ('Coastal Highway Sandstorm Plan') is dust, but the scope describes flood"
+   ],
+   "source": "panel",
+   "reasons": {
+    "claude": "Registered scenario (sandstorm/dust) is mentioned, but the plan is written for rainwater flooding, so it is a different scenario (automatic fail).",
+    "gemini": "Mentions the registered sandstorm risk but is written entirely for a rainwater flooding event."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "This plan answers the registered risk of a severe sandstorm closing the Coastal Highway and stranding motorists.",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      111
+     ]
+    },
+    "gemini": {
+     "score": 1,
+     "quote": "This plan answers the registered risk of a severe sandstorm closing the Coastal Highway and stranding motorists.",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      111
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.1",
+    "1.2",
+    "8.1",
+    "1.3",
+    "C",
+    "1.4"
+   ]
+  },
+  {
+   "id": "2.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Phases: forecast (24 to 6 hours ahead); flooding (water in underpasses for up to 12 hours); clearance (pumping and debris removal, up to 24 hours).",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Phases have durations and transition triggers (Level 2/3 triggers, hand-off, stand-down), but no cited past event for timings.",
+    "gemini": "Describes each phase with expected duration and transition criteria, without referencing past event timings."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Phases: forecast (24 to 6 hours ahead); flooding (water in underpasses for up to 12 hours); clearance (pumping and debris removal, up to 24 hours).",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      257,
+      402
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Phases: forecast (24 to 6 hours ahead); flooding (water in underpasses for up to 12 hours); clearance (pumping and debris removal, up to 24 hours).",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      257,
+      402
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.2",
+    "8.1",
+    "1.4",
+    "1.1",
+    "3.4",
+    "3.1"
+   ]
+  },
+  {
+   "id": "2.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The risk is rated Medium, and the tolerable impact is no motorist trapped for more than 30 minutes and no closure longer than 24 hours; the targets in Section 2 follow from these limits.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Rating and tolerable disruption are stated and drive targets, but no dated risk assessment is cited.",
+    "gemini": "States the risk rating and tolerable impact limits which directly drive response targets."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The risk is rated Medium, and the tolerable impact is no motorist trapped for more than 30 minutes and no closure longer than 24 hours; the targets in Section 2 follow from these limits.",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      266,
+      451
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The risk is rated Medium, and the tolerable impact is no motorist trapped for more than 30 minutes and no closure longer than 24 hours; the targets in Section 2 follow from these limits.",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      266,
+      451
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.1",
+    "C",
+    "8.1",
+    "7.2",
+    "1.2",
+    "B"
+   ]
+  },
+  {
+   "id": "2.4",
+   "score": 3,
+   "judge_scores": [
+    2,
+    3
+   ],
+   "quote": "Knock-on hazards: vehicles stalled in flooded underpasses, handled by Civil Defence; and traffic diverted into the city centre.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Two knock-on hazards are named; stalled vehicles have an owner, but diverted city-centre traffic has no actions or owner, so not every hazard is covered.",
+    "gemini": "Identifies knock-on hazards and assigns actions and owners, but lacks citation to a dependency analysis."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Knock-on hazards: vehicles stalled in flooded underpasses, handled by Civil Defence; and traffic diverted into the city centre.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      405,
+      531
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Knock-on hazards: vehicles stalled in flooded underpasses, handled by Civil Defence; and traffic diverted into the city centre.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      405,
+      531
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.2",
+    "8.1",
+    "1.4",
+    "1.1",
+    "3.1",
+    "3.5"
+   ]
+  },
+  {
+   "id": "3.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Level 1 puts patrols and pumps on standby; Level 2 closes flooded underpasses; Level 3 closes the highway and calls in the Emergency Operations Centre.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Each level defined with what it activates; no reference to a common city activation scale.",
+    "gemini": "Defines what each activation level activates operationally, though without referencing a city common scale."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Level 1 puts patrols and pumps on standby; Level 2 closes flooded underpasses; Level 3 closes the highway and calls in the Emergency Operations Centre.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      324,
+      474
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Level 1 puts patrols and pumps on standby; Level 2 closes flooded underpasses; Level 3 closes the highway and calls in the Emergency Operations Centre.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      324,
+      474
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "3.2",
+    "8.1",
+    "C",
+    "3.3",
+    "3.4"
+   ]
+  },
+  {
+   "id": "3.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Level 2 is declared by the Traffic Operations Commander when water in any underpass reaches 0.3 m.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Every level has a quantified trigger, but the Level 3 trigger 'or vehicles are trapped' is not quantified. No past exercise or event validation is cited.",
+    "gemini": "Provides measurable, quantified triggers for all activation levels, but thresholds are not validated by a cited past exercise/event."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Level 2 is declared by the Traffic Operations Commander when water in any underpass reaches 0.3 m.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      115,
+      212
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Level 1 is declared by the Traffic Control Room Supervisor when 20 mm of rain or more is forecast within 12 hours. Level 2 is declared by the Traffic Operations Commander when water in any underpass reaches 0.3 m.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      212
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "8.1",
+    "3.5",
+    "1.1",
+    "3.4",
+    "5.1"
+   ]
+  },
+  {
+   "id": "3.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Level 3 is declared by the Director of Traffic when 2 or more underpasses are closed or vehicles are trapped.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "A position is named for each level; no alternates or organisation chart are shown.",
+    "gemini": "Names the declaring position for every activation level, but does not show them on an org chart."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Level 3 is declared by the Director of Traffic when 2 or more underpasses are closed or vehicles are trapped.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      214,
+      322
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Level 1 is declared by the Traffic Control Room Supervisor when 20 mm of rain or more is forecast within 12 hours. Level 2 is declared by the Traffic Operations Commander",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      170
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "3.1",
+    "3.5",
+    "5.1",
+    "3.2",
+    "1.4"
+   ]
+  },
+  {
+   "id": "3.4",
+   "score": 3,
+   "judge_scores": [
+    2,
+    3
+   ],
+   "quote": "The Traffic Control Room Supervisor sends each declaration within 15 minutes by Police radio and the city crisis information system to Civil Defence, the Municipality Roads Operations Manager and the Emergency Management Office.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Channel, recipients and time limit are given, but only generically, not stated per level, and no exercise test is cited.",
+    "gemini": "Specifies time limit, communication channels, and recipient entities for declarations across levels."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "The Traffic Control Room Supervisor sends each declaration within 15 minutes by Police radio and the city crisis information system to Civil Defence",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      148
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The Traffic Control Room Supervisor sends each declaration within 15 minutes by Police radio and the city crisis information system to Civil Defence, the Municipality Roads Operations Manager and the Emergency Management Office.",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      227
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.2",
+    "8.1",
+    "3.1",
+    "1.4",
+    "1.2",
+    "7.1"
+   ]
+  },
+  {
+   "id": "3.5",
+   "score": 2,
+   "judge_scores": [
+    1,
+    2
+   ],
+   "quote": "National escalation takes place if the closure and the stranded motorists are beyond what city resources can manage.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "No measurable threshold, escalating position or national contact point is named, so this is a vague mention only.",
+    "gemini": "Describes national escalation condition, but it is qualitative and vague rather than quantified."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "National escalation takes place if the closure and the stranded motorists are beyond what city resources can manage.",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      229,
+      344
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "National escalation takes place if the closure and the stranded motorists are beyond what city resources can manage.",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      229,
+      344
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.2",
+    "5.1",
+    "8.1",
+    "3.1",
+    "1.3",
+    "3.4"
+   ]
+  },
+  {
+   "id": "4.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Al Sahil Police is the lead entity; the Traffic Operations Commander exercises the lead from Level 2.",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Lead entity named with the position that exercises it; no legal instrument cited, so not 4.",
+    "gemini": "Names lead entity and position exercising lead, but does not source the lead designation to a legal instrument or mandate."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Al Sahil Police is the lead entity; the Traffic Operations Commander exercises the lead from Level 2.",
+     "section_ref": "4.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      100
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Al Sahil Police is the lead entity; the Traffic Operations Commander exercises the lead from Level 2.",
+     "section_ref": "4.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      100
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4.1",
+    "8.1",
+    "1.1",
+    "3.1",
+    "1.4",
+    "5.1"
+   ]
+  },
+  {
+   "id": "4.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Municipality: pumps at underpasses at T-12 hours and drain clearance.",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Each support entity has specific tasks with timings or conditions; no written confirmation cited.",
+    "gemini": "Lists tasks with specific timings and outputs for each support entity, without written confirmation references."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Municipality: pumps at underpasses at T-12 hours and drain clearance.",
+     "section_ref": "4.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      62,
+      130
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Civil Defence: rescue of trapped motorists within 30 minutes. Municipality: pumps at underpasses at T-12 hours and drain clearance. Emergency Management Office: public information and the Emergency Operations Centre at Level 3.",
+     "section_ref": "4.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      226
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4.2",
+    "8.1",
+    "3.5",
+    "3.1",
+    "4.1",
+    "2"
+   ]
+  },
+  {
+   "id": "4.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Civil Defence Duty Station Officer (deputy: Assistant Station Officer).",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Roles are assigned to named positions; no org chart referenced.",
+    "gemini": "Assigns plan roles to named positions throughout, but does not reference an organization chart."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Civil Defence Duty Station Officer (deputy: Assistant Station Officer).",
+     "section_ref": "4.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      253,
+      322
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Traffic Control Room Supervisor (deputy: Duty Control Officer); Traffic Operations Commander (deputy: Duty Traffic Officer); Director of Traffic (deputy: Deputy Director of Traffic); Roads Operations Manager, Municipality",
+     "section_ref": "4.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      221
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "4.3",
+    "5.1",
+    "3.5",
+    "4.4",
+    "7.1"
+   ]
+  },
+  {
+   "id": "4.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Traffic Operations Commander (deputy: Duty Traffic Officer); Director of Traffic (deputy: Deputy Director of Traffic);",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Every key position has a named deputy position; no second alternate or roster.",
+    "gemini": "Names a specific deputy position for every key role."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Traffic Operations Commander (deputy: Duty Traffic Officer); Director of Traffic (deputy: Deputy Director of Traffic);",
+     "section_ref": "4.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      64,
+      180
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Traffic Control Room Supervisor (deputy: Duty Control Officer); Traffic Operations Commander (deputy: Duty Traffic Officer); Director of Traffic (deputy: Deputy Director of Traffic); Roads Operations Manager, Municipality (deputy: Roads Duty Engineer)",
+     "section_ref": "4.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      250
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "5.1",
+    "4.3",
+    "3.1",
+    "7.1",
+    "1.4"
+   ]
+  },
+  {
+   "id": "4.5",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "the Roads Operations Manager commits pumps and road crews; the Civil Defence Duty Station Officer commits rescue teams.",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.4",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Positions named per resource type; no limits or signed delegation.",
+    "gemini": "States positions authorized to commit specific resource types."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "the Roads Operations Manager commits pumps and road crews; the Civil Defence Duty Station Officer commits rescue teams.",
+     "section_ref": "4.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      70,
+      188
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The Traffic Operations Commander commits patrols and diversion signs; the Roads Operations Manager commits pumps and road crews; the Civil Defence Duty Station Officer commits rescue teams.",
+     "section_ref": "4.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      188
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4.4",
+    "8.1",
+    "1.4",
+    "5.1",
+    "B",
+    "3.1"
+   ]
+  },
+  {
+   "id": "5.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Pumps: need 10, available 18 (RES-0461). Patrol vehicles: need 20, available 24 (RES-0488).",
+   "auto_fail_not_applied": false,
+   "section_ref": "B",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Pumps and patrol vehicles cite existing inventory IDs, but the diversion sign sets and recovery vehicles have no inventory reference, so most but not all claims are linked.",
+    "gemini": "Most resource claims are linked to valid inventory IDs."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Pumps: need 10, available 18 (RES-0461). Patrol vehicles: need 20, available 24 (RES-0488).",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      89
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Pumps: need 10, available 18 (RES-0461). Patrol vehicles: need 20, available 24 (RES-0488). Diversion sign sets: need 10, available 6",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      133
+     ]
+    }
+   },
+   "mapped_sections": [
+    "B",
+    "C",
+    "6.1",
+    "7.1",
+    "1.2",
+    "8.1"
+   ]
+  },
+  {
+   "id": "5.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Pumps: need 10, available 18 (RES-0461). Patrol vehicles: need 20, available 24 (RES-0488).",
+   "auto_fail_not_applied": false,
+   "section_ref": "B",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Need, available and gap are stated per type and match the inventory; the verification dates are not given in the plan, so 4 is not met.",
+    "gemini": "States required, available, and missing amounts for resource types matching inventory records, but lacks verification dates."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Pumps: need 10, available 18 (RES-0461). Patrol vehicles: need 20, available 24 (RES-0488).",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      89
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Pumps: need 10, available 18 (RES-0461). Patrol vehicles: need 20, available 24 (RES-0488). Diversion sign sets: need 10, available 6, a shortfall of 4 that will be filled before the next wet season.",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      198
+     ]
+    }
+   },
+   "mapped_sections": [
+    "B",
+    "6.1",
+    "3.2",
+    "3.1",
+    "2",
+    "4.2"
+   ]
+  },
+  {
+   "id": "5.3",
+   "score": 3,
+   "judge_scores": [
+    2,
+    3
+   ],
+   "quote": "Diversion sign sets: need 10, available 6, a shortfall of 4 that will be filled before the next wet season.",
+   "auto_fail_not_applied": false,
+   "section_ref": "B",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "The shortfall is a figure for one resource type only, with no time window or place, and the sign sets have no inventory record to reconcile against.",
+    "gemini": "Computes shortfall by resource type and time window."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Diversion sign sets: need 10, available 6, a shortfall of 4 that will be filled before the next wet season.",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      92,
+      198
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Diversion sign sets: need 10, available 6, a shortfall of 4 that will be filled before the next wet season.",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      92,
+      198
+     ]
+    }
+   },
+   "mapped_sections": [
+    "B",
+    "1.2",
+    "8.1",
+    "3.2",
+    "5.1",
+    "3.1"
+   ]
+  },
+  {
+   "id": "5.4",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "a shortfall of 4 that will be filled before the next wet season.",
+   "auto_fail_not_applied": false,
+   "section_ref": "B",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "The closing action is vague, with no named owner and no firm date; the hire contracts in 6.1 are not tied to the sign-set shortfall.",
+    "gemini": "Describes how the shortfall will be closed and timeframe, but does not specify an owner position."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "a shortfall of 4 that will be filled before the next wet season.",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      135,
+      198
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "Diversion sign sets: need 10, available 6, a shortfall of 4 that will be filled before the next wet season.",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      92,
+      198
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "1.4",
+    "7.1",
+    "3.5",
+    "5.1",
+    "3.4"
+   ]
+  },
+  {
+   "id": "6.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "From Level 2 the Traffic Operations Commander runs a coordination call every hour with the Roads Operations Manager and the Civil Defence Duty Station Officer.",
+   "auto_fail_not_applied": false,
+   "section_ref": "5.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Names the coordination call, attendees by position and hourly rhythm; no terms of reference or exercise finding.",
+    "gemini": "Names coordination point, meeting rhythm, and attending positions."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "From Level 2 the Traffic Operations Commander runs a coordination call every hour with the Roads Operations Manager and the Civil Defence Duty Station Officer.",
+     "section_ref": "5.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      158
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "From Level 2 the Traffic Operations Commander runs a coordination call every hour with the Roads Operations Manager and the Civil Defence Duty Station Officer.",
+     "section_ref": "5.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      158
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "5.1",
+    "3.1",
+    "1.4",
+    "4.2",
+    "1.1"
+   ]
+  },
+  {
+   "id": "6.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Patrols report water levels every 30 minutes by Police radio; the Traffic Control Room sends a situation report to the Emergency Operations Centre every hour. Backup is satellite phone.",
+   "auto_fail_not_applied": false,
+   "section_ref": "7.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Reporting lines, report types, frequencies, primary and backup channels stated; backup not shown as tested.",
+    "gemini": "Defines reporting lines, report types, frequencies, and primary and backup channels."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Patrols report water levels every 30 minutes by Police radio; the Traffic Control Room sends a situation report to the Emergency Operations Centre every hour. Backup is satellite phone.",
+     "section_ref": "7.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      184
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Patrols report water levels every 30 minutes by Police radio; the Traffic Control Room sends a situation report to the Emergency Operations Centre every hour. Backup is satellite phone.",
+     "section_ref": "7.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      184
+     ]
+    }
+   },
+   "mapped_sections": [
+    "7.1",
+    "8.1",
+    "1.1",
+    "7.2",
+    "3.2",
+    "5.1"
+   ]
+  },
+  {
+   "id": "6.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Police Media Officer drafts warnings and the Traffic Operations Commander approves them, at every level, by radio, road signs and social media",
+   "auto_fail_not_applied": false,
+   "section_ref": "7.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Triggers by level, channels, approving position and scripted messages given; no testing cited.",
+    "gemini": "Details warning triggers, channels, approving position, and pre-scripted message text."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The Police Media Officer drafts warnings and the Traffic Operations Commander approves them, at every level, by radio, road signs and social media",
+     "section_ref": "7.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      146
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The Police Media Officer drafts warnings and the Traffic Operations Commander approves them, at every level, by radio, road signs and social media: Level 1, \"Heavy rain is forecast: avoid the Coastal Highway underpasses\"",
+     "section_ref": "7.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      219
+     ]
+    }
+   },
+   "mapped_sections": [
+    "7.2",
+    "8.1",
+    "3.1",
+    "4.2",
+    "5.1",
+    "1.4"
+   ]
+  },
+  {
+   "id": "6.4",
+   "score": 3,
+   "judge_scores": [
+    2,
+    3
+   ],
+   "quote": "Warnings are in Arabic and English; patrols check stalled vehicles for elderly drivers and children.",
+   "auto_fail_not_applied": false,
+   "section_ref": "7.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Some groups and languages covered with a partial method (patrols), but no responsible position for each group, no register.",
+    "gemini": "Addresses foreign language speakers and vulnerable groups, specifying how they are reached and responsible entities."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Warnings are in Arabic and English; patrols check stalled vehicles for elderly drivers and children.",
+     "section_ref": "7.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      285,
+      384
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Warnings are in Arabic and English; patrols check stalled vehicles for elderly drivers and children.",
+     "section_ref": "7.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      285,
+      384
+     ]
+    }
+   },
+   "mapped_sections": [
+    "7.2",
+    "8.1",
+    "1.4",
+    "5.1",
+    "1.1",
+    "3.1"
+   ]
+  },
+  {
+   "id": "6.5",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Emergency Management Office National Liaison Officer reports to the national emergency authority duty desk every 12 hours at Level 3.",
+   "auto_fail_not_applied": false,
+   "section_ref": "5.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Liaison position, national duty desk and reporting rhythm named; no written agreement referenced.",
+    "gemini": "States liaison position, national contact point, and reporting frequency."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The Emergency Management Office National Liaison Officer reports to the national emergency authority duty desk every 12 hours at Level 3.",
+     "section_ref": "5.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      160,
+      296
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The Emergency Management Office National Liaison Officer reports to the national emergency authority duty desk every 12 hours at Level 3.",
+     "section_ref": "5.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      160,
+      296
+     ]
+    }
+   },
+   "mapped_sections": [
+    "5.1",
+    "8.1",
+    "1.4",
+    "1.3",
+    "3.2",
+    "4.4"
+   ]
+  },
+  {
+   "id": "7.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "At T-12 hours the Roads Operations Manager places pumps (RES-0461) at the 5 underpasses and checks the drains.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Pre-impact actions have named owners and T-12 and T-6 lead times tied to the forecast trigger in 3.1. No exercise or past-event validation is cited.",
+    "gemini": "Sets pre-impact actions with named position owners and specific lead times."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "At T-12 hours the Roads Operations Manager places pumps (RES-0461) at the 5 underpasses and checks the drains.",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      109
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "At T-12 hours the Roads Operations Manager places pumps (RES-0461) at the 5 underpasses and checks the drains. At T-6 hours the Traffic Operations Commander places patrols at each underpass and sets diversion signs.",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      214
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.3",
+    "8.1",
+    "3.1",
+    "1.4",
+    "B",
+    "1.2"
+   ]
+  },
+  {
+   "id": "7.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "If the highway stays closed beyond 24 hours, the Traffic Operations Commander keeps diversions in place and reviews them every 6 hours.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.5",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Forecast, flooding and clearance phases all have owned actions, and the protracted closure is covered. No exercise or event test is cited.",
+    "gemini": "Provides actions and owners across all response phases, including a protracted closure phase."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "If the highway stays closed beyond 24 hours, the Traffic Operations Commander keeps diversions in place and reviews them every 6 hours.",
+     "section_ref": "3.5",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      74,
+      208
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "If the highway stays closed beyond 24 hours, the Traffic Operations Commander keeps diversions in place and reviews them every 6 hours.",
+     "section_ref": "3.5",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      74,
+      208
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.5",
+    "8.1",
+    "3.3",
+    "3.1",
+    "3.4",
+    "1.2"
+   ]
+  },
+  {
+   "id": "7.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Decision point: the Traffic Operations Commander decides to close the whole highway when 2 or more underpasses are closed.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.4",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Decision points name the decider and criteria, and the hand-off names both parties. No rehearsal of the decision points is cited.",
+    "gemini": "Explicitly marks decision point with decider and criteria, and hand-off naming both parties."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Decision point: the Traffic Operations Commander decides to close the whole highway when 2 or more underpasses are closed.",
+     "section_ref": "3.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      132,
+      253
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Decision point: the Traffic Operations Commander decides to close the whole highway when 2 or more underpasses are closed. Hand-off: once rescue is complete, the Civil Defence Duty Station Officer hands each underpass to the Roads Operations Manager for pumping.",
+     "section_ref": "3.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      132,
+      393
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.4",
+    "8.1",
+    "1.4",
+    "4.2",
+    "5.1",
+    "3.5"
+   ]
+  },
+  {
+   "id": "7.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "From H+0 of Level 2 patrols close flooded underpasses within 15 minutes.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.4",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Actions are sequenced with timings across the phases (T-12, T-6, H+0, 30 minutes, 6-hourly). No validation is cited.",
+    "gemini": "Sequences actions with relative timings throughout the plan."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "From H+0 of Level 2 patrols close flooded underpasses within 15 minutes.",
+     "section_ref": "3.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      71
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "At T-12 hours the Roads Operations Manager places pumps (RES-0461) at the 5 underpasses and checks the drains. At T-6 hours the Traffic Operations Commander places patrols at each underpass and sets diversion signs.",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      214
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.4",
+    "3.1",
+    "8.1",
+    "3.3",
+    "3.5",
+    "4.2"
+   ]
+  },
+  {
+   "id": "8.1",
+   "score": 3,
+   "judge_scores": [
+    2,
+    3
+   ],
+   "quote": "The Roads Operations Manager pumps each underpass dry and removes debris. If the highway stays closed beyond 24 hours, the Traffic Operations Commander keeps diversions in place and reviews them every 6 hours.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.5",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Recovery is described in general terms with an owner, but no critical services are prioritised and no per-service recovery targets are set.",
+    "gemini": "Prioritizes critical highway service restoration with recovery time target (24h) and assigned owner."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "The Roads Operations Manager pumps each underpass dry and removes debris.",
+     "section_ref": "3.5",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      72
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The Roads Operations Manager pumps each underpass dry and removes debris. If the highway stays closed beyond 24 hours, the Traffic Operations Commander keeps diversions in place and reviews them every 6 hours.",
+     "section_ref": "3.5",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      208
+     ]
+    }
+   },
+   "mapped_sections": [
+    "6.1",
+    "3.1",
+    "4.2",
+    "1.2",
+    "8.1",
+    "1.4"
+   ]
+  },
+  {
+   "id": "8.2",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "The Director of Traffic stands the response down when every lane has reopened.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.5",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "The deciding position and a criterion are named, but there is no demobilisation sequence and no post-event review. The code-verified fact conflicts with this text, which was scored as written.",
+    "gemini": "States measurable stand-down criterion and deciding position, but lacks a demobilisation sequence."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "The Director of Traffic stands the response down when every lane has reopened.",
+     "section_ref": "3.5",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      210,
+      287
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "The Director of Traffic stands the response down when every lane has reopened.",
+     "section_ref": "3.5",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      210,
+      287
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "3.5",
+    "3.1",
+    "1.1",
+    "6.1",
+    "5.1"
+   ]
+  },
+  {
+   "id": "8.3",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "The plan relies on the Municipality's own drainage operations procedures for pump deployment.",
+   "auto_fail_not_applied": false,
+   "section_ref": "C",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Reliance on facility procedures is described, but no plan is identified by title or ID.",
+    "gemini": "Describes reliance on external facility operational procedures without citing a plan ID or title."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "The plan relies on the Municipality's own drainage operations procedures for pump deployment.",
+     "section_ref": "C",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      47,
+      139
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "The plan relies on the Municipality's own drainage operations procedures for pump deployment.",
+     "section_ref": "C",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      47,
+      139
+     ]
+    }
+   },
+   "mapped_sections": [
+    "C",
+    "8.1",
+    "3.1",
+    "1.1",
+    "1.4",
+    "3.5"
+   ]
+  },
+  {
+   "id": "8.4",
+   "score": 1,
+   "judge_scores": [
+    0,
+    2
+   ],
+   "quote": "No facility in the city register is relied on.",
+   "auto_fail_not_applied": false,
+   "section_ref": "C",
+   "flags": [
+    "judges disagree by 2 points"
+   ],
+   "source": "panel",
+   "reasons": {
+    "claude": "The plan says no register facility is relied on, so no relied-on facilities are named or checked.",
+    "gemini": "States explicitly that no facilities are relied on, but no facility scores are checked."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 0,
+     "quote": null,
+     "section_ref": null,
+     "status": "absent",
+     "repaired": false
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "No facility in the city register is relied on.",
+     "section_ref": "C",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      45
+     ]
+    }
+   },
+   "mapped_sections": [
+    "C",
+    "8.1",
+    "3.5",
+    "3.2",
+    "1.1",
+    "3.1"
+   ]
+  },
+  {
+   "id": "9.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Director of Traffic may approve emergency spending up to AED 500,000 through the Police emergency procurement route.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Names the authorising position, the limit and the procurement route, but cites no financial delegation or regulation, so not a 4.",
+    "gemini": "States authorising position, spending limit, and procurement route."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The Director of Traffic may approve emergency spending up to AED 500,000 through the Police emergency procurement route.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      119
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The Director of Traffic may approve emergency spending up to AED 500,000 through the Police emergency procurement route.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      119
+     ]
+    }
+   },
+   "mapped_sections": [
+    "6.1",
+    "1.3",
+    "3.1",
+    "8.1",
+    "5.1",
+    "4.2"
+   ]
+  },
+  {
+   "id": "9.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Extra pumps are hired under SUP-MUN-2025-06 and recovery vehicles under SUP-POL-2024-02.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Both supplier arrangements are identified by agreement reference, but no expiry dates are stated, so not a 4.",
+    "gemini": "Identifies supplier arrangements relied on by specific agreement reference numbers."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Extra pumps are hired under SUP-MUN-2025-06 and recovery vehicles under SUP-POL-2024-02.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      121,
+      208
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Extra pumps are hired under SUP-MUN-2025-06 and recovery vehicles under SUP-POL-2024-02.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      121,
+      208
+     ]
+    }
+   },
+   "mapped_sections": [
+    "C",
+    "8.1",
+    "6.1",
+    "3.1",
+    "1.2",
+    "1.1"
+   ]
+  },
+  {
+   "id": "9.3",
+   "score": 1,
+   "judge_scores": [
+    1,
+    1
+   ],
+   "quote": "Records of closures are kept.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Record-keeping is only mentioned, with no keeper, system or retention period.",
+    "gemini": "Mentions record-keeping without details on system, keeper position, or retention period."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "Records of closures are kept.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      236,
+      264
+     ]
+    },
+    "gemini": {
+     "score": 1,
+     "quote": "Records of closures are kept.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      236,
+      264
+     ]
+    }
+   },
+   "mapped_sections": [
+    "6.1",
+    "8.1",
+    "3.2",
+    "3.5",
+    "1.4",
+    "5.1"
+   ]
+  },
+  {
+   "id": "10.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Plan owner: Director of Traffic, Al Sahil Police, who keeps the plan current.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Owner position named with responsibility for keeping the plan current; no dated acceptance recorded.",
+    "gemini": "Names owner position and responsibility for keeping plan current."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Plan owner: Director of Traffic, Al Sahil Police, who keeps the plan current.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      76
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Plan owner: Director of Traffic, Al Sahil Police, who keeps the plan current.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      76
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "C",
+    "1.1",
+    "1.3",
+    "3.1",
+    "1.2"
+   ]
+  },
+  {
+   "id": "10.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "This plan expires on 31 January 2028 and is reviewed after any Level 3 activation or exercise.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Expiry date and review triggers stated; no review log.",
+    "gemini": "Sets explicit expiry date and review triggers."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "This plan expires on 31 January 2028 and is reviewed after any Level 3 activation or exercise.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      121,
+      214
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "This plan expires on 31 January 2028 and is reviewed after any Level 3 activation or exercise.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      121,
+      214
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "3.1",
+    "C",
+    "1.2",
+    "B",
+    "1.1"
+   ]
+  },
+  {
+   "id": "10.3",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "Distribution by position is in Annex D; version 1.0 is the first issue.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Distribution by position and a version statement exist, but there is no version table with dates and changes, and no acknowledgement of receipt.",
+    "gemini": "Includes distribution list by position and initial version statement, but lacks detailed version history table."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Distribution by position is in Annex D; version 1.0 is the first issue.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      216,
+      286
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "Distribution by position is in Annex D; version 1.0 is the first issue.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      216,
+      286
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "D",
+    "3.1",
+    "1.4",
+    "5.1",
+    "7.1"
+   ]
+  },
+  {
+   "id": "10.4",
+   "score": 0,
+   "judge_scores": [
+    0,
+    0
+   ],
+   "quote": null,
+   "auto_fail_not_applied": false,
+   "section_ref": null,
+   "flags": [
+    "code check (bilingual): Only one language version exists"
+   ],
+   "source": "code",
+   "reasons": {
+    "claude": "Only the English text is supplied; no Arabic version to compare, so 0 per scoring note.",
+    "gemini": "Only one language version (English) is provided."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 0,
+     "quote": null,
+     "section_ref": null,
+     "status": "absent",
+     "repaired": false
+    },
+    "gemini": {
+     "score": 0,
+     "quote": null,
+     "section_ref": null,
+     "status": "absent",
+     "repaired": false
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "7.2",
+    "3.5",
+    "5.1",
+    "1.4",
+    "7.1"
+   ]
+  },
+  {
+   "id": "10.5",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "A tabletop exercise is held each October with the positions in Section 4.3.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Exercise type, frequency and participating positions are given; no findings from a last exercise.",
+    "gemini": "Gives exercise type, recurring frequency date, and participating positions."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "A tabletop exercise is held each October with the positions in Section 4.3.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      288,
+      362
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "A tabletop exercise is held each October with the positions in Section 4.3.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      288,
+      362
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "5.1",
+    "3.3",
+    "3.1",
+    "1.4",
+    "1.1"
+   ]
+  }
+ ],
+ "domain_scores": {
+  "1": 75.0,
+  "2": 62.5,
+  "3": 70.0,
+  "4": 75.0,
+  "5": 68.75,
+  "6": 75.0,
+  "7": 75.0,
+  "8": 50.0,
+  "9": 58.33,
+  "10": 55.0
+ },
+ "total": 68.44,
+ "automatic_fails": [
+  {
+   "criterion": "2.1",
+   "reason": "It covers a different scenario: risk RSK-SND-021 ('Coastal Highway Sandstorm Plan') is dust, but the scope describes flood",
+   "source": "found"
+  }
+ ],
+ "facility_flags": [],
+ "verdict_proposed": "Refused",
+ "conditions": [],
+ "untested_assumptions": [
+  "30 mm of rain in 3 hours floods the 5 underpasses",
+  "Each underpass takes 4 hours to pump dry with 2 pumps",
+  "Up to 400 vehicles may be trapped between closed sections"
+ ],
+ "review": {
+  "reviewer": null,
+  "verdict_final": null,
+  "overrides": []
+ },
+ "computed_at": "2026-11-14T12:33:43+04:00",
+ "plan_language_judged": "en",
+ "languages_supplied": [
+  "en"
+ ],
+ "drafted_by_model": null,
+ "weight_scored_4_pct": 0.0,
+ "domain_contributions": {
+  "1": 6.0,
+  "2": 6.25,
+  "3": 8.4,
+  "4": 10.5,
+  "5": 9.62,
+  "6": 9.0,
+  "7": 9.0,
+  "8": 4.0,
+  "9": 2.92,
+  "10": 2.75
+ },
+ "plan_flags": [
+  "domain 2 score 62.5 is within 3 points of 60",
+  "domain 9 score 58.33 is within 3 points of 60"
+ ],
+ "panel_notes": [],
+ "context": {
+  "registered_hazard": "dust",
+  "hazard_forecastable": true,
+  "relies_on_outside_help": true
+ },
+ "relied_on_facilities": [],
+ "facility_flag_details": [],
+ "facility_notes": [],
+ "resource_flags": [],
+ "code_checks": [
+  {
+   "criterion": "2.1",
+   "check": "scenario",
+   "message": "It covers a different scenario: risk RSK-SND-021 ('Coastal Highway Sandstorm Plan') is dust, but the scope describes flood",
+   "score": null,
+   "max_score": 1,
+   "min_score": null,
+   "auto_fail": true,
+   "section_ref": "1.2",
+   "quote": "rainwater flooding of the Coastal Highway"
+  },
+  {
+   "criterion": "10.4",
+   "check": "bilingual",
+   "message": "Only one language version exists",
+   "score": 0,
+   "max_score": null,
+   "min_score": null,
+   "auto_fail": false,
+   "section_ref": null,
+   "quote": null
+  }
+ ],
+ "trace": {
+  "prompt_version": "pda-judge-v1.3",
+  "config": "default.toml",
+  "plan_files": {
+   "en": "/Users/sulaimanabuqamar/Documents/Competitions & Clubs/ADCMC AI Challenge/plan-desk/data/starter_pack/gold/plans/PLN-SND-021.en.json"
+  },
+  "calls": [
+   {
+    "judge": "claude",
+    "purpose": "score 4.1,4.2,4.3,4.4,4.5",
+    "cache_key": "6aa99377dc79476d690b9d0678a3298481a292682c00bac93d783261d00dcece",
+    "cached": false,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-14T12:31:45+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 5.1,5.2,5.3,5.4",
+    "cache_key": "775451fb2dd4ba963dae6b8f94b7c43b52f7a26c7b1bdd36f32e2938fe7f7f37",
+    "cached": false,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-14T12:31:45+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 1.1,1.2,1.3,1.4,1.5",
+    "cache_key": "eddeec6052e636c02c02c33636bf203498a103c095b36b3baf749a436073b4a4",
+    "cached": false,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-14T12:31:45+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 2.1,2.2,2.3,2.4",
+    "cache_key": "78922fd6c075eb822a54a80c8af00a36ad6f8d9f096fc8eb987e746d421333d9",
+    "cached": false,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-14T12:31:48+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 3.1,3.2,3.3,3.4,3.5",
+    "cache_key": "c0b09f2be051e8de43f546fcdc35a48ad0b6ea4f337c39caa8cd5a0ecf83bb65",
+    "cached": false,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-14T12:31:48+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 6.1,6.2,6.3,6.4,6.5",
+    "cache_key": "5e534933f594b3f7f7e0f7abb4fbd0b3f013b66a3c8971dea7b81b46d14cbd4e",
+    "cached": false,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-14T12:31:49+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 9.1,9.2,9.3",
+    "cache_key": "2fa0ae9881d339d4ac02e08d9f6cb7f52460b2e7ffb83367029e7b5688359a68",
+    "cached": false,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-14T12:31:50+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 10.1,10.2,10.3,10.4,10.5",
+    "cache_key": "8a28efa78fea88e7b7eddefd940279760c3833dbd3eca900ccd935d746f3cf08",
+    "cached": false,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-14T12:31:52+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 7.1,7.2,7.3,7.4",
+    "cache_key": "3e55e6b9829f0e996283c1d22311fbf354c9c6ab1cd22f8ec21e3d23c368dfac",
+    "cached": false,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-14T12:31:54+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 8.1,8.2,8.3,8.4",
+    "cache_key": "e7eefc110d02351a4b65d6b06e9c450800f65bf140c4af367ab6b88237e8296b",
+    "cached": false,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-14T12:31:55+0400"
+   },
+   {
+    "judge": "gemini",
+    "purpose": "score 1.1,1.2,1.3,1.4,1.5,2.1,2.2,2.3,2.4,3.1,3.2,3.3,3.4,3.5,4.1,4.2,4.3,4.4,4.5,5.1,5.2,5.3,5.4,6.1,6.2,6.3,6.4,6.5,7.1,7.2,7.3,7.4,8.1,8.2,8.3,8.4,9.1,9.2,9.3,10.1,10.2,10.3,10.4,10.5",
+    "cache_key": "b47cfdac930651d492a9b1a8688d8b5882d4498409bc0ff6594d1139214de6c4",
+    "cached": false,
+    "model": "gemini-3.5-flash",
+    "created_at": "2026-11-14T12:33:43+0400"
+   }
+  ],
+  "log": [
+   "context: hazard_forecastable inferred = True",
+   "context: relies_on_outside_help inferred = True (mutual aid/suppliers found: False)"
+  ]
+ }
+}

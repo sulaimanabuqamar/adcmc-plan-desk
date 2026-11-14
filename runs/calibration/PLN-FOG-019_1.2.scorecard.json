@@ -1,0 +1,2369 @@
+{
+ "plan_id": "PLN-FOG-019",
+ "plan_version": "1.2",
+ "rubric_version": "1.0",
+ "run_id": "RA-PLN-FOG-019-192146ab29",
+ "judges": [
+  {
+   "model": "claude-sonnet-5-5",
+   "family": "A",
+   "local": false,
+   "name": "claude"
+  },
+  {
+   "model": "gemini-3.5-flash",
+   "family": "B",
+   "local": false,
+   "name": "gemini"
+  }
+ ],
+ "criteria": [
+  {
+   "id": "1.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "This plan is issued under Road Traffic Regulation No. 7 of 2017, Article 40 (power to set temporary speed limits and close roads), held by Al Sahil Police.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Names instrument with number/year, article, powers and holder; no dated legal review, so not 4.",
+    "gemini": "Names the governing regulation, article number, specific powers, and holding entity, but does not record a dated legal review."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "This plan is issued under Road Traffic Regulation No. 7 of 2017, Article 40 (power to set temporary speed limits and close roads), held by Al Sahil Police.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      154
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "This plan is issued under Road Traffic Regulation No. 7 of 2017, Article 40 (power to set temporary speed limits and close roads), held by Al Sahil Police.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      154
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.3",
+    "1.1",
+    "8.1",
+    "6.1",
+    "3.1",
+    "5.1"
+   ]
+  },
+  {
+   "id": "1.2",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "Entities apply the national emergency management standard, 2024 edition.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Names a standard and edition, but only says 'Entities' generally without specifying which entities it binds; no audit.",
+    "gemini": "Names the standard and edition, but refers generically to 'Entities' without specifying which entities it binds."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Entities apply the national emergency management standard, 2024 edition.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      156,
+      227
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "Entities apply the national emergency management standard, 2024 edition.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      156,
+      227
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.3",
+    "1.1",
+    "3.2",
+    "6.1",
+    "4.1",
+    "4.2"
+   ]
+  },
+  {
+   "id": "1.3",
+   "score": 2,
+   "judge_scores": [
+    1,
+    2
+   ],
+   "quote": "Powers to close roads may be passed to senior officers on the ground.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Only says powers may be passed to unnamed 'senior officers'; no specific position or activation level.",
+    "gemini": "Names the delegated power and recipients but does not state the activation level at which delegation applies."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "Powers to close roads may be passed to senior officers on the ground.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      229,
+      297
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "Powers to close roads may be passed to senior officers on the ground.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      229,
+      297
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.3",
+    "3.1",
+    "1.1",
+    "5.1",
+    "8.1",
+    "6.1"
+   ]
+  },
+  {
+   "id": "1.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Area: the Coastal Highway (34 km) and the inland ring road (21 km). Population: about 160,000 vehicle journeys each morning.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "All four elements are stated with quantified area and population, but no dated source is cited.",
+    "gemini": "States hazard, area, population, and time frame, with area and population quantified, but figures are not sourced to a dated register or map."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Area: the Coastal Highway (34 km) and the inland ring road (21 km). Population: about 160,000 vehicle journeys each morning.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      19,
+      142
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Hazard: dense fog. Area: the Coastal Highway (34 km) and the inland ring road (21 km). Population: about 160,000 vehicle journeys each morning. Time frame: from the fog forecast until visibility is above 1,000 m",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      211
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.2",
+    "5.1",
+    "3.1",
+    "4.2",
+    "A",
+    "C"
+   ]
+  },
+  {
+   "id": "1.5",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "(b) Speed limits of 60 km/h reduce collisions in visibility below 200 m.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.4",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Assumptions are stated with testable figures, but none are marked tested or untested.",
+    "gemini": "Lists key planning assumptions with testable figures, but none are marked as tested or untested."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "(b) Speed limits of 60 km/h reduce collisions in visibility below 200 m.",
+     "section_ref": "1.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      50,
+      120
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "(a) Fog is forecast by 21:00 the evening before. (b) Speed limits of 60 km/h reduce collisions in visibility below 200 m. (c) A multi-vehicle collision involves up to 20 vehicles.",
+     "section_ref": "1.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      1,
+      178
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.4",
+    "1.3",
+    "3.2",
+    "5.1",
+    "3.1",
+    "6.1"
+   ]
+  },
+  {
+   "id": "2.1",
+   "score": 4,
+   "judge_scores": [
+    4,
+    3
+   ],
+   "quote": "It answers the registered risk of dense fog with visibility below 200 m on the Coastal Highway and the inland ring road during the morning rush hour, causing multi-vehicle collisions.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Plan cites RSK-FOG-019 in the header and matches the scenario conditions, but the quote shows scenario match; the register ID appears only in the header, not the quoted text.",
+    "gemini": "Addresses the registered scenario and its specific conditions."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "It answers the registered risk of dense fog with visibility below 200 m on the Coastal Highway and the inland ring road during the morning rush hour, causing multi-vehicle collisions.",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      119,
+      301
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "It answers the registered risk of dense fog with visibility below 200 m on the Coastal Highway and the inland ring road during the morning rush hour, causing multi-vehicle collisions.",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      119,
+      301
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.1",
+    "8.1",
+    "3.3",
+    "5.1",
+    "C",
+    "1.3"
+   ]
+  },
+  {
+   "id": "2.2",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "Time frame: from the fog forecast until visibility is above 1,000 m, usually between 03:00 and 10:00 from November to February.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Phases exist (forecast, fog and collisions, recovery) with some clock times and an end marker, but no per-phase durations or transition points, and no cited past event.",
+    "gemini": "The plan outlines three distinct phases across sections 3.3 to 3.5, but lacks clear durations and transition criteria for Phase 2."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Time frame: from the fog forecast until visibility is above 1,000 m, usually between 03:00 and 10:00 from November to February.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      144,
+      270
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "At 21:00 on a fog forecast the Traffic Control Room Supervisor schedules extra patrols for 04:00 and the Roads Operations Manager of the Municipality checks the electronic signs.",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": true,
+     "span": [
+      0,
+      177
+     ]
+    }
+   },
+   "mapped_sections": [
+    "5.1",
+    "1.2",
+    "1.1",
+    "3.5",
+    "1.4",
+    "3.1"
+   ]
+  },
+  {
+   "id": "2.3",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "The risk is rated Medium.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Rating stated but no tolerable disruption or maximum outage is given and no dated risk assessment is cited.",
+    "gemini": "States the risk rating but does not define what level of disruption is tolerable."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "The risk is rated Medium.",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      303,
+      327
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "The risk is rated Medium.",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      303,
+      327
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.1",
+    "3.1",
+    "3.5",
+    "1.4",
+    "8.1",
+    "1.3"
+   ]
+  },
+  {
+   "id": "2.4",
+   "score": 2,
+   "judge_scores": [
+    1,
+    2
+   ],
+   "quote": "Secondary collisions and long traffic queues may follow.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Knock-on effects are mentioned only in passing in scope, with no specific actions or owners for them.",
+    "gemini": "Mentions knock-on hazards (secondary collisions, long traffic queues) without full actions and assigned owners for all of them."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "Secondary collisions and long traffic queues may follow.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      272,
+      327
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "Secondary collisions and long traffic queues may follow.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      272,
+      327
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.2",
+    "1.1",
+    "8.1",
+    "C",
+    "5.1",
+    "3.1"
+   ]
+  },
+  {
+   "id": "3.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Level 1 puts patrols on standby; Level 2 sets 60 km/h limits on the electronic signs and sends patrols to the highways; Level 3 closes the affected carriageway",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Each level is defined with what it activates, but no reference to a city common activation scale.",
+    "gemini": "Defines what each level activates operationally, but does not reference alignment with the city's common activation scale."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Level 1 puts patrols on standby; Level 2 sets 60 km/h limits on the electronic signs and sends patrols to the highways; Level 3 closes the affected carriageway",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      403,
+      562
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Level 1 puts patrols on standby; Level 2 sets 60 km/h limits on the electronic signs and sends patrols to the highways; Level 3 closes the affected carriageway and calls Civil Defence and ambulances.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      403,
+      601
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.2",
+    "3.1",
+    "1.1",
+    "3.5",
+    "8.1",
+    "5.1"
+   ]
+  },
+  {
+   "id": "3.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Level 2 (Fog Warning) is declared by the Traffic Operations Commander when visibility below 200 m is observed on either highway.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Every level has a quantified trigger, but no past exercise or event validates the thresholds.",
+    "gemini": "Defines quantified triggers for every activation level, but thresholds are not cited as validated by a past exercise or event."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Level 2 (Fog Warning) is declared by the Traffic Operations Commander when visibility below 200 m is observed on either highway.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      138,
+      265
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Level 1 (Fog Advisory) is declared by the Police Traffic Control Room Supervisor when visibility below 500 m is forecast for the morning.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      136
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "5.1",
+    "3.5",
+    "3.4",
+    "8.1",
+    "1.1"
+   ]
+  },
+  {
+   "id": "3.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Level 3 (Major Collision) is declared by the Director of Traffic when a collision involves more than 10 vehicles or people are trapped.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "A declaring position is named for each level, but no alternates or org chart are shown.",
+    "gemini": "Names a declaring position for every activation level, but does not name deputies for all declaring positions."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Level 3 (Major Collision) is declared by the Director of Traffic when a collision involves more than 10 vehicles or people are trapped.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      267,
+      401
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Level 1 (Fog Advisory) is declared by the Police Traffic Control Room Supervisor when visibility below 500 m is forecast for the morning.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      136
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "3.2",
+    "5.1",
+    "8.1",
+    "4.2",
+    "4.1"
+   ]
+  },
+  {
+   "id": "3.4",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "The Traffic Control Room Supervisor informs Civil Defence, the Ambulance Service and the Emergency Management Office of each declaration.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Recipients are listed, but no channel, no time limit, and not per level.",
+    "gemini": "Lists recipients of declarations, but does not specify communication channels or time limits."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "The Traffic Control Room Supervisor informs Civil Defence, the Ambulance Service and the Emergency Management Office of each declaration.",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      136
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "The Traffic Control Room Supervisor informs Civil Defence, the Ambulance Service and the Emergency Management Office of each declaration.",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      136
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.2",
+    "3.1",
+    "5.1",
+    "4.2",
+    "1.4",
+    "1.2"
+   ]
+  },
+  {
+   "id": "3.5",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "If casualties exceed what the city's ambulances and hospitals can take, the national level is informed.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "The threshold is not measurable, the escalating position is not named, and no national contact point is given.",
+    "gemini": "Describes national escalation criteria, but it is qualitative/unquantified and does not state the escalating position or national contact point."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "If casualties exceed what the city's ambulances and hospitals can take, the national level is informed.",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      138,
+      240
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "If casualties exceed what the city's ambulances and hospitals can take, the national level is informed.",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      138,
+      240
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.2",
+    "3.1",
+    "5.2",
+    "1.3",
+    "5.1",
+    "3.5"
+   ]
+  },
+  {
+   "id": "4.1",
+   "score": 4,
+   "judge_scores": [
+    4,
+    3
+   ],
+   "quote": "This plan is issued under Road Traffic Regulation No. 7 of 2017, Article 40 (power to set temporary speed limits and close roads), held by Al Sahil Police.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Lead entity named with positions exercising lead by level, and the lead power is sourced to a legal instrument (Regulation No. 7 of 2017, Art. 40).",
+    "gemini": "Names the lead entity and the specific positions exercising leadership across activation levels."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 4,
+     "quote": "This plan is issued under Road Traffic Regulation No. 7 of 2017, Article 40 (power to set temporary speed limits and close roads), held by Al Sahil Police.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      154
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Al Sahil Police is the lead entity. The Traffic Operations Commander exercises the lead from Level 2, and the Director of Traffic at Level 3.",
+     "section_ref": "4.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      140
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4.1",
+    "4.2",
+    "5.1",
+    "3.1",
+    "1.1",
+    "1.3"
+   ]
+  },
+  {
+   "id": "4.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Civil Defence: rescue of trapped people within 15 minutes of a Level 3 call.",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Each support entity has specific tasks, most with timings; no written confirmation by entities is referenced, so not 4.",
+    "gemini": "Lists specific tasks and timing outputs for every support entity, but lacks references to written confirmation."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Civil Defence: rescue of trapped people within 15 minutes of a Level 3 call.",
+     "section_ref": "4.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      75
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Civil Defence: rescue of trapped people within 15 minutes of a Level 3 call. Ambulance Service: triage at the scene and transport to Al Sahil General Hospital (AST-0006).",
+     "section_ref": "4.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      168
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4.2",
+    "4.1",
+    "6.1",
+    "7.1",
+    "5.1",
+    "1.1"
+   ]
+  },
+  {
+   "id": "4.3",
+   "score": 3,
+   "judge_scores": [
+    2,
+    3
+   ],
+   "quote": "Traffic Control Room Supervisor (deputy: Duty Control Officer); Traffic Operations Commander (deputy: Duty Traffic Officer); Director of Traffic; Roads Operations Manager, Municipality; Civil Defence Duty Station Officer.",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Several roles have positions, but the Ambulance Service and Emergency Management Office tasks are assigned only to organisations.",
+    "gemini": "Assigns roles to named positions throughout the plan, but does not reference a current organisation chart."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Traffic Control Room Supervisor (deputy: Duty Control Officer); Traffic Operations Commander (deputy: Duty Traffic Officer); Director of Traffic; Roads Operations Manager, Municipality; Civil Defence Duty Station Officer.",
+     "section_ref": "4.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      220
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Traffic Control Room Supervisor (deputy: Duty Control Officer); Traffic Operations Commander (deputy: Duty Traffic Officer); Director of Traffic; Roads Operations Manager, Municipality; Civil Defence Duty Station Officer.",
+     "section_ref": "4.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      220
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4.3",
+    "5.1",
+    "4.1",
+    "8.1",
+    "7.1",
+    "7.2"
+   ]
+  },
+  {
+   "id": "4.4",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "Traffic Control Room Supervisor (deputy: Duty Control Officer); Traffic Operations Commander (deputy: Duty Traffic Officer); Director of Traffic;",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Deputies are named for two key positions only; Director of Traffic, Roads Operations Manager and Civil Defence Duty Station Officer have none.",
+    "gemini": "Deputies are named for some key positions, but not for all key positions (e.g. Director of Traffic)."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Traffic Control Room Supervisor (deputy: Duty Control Officer); Traffic Operations Commander (deputy: Duty Traffic Officer); Director of Traffic;",
+     "section_ref": "4.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      144
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "Traffic Control Room Supervisor (deputy: Duty Control Officer); Traffic Operations Commander (deputy: Duty Traffic Officer); Director of Traffic; Roads Operations Manager, Municipality; Civil Defence Duty Station Officer.",
+     "section_ref": "4.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      220
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4.2",
+    "5.1",
+    "3.1",
+    "4.3",
+    "7.1",
+    "3.3"
+   ]
+  },
+  {
+   "id": "4.5",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "Police commit patrols and the Municipality commits sign messages.",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.4",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Names who commits in general (organisations) with no positions or limits, and does not cover all resource types such as ambulances, rescue or recovery vehicles.",
+    "gemini": "Names entities committing resources in general, without specifying positions or commitment limits."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Police commit patrols and the Municipality commits sign messages.",
+     "section_ref": "4.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      64
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "Police commit patrols and the Municipality commits sign messages.",
+     "section_ref": "4.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      64
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4.4",
+    "6.1",
+    "8.1",
+    "B",
+    "4.2",
+    "3.1"
+   ]
+  },
+  {
+   "id": "5.1",
+   "score": 1,
+   "judge_scores": [
+    1,
+    1
+   ],
+   "quote": "Patrol vehicles (RES-0488) and cones are provided by Police.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Only patrol vehicles carry an inventory ID; cones, signs and recovery vehicles are relied on with no inventory reference.",
+    "gemini": "Only one resource claim (patrol vehicles) links to an inventory ID out of several relied-upon resources."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "Patrol vehicles (RES-0488) and cones are provided by Police.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      59
+     ]
+    },
+    "gemini": {
+     "score": 1,
+     "quote": "Patrol vehicles (RES-0488) and cones are provided by Police.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      59
+     ]
+    }
+   },
+   "mapped_sections": [
+    "6.1",
+    "B",
+    "C",
+    "1.3",
+    "7.1",
+    "3.1"
+   ]
+  },
+  {
+   "id": "5.2",
+   "score": 1,
+   "judge_scores": [
+    1,
+    1
+   ],
+   "quote": "Patrol vehicles: 24 (RES-0488). Cones and signs held at each patrol base.",
+   "auto_fail_not_applied": false,
+   "section_ref": "B",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Availability is listed with no stated need; 'Enough resources are available' is not quantified and gaps are not declared.",
+    "gemini": "Lists resources as available without detailing ideal quantities or structured breakdown of needs versus availability."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "Patrol vehicles: 24 (RES-0488). Cones and signs held at each patrol base.",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      72
+     ]
+    },
+    "gemini": {
+     "score": 1,
+     "quote": "Patrol vehicles (RES-0488) and cones are provided by Police. Recovery vehicles are provided by private towing companies under the Police towing arrangement. Costs are met by each entity. Enough resources are available.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      217
+     ]
+    }
+   },
+   "mapped_sections": [
+    "6.1",
+    "4.2",
+    "3.5",
+    "B",
+    "5.1",
+    "4.4"
+   ]
+  },
+  {
+   "id": "5.3",
+   "score": 1,
+   "judge_scores": [
+    1,
+    1
+   ],
+   "quote": "Recovery vehicles may run short in a large collision.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "A possible shortfall is mentioned without any figures.",
+    "gemini": "Mentions a potential shortfall in recovery vehicles without providing numerical figures."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "Recovery vehicles may run short in a large collision.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      219,
+      271
+     ]
+    },
+    "gemini": {
+     "score": 1,
+     "quote": "Recovery vehicles may run short in a large collision.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      219,
+      271
+     ]
+    }
+   },
+   "mapped_sections": [
+    "6.1",
+    "1.2",
+    "4.1",
+    "1.1",
+    "5.1",
+    "3.1"
+   ]
+  },
+  {
+   "id": "5.4",
+   "score": 1,
+   "judge_scores": [
+    1,
+    1
+   ],
+   "quote": "Any shortfall will be addressed.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Generic statement only; no owner, action or date.",
+    "gemini": "States that shortfalls will be addressed, but assigns no owner position, specific action, or completion date."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "Any shortfall will be addressed.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      273,
+      304
+     ]
+    },
+    "gemini": {
+     "score": 1,
+     "quote": "Any shortfall will be addressed.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      273,
+      304
+     ]
+    }
+   },
+   "mapped_sections": [
+    "6.1",
+    "8.1",
+    "5.1",
+    "1.3",
+    "7.1",
+    "4.2"
+   ]
+  },
+  {
+   "id": "6.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "At Level 3 the Traffic Operations Commander runs a scene coordination point with the Civil Defence Duty Station Officer and the senior ambulance officer, meeting every 30 minutes until the road reopens.",
+   "auto_fail_not_applied": false,
+   "section_ref": "5.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Names the coordination point, attendees by position and a 30-minute rhythm; no terms of reference or exercise finding.",
+    "gemini": "Names the scene coordination point, attending positions, and meeting frequency."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "At Level 3 the Traffic Operations Commander runs a scene coordination point with the Civil Defence Duty Station Officer and the senior ambulance officer, meeting every 30 minutes until the road reopens.",
+     "section_ref": "5.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      201
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "At Level 3 the Traffic Operations Commander runs a scene coordination point with the Civil Defence Duty Station Officer and the senior ambulance officer, meeting every 30 minutes until the road reopens.",
+     "section_ref": "5.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      201
+     ]
+    }
+   },
+   "mapped_sections": [
+    "5.1",
+    "1.1",
+    "8.1",
+    "3.1",
+    "3.3",
+    "4.2"
+   ]
+  },
+  {
+   "id": "6.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Patrols report visibility to the Traffic Control Room every 30 minutes by Police radio, and the Traffic Control Room updates Civil Defence and the Ambulance Service every hour. Backup is mobile phone.",
+   "auto_fail_not_applied": false,
+   "section_ref": "7.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Reporting lines, frequencies, primary and backup channels stated; no exercise test cited.",
+    "gemini": "States reporting lines, report types, frequencies, and primary and backup channels."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Patrols report visibility to the Traffic Control Room every 30 minutes by Police radio, and the Traffic Control Room updates Civil Defence and the Ambulance Service every hour. Backup is mobile phone.",
+     "section_ref": "7.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      199
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Patrols report visibility to the Traffic Control Room every 30 minutes by Police radio, and the Traffic Control Room updates Civil Defence and the Ambulance Service every hour. Backup is mobile phone.",
+     "section_ref": "7.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      199
+     ]
+    }
+   },
+   "mapped_sections": [
+    "7.1",
+    "5.1",
+    "1.1",
+    "7.3",
+    "4.2",
+    "6.1"
+   ]
+  },
+  {
+   "id": "6.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Police Media Officer drafts warnings and the Traffic Operations Commander approves them, at Level 1 and Level 2, by radio, social media and electronic road signs",
+   "auto_fail_not_applied": false,
+   "section_ref": "7.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Triggers, channels, approver and a scripted message are stated; no pre-approval or testing cited.",
+    "gemini": "Defines warning triggers, channels, approving position, and pre-scripted media text."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "The Police Media Officer drafts warnings and the Traffic Operations Commander approves them, at Level 1 and Level 2, by radio, social media and electronic road signs",
+     "section_ref": "7.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      165
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "The Police Media Officer drafts warnings and the Traffic Operations Commander approves them, at Level 1 and Level 2, by radio, social media and electronic road signs: \"Dense fog: slow down to 60 km/h and keep your distance\".",
+     "section_ref": "7.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      222
+     ]
+    }
+   },
+   "mapped_sections": [
+    "7.2",
+    "7.3",
+    "3.1",
+    "4.2",
+    "5.1",
+    "6.1"
+   ]
+  },
+  {
+   "id": "6.4",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "Warnings are issued in Arabic and English.",
+   "auto_fail_not_applied": false,
+   "section_ref": "7.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Languages are covered but vulnerable groups are not named, and there is no how or who responsible.",
+    "gemini": "Names languages covered, but does not describe how vulnerable groups are reached or who is responsible."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Warnings are issued in Arabic and English.",
+     "section_ref": "7.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      41
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "Warnings are issued in Arabic and English.",
+     "section_ref": "7.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      41
+     ]
+    }
+   },
+   "mapped_sections": [
+    "7.3",
+    "4.2",
+    "8.1",
+    "1.1",
+    "5.1",
+    "B"
+   ]
+  },
+  {
+   "id": "6.5",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "The Emergency Management Office keeps the national emergency authority informed.",
+   "auto_fail_not_applied": false,
+   "section_ref": "5.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "The link and the responsible entity are described, but there is no named contact point or reporting rhythm.",
+    "gemini": "Describes national link, but lacks a specific contact point or reporting rhythm."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "The Emergency Management Office keeps the national emergency authority informed.",
+     "section_ref": "5.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      79
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "The Emergency Management Office keeps the national emergency authority informed.",
+     "section_ref": "5.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      79
+     ]
+    }
+   },
+   "mapped_sections": [
+    "5.2",
+    "5.1",
+    "1.3",
+    "4.4",
+    "3.2",
+    "6.1"
+   ]
+  },
+  {
+   "id": "7.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "At 21:00 on a fog forecast the Traffic Control Room Supervisor schedules extra patrols for 04:00 and the Roads Operations Manager of the Municipality checks the electronic signs.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Pre-impact actions have named owners and times tied to the fog forecast trigger, but no exercise or past event validates the lead times.",
+    "gemini": "Pre-impact actions have owners and lead times tied to forecast triggers, but lack exercise validation citations."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "At 21:00 on a fog forecast the Traffic Control Room Supervisor schedules extra patrols for 04:00 and the Roads Operations Manager of the Municipality checks the electronic signs.",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      177
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "At 21:00 on a fog forecast the Traffic Control Room Supervisor schedules extra patrols for 04:00 and the Roads Operations Manager of the Municipality checks the electronic signs.",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      177
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.3",
+    "3.1",
+    "1.4",
+    "3.5",
+    "3.4",
+    "4.1"
+   ]
+  },
+  {
+   "id": "7.2",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "Recovery vehicles clear the road. The Traffic Operations Commander decides when to reopen lanes.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.4",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Phases 1 and 2 have actions, but Phase 3 recovery is generic and ownerless. No protracted phase is covered with owners.",
+    "gemini": "Actions are provided for main response phases, but no protracted phase is identified or assigned actions."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Recovery vehicles clear the road. The Traffic Operations Commander decides when to reopen lanes.",
+     "section_ref": "3.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      150,
+      245
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "Traffic is restored lane by lane once vehicles are removed, and routes to the hospital are cleared first.",
+     "section_ref": "3.5",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      68,
+      172
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.3",
+    "3.5",
+    "3.4",
+    "5.1",
+    "3.1",
+    "6.1"
+   ]
+  },
+  {
+   "id": "7.3",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "Level 2 (Fog Warning) is declared by the Traffic Operations Commander when visibility below 200 m is observed on either highway.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Activation decisions name decider and criteria, but the lane reopening decision has no criteria and hand-offs are not marked.",
+    "gemini": "Names the decider for reopening lanes, but does not specify the criteria for the decision."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "Level 2 (Fog Warning) is declared by the Traffic Operations Commander when visibility below 200 m is observed on either highway.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      138,
+      265
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "The Traffic Operations Commander decides when to reopen lanes.",
+     "section_ref": "3.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      184,
+      245
+     ]
+    }
+   },
+   "mapped_sections": [
+    "5.1",
+    "1.2",
+    "3.3",
+    "1.1",
+    "C",
+    "4.2"
+   ]
+  },
+  {
+   "id": "7.4",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "At 04:00 the Traffic Operations Commander places patrols at the 6 highway entry points.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Actions are ordered by phase and several have timings, but Phase 2 and Phase 3 actions lack timings throughout.",
+    "gemini": "Actions are ordered and some have timings, but timings are not systematically specified throughout all phases."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "At 04:00 the Traffic Operations Commander places patrols at the 6 highway entry points.",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      179,
+      265
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "At 21:00 on a fog forecast the Traffic Control Room Supervisor schedules extra patrols for 04:00 and the Roads Operations Manager of the Municipality checks the electronic signs.",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      177
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "3.3",
+    "4.2",
+    "3.5",
+    "5.1",
+    "7.1"
+   ]
+  },
+  {
+   "id": "8.1",
+   "score": 2,
+   "judge_scores": [
+    1,
+    2
+   ],
+   "quote": "Traffic is restored lane by lane once vehicles are removed, and routes to the hospital are cleared first.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.5",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Recovery is described only generally. There are no recovery time targets or owners, and no continuity of critical services.",
+    "gemini": "Describes recovery priorities in general terms, but lacks quantitative recovery time targets and assigned owners."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "Traffic is restored lane by lane once vehicles are removed, and routes to the hospital are cleared first.",
+     "section_ref": "3.5",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      68,
+      172
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "Traffic is restored lane by lane once vehicles are removed, and routes to the hospital are cleared first.",
+     "section_ref": "3.5",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      68,
+      172
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.5",
+    "6.1",
+    "4.2",
+    "3.4",
+    "C",
+    "3.1"
+   ]
+  },
+  {
+   "id": "8.2",
+   "score": 2,
+   "judge_scores": [
+    1,
+    2
+   ],
+   "quote": "The response ends when visibility improves and the roads are clear.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.5",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Stand-down is mentioned, but the criteria are not measurable and no deciding position is named for ending the response. This is an automatic-fail level.",
+    "gemini": "Stand-down condition is qualitative rather than measurable, and no deciding position is named."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "The response ends when visibility improves and the roads are clear.",
+     "section_ref": "3.5",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      66
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "The response ends when visibility improves and the roads are clear.",
+     "section_ref": "3.5",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      66
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "3.5",
+    "3.1",
+    "3.4",
+    "6.1",
+    "5.1"
+   ]
+  },
+  {
+   "id": "8.3",
+   "score": 2,
+   "judge_scores": [
+    1,
+    2
+   ],
+   "quote": "AST-0006 Al Sahil General Hospital (receiving hospital). The hospital has its own emergency plan.",
+   "auto_fail_not_applied": false,
+   "section_ref": "C",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "The plan says only that the hospital has its own plan, without a title or ID.",
+    "gemini": "Refers to reliance on the facility's emergency plan without citing its specific title or ID."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "The hospital has its own emergency plan.",
+     "section_ref": "C",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      57,
+      96
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "AST-0006 Al Sahil General Hospital (receiving hospital). The hospital has its own emergency plan.",
+     "section_ref": "C",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      96
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "C",
+    "1.1",
+    "3.1",
+    "8.2",
+    "3.2"
+   ]
+  },
+  {
+   "id": "8.4",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "AST-0006 Al Sahil General Hospital (receiving hospital).",
+   "auto_fail_not_applied": false,
+   "section_ref": "C",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "The only relied-on facility is named, but the plan has no dated score check and no below-threshold action.",
+    "gemini": "Names the relied-on facility by ID, but does not state a dated check of its score."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "AST-0006 Al Sahil General Hospital (receiving hospital).",
+     "section_ref": "C",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      54
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "AST-0006 Al Sahil General Hospital (receiving hospital).",
+     "section_ref": "C",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      54
+     ]
+    }
+   },
+   "mapped_sections": [
+    "C",
+    "3.2",
+    "8.1",
+    "1.1",
+    "3.1",
+    "4.2"
+   ]
+  },
+  {
+   "id": "9.1",
+   "score": 1,
+   "judge_scores": [
+    1,
+    1
+   ],
+   "quote": "Costs are met by each entity.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Funding is only mentioned as costs borne by each entity; no authorising position, spending limits or procurement route.",
+    "gemini": "Funding is mentioned, but emergency spending limits, authorising positions, and procurement routes are absent."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "Costs are met by each entity.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      157,
+      185
+     ]
+    },
+    "gemini": {
+     "score": 1,
+     "quote": "Costs are met by each entity.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      157,
+      185
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.3",
+    "5.2",
+    "3.1",
+    "4.4",
+    "8.1",
+    "4.2"
+   ]
+  },
+  {
+   "id": "9.2",
+   "score": 2,
+   "judge_scores": [
+    1,
+    2
+   ],
+   "quote": "Recovery vehicles are provided by private towing companies under the Police towing arrangement.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "The plan relies on outside towing suppliers but identifies no agreement by title or reference, which is the automatic-fail condition.",
+    "gemini": "Refers to a towing arrangement, but does not cite a specific agreement reference."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "Recovery vehicles are provided by private towing companies under the Police towing arrangement.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      61,
+      155
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "Recovery vehicles are provided by private towing companies under the Police towing arrangement.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      61,
+      155
+     ]
+    }
+   },
+   "mapped_sections": [
+    "C",
+    "8.1",
+    "6.1",
+    "3.1",
+    "5.1",
+    "1.1"
+   ]
+  },
+  {
+   "id": "9.3",
+   "score": 1,
+   "judge_scores": [
+    1,
+    1
+   ],
+   "quote": "Records of incidents are kept.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Record-keeping is only mentioned, with no who, where, system or retention period.",
+    "gemini": "Record-keeping is mentioned, but responsible positions, system used, and retention period are omitted."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "Records of incidents are kept.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      306,
+      335
+     ]
+    },
+    "gemini": {
+     "score": 1,
+     "quote": "Records of incidents are kept.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      306,
+      335
+     ]
+    }
+   },
+   "mapped_sections": [
+    "6.1",
+    "8.1",
+    "3.5",
+    "1.1",
+    "5.1",
+    "3.2"
+   ]
+  },
+  {
+   "id": "10.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Plan owner: Director of Traffic, Al Sahil Police, who keeps the plan current.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Owner position named with responsibility for keeping the plan current; no dated acceptance recorded.",
+    "gemini": "Names an owner position and states responsibility for keeping the plan current."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "Plan owner: Director of Traffic, Al Sahil Police, who keeps the plan current.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      76
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "Plan owner: Director of Traffic, Al Sahil Police, who keeps the plan current.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      76
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "1.1",
+    "C",
+    "1.3",
+    "3.1",
+    "3.2"
+   ]
+  },
+  {
+   "id": "10.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "This plan expires on 31 January 2027 and is reviewed after any Level 3 activation.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Expiry date and a review trigger stated; no review log.",
+    "gemini": "States an expiry date and a review trigger (post Level 3 activation)."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 3,
+     "quote": "This plan expires on 31 January 2027 and is reviewed after any Level 3 activation.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      131,
+      212
+     ]
+    },
+    "gemini": {
+     "score": 3,
+     "quote": "This plan expires on 31 January 2027 and is reviewed after any Level 3 activation.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      131,
+      212
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "3.1",
+    "5.1",
+    "1.3",
+    "1.1",
+    "3.5"
+   ]
+  },
+  {
+   "id": "10.3",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "The plan is sent to the Police traffic division, Civil Defence and the Municipality.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Distribution to entities (not positions) and a single dated version line without change history; both present but incomplete.",
+    "gemini": "Both distribution and version details exist, but distribution lacks individual positions and version history lacks a change log."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 2,
+     "quote": "The plan is sent to the Police traffic division, Civil Defence and the Municipality.",
+     "section_ref": "8.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      83
+     ]
+    },
+    "gemini": {
+     "score": 2,
+     "quote": "The plan is sent to the Police traffic division, Civil Defence and the Municipality. Version 1.2 (20 January 2025).",
+     "section_ref": "8.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      113
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.2",
+    "8.1",
+    "5.1",
+    "3.1",
+    "4.2",
+    "1.4"
+   ]
+  },
+  {
+   "id": "10.4",
+   "score": 0,
+   "judge_scores": [
+    0,
+    0
+   ],
+   "quote": null,
+   "auto_fail_not_applied": false,
+   "section_ref": null,
+   "flags": [
+    "code check (bilingual): Only one language version exists"
+   ],
+   "source": "code",
+   "reasons": {
+    "claude": "Only the English text is supplied; per the scoring note, one language version scores 0.",
+    "gemini": "Only one language version is provided in the prompt."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 0,
+     "quote": null,
+     "section_ref": null,
+     "status": "absent",
+     "repaired": false
+    },
+    "gemini": {
+     "score": 0,
+     "quote": null,
+     "section_ref": null,
+     "status": "absent",
+     "repaired": false
+    }
+   },
+   "mapped_sections": [
+    "7.3",
+    "8.2",
+    "5.1",
+    "8.1",
+    "7.1",
+    "1.4"
+   ]
+  },
+  {
+   "id": "10.5",
+   "score": 1,
+   "judge_scores": [
+    1,
+    1
+   ],
+   "quote": "Patrol officers receive fog driving training.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "claude": "Training mentioned only, with no schedule, dates or participants.",
+    "gemini": "Mentions training, but gives no schedule, dates, frequency, or structured exercise program."
+   },
+   "judge_evidence": {
+    "claude": {
+     "score": 1,
+     "quote": "Patrol officers receive fog driving training.",
+     "section_ref": "8.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      116,
+      160
+     ]
+    },
+    "gemini": {
+     "score": 1,
+     "quote": "Patrol officers receive fog driving training.",
+     "section_ref": "8.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      116,
+      160
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.2",
+    "5.1",
+    "4.1",
+    "3.1",
+    "1.1",
+    "3.3"
+   ]
+  }
+ ],
+ "domain_scores": {
+  "1": 65.0,
+  "2": 62.5,
+  "3": 65.0,
+  "4": 70.0,
+  "5": 25.0,
+  "6": 65.0,
+  "7": 56.25,
+  "8": 50.0,
+  "9": 33.33,
+  "10": 45.0
+ },
+ "total": 55.02,
+ "automatic_fails": [],
+ "facility_flags": [],
+ "verdict_proposed": "Refused",
+ "conditions": [],
+ "untested_assumptions": [
+  "Fog is forecast by 21:00 the evening before",
+  "Speed limits of 60 km/h reduce collisions in visibility below 200 m",
+  "A multi-vehicle collision involves up to 20 vehicles",
+  "Receiving hospital for collision casualties"
+ ],
+ "review": {
+  "reviewer": null,
+  "verdict_final": null,
+  "overrides": []
+ },
+ "computed_at": "2026-11-14T12:30:47+04:00",
+ "plan_language_judged": "en",
+ "languages_supplied": [
+  "en"
+ ],
+ "drafted_by_model": null,
+ "weight_scored_4_pct": 5.3,
+ "domain_contributions": {
+  "1": 5.2,
+  "2": 6.25,
+  "3": 7.8,
+  "4": 9.8,
+  "5": 3.5,
+  "6": 7.8,
+  "7": 6.75,
+  "8": 4.0,
+  "9": 1.67,
+  "10": 2.25
+ },
+ "plan_flags": [
+  "domain 2 score 62.5 is within 3 points of 60"
+ ],
+ "panel_notes": [],
+ "context": {
+  "registered_hazard": "fog",
+  "hazard_forecastable": true,
+  "relies_on_outside_help": true
+ },
+ "relied_on_facilities": [
+  {
+   "asset_id": "AST-0006",
+   "name_en": "Al Sahil General Hospital",
+   "name_ar": "مستشفى الساحل العام",
+   "known": true,
+   "score": 51,
+   "band": "Elevated",
+   "confidence": "C",
+   "computed_at": "2026-09-10T08:00:00+04:00",
+   "reliance": "high",
+   "named_in_plan": true
+  }
+ ],
+ "facility_flag_details": [],
+ "facility_notes": [],
+ "resource_flags": [],
+ "code_checks": [
+  {
+   "criterion": "10.4",
+   "check": "bilingual",
+   "message": "Only one language version exists",
+   "score": 0,
+   "max_score": null,
+   "min_score": null,
+   "auto_fail": false,
+   "section_ref": null,
+   "quote": null
+  }
+ ],
+ "trace": {
+  "prompt_version": "pda-judge-v1.3",
+  "config": "default.toml",
+  "plan_files": {
+   "en": "/Users/sulaimanabuqamar/Documents/Competitions & Clubs/ADCMC AI Challenge/plan-desk/data/starter_pack/gold/plans/PLN-FOG-019.en.json"
+  },
+  "calls": [
+   {
+    "judge": "claude",
+    "purpose": "score 5.1,5.2,5.3,5.4",
+    "cache_key": "79f90bcd9357e9683ec0fefa380469babf8b3b26b3f6f97f8da3f8fd5887acf4",
+    "cached": false,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-14T12:23:21+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 2.1,2.2,2.3,2.4",
+    "cache_key": "34c8c0247c5755e066a54410b1f228aa29dcdfff93e4507041c7053a8dbc87e2",
+    "cached": false,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-14T12:23:21+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 1.1,1.2,1.3,1.4,1.5",
+    "cache_key": "2207fb713b0b034734dc63c15da5627d1d80e4fa07f0dcb9025fb24cf11c4a44",
+    "cached": false,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-14T12:23:22+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 3.1,3.2,3.3,3.4,3.5",
+    "cache_key": "1de09b3b56d3a213ccfa2372f37c8d24202bd04a62a6523e05bf62456dea5ad6",
+    "cached": false,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-14T12:23:22+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 4.1,4.2,4.3,4.4,4.5",
+    "cache_key": "8ac52cabc6bff3002a865cdbad809936ec5be73d4a836751dc8682fcde47423e",
+    "cached": false,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-14T12:23:22+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 9.1,9.2,9.3",
+    "cache_key": "66f0e66e1f32b9fe127c461a1165ee980aa98fa8f966a2b26c51a264caef79de",
+    "cached": false,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-14T12:23:24+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 8.1,8.2,8.3,8.4",
+    "cache_key": "72dff4fa9860885e7096dcb2a6cf0e22f42d289311f1aa18050761a2521503e1",
+    "cached": false,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-14T12:23:25+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 10.1,10.2,10.3,10.4,10.5",
+    "cache_key": "11547649e159f691b659a1fabe0a698b3f12725aa2a110c53492925a8e015376",
+    "cached": false,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-14T12:23:25+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 7.1,7.2,7.3,7.4",
+    "cache_key": "1d4b6671d58905b2c32ca2a97c24019eabb63958ca10a795600469f5f5f1f36d",
+    "cached": false,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-14T12:23:28+0400"
+   },
+   {
+    "judge": "claude",
+    "purpose": "score 6.1,6.2,6.3,6.4,6.5",
+    "cache_key": "949b68db6bc35372681da8834ca32dbd8b8aea33ac19c5550cb9756d7076b2ae",
+    "cached": false,
+    "model": "claude-sonnet-5-5",
+    "created_at": "2026-11-14T12:23:28+0400"
+   },
+   {
+    "judge": "gemini",
+    "purpose": "score 1.1,1.2,1.3,1.4,1.5,2.1,2.2,2.3,2.4,3.1,3.2,3.3,3.4,3.5,4.1,4.2,4.3,4.4,4.5,5.1,5.2,5.3,5.4,6.1,6.2,6.3,6.4,6.5,7.1,7.2,7.3,7.4,8.1,8.2,8.3,8.4,9.1,9.2,9.3,10.1,10.2,10.3,10.4,10.5",
+    "cache_key": "e63f72f31b41f1db95dba4041e9eeb2b723a99cafcc55f36a06cfeaf50594f4a",
+    "cached": false,
+    "model": "gemini-3.5-flash",
+    "created_at": "2026-11-14T12:27:52+0400"
+   },
+   {
+    "judge": "gemini",
+    "purpose": "repair 2.2",
+    "cache_key": "0f8e11bd71268c459f4de464d7cb3208ddd2233712f9dc4ad0c10c709602b034",
+    "cached": false,
+    "model": "gemini-3.5-flash",
+    "created_at": "2026-11-14T12:30:47+0400"
+   }
+  ],
+  "log": [
+   "context: hazard_forecastable inferred = True",
+   "context: relies_on_outside_help inferred = True (mutual aid/suppliers found: False)",
+   "layout: annex D (Distribution list) missing",
+   "fabricated quote discarded: judge gemini, criterion 2.2, section '3.3': 'Phase 1: Forecast and pre-impact actions'"
+  ]
+ }
+}

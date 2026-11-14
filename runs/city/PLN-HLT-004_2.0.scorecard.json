@@ -1,0 +1,2538 @@
+{
+ "plan_id": "PLN-HLT-004",
+ "plan_version": "2.0",
+ "rubric_version": "1.0",
+ "run_id": "RA-PLN-HLT-004-32d0dd13ba",
+ "judges": [
+  {
+   "model": "gemini-3.5-flash",
+   "family": "B",
+   "local": false,
+   "name": "gemini"
+  },
+  {
+   "model": "qwen2.5:7b-instruct",
+   "family": "C",
+   "local": true,
+   "name": "local-qwen"
+  }
+ ],
+ "criteria": [
+  {
+   "id": "1.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "This plan is issued under Public Health Regulation No. 6 of 2020, Article 30 (power to direct hospitals in an emergency), held by the Health Authority",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Names the instruments, specific article, power, and holding entity, but does not cite a dated legal review.",
+    "local-qwen": "Names the instruments, the articles or powers used, and the entity that holds each"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "This plan is issued under Public Health Regulation No. 6 of 2020, Article 30 (power to direct hospitals in an emergency), held by the Health Authority",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      150
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "This plan is issued under Public Health Regulation No. 6 of 2020, Article 30 (power to direct hospitals in an emergency), held by the Health Authority, and under Madinat Al Sahil Emergency Management Regulation No. 4 of 2022, Article 12.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      236
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.3",
+    "1.1",
+    "8.1",
+    "1.2",
+    "3.3",
+    "1.4"
+   ]
+  },
+  {
+   "id": "1.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    2
+   ],
+   "quote": "Both hospitals follow the national emergency management standard, 2024 edition, and the national hospital emergency preparedness standard, 2023 edition.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Names the binding standards, editions, and bound entities, but lacks a dated audit or assessment.",
+    "local-qwen": "Names each binding standard, its edition, and the entities it binds"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "Both hospitals follow the national emergency management standard, 2024 edition, and the national hospital emergency preparedness standard, 2023 edition.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      238,
+      389
+     ]
+    },
+    "local-qwen": {
+     "score": 2,
+     "quote": "Both hospitals follow the national emergency management standard, 2024 edition, and the national hospital emergency preparedness standard, 2023 edition.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      238,
+      389
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.3",
+    "3.1",
+    "1.1",
+    "3.3",
+    "4.2",
+    "5.2"
+   ]
+  },
+  {
+   "id": "1.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "On activation at Level 2, the Director General of the Health Authority delegates the power to direct transfers between the hospitals to the Health Emergency Commander.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Lists delegated power, recipient position, and activation level, but does not cite a signed delegation instrument number.",
+    "local-qwen": "Lists each delegated power, the position that receives it and the activation level at which it applies"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "On activation at Level 2, the Director General of the Health Authority delegates the power to direct transfers between the hospitals to the Health Emergency Commander.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      391,
+      557
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "On activation at Level 2, the Director General of the Health Authority delegates the power to direct transfers between the hospitals to the Health Emergency Commander.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      391,
+      557
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.3",
+    "3.1",
+    "7.3",
+    "8.1",
+    "1.1",
+    "1.2"
+   ]
+  },
+  {
+   "id": "1.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Area: both hospital sites and the 14 districts they serve. Population: about 1,000,000 residents; the two hospitals have 1,150 beds in total.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "States hazard, area, population, and time frame with quantified area and population, but figures are not sourced to a dated census or register.",
+    "local-qwen": "States all four elements, with the area and population quantified"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "Area: both hospital sites and the 14 districts they serve. Population: about 1,000,000 residents; the two hospitals have 1,150 beds in total.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      164,
+      304
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Hazard: a patient surge caused by heat, flooding, a major road or industrial accident or an outbreak, and loss of power, water or medical gases at either hospital. Area: both hospital sites and the 14 districts they serve. Population: about 1,000,000 residents; the two hospitals have 1,150 beds in total. Time frame: from the first alert until both hospitals return to normal admissions, for an event of up to 14 days.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      418
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.2",
+    "1.1",
+    "7.2",
+    "A",
+    "3.1",
+    "5.1"
+   ]
+  },
+  {
+   "id": "1.5",
+   "score": 3,
+   "judge_scores": [
+    3,
+    null
+   ],
+   "quote": "(a) The two hospitals can add 60 surge beds within 12 hours and 120 within 48 hours.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.4",
+   "flags": [
+    "fabricated quote from local-qwen discarded",
+    "only 1 of 2 judges gave a verified answer"
+   ],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Lists key assumptions with testable figures, but none are explicitly marked as tested or untested.",
+    "local-qwen": "stated with figures"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "(a) The two hospitals can add 60 surge beds within 12 hours and 120 within 48 hours.",
+     "section_ref": "1.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      1,
+      83
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "The two hospitals can add 60 surge beds within 12 hours and 120 within 48 hours. Each hospital holds 48 hours of water on site, and the city holds about 24 hours of treated water at Al Sahil Desalination Plant (AST-0001). Each hospital's standby generators can carry the full load for 72 hours on stored fuel. Medical oxygen reserves cover 5 days at surge demand.",
+     "section_ref": "1.4",
+     "status": "fabricated",
+     "repaired": true
+    }
+   },
+   "mapped_sections": [
+    "1.4",
+    "1.1",
+    "8.2",
+    "7.2",
+    "3.1",
+    "1.2"
+   ]
+  },
+  {
+   "id": "2.1",
+   "score": 4,
+   "judge_scores": [
+    4,
+    4
+   ],
+   "quote": "It answers risk register entry RSK-HLT-004, \"Mass-casualty surge or loss of power or water at one or both city hospitals\", rated High.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Cites the risk register entry ID RSK-HLT-004 and matches the registered scenario description.",
+    "local-qwen": "cites the risk register entry by ID"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 4,
+     "quote": "It answers risk register entry RSK-HLT-004, \"Mass-casualty surge or loss of power or water at one or both city hospitals\", rated High.",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      224,
+      357
+     ]
+    },
+    "local-qwen": {
+     "score": 4,
+     "quote": "It answers risk register entry RSK-HLT-004",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      224,
+      266
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.1",
+    "1.2",
+    "8.1",
+    "3.3",
+    "4.1",
+    "7.2"
+   ]
+  },
+  {
+   "id": "2.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Phases: alert; surge, in the first 12 hours; sustained surge, beyond 72 hours; and recovery.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Describes each phase with expected duration and transition thresholds, but timings are not drawn from a cited past event or exercise.",
+    "local-qwen": "describes phases with expected durations"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "Phases: alert; surge, in the first 12 hours; sustained surge, beyond 72 hours; and recovery.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      420,
+      511
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Phases: alert; surge, in the first 12 hours; sustained surge, beyond 72 hours; and recovery.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      420,
+      511
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.2",
+    "3.1",
+    "1.1",
+    "3.3",
+    "1.4",
+    "8.2"
+   ]
+  },
+  {
+   "id": "2.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "rated High. The tolerable impact is no interruption of emergency, intensive care or dialysis services for more than 1 hour.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "States the High risk rating and tolerable disruption threshold, but does not cite a dated risk assessment.",
+    "local-qwen": "states the tolerable disruption and links it to the risk rating"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "rated High. The tolerable impact is no interruption of emergency, intensive care or dialysis services for more than 1 hour.",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      347,
+      469
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "The tolerable impact is no interruption of emergency, intensive care or dialysis services for more than 1 hour.",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      359,
+      469
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.1",
+    "7.2",
+    "3.1",
+    "1.2",
+    "3.3",
+    "8.1"
+   ]
+  },
+  {
+   "id": "2.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "If a utility is lost, the hospital's Facilities Manager starts the standby generators (RES-0453) or draws on on-site water storage and asks the Water Utility for tanker supply.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Describes knock-on utility hazards with specific actions and responsible owners, but lacks a cited dependency analysis.",
+    "local-qwen": "describes actions for each named knock-on hazard"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "If a utility is lost, the hospital's Facilities Manager starts the standby generators (RES-0453) or draws on on-site water storage and asks the Water Utility for tanker supply.",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      289,
+      464
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "If a utility is lost, the hospital's Facilities Manager starts the standby generators (RES-0453) or draws on on-site water storage and asks the Water Utility for tanker supply.",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      289,
+      464
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.2",
+    "1.1",
+    "8.1",
+    "5.1",
+    "3.1",
+    "1.3"
+   ]
+  },
+  {
+   "id": "3.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Level 1 (Alert) is declared by the Health Emergency Duty Officer when either hospital's emergency department exceeds 85% occupancy for 4 hours",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Defines activation levels with operational triggers and activated resources, but does not reference the city common activation scale guidance.",
+    "local-qwen": "Defined levels with what they activate."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "Level 1 (Alert) is declared by the Health Emergency Duty Officer when either hospital's emergency department exceeds 85% occupancy for 4 hours",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      142
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Level 1 (Alert) is declared by the Health Emergency Duty Officer when either hospital's emergency department exceeds 85% occupancy for 4 hours, or on a city warning of an event likely to cause casualties. Level 2 (Surge) is declared by the Health Emergency Commander when either hospital expects more than 30 casualties within 3 hours, or loses one utility supply. Level 3 (Major Surge) is declared by the Director General of the Health Authority when both hospitals are at Level 2, or when one hospital must move patients out.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      526
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "8.1",
+    "7.1",
+    "3.4",
+    "A",
+    "1.3"
+   ]
+  },
+  {
+   "id": "3.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Level 1 (Alert) is declared by the Health Emergency Duty Officer when either hospital's emergency department exceeds 85% occupancy for 4 hours",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Sets quantified triggers for all activation levels, but thresholds are not cited as validated by a past exercise or event.",
+    "local-qwen": "Defined levels with quantified triggers."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "Level 1 (Alert) is declared by the Health Emergency Duty Officer when either hospital's emergency department exceeds 85% occupancy for 4 hours",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      142
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Level 1 (Alert) is declared by the Health Emergency Duty Officer when either hospital's emergency department exceeds 85% occupancy for 4 hours, or on a city warning of an event likely to cause casualties. Level 2 (Surge) is declared by the Health Emergency Commander when either hospital expects more than 30 casualties within 3 hours, or loses one utility supply. Level 3 (Major Surge) is declared by the Director General of the Health Authority when both hospitals are at Level 2, or when one hospital must move patients out.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      526
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "1.1",
+    "3.3",
+    "8.1",
+    "3.5",
+    "5.1"
+   ]
+  },
+  {
+   "id": "3.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Level 1 (Alert) is declared by the Health Emergency Duty Officer when either hospital's emergency department exceeds 85% occupancy for 4 hours",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Names a declaring position for every level, but does not provide alternates for all or include an organization chart.",
+    "local-qwen": "Names who declare each level."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "Level 1 (Alert) is declared by the Health Emergency Duty Officer when either hospital's emergency department exceeds 85% occupancy for 4 hours",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      142
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "The Health Emergency Duty Officer sends each declaration within 15 minutes to both hospitals, the Ambulance Service Control Manager and the Emergency Operations Centre through the city crisis information system. The Director General notifies the national emergency authority duty desk when more than 100 casualties are expected or a hospital must evacuate.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      528,
+      883
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "3.3",
+    "5.1",
+    "8.1",
+    "8.2",
+    "7.2"
+   ]
+  },
+  {
+   "id": "3.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Health Emergency Duty Officer sends each declaration within 15 minutes to both hospitals, the Ambulance Service Control Manager and the Emergency Operations Centre through the city crisis information system.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "States communication channel, recipient positions, and 15-minute notification limit for declarations, but results are not cited from an exercise test.",
+    "local-qwen": "States how a declaration is communicated, and to whom."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "The Health Emergency Duty Officer sends each declaration within 15 minutes to both hospitals, the Ambulance Service Control Manager and the Emergency Operations Centre through the city crisis information system.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      528,
+      738
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "The Health Emergency Duty Officer sends each declaration within 15 minutes to both hospitals, the Ambulance Service Control Manager and the Emergency Operations Centre through the city crisis information system. The Director General notifies the national emergency authority duty desk when more than 100 casualties are expected or a hospital must evacuate.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      528,
+      883
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "7.2",
+    "1.2",
+    "8.2",
+    "1.1",
+    "3.3"
+   ]
+  },
+  {
+   "id": "3.5",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Director General notifies the national emergency authority duty desk when more than 100 casualties are expected or a hospital must evacuate.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "States a measurable national escalation threshold, escalating position, and national contact point, but does not cite a written agreement reference.",
+    "local-qwen": "Sets the threshold for escalating to national level, and who is notified."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "The Director General notifies the national emergency authority duty desk when more than 100 casualties are expected or a hospital must evacuate.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      740,
+      883
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "The Director General notifies the national emergency authority duty desk when more than 100 casualties are expected or a hospital must evacuate.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      740,
+      883
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "1.3",
+    "5.2",
+    "8.1",
+    "3.5",
+    "5.1"
+   ]
+  },
+  {
+   "id": "4.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Al Sahil Health Authority leads this plan. The Health Emergency Commander, a role held by the Director of Emergency Preparedness, exercises the lead from Level 2.",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Names the lead entity, its role, and the position exercising lead, but does not cite the legal mandate directly in the lead designation statement.",
+    "local-qwen": "Names the lead entity and its role."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "Al Sahil Health Authority leads this plan. The Health Emergency Commander, a role held by the Director of Emergency Preparedness, exercises the lead from Level 2.",
+     "section_ref": "4.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      161
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Al Sahil Health Authority leads this plan. The Health Emergency Commander, a role held by the Director of Emergency Preparedness, exercises the lead from Level 2.",
+     "section_ref": "4.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      161
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4.1",
+    "4.2",
+    "7.2",
+    "3.1",
+    "7.1",
+    "3.3"
+   ]
+  },
+  {
+   "id": "4.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Al Sahil Water Utility: tanker supply to a hospital that loses water, within 6 hours of a request.",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Assigns specific tasks with timings or outputs to support entities, but lacks written confirmation references.",
+    "local-qwen": "Names support entities and their specific tasks."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "Al Sahil Water Utility: tanker supply to a hospital that loses water, within 6 hours of a request.",
+     "section_ref": "4.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      123,
+      220
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Ambulance Service: shares casualties between the hospitals. Al Sahil Water Utility: tanker supply to a hospital that loses water, within 6 hours of a request. Al Sahil Electricity Company: priority restoration of the hospital feeders from Substation A (AST-0002) and Substation B (AST-0003). Al Sahil Police: traffic control around both hospitals. Emergency Management Office: coordination through the Emergency Operations Centre at Level 3.",
+     "section_ref": "4.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      63,
+      503
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4.2",
+    "7.2",
+    "2",
+    "7.1",
+    "4.1",
+    "3.1"
+   ]
+  },
+  {
+   "id": "4.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Health Emergency Duty Officer (deputy: Assistant Duty Officer); Health Emergency Commander (deputy: Deputy Director of Emergency Preparedness); Medical Director of each hospital (deputy: Deputy Medical Director)",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Assigns every role to a named position, but does not reference an organization chart.",
+    "local-qwen": "Assigns each role to a named position."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "Health Emergency Duty Officer (deputy: Assistant Duty Officer); Health Emergency Commander (deputy: Deputy Director of Emergency Preparedness); Medical Director of each hospital (deputy: Deputy Medical Director)",
+     "section_ref": "4.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      210
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Health Emergency Duty Officer (deputy: Assistant Duty Officer); Health Emergency Commander (deputy: Deputy Director of Emergency Preparedness); Medical Director of each hospital (deputy: Deputy Medical Director); Bed Manager of each hospital (deputy: Duty Nursing Supervisor); Facilities Manager of each hospital (deputy: Duty Engineer); Pharmacy Manager (deputy: Senior Pharmacist); Ambulance Service Control Manager (deputy: Duty Control Supervisor).",
+     "section_ref": "4.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      450
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4.3",
+    "4.1",
+    "7.2",
+    "3.1",
+    "5.1",
+    "5.2"
+   ]
+  },
+  {
+   "id": "4.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Health Emergency Duty Officer (deputy: Assistant Duty Officer); Health Emergency Commander (deputy: Deputy Director of Emergency Preparedness); Medical Director of each hospital (deputy: Deputy Medical Director)",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Names a deputy position for every key position, but lacks a second alternate or on-call roster reference.",
+    "local-qwen": "deputy positions named for all key positions"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "Health Emergency Duty Officer (deputy: Assistant Duty Officer); Health Emergency Commander (deputy: Deputy Director of Emergency Preparedness); Medical Director of each hospital (deputy: Deputy Medical Director)",
+     "section_ref": "4.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      210
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Health Emergency Duty Officer (deputy: Assistant Duty Officer); Health Emergency Commander (deputy: Deputy Director of Emergency Preparedness); Medical Director of each hospital (deputy: Deputy Medical Director); Bed Manager of each hospital (deputy: Duty Nursing Supervisor); Facilities Manager of each hospital (deputy: Duty Engineer); Pharmacy Manager (deputy: Senior Pharmacist); Ambulance Service Control Manager (deputy: Duty Control Supervisor).",
+     "section_ref": "4.3",
+     "status": "verified",
+     "repaired": true,
+     "span": [
+      0,
+      450
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4.3",
+    "7.2",
+    "5.1",
+    "3.1",
+    "8.1",
+    "1.2"
+   ]
+  },
+  {
+   "id": "4.5",
+   "score": 2,
+   "judge_scores": [
+    3,
+    0
+   ],
+   "quote": "The Health Emergency Commander may approve emergency purchases of medicines and supplies up to AED 500,000; larger sums need the approval of the Director General of the Health Authority.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6.1",
+   "flags": [
+    "judges disagree by 3 points"
+   ],
+   "source": "panel",
+   "reasons": {
+    "gemini": "States authorizing position, resource type, and financial limit, but authority is not sourced to a signed delegation document.",
+    "local-qwen": "Does not state who may commit which resources."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "The Health Emergency Commander may approve emergency purchases of medicines and supplies up to AED 500,000; larger sums need the approval of the Director General of the Health Authority.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      185
+     ]
+    },
+    "local-qwen": {
+     "score": 0,
+     "quote": null,
+     "section_ref": null,
+     "status": "absent",
+     "repaired": false
+    }
+   },
+   "mapped_sections": [
+    "7.2",
+    "8.1",
+    "1.1",
+    "4.2",
+    "3.1",
+    "7.3"
+   ]
+  },
+  {
+   "id": "5.1",
+   "score": 4,
+   "judge_scores": [
+    4,
+    3
+   ],
+   "quote": "Ambulances: 40 (RES-0440). Surge beds: 60 within 12 hours (RES-0450). Field treatment unit: 1 unit with 40 trolleys (RES-0451).",
+   "auto_fail_not_applied": false,
+   "section_ref": "B",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Every resource claim in the plan is linked to a valid, verified inventory record.",
+    "local-qwen": "Links most resource claims to inventory records that exist."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 4,
+     "quote": "Ambulances: 40 (RES-0440). Surge beds: 60 within 12 hours (RES-0450). Field treatment unit: 1 unit with 40 trolleys (RES-0451).",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      125
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Ambulances: 40 (RES-0440). Surge beds: 60 within 12 hours (RES-0450). Field treatment unit: 1 unit with 40 trolleys (RES-0451). Standby generators: 6 across both hospitals (RES-0453). Medical oxygen reserve: 5 days at surge demand (RES-0454).",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      240
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.3",
+    "6.3",
+    "B",
+    "6.2",
+    "1.3",
+    "C"
+   ]
+  },
+  {
+   "id": "5.2",
+   "score": 2,
+   "judge_scores": [
+    1,
+    3
+   ],
+   "quote": "Ambulances: 40 (RES-0440). Surge beds: 60 within 12 hours (RES-0450). Field treatment unit: 1 unit with 40 trolleys (RES-0451).",
+   "auto_fail_not_applied": false,
+   "section_ref": "B",
+   "flags": [
+    "judges disagree by 2 points"
+   ],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Lists available resources with inventory references, but does not explicitly state ideal need or missing gaps.",
+    "local-qwen": "Honest declaration of ideal, available and missing quantities per resource type."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 1,
+     "quote": "Ambulances: 40 (RES-0440). Surge beds: 60 within 12 hours (RES-0450). Field treatment unit: 1 unit with 40 trolleys (RES-0451).",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      125
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Ambulances: 40 (RES-0440). Surge beds: 60 within 12 hours (RES-0450). Field treatment unit: 1 unit with 40 trolleys (RES-0451). Standby generators: 6 across both hospitals (RES-0453). Medical oxygen reserve: 5 days at surge demand (RES-0454).",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      240
+     ]
+    }
+   },
+   "mapped_sections": [
+    "B",
+    "6.1",
+    "7.2",
+    "4.2",
+    "3.1",
+    "2"
+   ]
+  },
+  {
+   "id": "5.3",
+   "score": 1,
+   "judge_scores": [
+    0,
+    2
+   ],
+   "quote": "By H+12 the hospitals open 60 surge beds (inventory record RES-0450).",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.3",
+   "flags": [
+    "judges disagree by 2 points"
+   ],
+   "source": "panel",
+   "reasons": {
+    "gemini": "No shortfall calculation by resource type, place, or time window is provided.",
+    "local-qwen": "Computes the shortfall by resource type and time window, but not by place."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 0,
+     "quote": null,
+     "section_ref": null,
+     "status": "absent",
+     "repaired": false
+    },
+    "local-qwen": {
+     "score": 2,
+     "quote": "By H+12 the hospitals open 60 surge beds (inventory record RES-0450).",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      219,
+      286
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.3",
+    "1.2",
+    "5.1",
+    "4.1",
+    "3.1",
+    "2"
+   ]
+  },
+  {
+   "id": "5.4",
+   "score": 1,
+   "judge_scores": [
+    0,
+    2
+   ],
+   "quote": "The Health Emergency Commander may approve emergency purchases of medicines and supplies up to AED 500,000; larger sums need the approval of the Director General of the Health Authority.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6.1",
+   "flags": [
+    "judges disagree by 2 points"
+   ],
+   "source": "panel",
+   "reasons": {
+    "gemini": "No shortfall owner or gap closing plan is stated.",
+    "local-qwen": "Describes how shortfalls might be closed, without an owner or a date."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 0,
+     "quote": null,
+     "section_ref": null,
+     "status": "absent",
+     "repaired": false
+    },
+    "local-qwen": {
+     "score": 2,
+     "quote": "The Health Emergency Commander may approve emergency purchases of medicines and supplies up to AED 500,000; larger sums need the approval of the Director General of the Health Authority.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      185
+     ]
+    }
+   },
+   "mapped_sections": [
+    "7.2",
+    "8.1",
+    "3.1",
+    "5.1",
+    "1.2",
+    "2"
+   ]
+  },
+  {
+   "id": "6.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "From Level 2 the Health Emergency Commander holds a call with both Medical Directors and the Ambulance Service Control Manager every 4 hours.",
+   "auto_fail_not_applied": false,
+   "section_ref": "5.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Names coordination points, attending positions, and meeting rhythms, but lacks terms of reference or exercise findings.",
+    "local-qwen": "Names each coordination point, who attends (by position) and the meeting rhythm."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "From Level 2 the Health Emergency Commander holds a call with both Medical Directors and the Ambulance Service Control Manager every 4 hours.",
+     "section_ref": "5.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      140
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "From Level 2 the Health Emergency Commander holds a call with both Medical Directors and the Ambulance Service Control Manager every 4 hours. At Level 3 the Health Emergency Commander also joins the Emergency Operations Centre coordination meeting.",
+     "section_ref": "5.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      247
+     ]
+    }
+   },
+   "mapped_sections": [
+    "5.1",
+    "4.2",
+    "1.1",
+    "8.1",
+    "3.3",
+    "3.1"
+   ]
+  },
+  {
+   "id": "6.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The hospitals report their bed state to the Health Emergency Commander every 4 hours through the city crisis information system, with the health radio network as backup.",
+   "auto_fail_not_applied": false,
+   "section_ref": "7.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "States reporting lines, report types, frequencies, and primary and backup channels, but backup channel testing is not cited.",
+    "local-qwen": "Reporting lines, report types, frequencies and primary and backup channels are stated."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "The hospitals report their bed state to the Health Emergency Commander every 4 hours through the city crisis information system, with the health radio network as backup.",
+     "section_ref": "7.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      168
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "The hospitals report their bed state to the Health Emergency Commander every 4 hours through the city crisis information system, with the health radio network as backup.",
+     "section_ref": "7.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      168
+     ]
+    }
+   },
+   "mapped_sections": [
+    "7.2",
+    "1.1",
+    "7.3",
+    "3.1",
+    "8.2",
+    "5.1"
+   ]
+  },
+  {
+   "id": "6.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Health Authority Head of Communications issues public messages approved by the Health Emergency Commander, in Arabic and English, telling the public which hospital to attend and asking them not to visit patients unless necessary.",
+   "auto_fail_not_applied": false,
+   "section_ref": "7.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "States issuing position, approving position, languages, and pre-scripted media lines, but messages are not cited as tested.",
+    "local-qwen": "Warning triggers, channels, the approving position and pre-scripted media lines are stated."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "The Health Authority Head of Communications issues public messages approved by the Health Emergency Commander, in Arabic and English, telling the public which hospital to attend and asking them not to visit patients unless necessary.",
+     "section_ref": "7.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      232
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "The Health Authority Head of Communications issues public messages approved by the Health Emergency Commander, in Arabic and English, telling the public which hospital to attend and asking them not to visit patients unless necessary.",
+     "section_ref": "7.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      232
+     ]
+    }
+   },
+   "mapped_sections": [
+    "7.3",
+    "3.1",
+    "1.2",
+    "7.2",
+    "1.3",
+    "8.2"
+   ]
+  },
+  {
+   "id": "6.4",
+   "score": 1,
+   "judge_scores": [
+    2,
+    0
+   ],
+   "quote": "in Arabic and English, telling the public which hospital to attend and asking them not to visit patients unless necessary.",
+   "auto_fail_not_applied": false,
+   "section_ref": "7.3",
+   "flags": [
+    "judges disagree by 2 points"
+   ],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Covers non-Arabic speakers via English translation, but lacks details on how specific vulnerable groups or other non-Arabic language groups are reached.",
+    "local-qwen": "No text addressing vulnerable people or non-Arabic speakers."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 2,
+     "quote": "in Arabic and English, telling the public which hospital to attend and asking them not to visit patients unless necessary.",
+     "section_ref": "7.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      111,
+      232
+     ]
+    },
+    "local-qwen": {
+     "score": 0,
+     "quote": null,
+     "section_ref": null,
+     "status": "absent",
+     "repaired": true
+    }
+   },
+   "mapped_sections": [
+    "7.3",
+    "A",
+    "7.2",
+    "8.1",
+    "5.1",
+    "8.2"
+   ]
+  },
+  {
+   "id": "6.5",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "The Health Authority liaison officer reports to the national emergency authority through the Emergency Management Office National Liaison Officer.",
+   "auto_fail_not_applied": false,
+   "section_ref": "5.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Describes the liaison link and contact point, but omits a defined reporting rhythm.",
+    "local-qwen": "The link is described without a contact point or a reporting rhythm."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 2,
+     "quote": "The Health Authority liaison officer reports to the national emergency authority through the Emergency Management Office National Liaison Officer.",
+     "section_ref": "5.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      145
+     ]
+    },
+    "local-qwen": {
+     "score": 2,
+     "quote": "The Health Authority liaison officer reports to the national emergency authority through the Emergency Management Office National Liaison Officer.",
+     "section_ref": "5.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      145
+     ]
+    }
+   },
+   "mapped_sections": [
+    "5.2",
+    "1.3",
+    "3.1",
+    "7.2",
+    "A",
+    "7.3"
+   ]
+  },
+  {
+   "id": "7.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    null
+   ],
+   "quote": "At Level 1 each hospital's Bed Manager discharges suitable patients early and holds 20 beds free, the Pharmacy Manager checks surge stock, and the Ambulance Service Control Manager places 10 extra crews on standby.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.2",
+   "flags": [
+    "fabricated quote from local-qwen discarded",
+    "only 1 of 2 judges gave a verified answer"
+   ],
+   "source": "panel",
+   "reasons": {
+    "gemini": "First-report / alert actions have assigned position owners and triggers, but lead times are not validated in a cited exercise.",
+    "local-qwen": "pre-impact actions with owners and lead times"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "At Level 1 each hospital's Bed Manager discharges suitable patients early and holds 20 beds free, the Pharmacy Manager checks surge stock, and the Ambulance Service Control Manager places 10 extra crews on standby.",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      213
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "At T-12 hours the Hospital Command Centre opens 60 surge beds (inventory record RES-0450).",
+     "section_ref": "3.3",
+     "status": "fabricated",
+     "repaired": true
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "1.2",
+    "1.1",
+    "8.2",
+    "7.2",
+    "1.3"
+   ]
+  },
+  {
+   "id": "7.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "If the surge lasts more than 72 hours, the Health Emergency Commander opens the field treatment unit at Al Sahil General Hospital (RES-0451), moves stable patients to private clinics under agreement SUP-HLT-2025-02",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.4",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Provides specific actions and owners for every phase, including the >72 hour sustained surge phase, but lacks exercise testing references.",
+    "local-qwen": "actions for every phase, including a protracted phase"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "If the surge lasts more than 72 hours, the Health Emergency Commander opens the field treatment unit at Al Sahil General Hospital (RES-0451), moves stable patients to private clinics under agreement SUP-HLT-2025-02",
+     "section_ref": "3.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      214
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "If the surge lasts more than 72 hours, the Health Emergency Commander opens the field treatment unit at Al Sahil General Hospital (RES-0451), moves stable patients to private clinics under agreement SUP-HLT-2025-02, and rotates staff on 12-hour shifts.",
+     "section_ref": "3.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      251
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.5",
+    "1.2",
+    "3.1",
+    "1.1",
+    "3.3",
+    "3.4"
+   ]
+  },
+  {
+   "id": "7.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Health Emergency Commander stands the response down when the emergency departments of both hospitals stay below 85% occupancy for 12 hours and no surge beds are in use.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.5",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Names deciders, criteria, and parties involved in hand-offs, but decision points are not cited as rehearsed in an exercise.",
+    "local-qwen": "marks decision points and hand-offs between entities"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "The Health Emergency Commander stands the response down when the emergency departments of both hospitals stay below 85% occupancy for 12 hours and no surge beds are in use.",
+     "section_ref": "3.5",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      171
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "From Level 2 the Health Emergency Commander holds a call with both Medical Directors and the Ambulance Service Control Manager every 4 hours. At Level 3 the Health Emergency Commander also joins the Emergency Operations Centre coordination meeting.",
+     "section_ref": "5.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      247
+     ]
+    }
+   },
+   "mapped_sections": [
+    "5.1",
+    "4.2",
+    "3.3",
+    "8.2",
+    "6.3",
+    "1.3"
+   ]
+  },
+  {
+   "id": "7.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Within 30 minutes of Level 2, each hospital opens its Hospital Command Centre under its Medical Director. Within 1 hour the Ambulance Service Control Manager starts sharing casualties between the hospitals by severity. By H+12 the hospitals open 60 surge beds",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Sequences actions with specific operational timings throughout response phases, but timings are not cited as validated by an exercise.",
+    "local-qwen": "actions sequenced with timings"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "Within 30 minutes of Level 2, each hospital opens its Hospital Command Centre under its Medical Director. Within 1 hour the Ambulance Service Control Manager starts sharing casualties between the hospitals by severity. By H+12 the hospitals open 60 surge beds",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      259
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "The hospitals report their bed state to the Health Emergency Commander every 4 hours through the city crisis information system, with the health radio network as backup.",
+     "section_ref": "7.2",
+     "status": "verified",
+     "repaired": true,
+     "span": [
+      0,
+      168
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "3.3",
+    "3.5",
+    "1.2",
+    "2",
+    "1.4"
+   ]
+  },
+  {
+   "id": "8.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    2
+   ],
+   "quote": "Al Sahil Health Authority, with both hospitals and the support entities, will keep emergency, intensive care and dialysis services running with no break longer than 1 hour, and treat every surge patient at the right hospital within 4 hours of arrival.",
+   "auto_fail_not_applied": false,
+   "section_ref": "2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Prioritises critical services with recovery time targets and assigned positions, but does not reference facility continuity records.",
+    "local-qwen": "Describes recovery time targets and owners, but not critical services."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "Al Sahil Health Authority, with both hospitals and the support entities, will keep emergency, intensive care and dialysis services running with no break longer than 1 hour, and treat every surge patient at the right hospital within 4 hours of arrival.",
+     "section_ref": "2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      250
+     ]
+    },
+    "local-qwen": {
+     "score": 2,
+     "quote": "The Health Emergency Commander stands the response down when the emergency departments of both hospitals stay below 85% occupancy for 12 hours and no surge beds are in use.",
+     "section_ref": "3.5",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      171
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.5",
+    "3.1",
+    "1.2",
+    "2",
+    "7.2",
+    "3.4"
+   ]
+  },
+  {
+   "id": "8.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Health Emergency Commander stands the response down when the emergency departments of both hospitals stay below 85% occupancy for 12 hours and no surge beds are in use. Planned services restart within 72 hours.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.5",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "States measurable stand-down criteria, deciding position, and demobilization sequence, but lacks a deadline for a post-event review.",
+    "local-qwen": "Measurable criteria and deciding position stated."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "The Health Emergency Commander stands the response down when the emergency departments of both hospitals stay below 85% occupancy for 12 hours and no surge beds are in use. Planned services restart within 72 hours.",
+     "section_ref": "3.5",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      213
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "The Health Emergency Commander stands the response down when the emergency departments of both hospitals stay below 85% occupancy for 12 hours and no surge beds are in use.",
+     "section_ref": "3.5",
+     "status": "verified",
+     "repaired": true,
+     "span": [
+      0,
+      171
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.5",
+    "8.1",
+    "1.1",
+    "3.1",
+    "3.3",
+    "1.2"
+   ]
+  },
+  {
+   "id": "8.3",
+   "score": 2,
+   "judge_scores": [
+    1,
+    3
+   ],
+   "quote": "Both hospitals: run their own command centres and surge plans.",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.2",
+   "flags": [
+    "judges disagree by 2 points"
+   ],
+   "source": "panel",
+   "reasons": {
+    "gemini": "States that facilities have their own plans without identifying them by title or plan ID.",
+    "local-qwen": "Identifies each facility plan relied on by title or ID."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 1,
+     "quote": "Both hospitals: run their own command centres and surge plans.",
+     "section_ref": "4.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      61
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "AST-0006 Al Sahil General Hospital; AST-0007 Al Sahil East Hospital; AST-0001 Al Sahil Desalination Plant (water); AST-0002 Substation A and AST-0003 Substation B (power).",
+     "section_ref": "C",
+     "status": "verified",
+     "repaired": true,
+     "span": [
+      0,
+      169
+     ]
+    }
+   },
+   "mapped_sections": [
+    "C",
+    "8.1",
+    "3.1",
+    "8.2",
+    "3.3",
+    "1.1"
+   ]
+  },
+  {
+   "id": "8.4",
+   "score": 2,
+   "judge_scores": [
+    2,
+    null
+   ],
+   "quote": "AST-0006 Al Sahil General Hospital; AST-0007 Al Sahil East Hospital; AST-0001 Al Sahil Desalination Plant (water); AST-0002 Substation A and AST-0003 Substation B (power).",
+   "auto_fail_not_applied": false,
+   "section_ref": "C",
+   "flags": [
+    "fabricated quote from local-qwen discarded",
+    "only 1 of 2 judges gave a verified answer"
+   ],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Names every relied-on facility, but does not check or state their current facility scores in the plan text.",
+    "local-qwen": "Every relied-on facility is named and its current score is checked, with the check dated."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 2,
+     "quote": "AST-0006 Al Sahil General Hospital; AST-0007 Al Sahil East Hospital; AST-0001 Al Sahil Desalination Plant (water); AST-0002 Substation A and AST-0003 Substation B (power).",
+     "section_ref": "C",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      169
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "AST-0006 Al Sahil General Hospital: current score 51 (Elevated, as of 2026-09-10), named in the plan; AST-0007 Al Sahil East Hospital: current score 43 (Elevated, as of 2026-09-10), named in the plan; AST-0001 Al Sahil Desalination Plant: current score 71 (High, as of 2026-09-10), named in the plan; AST-0002 Substation A: current score 74 (High, as of 2026-09-10), named in the plan; AST-0003 Substation B: current score 59 (Elevated, as of 2026-09-10), named in the plan.",
+     "section_ref": "C",
+     "status": "fabricated",
+     "repaired": true
+    }
+   },
+   "mapped_sections": [
+    "C",
+    "3.3",
+    "8.1",
+    "A",
+    "1.4",
+    "4.2"
+   ]
+  },
+  {
+   "id": "9.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Health Emergency Commander may approve emergency purchases of medicines and supplies up to AED 500,000; larger sums need the approval of the Director General of the Health Authority.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "States authorizing positions, spending limit (AED 500,000), and procurement route, but does not cite financial regulation by reference.",
+    "local-qwen": "States the authorising position, spending limits and procurement route."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "The Health Emergency Commander may approve emergency purchases of medicines and supplies up to AED 500,000; larger sums need the approval of the Director General of the Health Authority.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      185
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "The Health Emergency Commander may approve emergency purchases of medicines and supplies up to AED 500,000; larger sums need the approval of the Director General of the Health Authority.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      185
+     ]
+    }
+   },
+   "mapped_sections": [
+    "6.1",
+    "1.3",
+    "8.1",
+    "7.2",
+    "3.1",
+    "1.1"
+   ]
+  },
+  {
+   "id": "9.2",
+   "score": 4,
+   "judge_scores": [
+    4,
+    3
+   ],
+   "quote": "Agreements: private clinic transfers under SUP-HLT-2025-02, valid until 31 January 2027; surge nursing staff under MAA-HLT-2024-01, valid until 30 June 2027.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Identifies every mutual-aid and supplier agreement by reference ID and includes current expiry dates.",
+    "local-qwen": "Names every mutual-aid and supplier agreement relied on by agreement reference."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 4,
+     "quote": "Agreements: private clinic transfers under SUP-HLT-2025-02, valid until 31 January 2027; surge nursing staff under MAA-HLT-2024-01, valid until 30 June 2027.",
+     "section_ref": "6.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      176,
+      332
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Agreements: private clinic transfers under SUP-HLT-2025-02, valid until 31 January 2027; surge nursing staff under MAA-HLT-2024-01, valid until 30 June 2027.",
+     "section_ref": "6.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      176,
+      332
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.4",
+    "6.2",
+    "8.1",
+    "3.3",
+    "A",
+    "3.1"
+   ]
+  },
+  {
+   "id": "9.3",
+   "score": 3,
+   "judge_scores": [
+    2,
+    3
+   ],
+   "quote": "Each Hospital Command Centre keeps a decision log and a patient tracking list in the hospital information system; the Health Emergency Commander keeps the Health Authority incident log.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Lists records, responsible positions, and system used, but omits a retention period.",
+    "local-qwen": "Lists the records, who keeps each, the system used and the retention period."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 2,
+     "quote": "Each Hospital Command Centre keeps a decision log and a patient tracking list in the hospital information system; the Health Emergency Commander keeps the Health Authority incident log.",
+     "section_ref": "6.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      184
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Each Hospital Command Centre keeps a decision log and a patient tracking list in the hospital information system; the Health Emergency Commander keeps the Health Authority incident log.",
+     "section_ref": "6.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      184
+     ]
+    }
+   },
+   "mapped_sections": [
+    "6.3",
+    "8.1",
+    "3.5",
+    "7.2",
+    "7.1",
+    "3.1"
+   ]
+  },
+  {
+   "id": "10.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Plan owner: Director of Emergency Preparedness, Al Sahil Health Authority, who keeps the plan current.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Names an owner position with responsibility for keeping the plan current, but lacks a recorded, dated acceptance of ownership.",
+    "local-qwen": "Names the owner and their responsibilities."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "Plan owner: Director of Emergency Preparedness, Al Sahil Health Authority, who keeps the plan current.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      101
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Plan owner: Director of Emergency Preparedness, Al Sahil Health Authority, who keeps the plan current.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      101
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "1.3",
+    "1.1",
+    "3.3",
+    "3.1",
+    "A"
+   ]
+  },
+  {
+   "id": "10.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "This plan expires on 31 December 2027 and is reviewed after any Level 2 or Level 3 activation.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "States expiry date and review triggers, but does not include a review log.",
+    "local-qwen": "Sets an expiry date and review triggers."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "This plan expires on 31 December 2027 and is reviewed after any Level 2 or Level 3 activation.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      181,
+      274
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "This plan expires on 31 December 2027 and is reviewed after any Level 2 or Level 3 activation.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      181,
+      274
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "3.1",
+    "1.1",
+    "8.2",
+    "1.2",
+    "1.3"
+   ]
+  },
+  {
+   "id": "10.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The distribution list is in Annex D. Version 2.0 (15 December 2025) replaced version 1.3 (March 2023).",
+   "auto_fail_not_applied": false,
+   "section_ref": "8.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Provides distribution list by position and version history table with dates and changes, but lacks recipient acknowledgment records.",
+    "local-qwen": "Includes a distribution list and version control."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "The distribution list is in Annex D. Version 2.0 (15 December 2025) replaced version 1.3 (March 2023).",
+     "section_ref": "8.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      100
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "The distribution list is in Annex D. Version 2.0 (15 December 2025) replaced version 1.3 (March 2023).",
+     "section_ref": "8.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      100
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.2",
+    "D",
+    "8.1",
+    "3.3",
+    "5.1",
+    "1.3"
+   ]
+  },
+  {
+   "id": "10.4",
+   "score": 2,
+   "judge_scores": [
+    2,
+    null
+   ],
+   "quote": "in Arabic and English, telling the public which hospital to attend and asking them not to visit patients unless necessary.",
+   "auto_fail_not_applied": false,
+   "section_ref": "7.3",
+   "flags": [
+    "fabricated quote from local-qwen discarded",
+    "only 1 of 2 judges gave a verified answer"
+   ],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Both language versions exist and match in numbers, but the plan does not state which version is authoritative.",
+    "local-qwen": "stated in text"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 2,
+     "quote": "in Arabic and English, telling the public which hospital to attend and asking them not to visit patients unless necessary.",
+     "section_ref": "7.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      111,
+      232
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "The Arabic version is authoritative",
+     "section_ref": "8.1",
+     "status": "fabricated",
+     "repaired": true
+    }
+   },
+   "mapped_sections": [
+    "8.2",
+    "7.3",
+    "5.1",
+    "8.1",
+    "7.2",
+    "2"
+   ]
+  },
+  {
+   "id": "10.5",
+   "score": 3,
+   "judge_scores": [
+    3,
+    null
+   ],
+   "quote": "Both hospitals hold a surge exercise each October.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8.2",
+   "flags": [
+    "fabricated quote from local-qwen discarded",
+    "only 1 of 2 judges gave a verified answer"
+   ],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Gives exercise type, frequency/date, and participating entity, but does not reference past exercise findings or actions taken.",
+    "local-qwen": "exercise schedule mentioned"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "Both hospitals hold a surge exercise each October.",
+     "section_ref": "8.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      103,
+      152
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Both hospitals hold a surge exercise each October.",
+     "section_ref": "8.1",
+     "status": "fabricated",
+     "repaired": true
+    }
+   },
+   "mapped_sections": [
+    "8.2",
+    "1.1",
+    "5.1",
+    "1.2",
+    "3.1",
+    "7.2"
+   ]
+  }
+ ],
+ "domain_scores": {
+  "1": 75.0,
+  "2": 81.25,
+  "3": 75.0,
+  "4": 70.0,
+  "5": 50.0,
+  "6": 60.0,
+  "7": 75.0,
+  "8": 62.5,
+  "9": 83.33,
+  "10": 70.0
+ },
+ "total": 68.79,
+ "automatic_fails": [],
+ "facility_flags": [],
+ "verdict_proposed": "Conditional",
+ "conditions": [
+  {
+   "criterion": "4.5",
+   "text": "State, for each resource type, the position that may commit it and any limit",
+   "text_ar": "تحديد المنصب المخوّل بتخصيص كل نوع من الموارد وأي حدود لذلك",
+   "owner": null,
+   "due": null
+  },
+  {
+   "criterion": "5.2",
+   "text": "Declare ideal, available and missing quantities per resource type, matching the inventory",
+   "text_ar": "التصريح بالكميات المثلى والمتاحة والناقصة لكل نوع من الموارد بما يطابق السجل",
+   "owner": null,
+   "due": null
+  },
+  {
+   "criterion": "5.3",
+   "text": "Compute the shortfall by resource type, place and time window from the inventory",
+   "text_ar": "حساب العجز حسب نوع المورد والمكان والإطار الزمني استناداً إلى السجل",
+   "owner": null,
+   "due": null
+  },
+  {
+   "criterion": "5.4",
+   "text": "Give each shortfall an owner position, a closing action and a date",
+   "text_ar": "تحديد منصب مسؤول وإجراء لسدّ العجز وموعد لذلك لكل عجز",
+   "owner": null,
+   "due": null
+  },
+  {
+   "criterion": "6.4",
+   "text": "Name the vulnerable groups and languages, how each is reached and who is responsible",
+   "text_ar": "تسمية الفئات الأكثر عرضة للخطر واللغات وكيفية الوصول إلى كل منها والمسؤول عن ذلك",
+   "owner": null,
+   "due": null
+  },
+  {
+   "criterion": "6.5",
+   "text": "Name the liaison position, the national contact point and the reporting rhythm",
+   "text_ar": "تسمية منصب ضابط الارتباط ونقطة الاتصال الوطنية ودورية التقارير",
+   "owner": null,
+   "due": null
+  },
+  {
+   "criterion": "8.3",
+   "text": "Identify each facility plan this plan depends on by title or ID",
+   "text_ar": "تحديد كل خطة منشأة تعتمد عليها هذه الخطة بعنوانها أو رقمها",
+   "owner": null,
+   "due": null
+  },
+  {
+   "criterion": "8.4",
+   "text": "Name each relied-on facility and check its current score",
+   "text_ar": "تسمية كل منشأة يُعتمد عليها والتحقق من درجتها الحالية",
+   "owner": null,
+   "due": null
+  },
+  {
+   "criterion": "10.4",
+   "text": "Make the Arabic and English versions agree in every number, trigger and responsibility",
+   "text_ar": "توحيد النسختين العربية والإنجليزية في كل رقم ومحفز ومسؤولية",
+   "owner": null,
+   "due": null
+  }
+ ],
+ "untested_assumptions": [
+  "The two hospitals can add 60 surge beds within 12 hours and 120 within 48 hours",
+  "Each hospital holds 48 hours of water on site, and the city holds about 24 hours of treated water at Al Sahil Desalination Plant (AST-0001)",
+  "Each hospital's standby generators can carry the full load for 72 hours on stored fuel",
+  "Medical oxygen reserves cover 5 days at surge demand",
+  "Hospital receives surge patients"
+ ],
+ "review": {
+  "reviewer": null,
+  "verdict_final": null,
+  "overrides": []
+ },
+ "computed_at": "2026-11-13T23:29:43+04:00",
+ "plan_language_judged": "en",
+ "languages_supplied": [
+  "ar",
+  "en"
+ ],
+ "drafted_by_model": "family-A",
+ "weight_scored_4_pct": 7.67,
+ "domain_contributions": {
+  "1": 6.0,
+  "2": 8.12,
+  "3": 9.0,
+  "4": 9.8,
+  "5": 7.0,
+  "6": 7.2,
+  "7": 9.0,
+  "8": 5.0,
+  "9": 4.17,
+  "10": 3.5
+ },
+ "plan_flags": [
+  "domain 6 score 60.0 is within 3 points of 60",
+  "domain 8 score 62.5 is within 3 points of 60"
+ ],
+ "panel_notes": [
+  "claude (family A) barred: the plan was drafted by family A",
+  "reserve judge local-qwen (family C) joined so that two families judge"
+ ],
+ "context": {
+  "registered_hazard": "hospital",
+  "hazard_forecastable": false,
+  "relies_on_outside_help": true
+ },
+ "relied_on_facilities": [
+  {
+   "asset_id": "AST-0006",
+   "name_en": "Al Sahil General Hospital",
+   "name_ar": "مستشفى الساحل العام",
+   "known": true,
+   "score": 51,
+   "band": "Elevated",
+   "confidence": "C",
+   "computed_at": "2026-09-10T08:00:00+04:00",
+   "reliance": "high",
+   "named_in_plan": true
+  },
+  {
+   "asset_id": "AST-0007",
+   "name_en": "Al Sahil East Hospital",
+   "name_ar": "مستشفى الساحل الشرقي",
+   "known": true,
+   "score": 43,
+   "band": "Elevated",
+   "confidence": "C",
+   "computed_at": "2026-09-10T08:00:00+04:00",
+   "reliance": "high",
+   "named_in_plan": true
+  },
+  {
+   "asset_id": "AST-0001",
+   "name_en": "Al Sahil Desalination Plant",
+   "name_ar": "محطة الساحل لتحلية المياه",
+   "known": true,
+   "score": 71,
+   "band": "High",
+   "confidence": "B",
+   "computed_at": "2026-09-10T08:00:00+04:00",
+   "reliance": "medium",
+   "named_in_plan": true
+  },
+  {
+   "asset_id": "AST-0002",
+   "name_en": "Substation A",
+   "name_ar": "محطة التحويل (أ)",
+   "known": true,
+   "score": 74,
+   "band": "High",
+   "confidence": "C",
+   "computed_at": "2026-09-10T08:00:00+04:00",
+   "reliance": "medium",
+   "named_in_plan": true
+  },
+  {
+   "asset_id": "AST-0003",
+   "name_en": "Substation B",
+   "name_ar": "محطة التحويل (ب)",
+   "known": true,
+   "score": 59,
+   "band": "Elevated",
+   "confidence": "B",
+   "computed_at": "2026-09-10T08:00:00+04:00",
+   "reliance": "medium",
+   "named_in_plan": true
+  }
+ ],
+ "facility_flag_details": [],
+ "facility_notes": [],
+ "resource_flags": [],
+ "code_checks": [
+  {
+   "criterion": "10.4",
+   "check": "bilingual",
+   "message": "Both language versions exist and every number matches, section by section",
+   "score": null,
+   "max_score": null,
+   "min_score": 2,
+   "auto_fail": false,
+   "section_ref": null,
+   "quote": null
+  }
+ ],
+ "trace": {
+  "prompt_version": "pda-judge-v1.3",
+  "config": "default.toml",
+  "plan_files": {
+   "ar": "/Users/sulaimanabuqamar/Documents/Competitions & Clubs/ADCMC AI Challenge/plan-desk/data/starter_pack/plans/PLN-HLT-004.ar.json",
+   "en": "/Users/sulaimanabuqamar/Documents/Competitions & Clubs/ADCMC AI Challenge/plan-desk/data/starter_pack/plans/PLN-HLT-004.en.json"
+  },
+  "calls": [
+   {
+    "judge": "gemini",
+    "purpose": "score 1.1,1.2,1.3,1.4,1.5,2.1,2.2,2.3,2.4,3.1,3.2,3.3,3.4,3.5,4.1,4.2,4.3,4.4,4.5,5.1,5.2,5.3,5.4,6.1,6.2,6.3,6.4,6.5,7.1,7.2,7.3,7.4,8.1,8.2,8.3,8.4,9.1,9.2,9.3,10.1,10.2,10.3,10.4,10.5",
+    "cache_key": "cd958febd8364cefb0f12db29ca0c48b48aa0c5a9e5a6b481b97743080c8d388",
+    "cached": true,
+    "model": "gemini-3.5-flash",
+    "created_at": "2026-11-13T23:27:50+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "score 1.1,1.2,1.3,1.4,1.5",
+    "cache_key": "70d574312d59783858018d76fa680cc8d64f41668eae0f54308a2b10231122cb",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:26:38+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "score 2.1,2.2,2.3,2.4",
+    "cache_key": "16e374e6a9004e319575e828d7fff297868d41c68eca377328ba0eb126c23df1",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:26:49+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "score 3.1,3.2,3.3,3.4,3.5",
+    "cache_key": "434f9ebf8a6dc24085a306598f961695663759f37b20dd30cf8343ffc5a686b7",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:27:08+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "score 4.1,4.2,4.3,4.4,4.5",
+    "cache_key": "a2a7c8cf58a5f3fd599af0b815e16a7056b2e13b58fffb6c43c4c3c765b1ca3c",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:27:25+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "score 5.1,5.2,5.3,5.4",
+    "cache_key": "5bce9a83ea3a7eb402a1f7fbdb8012249bf4828ffc48fae277ba74845f8d5e65",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:27:42+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "score 6.1,6.2,6.3,6.4,6.5",
+    "cache_key": "ca57e2eebe2cdd1844ac4e40f27bba77e1610908f581d27e4eb1ce92ea2414b3",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:27:55+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "score 7.1,7.2,7.3,7.4",
+    "cache_key": "0cff3e1a9d5eddea295227bde039bfbe25ba112b6041002f63e35ea3e6c74df4",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:28:07+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "score 8.1,8.2,8.3,8.4",
+    "cache_key": "632569cf3daecdd2065eb9259681af8a8e7e8183c85bdf684deb93a2d122859c",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:28:23+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "score 9.1,9.2,9.3",
+    "cache_key": "2a28a17d66ec60ea530b3bd2feab35359ef550db5a023434d22a45e1517b4460",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:28:35+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "score 10.1,10.2,10.3,10.4,10.5",
+    "cache_key": "d49abb631159137e5aa83d420935fd3ddcc3c7d790343ca59531d79a66e37c87",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:28:48+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "repair 1.5",
+    "cache_key": "1e7c3f163acd3044a6ab22dfee65de1a8e8f986ddba80aae2d326dfd6fdadb03",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:28:57+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "repair 4.4",
+    "cache_key": "5b8913114cc2f7be1c71d898a1757be2b519b6032c64168a57218418d1fa281d",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:29:04+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "repair 6.4",
+    "cache_key": "8e2756abe667decee143a315770b34030df22726776441c66c791a0a90f59870",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:29:09+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "repair 7.1,7.4",
+    "cache_key": "be0819398da077ac2ef8e2badfa1b8ee875eb6a7ce84e0a82cdc22e6000365ca",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:29:18+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "repair 8.2,8.3,8.4",
+    "cache_key": "1d820bbc986333f3df2c30be06c22836a72ed2e8a1e8528e0690e6faa92692e8",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:29:36+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "repair 10.4,10.5",
+    "cache_key": "7d1f611ad11488f8b62e74a83fe8b63523105d8c647124deb6ed0b8ac00b6284",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:29:43+0400"
+   }
+  ],
+  "log": [
+   "context: hazard_forecastable inferred = False",
+   "context: relies_on_outside_help inferred = True (mutual aid/suppliers found: True)",
+   "fabricated quote discarded: judge local-qwen, criterion 1.5, section '1.4': \"The two hospitals can add 60 surge beds within 12 hours and 120 within 48 hours. Each hospital holds 48 hours of water on site, and the city holds about 24 hours of treated water at Al Sahil Desalination Plant (AST-0001). Each hospital's standby generators can carry the full load for 72 hours on stored fuel. Medical oxygen reserves cover 5 days at surge demand.\"",
+   "fabricated quote discarded (repair): judge local-qwen, criterion 1.5, section '1.4': \"The two hospitals can add 60 surge beds within 12 hours and 120 within 48 hours. Each hospital holds 48 hours of water on site, and the city holds about 24 hours of treated water at Al Sahil Desalination Plant (AST-0001). Each hospital's standby generators can carry the full load for 72 hours on stored fuel. Medical oxygen reserves cover 5 days at surge demand.\"",
+   "fabricated quote discarded: judge local-qwen, criterion 4.4, section '4.4': 'Health Emergency Duty Officer (deputy: Assistant Duty Officer); Health Emergency Commander (deputy: Deputy Director of Emergency Preparedness); Medical Director of each hospital (deputy: Deputy Medical Director); Bed Manager of each hospital (deputy: Duty Nursing Supervisor); Facilities Manager of each hospital (deputy: Duty Engineer); Pharmacy Manager (deputy: Senior Pharmacist); Ambulance Service Control Manager (deputy: Duty Control Supervisor).'",
+   "fabricated quote discarded: judge local-qwen, criterion 6.4, section None: 'Not addressed'",
+   "fabricated quote discarded: judge local-qwen, criterion 7.1, section '3.3': 'At T-12 hours the Hospital Command Centre opens 60 surge beds (inventory record RES-0450).'",
+   "fabricated quote discarded (repair): judge local-qwen, criterion 7.1, section '3.3': 'At T-12 hours the Hospital Command Centre opens 60 surge beds (inventory record RES-0450).'",
+   "fabricated quote discarded: judge local-qwen, criterion 7.4, section '6.3': 'The hospitals report their bed state to the Health Emergency Commander every 4 hours through the city crisis information system, with the health radio network as backup.'",
+   "fabricated quote discarded: judge local-qwen, criterion 8.2, section '3.5': 'The response ends when the situation returns to'",
+   "fabricated quote discarded: judge local-qwen, criterion 8.3, section 'C': 'Facilities relied on: AST-0006, AST-0007, AST-0001, AST-0002, AST-0003.'",
+   "fabricated quote discarded: judge local-qwen, criterion 8.4, section 'C': 'AST-0006 Al Sahil General Hospital: current score 51 (Elevated, as of 2026-09-10), named in the plan; AST-0007 Al Sahil East Hospital: current score 43 (Elevated, as of 2026-09-10), named in the plan; AST-0001 Al Sahil Desalination Plant: current score 71 (High, as of 2026-09-10), named in the plan; AST-0002 Substation A: current score 74 (High, as of 2026-09-10), named in the plan; AST-0003 Substation B: current score 59 (Elevated, as of 2026-09-10), named in the plan.'",
+   "fabricated quote discarded (repair): judge local-qwen, criterion 8.4, section 'C': 'AST-0006 Al Sahil General Hospital: current score 51 (Elevated, as of 2026-09-10), named in the plan; AST-0007 Al Sahil East Hospital: current score 43 (Elevated, as of 2026-09-10), named in the plan; AST-0001 Al Sahil Desalination Plant: current score 71 (High, as of 2026-09-10), named in the plan; AST-0002 Substation A: current score 74 (High, as of 2026-09-10), named in the plan; AST-0003 Substation B: current score 59 (Elevated, as of 2026-09-10), named in the plan.'",
+   "fabricated quote discarded: judge local-qwen, criterion 10.4, section '8.1': 'Both hospitals hold a surge exercise each October.'",
+   "fabricated quote discarded (repair): judge local-qwen, criterion 10.4, section '8.1': 'The Arabic version is authoritative'",
+   "fabricated quote discarded: judge local-qwen, criterion 10.5, section '8.1': 'Both hospitals hold a surge exercise each October.'",
+   "fabricated quote discarded (repair): judge local-qwen, criterion 10.5, section '8.1': 'Both hospitals hold a surge exercise each October.'"
+  ]
+ }
+}

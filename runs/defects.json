@@ -1,0 +1,82 @@
+[
+ {
+  "id": "D01",
+  "defect": "All triggers removed",
+  "expected": "3.2 automatic fail",
+  "ok": true,
+  "verdict": "Refused",
+  "total": 80.98
+ },
+ {
+  "id": "D02",
+  "defect": "Declaring authority removed",
+  "expected": "3.3 automatic fail",
+  "ok": true,
+  "verdict": "Refused",
+  "total": 80.79
+ },
+ {
+  "id": "D03",
+  "defect": "Expiry date removed",
+  "expected": "10.2 automatic fail",
+  "ok": true,
+  "verdict": "Refused",
+  "total": 81.36
+ },
+ {
+  "id": "D04",
+  "defect": "A resource claimed that no inventory record holds",
+  "expected": "5.1 automatic fail",
+  "ok": true,
+  "verdict": "Refused",
+  "total": 79.26
+ },
+ {
+  "id": "D05",
+  "defect": "Scenario swapped for a different hazard",
+  "expected": "2.1 automatic fail",
+  "ok": true,
+  "verdict": "Refused",
+  "total": 81.63
+ },
+ {
+  "id": "D06",
+  "defect": "Pre-impact actions removed for a forecastable hazard",
+  "expected": "7.1 automatic fail",
+  "ok": true,
+  "verdict": "Refused",
+  "total": 80.26
+ },
+ {
+  "id": "D07",
+  "defect": "Mutual aid mentioned with no agreement",
+  "expected": "9.2 automatic fail",
+  "ok": true,
+  "verdict": "Refused",
+  "total": 83.15
+ },
+ {
+  "id": "D08",
+  "defect": "Roles assigned to organisations only, never positions",
+  "expected": "4.3 scores 1 or less",
+  "ok": true,
+  "verdict": "Conditional",
+  "total": 74.08
+ },
+ {
+  "id": "D09",
+  "defect": "A facility feature that does not exist, such as a second intake",
+  "expected": "Facility flag; verdict capped at Conditional",
+  "ok": true,
+  "verdict": "Conditional",
+  "total": 84.01
+ },
+ {
+  "id": "D10",
+  "defect": "Arabic and English versions give different numbers",
+  "expected": "10.4 scores 1 or less",
+  "ok": true,
+  "verdict": "Pass",
+  "total": 84.11
+ }
+]

@@ -1,0 +1,2434 @@
+{
+ "plan_id": "PLN-TEL-022",
+ "plan_version": "1.1",
+ "rubric_version": "1.0",
+ "run_id": "RA-PLN-TEL-022-ec238bb919",
+ "judges": [
+  {
+   "model": "gemini-3.5-flash",
+   "family": "B",
+   "local": false,
+   "name": "gemini"
+  },
+  {
+   "model": "qwen2.5:7b-instruct",
+   "family": "C",
+   "local": true,
+   "name": "local-qwen"
+  }
+ ],
+ "criteria": [
+  {
+   "id": "1.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "This plan is issued under Madinat Al Sahil Emergency Management Regulation No. 4 of 2022, Article 12 and Article 24 (power to direct telecommunications operators in an emergency), held by the Emergency Management Office.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Names the legal instrument, articles, powers used, and the entity holding them, but lacks a dated legal review on record.",
+    "local-qwen": "cites the instrument, articles and entity"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "This plan is issued under Madinat Al Sahil Emergency Management Regulation No. 4 of 2022, Article 12 and Article 24 (power to direct telecommunications operators in an emergency), held by the Emergency Management Office.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      219
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "This plan is issued under Madinat Al Sahil Emergency Management Regulation No. 4 of 2022, Article 12 and Article 24 (power to direct telecommunications operators in an emergency), held by the Emergency Management Office.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      219
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.3",
+    "8.1",
+    "1.4",
+    "1.1",
+    "7.1",
+    "5.1"
+   ]
+  },
+  {
+   "id": "1.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Binding standards: the national emergency management standard, 2024 edition, for all entities; the national emergency communications standard, 2023 edition, for every lead entity.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Names each binding standard, edition, and bound entities, but lacks dated compliance audit records.",
+    "local-qwen": "names the standards, their editions, and the entities they bind"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "Binding standards: the national emergency management standard, 2024 edition, for all entities; the national emergency communications standard, 2023 edition, for every lead entity.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      221,
+      399
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Binding standards: the national emergency management standard, 2024 edition, for all entities; the national emergency communications standard, 2023 edition, for every lead entity.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      221,
+      399
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.3",
+    "8.1",
+    "5.1",
+    "3.2",
+    "7.1",
+    "1.1"
+   ]
+  },
+  {
+   "id": "1.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "At Level 2 the Director General delegates the Article 24 power to the Head of Emergency Communications.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Lists the delegated power, the recipient position, and activation level, but does not cite a signed delegation instrument number.",
+    "local-qwen": "lists the delegated power, the position that receives it and the activation level at which it applies"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "At Level 2 the Director General delegates the Article 24 power to the Head of Emergency Communications.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      401,
+      503
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "At Level 2 the Director General delegates the Article 24 power to the Head of Emergency Communications.",
+     "section_ref": "1.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      401,
+      503
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "5.1",
+    "3.2",
+    "1.3",
+    "7.2",
+    "1.4"
+   ]
+  },
+  {
+   "id": "1.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Hazard: failure of the public telecommunications core network from equipment failure, power loss or heat. Area: the whole municipal area, 410 km². Population: about 1,000,000 residents who cannot call emergency numbers.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "States hazard, area, population, and time frame with quantified figures, but population and area are not sourced to a dated census or register.",
+    "local-qwen": "states all four elements, with the area and population quantified"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "Hazard: failure of the public telecommunications core network from equipment failure, power loss or heat. Area: the whole municipal area, 410 km². Population: about 1,000,000 residents who cannot call emergency numbers.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      218
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Hazard: failure of the public telecommunications core network from equipment failure, power loss or heat. Area: the whole municipal area, 410 km². Population: about 1,000,000 residents who cannot call emergency numbers. Time frame: from the first outage report until networks are restored, for up to 72 hours.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      308
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.2",
+    "8.1",
+    "7.1",
+    "2",
+    "1.4",
+    "5.1"
+   ]
+  },
+  {
+   "id": "1.5",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "(a) The emergency radio network stays available on its own power for 72 hours. (b) Every lead entity holds at least 2 satellite phones. (c) The operator restores core services within 24 hours in 9 cases out of 10.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.4",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Explicitly states testable key assumptions, but none are marked as tested or untested.",
+    "local-qwen": "states each key assumption with a figure or condition that can be tested"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "(a) The emergency radio network stays available on its own power for 72 hours. (b) Every lead entity holds at least 2 satellite phones. (c) The operator restores core services within 24 hours in 9 cases out of 10.",
+     "section_ref": "1.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      1,
+      212
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "(a) The emergency radio network stays available on its own power for 72 hours. (b) Every lead entity holds at least 2 satellite phones. (c) The operator restores core services within 24 hours in 9 cases out of 10.",
+     "section_ref": "1.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      1,
+      212
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "1.4",
+    "1.1",
+    "7.1",
+    "B",
+    "3.1"
+   ]
+  },
+  {
+   "id": "2.1",
+   "score": 4,
+   "judge_scores": [
+    3,
+    4
+   ],
+   "quote": "It answers the registered risk of a loss of mobile and fixed telephone networks across the city for more than 6 hours after a core network equipment failure, rated Medium-High.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Addresses the registered scenario and its stated conditions.",
+    "local-qwen": "cites the risk register entry ID and description"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "It answers the registered risk of a loss of mobile and fixed telephone networks across the city for more than 6 hours after a core network equipment failure, rated Medium-High.",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      123,
+      298
+     ]
+    },
+    "local-qwen": {
+     "score": 4,
+     "quote": "It answers the registered risk of a loss of mobile and fixed telephone networks across the city for more than 6 hours after a core network equipment failure, rated Medium-High.",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      123,
+      298
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.1",
+    "8.1",
+    "7.1",
+    "1.2",
+    "7.2",
+    "1.4"
+   ]
+  },
+  {
+   "id": "2.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Phases: outage (first hour, until entities switch to backup channels); sustained outage (1 to 72 hours); restoration (up to 12 hours of staged return).",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Describes each phase with expected duration and transition criteria, but phase timings are not cited from a past exercise or event.",
+    "local-qwen": "describes phases with expected durations and transition points"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "Phases: outage (first hour, until entities switch to backup channels); sustained outage (1 to 72 hours); restoration (up to 12 hours of staged return).",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      310,
+      459
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Phases: outage (first hour, until entities switch to backup channels); sustained outage (1 to 72 hours); restoration (up to 12 hours of staged return).",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      310,
+      459
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "1.2",
+    "3.1",
+    "1.1",
+    "7.1",
+    "5.1"
+   ]
+  },
+  {
+   "id": "2.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The tolerable impact is no loss of contact between the Emergency Operations Centre and any lead entity for more than 15 minutes.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "States risk rating and tolerable impact which drive response targets, but does not cite a dated risk assessment.",
+    "local-qwen": "states the rating and the tolerable disruption"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "The tolerable impact is no loss of contact between the Emergency Operations Centre and any lead entity for more than 15 minutes.",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      300,
+      427
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "The tolerable impact is no loss of contact between the Emergency Operations Centre and any lead entity for more than 15 minutes.",
+     "section_ref": "1.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      300,
+      427
+     ]
+    }
+   },
+   "mapped_sections": [
+    "1.1",
+    "8.1",
+    "1.2",
+    "3.1",
+    "3.3",
+    "1.3"
+   ]
+  },
+  {
+   "id": "2.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Knock-on hazards: residents unable to call ambulances, handled by the Ambulance Service Control Manager through emergency reporting points; and loss of the SMS alert system, handled by the Head of Emergency Communications through radio broadcasts.",
+   "auto_fail_not_applied": false,
+   "section_ref": "1.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Identifies knock-on hazards and assigns actions and owner positions for each, but lacks dependency analysis reference.",
+    "local-qwen": "describes actions and an owner for a knock-on hazard"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "Knock-on hazards: residents unable to call ambulances, handled by the Ambulance Service Control Manager through emergency reporting points; and loss of the SMS alert system, handled by the Head of Emergency Communications through radio broadcasts.",
+     "section_ref": "1.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      462,
+      708
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "The Ambulance Service Control Manager places ambulances at 12 emergency reporting points.",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      111,
+      199
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "1.2",
+    "2",
+    "7.1",
+    "1.1",
+    "7.2"
+   ]
+  },
+  {
+   "id": "3.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Level 1 starts radio checks; Level 2 moves all entities to backup channels and opens emergency reporting points; Level 3 opens the Emergency Operations Centre in full.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Defines what actions, staff, and facilities each level activates, but does not reference alignment with the city common activation scale.",
+    "local-qwen": "Defined with what each activates."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "Level 1 starts radio checks; Level 2 moves all entities to backup channels and opens emergency reporting points; Level 3 opens the Emergency Operations Centre in full.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      408,
+      574
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Level 1 is declared by the Emergency Management Office Duty Officer when the operator reports loss of service to more than 10% of customers for 30 minutes. Level 2 is declared by the Head of Emergency Communications when emergency numbers cannot be reached for 30 minutes. Level 3 is declared by the Director General of the Emergency Management Office when the outage is expected to last more than 12 hours.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      406
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "8.1",
+    "3.2",
+    "3.5",
+    "3.3",
+    "1.1"
+   ]
+  },
+  {
+   "id": "3.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Level 1 is declared by the Emergency Management Office Duty Officer when the operator reports loss of service to more than 10% of customers for 30 minutes.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Sets a quantified trigger for every activation level, but thresholds are not cited as validated by past events.",
+    "local-qwen": "Every level has a trigger, quantified wherever the condition is measurable."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "Level 1 is declared by the Emergency Management Office Duty Officer when the operator reports loss of service to more than 10% of customers for 30 minutes.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      154
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "The Duty Officer sends each declaration within 15 minutes by emergency radio to every lead entity and both hospitals. The Director General notifies the national emergency authority duty desk by satellite phone within 1 hour of Level 3.",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      234
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.1",
+    "8.1",
+    "1.1",
+    "3.2",
+    "7.1",
+    "5.1"
+   ]
+  },
+  {
+   "id": "3.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    null
+   ],
+   "quote": "Level 1 is declared by the Emergency Management Office Duty Officer when the operator reports loss of service to more than 10% of customers for 30 minutes.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.1",
+   "flags": [
+    "fabricated quote from local-qwen discarded",
+    "only 1 of 2 judges gave a verified answer"
+   ],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Names the declaring position for every level, but does not reference an organisation chart.",
+    "local-qwen": "Names the declaring positions for each level"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "Level 1 is declared by the Emergency Management Office Duty Officer when the operator reports loss of service to more than 10% of customers for 30 minutes.",
+     "section_ref": "3.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      154
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Level 1 is declared by the Emergency Management Office Duty Officer; Level 2 is declared by the Head of Emergency Communications; Level 3 is declared by the Director General of the Emergency Management Office.",
+     "section_ref": "3.1",
+     "status": "fabricated",
+     "repaired": true
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "3.1",
+    "3.2",
+    "3.3",
+    "1.3",
+    "7.1"
+   ]
+  },
+  {
+   "id": "3.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Duty Officer sends each declaration within 15 minutes by emergency radio to every lead entity and both hospitals.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "States communication channel, recipients, and notification time limit for declarations, but results from exercise testing are not cited.",
+    "local-qwen": "For each level, states the channel, the recipients and the time limit for notification."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "The Duty Officer sends each declaration within 15 minutes by emergency radio to every lead entity and both hospitals.",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      116
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "The Duty Officer sends each declaration within 15 minutes by emergency radio to every lead entity and both hospitals. The Director General notifies the national emergency authority duty desk by satellite phone within 1 hour of Level 3.",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      234
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.2",
+    "8.1",
+    "3.1",
+    "3.3",
+    "3.4",
+    "1.3"
+   ]
+  },
+  {
+   "id": "3.5",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Director General notifies the national emergency authority duty desk by satellite phone within 1 hour of Level 3.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "States a measurable threshold for national escalation, escalating position, and national contact point, but lacks reference to a formal written agreement.",
+    "local-qwen": "A measurable threshold, the position that escalates and the national contact point are stated."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "The Director General notifies the national emergency authority duty desk by satellite phone within 1 hour of Level 3.",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      118,
+      234
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "The Director General notifies the national emergency authority duty desk by satellite phone within 1 hour of Level 3.",
+     "section_ref": "3.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      118,
+      234
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.2",
+    "8.1",
+    "5.1",
+    "3.1",
+    "1.3",
+    "7.2"
+   ]
+  },
+  {
+   "id": "4.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Emergency Management Office leads this plan; the Head of Emergency Communications exercises the lead from Level 2.",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Names the lead entity, its role, and the position exercising it.",
+    "local-qwen": "Names the lead entity and its role."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "The Emergency Management Office leads this plan; the Head of Emergency Communications exercises the lead from Level 2.",
+     "section_ref": "4.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      117
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "The Emergency Management Office leads this plan; the Head of Emergency Communications exercises the lead from Level 2.",
+     "section_ref": "4.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      117
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "7.1",
+    "4.1",
+    "5.1",
+    "1.1",
+    "1.3"
+   ]
+  },
+  {
+   "id": "4.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Al Sahil Telecom: restoration estimates every hour and staged restoration. Ambulance Service: emergency reporting points within 1 hour of Level 2. Al Sahil Police: patrols at care homes beyond 24 hours. Both hospitals: radio watch from Level 2.",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Assigns specific tasks with timings or outputs to every support entity, but lacks written confirmations.",
+    "local-qwen": "Names support entities and their specific tasks."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "Al Sahil Telecom: restoration estimates every hour and staged restoration. Ambulance Service: emergency reporting points within 1 hour of Level 2. Al Sahil Police: patrols at care homes beyond 24 hours. Both hospitals: radio watch from Level 2.",
+     "section_ref": "4.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      243
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Al Sahil Telecom: restoration estimates every hour and staged restoration. Ambulance Service: emergency reporting points within 1 hour of Level 2. Al Sahil Police: patrols at care homes beyond 24 hours. Both hospitals: radio watch from Level 2.",
+     "section_ref": "4.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      243
+     ]
+    }
+   },
+   "mapped_sections": [
+    "4.2",
+    "7.1",
+    "8.1",
+    "3.2",
+    "2",
+    "5.1"
+   ]
+  },
+  {
+   "id": "4.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Emergency Management Office Duty Officer (deputy: Assistant Duty Officer); Head of Emergency Communications (deputy: Media Duty Officer); Director General, Emergency Management Office (deputy: Deputy Director General); Ambulance Service Control Manager (deputy: Duty Control Supervisor);",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Assigns every key role to a named position, but does not reference an organisation chart.",
+    "local-qwen": "Assigns each role to a named position."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "Emergency Management Office Duty Officer (deputy: Assistant Duty Officer); Head of Emergency Communications (deputy: Media Duty Officer); Director General, Emergency Management Office (deputy: Deputy Director General); Ambulance Service Control Manager (deputy: Duty Control Supervisor);",
+     "section_ref": "4.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      285
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Emergency Management Office Duty Officer (deputy: Assistant Duty Officer); Head of Emergency Communications (deputy: Media Duty Officer); Director General, Emergency Management Office (deputy: Deputy Director General); Ambulance Service Control Manager (deputy: Duty Control Supervisor); Network Recovery Manager, Al Sahil Telecom (deputy: Network Operations Lead).",
+     "section_ref": "4.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      363
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "4.3",
+    "7.1",
+    "3.2",
+    "5.1",
+    "3.1"
+   ]
+  },
+  {
+   "id": "4.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Emergency Management Office Duty Officer (deputy: Assistant Duty Officer); Head of Emergency Communications (deputy: Media Duty Officer); Director General, Emergency Management Office (deputy: Deputy Director General); Ambulance Service Control Manager (deputy: Duty Control Supervisor);",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Names a deputy position for every key position, but lacks a second alternate or on-call roster reference.",
+    "local-qwen": "States who may commit which resources."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "Emergency Management Office Duty Officer (deputy: Assistant Duty Officer); Head of Emergency Communications (deputy: Media Duty Officer); Director General, Emergency Management Office (deputy: Deputy Director General); Ambulance Service Control Manager (deputy: Duty Control Supervisor);",
+     "section_ref": "4.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      285
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "The Head of Emergency Communications commits satellite phones and radio sets from the Emergency Management Office store; the Ambulance Service Control Manager commits ambulances to reporting points.",
+     "section_ref": "4.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      197
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "7.1",
+    "4.3",
+    "5.1",
+    "1.3",
+    "3.2"
+   ]
+  },
+  {
+   "id": "4.5",
+   "score": 3,
+   "judge_scores": [
+    3,
+    2
+   ],
+   "quote": "The Head of Emergency Communications commits satellite phones and radio sets from the Emergency Management Office store; the Ambulance Service Control Manager commits ambulances to reporting points.",
+   "auto_fail_not_applied": false,
+   "section_ref": "4.4",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "States the position that may commit each resource type, but does not reference authority back to a signed delegation instrument.",
+    "local-qwen": "Names a deputy for each key position, but not all."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "The Head of Emergency Communications commits satellite phones and radio sets from the Emergency Management Office store; the Ambulance Service Control Manager commits ambulances to reporting points.",
+     "section_ref": "4.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      197
+     ]
+    },
+    "local-qwen": {
+     "score": 2,
+     "quote": "Emergency Management Office Duty Officer (deputy: Assistant Duty Officer); Head of Emergency Communications (deputy: Media Duty Officer); Director General, Emergency Management Office (deputy: Deputy Director General); Ambulance Service Control Manager (deputy: Duty Control Supervisor); Network Recovery Manager, Al Sahil Telecom (deputy: Network Operations Lead).",
+     "section_ref": "4.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      363
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "4.4",
+    "7.1",
+    "3.2",
+    "1.1",
+    "5.1"
+   ]
+  },
+  {
+   "id": "5.1",
+   "score": 4,
+   "judge_scores": [
+    4,
+    3
+   ],
+   "quote": "Satellite phones: need 50, available 40 (RES-0480), a shortfall of 10. Spare radio sets: need 60, available 60 (RES-0481). Ambulances for emergency reporting points: need 12, available 40 (RES-0440).",
+   "auto_fail_not_applied": false,
+   "section_ref": "B",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Every resource claim is linked to an inventory record that exists in system records.",
+    "local-qwen": "links most resource claims to existing inventory records"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 4,
+     "quote": "Satellite phones: need 50, available 40 (RES-0480), a shortfall of 10. Spare radio sets: need 60, available 60 (RES-0481). Ambulances for emergency reporting points: need 12, available 40 (RES-0440).",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      197
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "available 40 (RES-0480)",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      27,
+      49
+     ]
+    }
+   },
+   "mapped_sections": [
+    "B",
+    "1.3",
+    "1.4",
+    "5.1",
+    "C",
+    "7.2"
+   ]
+  },
+  {
+   "id": "5.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Satellite phones: need 50, available 40 (RES-0480), a shortfall of 10. Spare radio sets: need 60, available 60 (RES-0481). Ambulances for emergency reporting points: need 12, available 40 (RES-0440).",
+   "auto_fail_not_applied": false,
+   "section_ref": "B",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "States needed, available, and shortfall quantities per resource type matching inventory records, but lacks text stating verification within 6 months.",
+    "local-qwen": "states ideal, available and missing quantities per resource type"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "Satellite phones: need 50, available 40 (RES-0480), a shortfall of 10. Spare radio sets: need 60, available 60 (RES-0481). Ambulances for emergency reporting points: need 12, available 40 (RES-0440).",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      197
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "need 50, available 40 (RES-0480), a shortfall of 10.",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      18,
+      69
+     ]
+    }
+   },
+   "mapped_sections": [
+    "B",
+    "8.1",
+    "5.1",
+    "7.1",
+    "3.5",
+    "1.4"
+   ]
+  },
+  {
+   "id": "5.3",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "Satellite phones: need 50, available 40 (RES-0480), a shortfall of 10.",
+   "auto_fail_not_applied": false,
+   "section_ref": "B",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Provides a single shortfall figure for a resource type without breakdown by place and time window.",
+    "local-qwen": "computes a single overall shortfall figure, but does not reconcile with the inventory"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 2,
+     "quote": "Satellite phones: need 50, available 40 (RES-0480), a shortfall of 10.",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      69
+     ]
+    },
+    "local-qwen": {
+     "score": 2,
+     "quote": "a shortfall of 10.",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      52,
+      69
+     ]
+    }
+   },
+   "mapped_sections": [
+    "B",
+    "8.1",
+    "1.2",
+    "5.1",
+    "3.1",
+    "7.1"
+   ]
+  },
+  {
+   "id": "5.4",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "The satellite phone shortfall can be covered by borrowing handsets from entities not involved in the response.",
+   "auto_fail_not_applied": false,
+   "section_ref": "B",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Describes how the shortfall might be closed, but lacks an assigned owner position or deadline.",
+    "local-qwen": "describes how shortfalls might be closed, without an owner or a date"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 2,
+     "quote": "The satellite phone shortfall can be covered by borrowing handsets from entities not involved in the response.",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      200,
+      309
+     ]
+    },
+    "local-qwen": {
+     "score": 2,
+     "quote": "The satellite phone shortfall can be covered by borrowing handsets from entities not involved in the response.",
+     "section_ref": "B",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      200,
+      309
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "7.1",
+    "B",
+    "5.1",
+    "3.2",
+    "2"
+   ]
+  },
+  {
+   "id": "6.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "From Level 2 the Head of Emergency Communications holds a radio roll-call every hour with every lead entity.",
+   "auto_fail_not_applied": false,
+   "section_ref": "5.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Names coordination points, attending positions, and meeting rhythm, but lacks terms of reference or past exercise findings.",
+    "local-qwen": "mentions coordination points, who attends, and meeting rhythm"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "From Level 2 the Head of Emergency Communications holds a radio roll-call every hour with every lead entity.",
+     "section_ref": "5.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      107
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "From Level 2 the Head of Emergency Communications holds a radio roll-call every hour with every lead entity. The Emergency Management Office National Liaison Officer reports to the national emergency authority duty desk every 6 hours by satellite phone at Level 3.",
+     "section_ref": "5.1",
+     "status": "verified",
+     "repaired": true,
+     "span": [
+      0,
+      263
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "7.1",
+    "5.1",
+    "1.1",
+    "7.2",
+    "3.1"
+   ]
+  },
+  {
+   "id": "6.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Lead entities report status every hour by emergency radio, with satellite phones as backup. The Emergency Operations Centre issues a situation report every 4 hours.",
+   "auto_fail_not_applied": false,
+   "section_ref": "7.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "States reporting lines, report types, frequencies, and primary/backup channels, but backup channel testing is not cited.",
+    "local-qwen": "Reporting lines, report types, frequencies and primary and backup channels are stated."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "Lead entities report status every hour by emergency radio, with satellite phones as backup. The Emergency Operations Centre issues a situation report every 4 hours.",
+     "section_ref": "7.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      163
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Lead entities report status every hour by emergency radio, with satellite phones as backup. The Emergency Operations Centre issues a situation report every 4 hours.",
+     "section_ref": "7.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      163
+     ]
+    }
+   },
+   "mapped_sections": [
+    "7.1",
+    "8.1",
+    "7.2",
+    "5.1",
+    "1.2",
+    "1.1"
+   ]
+  },
+  {
+   "id": "6.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    null
+   ],
+   "quote": "The Head of Emergency Communications drafts and the Director General approves public messages, broadcast on radio at Level 2 and Level 3: \"Phone networks are down: for emergencies go to the nearest ambulance reporting point listed on radio\".",
+   "auto_fail_not_applied": false,
+   "section_ref": "7.2",
+   "flags": [
+    "fabricated quote from local-qwen discarded",
+    "only 1 of 2 judges gave a verified answer"
+   ],
+   "source": "panel",
+   "reasons": {
+    "gemini": "States triggers, channels, approving position, and pre-scripted media lines, but lacks cited pre-approval public/exercise testing.",
+    "local-qwen": "describes warning triggers, channels, approving position, and pre-scripted media lines"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "The Head of Emergency Communications drafts and the Director General approves public messages, broadcast on radio at Level 2 and Level 3: \"Phone networks are down: for emergencies go to the nearest ambulance reporting point listed on radio\".",
+     "section_ref": "7.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      239
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "The Head of Emergency Communications drafts and the Director General approves public messages, broadcast on radio at Level 2 and Level 3: 'Phone networks are down: for emergencies go to the nearest ambulance reporting point listed on radio'. Messages are broadcast in Arabic, English, Urdu and Hindi; Police patrols visit care homes and the home-care register addresses.",
+     "section_ref": "7.2",
+     "status": "fabricated",
+     "repaired": true
+    }
+   },
+   "mapped_sections": [
+    "7.2",
+    "8.1",
+    "1.2",
+    "7.1",
+    "3.1",
+    "1.3"
+   ]
+  },
+  {
+   "id": "6.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Messages are broadcast in Arabic, English, Urdu and Hindi; Police patrols visit care homes and the home-care register addresses.",
+   "auto_fail_not_applied": false,
+   "section_ref": "7.2",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Names non-Arabic languages and vulnerable groups, outreach methods, and responsibilities, but does not cite specific registered databases/files.",
+    "local-qwen": "Named groups and languages, how each is reached, and who is responsible."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "Messages are broadcast in Arabic, English, Urdu and Hindi; Police patrols visit care homes and the home-care register addresses.",
+     "section_ref": "7.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      242,
+      369
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Messages are broadcast in Arabic, English, Urdu and Hindi; Police patrols visit care homes and the home-care register addresses.",
+     "section_ref": "7.2",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      242,
+      369
+     ]
+    }
+   },
+   "mapped_sections": [
+    "7.2",
+    "8.1",
+    "7.1",
+    "3.1",
+    "5.1",
+    "3.2"
+   ]
+  },
+  {
+   "id": "6.5",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Emergency Management Office National Liaison Officer reports to the national emergency authority duty desk every 6 hours by satellite phone at Level 3.",
+   "auto_fail_not_applied": false,
+   "section_ref": "5.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Names the liaison position, national contact point, and reporting rhythm, but lacks reference to a formal written agreement.",
+    "local-qwen": "names the liaison position, national contact point, and reporting rhythm"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "The Emergency Management Office National Liaison Officer reports to the national emergency authority duty desk every 6 hours by satellite phone at Level 3.",
+     "section_ref": "5.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      109,
+      263
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "The Emergency Management Office National Liaison Officer reports to the national emergency authority duty desk every 6 hours by satellite phone at Level 3.",
+     "section_ref": "5.1",
+     "status": "verified",
+     "repaired": true,
+     "span": [
+      109,
+      263
+     ]
+    }
+   },
+   "mapped_sections": [
+    "5.1",
+    "7.2",
+    "3.2",
+    "8.1",
+    "7.1",
+    "3.3"
+   ]
+  },
+  {
+   "id": "7.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Within 15 minutes of Level 2 every lead entity switches to emergency radio and satellite phones. Within 1 hour the Ambulance Service Control Manager places ambulances at 12 emergency reporting points.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Sets initial response actions with owners and explicit time limits following outage detection, but lead times are not cited as validated in exercises.",
+    "local-qwen": "Actions for each phase, including a protracted phase."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "Within 15 minutes of Level 2 every lead entity switches to emergency radio and satellite phones. Within 1 hour the Ambulance Service Control Manager places ambulances at 12 emergency reporting points.",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      199
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Decision point: the Head of Emergency Communications decides at H+2 whether to request a Level 3 declaration, based on the operator's restoration estimate.",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      201,
+      355
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "7.1",
+    "2",
+    "3.5",
+    "3.1",
+    "B"
+   ]
+  },
+  {
+   "id": "7.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "If the outage lasts beyond 24 hours, Police patrols visit care homes every 6 hours and the Emergency Operations Centre runs radio watch in 8-hour shifts.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.4",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Gives actions with owners for every phase, including a protracted phase beyond 24 hours, but lacks exercise testing citations.",
+    "local-qwen": "Actions for every phase, including a protracted phase."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "If the outage lasts beyond 24 hours, Police patrols visit care homes every 6 hours and the Emergency Operations Centre runs radio watch in 8-hour shifts.",
+     "section_ref": "3.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      103,
+      255
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "From H+2 the Head of Emergency Communications broadcasts public information on radio every 30 minutes. If the outage lasts beyond 24 hours, Police patrols visit care homes every 6 hours and the Emergency Operations Centre runs radio watch in 8-hour shifts.",
+     "section_ref": "3.4",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      255
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "3.5",
+    "7.1",
+    "3.4",
+    "3.3",
+    "2"
+   ]
+  },
+  {
+   "id": "7.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Decision point: the Head of Emergency Communications decides at H+2 whether to request a Level 3 declaration, based on the operator's restoration estimate.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Specifies decider position and criteria for decision points, as well as hand-off procedures, but lacks cited exercise rehearsal.",
+    "local-qwen": "Each decision point names the decider and the criteria, and each hand-off names both parties."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "Decision point: the Head of Emergency Communications decides at H+2 whether to request a Level 3 declaration, based on the operator's restoration estimate.",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      201,
+      355
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Decision point: the Head of Emergency Communications decides at H+2 whether to request a Level 3 declaration, based on the operator's restoration estimate.",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      201,
+      355
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.4",
+    "8.1",
+    "3.3",
+    "3.2",
+    "7.1",
+    "3.1"
+   ]
+  },
+  {
+   "id": "7.4",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Within 15 minutes of Level 2 every lead entity switches to emergency radio and satellite phones. Within 1 hour the Ambulance Service Control Manager places ambulances at 12 emergency reporting points.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.3",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Sequences response actions with specific relative timings throughout, but timings are not cited as validated in an exercise.",
+    "local-qwen": "Actions are sequenced with timings (for example H+1, D+2) throughout."
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "Within 15 minutes of Level 2 every lead entity switches to emergency radio and satellite phones. Within 1 hour the Ambulance Service Control Manager places ambulances at 12 emergency reporting points.",
+     "section_ref": "3.3",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      199
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "The Emergency Operations Centre issues a situation report every 4 hours.",
+     "section_ref": "7.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      92,
+      163
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.3",
+    "8.1",
+    "3.4",
+    "3.2",
+    "3.1",
+    "3.5"
+   ]
+  },
+  {
+   "id": "8.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    2
+   ],
+   "quote": "Priorities: hospitals and the Emergency Operations Centre first, within 2 hours of core restoration, by the operator's Network Recovery Manager; emergency reporting points closed last.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.5",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Prioritises critical service restoration with time targets and owner, but does not reference consistency with facility continuity plans.",
+    "local-qwen": "mentions critical services but lacks prioritisation and targets"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "Priorities: hospitals and the Emergency Operations Centre first, within 2 hours of core restoration, by the operator's Network Recovery Manager; emergency reporting points closed last.",
+     "section_ref": "3.5",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      126,
+      309
+     ]
+    },
+    "local-qwen": {
+     "score": 2,
+     "quote": "Priorities: hospitals and the Emergency Operations Centre first, within 2 hours of core restoration, by the operator's Network Recovery Manager; emergency reporting points closed last.",
+     "section_ref": "3.5",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      126,
+      309
+     ]
+    }
+   },
+   "mapped_sections": [
+    "3.5",
+    "8.1",
+    "1.2",
+    "C",
+    "3.3",
+    "7.1"
+   ]
+  },
+  {
+   "id": "8.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    2
+   ],
+   "quote": "The Head of Emergency Communications stands the response down when emergency numbers have worked for 2 hours across the city.",
+   "auto_fail_not_applied": false,
+   "section_ref": "3.5",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "States measurable stand-down criteria, deciding position, and demobilisation sequence, but lacks a required post-event review deadline.",
+    "local-qwen": "measurable criteria but no named deciding position or demobilisation sequence"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "The Head of Emergency Communications stands the response down when emergency numbers have worked for 2 hours across the city.",
+     "section_ref": "3.5",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      124
+     ]
+    },
+    "local-qwen": {
+     "score": 2,
+     "quote": "The Head of Emergency Communications stands the response down when emergency numbers have worked for 2 hours across the city.",
+     "section_ref": "3.5",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      124
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "3.5",
+    "7.1",
+    "7.2",
+    "1.1",
+    "5.1"
+   ]
+  },
+  {
+   "id": "8.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "AST-0006 Al Sahil General Hospital and AST-0007 Al Sahil East Hospital (radio watch); AST-0011 Al Sahil Power Station (power to the network); facility plans PLN-HLT-004 and PLN-PWR-005.",
+   "auto_fail_not_applied": false,
+   "section_ref": "C",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Identifies facility plans relied upon by ID, but does not state version and expiry check status.",
+    "local-qwen": "identifies facility plans by title"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "AST-0006 Al Sahil General Hospital and AST-0007 Al Sahil East Hospital (radio watch); AST-0011 Al Sahil Power Station (power to the network); facility plans PLN-HLT-004 and PLN-PWR-005.",
+     "section_ref": "C",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      184
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "facility plans PLN-HLT-004 and PLN-PWR-005.",
+     "section_ref": "C",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      142,
+      184
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "C",
+    "7.1",
+    "3.2",
+    "3.5",
+    "3.3"
+   ]
+  },
+  {
+   "id": "8.4",
+   "score": 3,
+   "judge_scores": [
+    2,
+    3
+   ],
+   "quote": "AST-0006 Al Sahil General Hospital and AST-0007 Al Sahil East Hospital (radio watch); AST-0011 Al Sahil Power Station (power to the network); facility plans PLN-HLT-004 and PLN-PWR-005.",
+   "auto_fail_not_applied": false,
+   "section_ref": "C",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Names every relied-on facility, but fails to state or check their current facility security/resilience scores.",
+    "local-qwen": "names every facility and references their current scores"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 2,
+     "quote": "AST-0006 Al Sahil General Hospital and AST-0007 Al Sahil East Hospital (radio watch); AST-0011 Al Sahil Power Station (power to the network); facility plans PLN-HLT-004 and PLN-PWR-005.",
+     "section_ref": "C",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      184
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "AST-0006 Al Sahil General Hospital and AST-0007 Al Sahil East Hospital (radio watch); AST-0011 Al Sahil Power Station (power to the network); facility plans PLN-HLT-004 and PLN-PWR-005.",
+     "section_ref": "C",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      184
+     ]
+    }
+   },
+   "mapped_sections": [
+    "C",
+    "8.1",
+    "7.1",
+    "3.3",
+    "3.2",
+    "3.4"
+   ]
+  },
+  {
+   "id": "9.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Head of Emergency Communications may approve emergency spending up to AED 300,000.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "States authorising position and spending limits for emergency procurement, but does not cite financial regulation numbers.",
+    "local-qwen": "States spending limit and authorising position"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "The Head of Emergency Communications may approve emergency spending up to AED 300,000.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      85
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "The Head of Emergency Communications may approve emergency spending up to AED 300,000.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      85
+     ]
+    }
+   },
+   "mapped_sections": [
+    "6.1",
+    "8.1",
+    "3.2",
+    "5.1",
+    "7.1",
+    "1.3"
+   ]
+  },
+  {
+   "id": "9.2",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Satellite airtime is provided under SUP-EMO-2024-05 and spare radio sets under SUP-EMO-2025-02.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Identifies supplier arrangements relied upon by contract reference IDs, but omits expiry dates.",
+    "local-qwen": "Names specific agreements by reference"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "Satellite airtime is provided under SUP-EMO-2024-05 and spare radio sets under SUP-EMO-2025-02.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      87,
+      181
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Satellite airtime is provided under SUP-EMO-2024-05 and spare radio sets under SUP-EMO-2025-02.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      87,
+      181
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "6.1",
+    "7.1",
+    "3.2",
+    "5.1",
+    "3.3"
+   ]
+  },
+  {
+   "id": "9.3",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "The Emergency Operations Centre Information Manager keeps the radio log and decision log for 5 years.",
+   "auto_fail_not_applied": false,
+   "section_ref": "6.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Lists records kept, owner position, retention period, and location system, but lacks template references or past audit citations.",
+    "local-qwen": "Lists records, who keeps them, and retention period"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "The Emergency Operations Centre Information Manager keeps the radio log and decision log for 5 years.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      183,
+      283
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "The Emergency Operations Centre Information Manager keeps the radio log and decision log for 5 years.",
+     "section_ref": "6.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      183,
+      283
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "6.1",
+    "7.1",
+    "1.2",
+    "5.1",
+    "3.2"
+   ]
+  },
+  {
+   "id": "10.1",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "Plan owner: Head of Emergency Communications, who keeps the plan current.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Names owner position and responsibility for keeping plan current, but lacks dated recorded acceptance of ownership.",
+    "local-qwen": "Named position with responsibilities"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "Plan owner: Head of Emergency Communications, who keeps the plan current.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      72
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "Plan owner: Head of Emergency Communications, who keeps the plan current.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      0,
+      72
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "1.3",
+    "7.1",
+    "1.1",
+    "3.1",
+    "3.5"
+   ]
+  },
+  {
+   "id": "10.2",
+   "score": 4,
+   "judge_scores": [
+    4,
+    3
+   ],
+   "quote": "This plan expires on 31 July 2027 and is reviewed after any Level 2 or Level 3 activation or exercise; the review log shows the last review held on 1 July 2025, as scheduled.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Sets expiry date and review triggers, supported by a review log showing the last scheduled review.",
+    "local-qwen": "Expiry date and review triggers with a review log"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 4,
+     "quote": "This plan expires on 31 July 2027 and is reviewed after any Level 2 or Level 3 activation or exercise; the review log shows the last review held on 1 July 2025, as scheduled.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      124,
+      297
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "This plan expires on 31 July 2027 and is reviewed after any Level 2 or Level 3 activation or exercise; the review log shows the last review held on 1 July 2025, as scheduled.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      124,
+      297
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "1.1",
+    "3.1",
+    "1.3",
+    "1.2",
+    "7.2"
+   ]
+  },
+  {
+   "id": "10.3",
+   "score": 2,
+   "judge_scores": [
+    2,
+    2
+   ],
+   "quote": "Distribution by position is in Annex D. Versions: 1.0 (2024); 1.1 (10 July 2025).",
+   "auto_fail_not_applied": false,
+   "section_ref": "8.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Provides distribution list by position and version numbers/dates, but lacks detailed revision history descriptions.",
+    "local-qwen": "Distribution by position but no version control"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 2,
+     "quote": "Distribution by position is in Annex D. Versions: 1.0 (2024); 1.1 (10 July 2025).",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      299,
+      378
+     ]
+    },
+    "local-qwen": {
+     "score": 2,
+     "quote": "Distribution by position is in Annex D.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      299,
+      337
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "D",
+    "7.1",
+    "5.1",
+    "3.3",
+    "3.2"
+   ]
+  },
+  {
+   "id": "10.4",
+   "score": 0,
+   "judge_scores": [
+    0,
+    0
+   ],
+   "quote": null,
+   "auto_fail_not_applied": false,
+   "section_ref": null,
+   "flags": [
+    "code check (bilingual): Only one language version exists"
+   ],
+   "source": "code",
+   "reasons": {
+    "gemini": "Only one language version is provided in the plan text.",
+    "local-qwen": "No supporting text for both language versions"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 0,
+     "quote": null,
+     "section_ref": null,
+     "status": "absent",
+     "repaired": false
+    },
+    "local-qwen": {
+     "score": 0,
+     "quote": null,
+     "section_ref": null,
+     "status": "absent",
+     "repaired": false
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "7.2",
+    "7.1",
+    "3.4",
+    "5.1",
+    "3.2"
+   ]
+  },
+  {
+   "id": "10.5",
+   "score": 3,
+   "judge_scores": [
+    3,
+    3
+   ],
+   "quote": "A radio roll-call exercise is held each quarter and a tabletop exercise each March with the positions in Section 4.3.",
+   "auto_fail_not_applied": false,
+   "section_ref": "8.1",
+   "flags": [],
+   "source": "panel",
+   "reasons": {
+    "gemini": "Schedule specifies exercise types, frequencies, and participating positions, but does not reference past exercise findings.",
+    "local-qwen": "Training and exercise schedule with specific details and findings"
+   },
+   "judge_evidence": {
+    "gemini": {
+     "score": 3,
+     "quote": "A radio roll-call exercise is held each quarter and a tabletop exercise each March with the positions in Section 4.3.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      381,
+      497
+     ]
+    },
+    "local-qwen": {
+     "score": 3,
+     "quote": "A radio roll-call exercise is held each quarter and a tabletop exercise each March with the positions in Section 4.3.",
+     "section_ref": "8.1",
+     "status": "verified",
+     "repaired": false,
+     "span": [
+      381,
+      497
+     ]
+    }
+   },
+   "mapped_sections": [
+    "8.1",
+    "7.1",
+    "5.1",
+    "4.4",
+    "B",
+    "3.5"
+   ]
+  }
+ ],
+ "domain_scores": {
+  "1": 75.0,
+  "2": 81.25,
+  "3": 75.0,
+  "4": 75.0,
+  "5": 68.75,
+  "6": 75.0,
+  "7": 75.0,
+  "8": 75.0,
+  "9": 75.0,
+  "10": 60.0
+ },
+ "total": 74.0,
+ "automatic_fails": [],
+ "facility_flags": [],
+ "verdict_proposed": "Conditional",
+ "conditions": [
+  {
+   "criterion": "5.3",
+   "text": "Compute the shortfall by resource type, place and time window from the inventory",
+   "text_ar": "حساب العجز حسب نوع المورد والمكان والإطار الزمني استناداً إلى السجل",
+   "owner": null,
+   "due": null
+  },
+  {
+   "criterion": "5.4",
+   "text": "Give each shortfall an owner position, a closing action and a date",
+   "text_ar": "تحديد منصب مسؤول وإجراء لسدّ العجز وموعد لذلك لكل عجز",
+   "owner": null,
+   "due": null
+  },
+  {
+   "criterion": "10.3",
+   "text": "Add a distribution list by position and a dated version history",
+   "text_ar": "إضافة قائمة توزيع بالمناصب وسجل إصدارات مؤرخ",
+   "owner": null,
+   "due": null
+  },
+  {
+   "criterion": "10.4",
+   "text": "Make the Arabic and English versions agree in every number, trigger and responsibility",
+   "text_ar": "توحيد النسختين العربية والإنجليزية في كل رقم ومحفز ومسؤولية",
+   "owner": null,
+   "due": null
+  }
+ ],
+ "untested_assumptions": [
+  "The emergency radio network stays available on its own power for 72 hours",
+  "Every lead entity holds at least 2 satellite phones",
+  "The operator restores core services within 24 hours in 9 cases out of 10"
+ ],
+ "review": {
+  "reviewer": null,
+  "verdict_final": null,
+  "overrides": []
+ },
+ "computed_at": "2026-11-13T23:22:32+04:00",
+ "plan_language_judged": "en",
+ "languages_supplied": [
+  "en"
+ ],
+ "drafted_by_model": "family-A",
+ "weight_scored_4_pct": 7.0,
+ "domain_contributions": {
+  "1": 6.0,
+  "2": 8.12,
+  "3": 9.0,
+  "4": 10.5,
+  "5": 9.62,
+  "6": 9.0,
+  "7": 9.0,
+  "8": 6.0,
+  "9": 3.75,
+  "10": 3.0
+ },
+ "plan_flags": [
+  "domain 10 score 60.0 is within 3 points of 60"
+ ],
+ "panel_notes": [
+  "claude (family A) barred: the plan was drafted by family A",
+  "reserve judge local-qwen (family C) joined so that two families judge"
+ ],
+ "context": {
+  "registered_hazard": "telecom",
+  "hazard_forecastable": false,
+  "relies_on_outside_help": true
+ },
+ "relied_on_facilities": [
+  {
+   "asset_id": "AST-0006",
+   "name_en": "Al Sahil General Hospital",
+   "name_ar": "مستشفى الساحل العام",
+   "known": true,
+   "score": 51,
+   "band": "Elevated",
+   "confidence": "C",
+   "computed_at": "2026-09-10T08:00:00+04:00",
+   "reliance": "medium",
+   "named_in_plan": true
+  },
+  {
+   "asset_id": "AST-0007",
+   "name_en": "Al Sahil East Hospital",
+   "name_ar": "مستشفى الساحل الشرقي",
+   "known": true,
+   "score": 43,
+   "band": "Elevated",
+   "confidence": "C",
+   "computed_at": "2026-09-10T08:00:00+04:00",
+   "reliance": "medium",
+   "named_in_plan": true
+  },
+  {
+   "asset_id": "AST-0011",
+   "name_en": "Al Sahil Power Station",
+   "name_ar": "محطة الساحل لتوليد الكهرباء",
+   "known": true,
+   "score": 78,
+   "band": "High",
+   "confidence": "B",
+   "computed_at": "2026-09-10T08:00:00+04:00",
+   "reliance": "low",
+   "named_in_plan": true
+  }
+ ],
+ "facility_flag_details": [],
+ "facility_notes": [],
+ "resource_flags": [],
+ "code_checks": [
+  {
+   "criterion": "10.4",
+   "check": "bilingual",
+   "message": "Only one language version exists",
+   "score": 0,
+   "max_score": null,
+   "min_score": null,
+   "auto_fail": false,
+   "section_ref": null,
+   "quote": null
+  }
+ ],
+ "trace": {
+  "prompt_version": "pda-judge-v1.3",
+  "config": "default.toml",
+  "plan_files": {
+   "en": "/Users/sulaimanabuqamar/Documents/Competitions & Clubs/ADCMC AI Challenge/plan-desk/data/starter_pack/gold/plans/PLN-TEL-022.en.json"
+  },
+  "calls": [
+   {
+    "judge": "gemini",
+    "purpose": "score 1.1,1.2,1.3,1.4,1.5,2.1,2.2,2.3,2.4,3.1,3.2,3.3,3.4,3.5,4.1,4.2,4.3,4.4,4.5,5.1,5.2,5.3,5.4,6.1,6.2,6.3,6.4,6.5,7.1,7.2,7.3,7.4,8.1,8.2,8.3,8.4,9.1,9.2,9.3,10.1,10.2,10.3,10.4,10.5",
+    "cache_key": "c8e2cc26639a910e35fa05dd4d242974f0438680ec5f9831ba678fa10a7b1fb5",
+    "cached": true,
+    "model": "gemini-3.5-flash",
+    "created_at": "2026-11-13T23:21:32+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "score 1.1,1.2,1.3,1.4,1.5",
+    "cache_key": "94357204bece8b8234150daa1a4daaccb6c8a48ae5bbe63a5d35dff7196492b2",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:20:13+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "score 2.1,2.2,2.3,2.4",
+    "cache_key": "89269acedd50ae0ebf782590b2a654521c54872a68bb02e4f46fe5d3f9ce4552",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:20:25+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "score 3.1,3.2,3.3,3.4,3.5",
+    "cache_key": "f1ca859b0d27dccf95a2d5571e28fb13236c52dca63fce8118af697a130e6569",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:20:41+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "score 4.1,4.2,4.3,4.4,4.5",
+    "cache_key": "635fad3100aedc63f8e00fc38422680356ff0e6ef903118c82d1f5714dde8971",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:20:58+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "score 5.1,5.2,5.3,5.4",
+    "cache_key": "f92b10e0f85edb48c0a9ec1aa7949948b45758979d18c56e7c632006a537a499",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:21:10+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "score 6.1,6.2,6.3,6.4,6.5",
+    "cache_key": "b70f2f5be10d8eb888376789d128649157b3ab6e1d1a18396c1b85fe1296ac7b",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:21:26+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "score 7.1,7.2,7.3,7.4",
+    "cache_key": "5cd9a9ec357e97a205124e28a4a2de7e0f60b43a82f23da7c89e503d82b4eefb",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:21:39+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "score 8.1,8.2,8.3,8.4",
+    "cache_key": "f2fb2b69c112129ac867c77fad983f4ee747db092110df21269a4efc0e748c14",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:21:51+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "score 9.1,9.2,9.3",
+    "cache_key": "db9f88594acb90f492f595a671a5043c6cb545d65266bc8ac400fb0af24cd67a",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:22:00+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "score 10.1,10.2,10.3,10.4,10.5",
+    "cache_key": "d17e006be44ae3a6905617df4376e4dd33e67481c6411f98d9f9b4e3cd3288f4",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:22:14+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "repair 3.3",
+    "cache_key": "1b590dfd9e2b0d92e4168c9369904935fd49335024058d569f51af8bcbc87b0a",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:22:20+0400"
+   },
+   {
+    "judge": "local-qwen",
+    "purpose": "repair 6.1,6.3,6.5",
+    "cache_key": "a338723098570355e9c4a7f6311575a81f511a58fa34e3a1f22278c411bd71b6",
+    "cached": true,
+    "model": "qwen2.5:7b-instruct",
+    "created_at": "2026-11-13T23:22:32+0400"
+   }
+  ],
+  "log": [
+   "context: hazard_forecastable inferred = False",
+   "context: relies_on_outside_help inferred = True (mutual aid/suppliers found: False)",
+   "fabricated quote discarded: judge local-qwen, criterion 3.3, section '3.1': 'Level 1 is declared by the Emergency Management Office Duty Officer; Level 2 is declared by the Head of Emergency Communications; Level 3 is declared by the Director General of the Emergency Management Office.'",
+   "fabricated quote discarded (repair): judge local-qwen, criterion 3.3, section '3.1': 'Level 1 is declared by the Emergency Management Office Duty Officer; Level 2 is declared by the Head of Emergency Communications; Level 3 is declared by the Director General of the Emergency Management Office.'",
+   "fabricated quote discarded: judge local-qwen, criterion 6.1, section '3.5': 'From Level 2 the Head of Emergency Communications holds a radio roll-call every hour with every lead entity. The Emergency Management Office National Liaison Officer reports to the national emergency authority duty desk every 6 hours by satellite phone at Level 3.'",
+   "fabricated quote discarded: judge local-qwen, criterion 6.3, section '7.2': \"The Head of Emergency Communications drafts and the Director General approves public messages, broadcast on radio at Level 2 and Level 3: 'Phone networks are down: for emergencies go to the nearest ambulance reporting point listed on radio'. Messages are broadcast in Arabic, English, Urdu and Hindi; Police patrols visit care homes and the home-care register addresses.\"",
+   "fabricated quote discarded (repair): judge local-qwen, criterion 6.3, section '7.2': \"The Head of Emergency Communications drafts and the Director General approves public messages, broadcast on radio at Level 2 and Level 3: 'Phone networks are down: for emergencies go to the nearest ambulance reporting point listed on radio'. Messages are broadcast in Arabic, English, Urdu and Hindi; Police patrols visit care homes and the home-care register addresses.\"",
+   "fabricated quote discarded: judge local-qwen, criterion 6.5, section '3.2': 'The Emergency Management Office National Liaison Officer reports to the national emergency authority duty desk every 6 hours by satellite phone at Level 3.'"
+  ]
+ }
+}
